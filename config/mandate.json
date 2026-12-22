@@ -3,7 +3,7 @@
   "geography": "Европейский союз",
   "max_ask": 500000,
   "required_profit_year": 300000,
-  "max_market_share": 0.1,
+  "max_market_share": 0.9,
   "discount_rate_year": 0.25,
   "horizon_months": 60,
   "max_break_even_months": 36,
