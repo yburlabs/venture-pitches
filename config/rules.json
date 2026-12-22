@@ -1,0 +1,21 @@
+{
+  "max_market_share": 0.1,
+  "discount_rate_year": 0.25,
+  "horizon_months": 60,
+  "max_break_even_months": 36,
+  "min_ltv_cac": 3,
+  "funding_confidence": 0.8,
+  "max_market_estimates_ratio": 2,
+  "max_claim_age_months": 36,
+  "min_votes_for": 3,
+  "monte_carlo_runs": 2000,
+  "excluded": [
+    "азартные игры",
+    "оружие",
+    "табак и вейпы",
+    "финансовые пирамиды",
+    "медицинские изделия",
+    "лицензируемые финансовые услуги"
+  ],
+  "max_payback_months": 36
+}

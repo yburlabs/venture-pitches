@@ -24,7 +24,9 @@ import pitch
 HOME = pathlib.Path(__file__).resolve().parent.parent
 # CI runs the rules of the main branch on the plans of a pull request: PLANS_ROOT names the pull request's folder.
 ROOT = pathlib.Path(os.environ.get("PLANS_ROOT") or HOME)
-MANDATE = json.loads((HOME / "config/mandate.json").read_text())
+RULES = json.loads((HOME / "config/rules.json").read_text())
+# One file per budget. A plan names its own, so a new budget never changes an old decision.
+MANDATES = {f.stem: json.loads(f.read_text()) for f in (HOME / "config/mandates").glob("*.json")}
 STAGES = {
     "idea": ["idea.json", "claims/ideas.json"],
     "research": ["market.json", "claims/market.json", "competitors.json", "claims/competitors.json", "customers.json", "claims/customers.json", "gtm.json", "claims/gtm.json"],
@@ -43,6 +45,12 @@ class Plan:
                 self.data[f.relative_to(self.dir).as_posix()] = json.loads(f.read_text())
             except ValueError as e:
                 self.err(f"{f.name}: не читается JSON: {e}")
+        name = self.get("idea.json").get("mandate")
+        if name not in MANDATES and self.data:
+            self.err(f"idea: mandate должен называть профиль из config/mandates: {', '.join(sorted(MANDATES))}")
+        self.m = {**RULES, **MANDATES.get(name, next(iter(MANDATES.values())))}
+        # Enough to live on, when the mandate says so, and to return the whole budget in time.
+        self.profit = max(self.m.get("min_profit_year", 0), self.m["max_ask"] * 12 / self.m["max_payback_months"])
         self.claims = {}
         for name in sorted(n for n in self.data if n.startswith("claims/")):
             for c in self.data[name]:
@@ -128,14 +136,14 @@ def check_claims(p):
         if not 15 <= len(c["quote"]) <= 300:
             p.err(f"{w}: цитата должна быть от 15 до 300 знаков")
         if "value" in c:
-            found = [float(x.replace(",", ".")) for x in re.findall(r"\d+(?:[.,]\d+)?", digits(c["quote"]))]
+            found = [float(x.replace(",", ".")) for x in re.findall(r"\d+(?:[.,]\d+)?", c["quote"] + " | " + digits(c["quote"]))]  # 1.250 is read both ways
             scale = float(c.get("scale", 1))
             if not isinstance(c["value"], (int, float)) or not any(abs(x * scale - c["value"]) < 1e-6 * max(1, abs(c["value"])) for x in found):
                 p.err(f"{w}: числа {c['value']} нет в цитате (scale={scale:g})")
         try:
             y, m = map(int, c["published"].split("-")[:2])
             age = (today.year - y) * 12 + today.month - m
-            if age < 0 or (age > MANDATE["max_claim_age_months"] and not c.get("why_old")):
+            if age < 0 or (age > p.m["max_claim_age_months"] and not c.get("why_old")):
                 p.err(f"{w}: дата {c['published']} вне срока; для старого источника нужно why_old")
         except ValueError:
             p.err(f"{w}: published в виде ГГГГ-ММ")
@@ -147,7 +155,7 @@ def check_claims(p):
 
 def check_idea(p):
     d = p.get("idea.json")
-    p.need("idea", d, "title", "customer", "problem", "today", "solution", "why_now", "spend_claims", "method", "rejected", "screen")
+    p.need("idea", d, "mandate", "title", "customer", "problem", "today", "solution", "why_now", "spend_claims", "method", "rejected", "screen")
     p.known("idea", d.get("spend_claims"))
     if len(d.get("rejected") or []) < 4:
         p.err("idea: нужно не меньше четырёх отклонённых идей с причинами")
@@ -158,6 +166,17 @@ def check_idea(p):
         p.err("idea.screen: нет variable_cost")
 
 
+def payments(p):
+    """Payments of one client a year: 12 for a subscription, 1 for a purchase made once."""
+    return p.get("idea.json")["screen"].get("payments_year", 12)
+
+
+def clients_needed(p):
+    s = p.get("idea.json")["screen"]
+    margin = s["price"] - s["variable_cost"]
+    return None if margin <= 0 else (p.profit + s["fixed_cost"] * 12) / margin / payments(p)
+
+
 def market_sizes(p):
     m, a = p.get("market.json"), p.get("assumptions.json")
     price = float(a["price"]["value"]) if a.get("price") else float(p.get("idea.json")["screen"]["price"])
@@ -165,7 +184,7 @@ def market_sizes(p):
     if n is None or top is None:
         return None
     reach, cut = float(m["reachable_share"]["value"]), float(m["top_down_share"]["value"])
-    return {"customers": n, "reachable": n * reach, "bottom_up": n * reach * price * 12, "top_down": top * cut}
+    return {"customers": n, "reachable": n * reach, "bottom_up": n * reach * price * payments(p), "top_down": top * cut}
 
 
 def check_research(p):
@@ -225,10 +244,10 @@ def check_finance(p):
         if not x.get("claims") and not x.get("untested"):
             p.err(f"assumptions.{k}: нужен факт в claims или честная пометка untested: true")
         p.known(f"assumptions.{k}", x.get("claims"))
-    if a["churn"]["worst"] >= 1 or a["churn"]["best"] <= 0 or a["cac"]["best"] <= 0:
-        p.err("assumptions: отток строго между 0 и 1, цена клиента больше 0")
+    if a["churn"]["worst"] > 1 or a["churn"]["best"] <= 0:
+        p.err("assumptions: отток больше 0 и не больше 1 (1: разовая покупка)")
         return
-    fresh = model.build(a, MANDATE)
+    fresh = model.build(a, p.m)
     if p.get("model.json") != fresh:
         p.err("model.json не совпал с пересчётом: запусти tools/plan.py model")
     r = p.get("risks.json")
@@ -269,7 +288,7 @@ def check_committee(p):
             p.no_digits(name, shown)
     if p.errors:
         return
-    svg, problems = pitch.draw(p, MANDATE, gates(p), market_sizes(p))
+    svg, problems = pitch.draw(p, p.m, gates(p), market_sizes(p))
     for x in problems:
         p.err(f"экран: {x}")
     if (p.dir / "pitch.svg").read_text() != svg:
@@ -280,17 +299,15 @@ def gates(p, until="committee"):
     """Go or kill for each finished stage up to `until`, by the mandate alone."""
     out = {}
     ready = lambda s: list(STAGES).index(s) <= list(STAGES).index(until) and p.has(s)
-    m = MANDATE
+    m = p.m
     if ready("idea"):
         s = p.get("idea.json")["screen"]
-        n, margin = p.value("idea.screen", s["customers_claim"]), s["price"] - s["variable_cost"]
-        need = None if margin <= 0 else (m["required_profit_year"] / 12 + s["fixed_cost"]) / margin
+        n, need = p.value("idea.screen", s["customers_claim"]), clients_needed(p)
         kill = need is None or n is None or need > n * m["max_market_share"]
         why = "маржа не положительна" if need is None else f"для прибыли нужно {pitch.num(need)} клиентов, предел {pitch.num((n or 0) * m['max_market_share'])}"
         out["idea"] = {"decision": "kill" if kill else "go", "why": why}
     if ready("research"):
-        s, base = market_sizes(p), p.get("idea.json")["screen"]
-        need = (m["required_profit_year"] / 12 + base["fixed_cost"]) / (base["price"] - base["variable_cost"])
+        s, need = market_sizes(p), clients_needed(p)
         ratio = max(s["bottom_up"], s["top_down"]) / max(1e-9, min(s["bottom_up"], s["top_down"])) if s else float("inf")
         apart = ratio > m["max_market_estimates_ratio"]
         kill = apart or need > s["reachable"] * m["max_market_share"]
@@ -301,7 +318,7 @@ def gates(p, until="committee"):
         bad = []
         if f["npv_p50"] < 0:
             bad.append("стоимость в середине сценариев ниже нуля")
-        if f["ltv_cac"] is None or f["ltv_cac"] < m["min_ltv_cac"]:
+        if f["margin"] <= 0 or (f["ltv_cac"] is not None and f["ltv_cac"] < m["min_ltv_cac"]):
             bad.append(f"доход с клиента меньше {m['min_ltv_cac']} цен привлечения")
         if f["break_even_month"] is None or f["break_even_month"] > m["max_break_even_months"]:
             bad.append("поздний выход в плюс")
@@ -422,14 +439,14 @@ def main(args):
         print(json.dumps({"plan": p.dir.name, "stage": p.stage(), "errors": p.errors, "gates": {} if p.errors else gates(p)}, ensure_ascii=False, indent=2))
         return 0
     if cmd == "model" and paths:
-        d = pathlib.Path(paths[0])
-        m = model.build(json.loads((d / "assumptions.json").read_text()), MANDATE)
-        (d / "model.json").write_text(json.dumps(m, ensure_ascii=False) + "\n")
+        p = Plan(paths[0])
+        m = model.build(p.get("assumptions.json"), p.m)
+        (p.dir / "model.json").write_text(json.dumps(m, ensure_ascii=False) + "\n")
         return 0
     if cmd == "pitch" and paths:
         p = Plan(paths[0])
         (p.dir / "pitch.svg").touch()
-        svg, problems = pitch.draw(p, MANDATE, gates(p), market_sizes(p))
+        svg, problems = pitch.draw(p, p.m, gates(p), market_sizes(p))
         (p.dir / "pitch.svg").write_text(svg)
         (ROOT / "PITCHES.md").write_text(gallery())
         print("\n".join(problems + p.errors) or "экран собран")

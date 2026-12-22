@@ -7,11 +7,15 @@ NARROW, WIDE = set("ijlrtI1.,:;!|'()[] гт"), set("mwMWжмшщыюфЖМШЩЫ
 
 
 def num(v):
+    """Three digits at least, whatever the size: 0,004, 49, 1 250, 3,4 млн, 5 млрд."""
     v = float(v)
+    for size, word in ((1e12, " трлн"), (1e9, " млрд"), (1e6, " млн")):
+        if abs(v) >= size * 0.9995:
+            return f"{v / size:.3g}".replace(".", ",") + word
     if abs(v) >= 1000:
         return f"{round(v):,}".replace(",", " ")
-    s = f"{v:.2f}".rstrip("0").rstrip(".")
-    return s.replace(".", ",")
+    s = f"{v:.2f}" if abs(v) >= 1 or v == 0 else f"{v:.6f}" if abs(v) < 1e-3 else f"{float(f'{v:.2g}'):f}"
+    return (s.rstrip("0").rstrip(".") or "0").replace(".", ",")
 
 
 def width(text, size):
@@ -54,6 +58,7 @@ def verdict(p, gates):
 def draw(p, mandate, gates, sizes):
     c, m, a, t = Canvas(), p.get("model.json"), p.get("assumptions.json"), p.get("pitch.json")
     idea, comp, gtm, risks, com = (p.get(f) for f in ("idea.json", "competitors.json", "gtm.json", "risks.json", "committee.json"))
+    cur = mandate["currency"]
     X, CW = (28, 500, 972), 440
     head = lambda x, y, s: c.text(x, y, s, 16, True, CW)
     c.rect(0, 0, W, H, "#fff")
@@ -63,7 +68,7 @@ def draw(p, mandate, gates, sizes):
     c.text(28, 66, p.text(t["one_liner"]), 14, False, 500)
     word, why = verdict(p, gates)
     be = m["break_even_month"]
-    for x, big, small in ((560, f"{num(m['ask'])} €", "нужно денег"), (755, f"{be} мес." if be else "нет", "до выхода в плюс"), (935, f"{num(m['ltv_cac'])}", "доход к цене клиента"), (1140, word, why)):
+    for x, big, small in ((560, f"{num(m['ask'])} {cur}", "нужно денег"), (755, f"{be} мес." if be else "нет", "до выхода в плюс"), (935, num(m["ltv_cac"]) if m["ltv_cac"] else "даром", "доход к цене клиента"), (1140, word, why)):
         c.text(x, 38, big, 24, True, 280)
         c.text(x, 66, small, 14, False, 280)
     # row 1: problem, market, client economics
@@ -73,7 +78,7 @@ def draw(p, mandate, gates, sizes):
     yy = c.text(X[0], yy + 6, p.text(t["solution"]), 14, True, CW, lines=2)
     c.text(X[0], yy + 6, "Почему сейчас: " + p.text(t["why_now"]), 14, False, CW, lines=2)
     head(X[1], y, "Кто платит и сколько их")
-    need = m["clients_end"]
+    need = m["clients_end"] if m["clients_end"] < 10 else round(m["clients_end"])
     bars = [("Весь сегмент", sizes["customers"]), ("Можем достать", sizes["reachable"]), ("Будет у нас", need)]
     top = max(v for _, v in bars)
     for i, (label, v) in enumerate(bars):
@@ -81,24 +86,24 @@ def draw(p, mandate, gates, sizes):
         c.text(X[1], yb + 15, label, 14, False, 125)
         c.rect(X[1] + 130, yb + 2, 210 * v / top + 2, 17, GREEN if i == 2 else INK)
         c.text(X[1] + 352, yb + 15, num(v), 14, True, 90)
-    c.text(X[1], y + 118, f"Рынок снизу {num(sizes['bottom_up'] / 1e6)} млн € в год, сверху {num(sizes['top_down'] / 1e6)} млн €", 14, False, CW, lines=2)
-    head(X[2], y, "Экономика клиента, € в месяц")
+    c.text(X[1], y + 118, f"Рынок снизу {num(sizes['bottom_up'])} {cur} в год, сверху {num(sizes['top_down'])} {cur}", 14, False, CW, lines=2)
+    head(X[2], y, f"Экономика клиента, {cur} в месяц")
     price, cost = a["price"]["value"], a["variable_cost"]["value"]
     for i, (label, v, fill) in enumerate((("Цена", price, INK), ("Затраты", cost, GREY), ("Остаётся", m["margin"], GREEN))):
         yb = y + 16 + i * 27
         c.text(X[2], yb + 15, label, 14, False, 100)
         c.rect(X[2] + 105, yb + 2, 235 * max(0, v) / max(price, cost) + 2, 17, fill)
         c.text(X[2] + 352, yb + 15, num(v), 14, True, 90)
-    c.text(X[2], y + 118, f"Привлечь: {num(a['cac']['value'])} €. Вернётся за {num(m['payback_months'] or 0)} мес. Уходит {num(a['churn']['value'] * 100)}% в месяц", 14, False, CW, lines=2)
+    c.text(X[2], y + 118, f"Привлечь: {num(a['cac']['value'])} {cur}. Вернётся за {num(m['payback_months'] or 0)} мес. Уходит {num(a['churn']['value'] * 100)}% в месяц", 14, False, CW, lines=2)
     # row 2: money, competitors, breaking points
     y = 292
     path = m["path"]
     allv = [v for q in path.values() for v in q] + [0]
-    k, unit = (1000, "тыс. €") if max(map(abs, allv)) >= 100_000 else (1, "€")
-    head(X[0], y, f"Деньги с начала, {unit}, {mandate['horizon_months']} мес.")
+    k, unit = next(((n, w) for n, w in ((1e9, "млрд "), (1e6, "млн "), (1e3, "тыс. ")) if max(map(abs, allv)) >= n * 10), (1, ""))
+    head(X[0], y, f"Деньги с начала, {unit}{cur}, {mandate['horizon_months']} мес.")
     hi, lo = max(allv), min(allv)
     px = lambda i: X[0] + 60 + i * 290 / (len(path["p50"]) - 1)
-    py = lambda v: y + 22 + (hi - v) / max(1, hi - lo) * 148
+    py = lambda v: y + 22 + (hi - v) / ((hi - lo) or 1) * 148
     pts = lambda q: "L".join(f"{px(i):.1f} {py(v):.1f}" for i, v in enumerate(path[q]))
     c.out.append(f'<path d="M{pts("p90")}L{"L".join(f"{px(i):.1f} {py(v):.1f}" for i, v in reversed(list(enumerate(path["p10"]))))}Z" fill="{MINT}"/>')
     c.line(px(0), py(0), px(len(path["p50"]) - 1), py(0), INK)
@@ -108,7 +113,7 @@ def draw(p, mandate, gates, sizes):
     for ye, q in ends:
         ye = max(ye + 5, last + 17)
         last = ye
-        c.text(X[0] + 356, ye, {"p10": "плохо ", "p50": "", "p90": "хорошо "}[q] + num(round(path[q][-1] / k)), 13, q == "p50", 95)
+        c.text(X[0] + 356, ye, {"p10": "плохо ", "p50": "", "p90": "хорошо "}[q] + num(float(f"{path[q][-1] / k:.3g}")), 13, q == "p50", 95)
     c.text(X[0], py(0) + 5, "0", 13)
     c.text(X[0], y + 190, f"Вероятность убытка: {num(m['loss_probability'] * 100)}%", 14, False, CW)
     head(X[1], y, "Чем решают сейчас")
@@ -133,7 +138,7 @@ def draw(p, mandate, gates, sizes):
         c.line(X[2], yr - 17, X[2] + CW, yr - 17)
         c.text(X[2], yr, names[k], 14, True, 195)
         c.text(X[2] + 200, yr, show(k, a[k]["value"]), 14)
-        c.text(X[2] + 310, yr, ("не ниже " if k in ("price", "new_clients") else "не выше ") + show(k, v), 14, False, 130)
+        c.text(X[2] + 310, yr, ("от " if k in ("price", "new_clients") else "до ") + show(k, v), 14, False, 130)
     # row 3: risks, stages, evidence
     y = 520
     head(X[0], y, "Риски и когда остановиться")
@@ -146,7 +151,7 @@ def draw(p, mandate, gates, sizes):
     for i, x in enumerate(gtm["milestones"][:4]):
         yr = y + 27 + i * 42
         c.line(X[1], yr - 16, X[1] + CW, yr - 16)
-        c.text(X[1], yr, f"{x['month']} мес., {num(round(x['share'] * m['ask']))} €", 14, True, 165)
+        c.text(X[1], yr, f"{x['month']} мес., {num(x['share'] * m['ask'])} {cur}", 14, True, 165)
         c.text(X[1] + 172, yr, p.text(x["goal"]), 14, False, 268, lines=2)
     c.text(X[1], y + 204, "Кого нужно найти: " + p.text(", ".join(t["team"])), 14, False, CW, lines=2)
     head(X[2], y, "Чем это подтверждено")

@@ -12,8 +12,8 @@ import pitch
 import plan
 
 
-def make(change=lambda d: None, stages=("idea", "research", "finance", "audit", "committee"), after=lambda root: None):
-    d = copy.deepcopy(fixture.files())
+def make(change=lambda d: None, data=None, stages=("idea", "research", "finance", "audit", "committee"), after=lambda root: None):
+    d = data or copy.deepcopy(fixture.files())
     change(d)
     ids = [c["id"] for n in d if n.startswith("claims/") for c in d[n]]
     if not d["audit.json"]["claims"]:
@@ -21,11 +21,11 @@ def make(change=lambda d: None, stages=("idea", "research", "finance", "audit", 
     keep = {f for s in stages for f in plan.STAGES[s]}
     root = fixture.write(tempfile.mkdtemp(), {k: v for k, v in d.items() if k in keep})
     if "finance" in stages:
-        fixture.write(root, {"model.json": model.build(d["assumptions.json"], plan.MANDATE)})
+        fixture.write(root, {"model.json": model.build(d["assumptions.json"], plan.Plan(root).m)})
     if "committee" in stages:
         (root / "pitch.svg").touch()
         p = plan.Plan(root)
-        (root / "pitch.svg").write_text(pitch.draw(p, plan.MANDATE, plan.gates(p), plan.market_sizes(p))[0])
+        (root / "pitch.svg").write_text(pitch.draw(p, p.m, plan.gates(p), plan.market_sizes(p))[0])
     after(root)
     return plan.check(root)
 
@@ -53,6 +53,21 @@ class PlanTest(unittest.TestCase):
 
     def test_next_stage_needs_all_research(self):
         self.broken("нет файлов", after=lambda r: (r / "gtm.json").unlink())
+
+    def test_any_budget(self):
+        breaking = []
+        for scale, cur in ((0.001, "$"), (1, "€"), (5_000_000, "$")):
+            plan.MANDATES["test"] = {"currency": cur, "geography": "X", "max_ask": 1000 * scale, "conditions": ""}
+            p = make(data=fixture.files(scale, "test"))
+            self.assertEqual((p.errors, {g["decision"] for g in plan.gates(p).values()}), ([], {"go"}), scale)
+            breaking.append([k for k, v in p.get("model.json")["breaking"].items() if v is not None])
+            plan.MANDATES["test"]["max_ask"] = 100 * scale
+            p = make(data=fixture.files(scale, "test"), stages=["idea", "research", "finance"])
+            self.assertIn("больше денег", plan.gates(p)["finance"]["why"], scale)
+        self.assertTrue(breaking[0] == breaking[1] == breaking[2], breaking)
+
+    def test_unknown_budget(self):
+        self.broken("mandate", lambda d: d["idea.json"].update(mandate="моё"), stages=["idea"])
 
     def test_number_not_in_quote(self):
         self.broken("нет в цитате", lambda d: d["claims/ideas.json"][0].update(value=90000))
@@ -107,9 +122,10 @@ class PlanTest(unittest.TestCase):
 
     def test_two_calculations_agree(self):
         a = {k: v["value"] for k, v in fixture.files()["assumptions.json"].items()}
-        for churn in (0.0, 0.03, 0.5):
-            b = {**a, "churn": churn}
-            self.assertAlmostEqual(model.simulate(b, 60)[-1]["total"], model.total_by_cohorts(b, 60), places=4)
+        for churn, wait, scale in ((0.0, 0, 1), (0.03, 6, 1e-3), (0.5, 24, 1e6), (1.0, 80, 1)):
+            b = {k: v * scale if k in ("price", "variable_cost", "cac", "fixed_cost", "launch_cost") else v for k, v in {**a, "churn": churn, "launch_months": wait}.items()}
+            one, two = model.simulate(b, 60)[-1]["total"], model.total_by_cohorts(b, 60)
+            self.assertLess(abs(one - two), 1e-9 * model.a_size(b, 60))
 
     def test_quote_search(self):
         page = plan.plain(b"<p>There are <b>60,000</b> independent&nbsp;cafes</p><script>x</script>", "text/html", "https://a")

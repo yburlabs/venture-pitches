@@ -14,7 +14,8 @@
 | [setup/polymath.mjs](setup/polymath.mjs) | настройка восьми скоупов в self-hosted Polymath |
 | [LOOP.md](LOOP.md) | промпт агента, который гоняет идеи по кругу |
 | [roles/](roles/) | задание каждого скоупа |
-| [config/mandate.json](config/mandate.json) | рамки инвестора: деньги, регион, пороги |
+| [config/mandates/](config/mandates/) | бюджеты: по файлу на каждый, любая сумма и валюта |
+| [config/rules.json](config/rules.json) | пороги, общие для всех бюджетов |
 | [tests/fixture.py](tests/fixture.py) | пример всех файлов плана; источники в нём выдуманы |
 
 ```bash
