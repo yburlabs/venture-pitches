@@ -82,7 +82,7 @@ export async function setUp({ http, admin, model, graphs, githubToken, claudeTok
     const ai = settings.aiToolApi ?? [];
     let subscription = ai.find((c) => c.credentialKind === "claude_subscription_token" && c.apiKeySet);
     if (!subscription) {
-      subscription = { id: AI, name: "Claude Code subscription", enabled: true, provider: "claude", credentialKind: "claude_subscription_token", apiKey: claudeToken, enabledUseCases: [], model };
+      subscription = { id: AI, name: "Claude Code subscription", enabled: true, provider: "claude", credentialKind: "claude_subscription_token", apiKey: claudeToken, model };
       update.aiToolApi = [...ai.filter((c) => c.id !== AI).map(writable), subscription];
     }
     const clients = settings.clients?.items ?? [];
@@ -154,7 +154,7 @@ async function main() {
     }
   };
   // The processes as the installed engine itself draws them, so their version always fits.
-  const print = 'import("/app/dist/rules/baselines.js").then(({BASELINES:b,BASELINE_PLACES:p})=>console.log(JSON.stringify(Object.fromEntries(Object.entries(b).map(([id,g])=>{const v=g();return [id,{...v,nodes:v.nodes.map(n=>({...n,position:{x:p[id][n.id][0],y:p[id][n.id][1]}})),groups:[]}]})))))';
+  const print = 'import("/app/dist/rules/baselines.js").then(({BASELINES:b,BASELINE_PLACES:p})=>console.log(JSON.stringify(Object.fromEntries(Object.entries(b).map(([id,g])=>{const v=g();return [id,{...v,nodes:v.nodes.map((n,i)=>{const [x,y]=p[id]?.[n.id]??[i*340,480];return {...n,position:{x,y}}}),groups:[]}]})))))';
   const engine = `${setting("COMPOSE_PROJECT_NAME") || "polymath-selfhosted"}-process-engine-1`;
   const graphs = JSON.parse(execFileSync("docker", ["exec", engine, "node", "-e", print], { encoding: "utf8" }));
   const model = readFileSync(`${home}/repo/agent-hub/src/model/hub-model.ts`, "utf8").match(/HUB_MODEL = "([^"]+)"/)[1];
