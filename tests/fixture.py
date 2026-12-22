@@ -22,7 +22,7 @@ def files():
             "title": "Учёт запасов для кофеен", "customer": "Владелец одной-трёх кофеен", "problem": "Запасы портятся", "today": "Таблица",
             "solution": "Прогноз закупки", "why_now": "Кассы открыли доступ к данным", "spend_claims": ["waste"], "method": "Jobs to be done",
             "rejected": [{"title": f"Идея {x}", "reason": "нет плательщика"} for x in "АБВГ"],
-            "screen": {"price": 49, "variable_cost": 9, "fixed_cost": 15000, "customers_claim": "cafes", "why": "цена ниже потерь"},
+            "screen": {"price": 49, "variable_cost": 9, "fixed_cost": 40, "customers_claim": "cafes", "why": "цена ниже потерь"},
         },
         "claims/market.json": [
             claim("spend", "Траты на учёт", "operators spend 36 million euros a year on stock software", "market.example", 36000000, scale=1000000, critical=True, confirmed_by="spend2"),
@@ -53,8 +53,8 @@ def files():
         "assumptions.json": {
             k: {"value": v, "worst": w, "best": b, "unit": "", "why": "оценка", **({"claims": [c]} if c else {"untested": True})}
             for k, v, w, b, c in (
-                ("price", 49, 42, 55, "rival"), ("variable_cost", 9, 12, 7, None), ("churn", 0.03, 0.04, 0.02, "churn"), ("cac", 260, 340, 200, None),
-                ("fixed_cost", 15000, 18000, 13000, None), ("new_clients", 75, 60, 95, None), ("ramp_months", 6, 10, 4, None), ("launch_cost", 40000, 60000, 30000, None))
+                ("price", 49, 42, 55, "rival"), ("variable_cost", 9, 12, 7, None), ("churn", 0.03, 0.04, 0.02, "churn"), ("cac", 20, 30, 12, None),
+                ("fixed_cost", 40, 60, 30, None), ("new_clients", 3, 2, 4, None), ("ramp_months", 3, 6, 2, None), ("launch_cost", 300, 450, 200, None))
         },
         "risks.json": [{"name": n, "assumption": k, "stressed": s, "stop_rule": r, "response": "сменить канал"} for n, k, s, r in (
             ("Не платят", "new_clients", 40, "Нет предоплат за месяц"), ("Дорогой клиент", "cac", 500, "Дороже предела два месяца"), ("Быстро уходят", "churn", 0.06, "Отток выше предела квартал"),

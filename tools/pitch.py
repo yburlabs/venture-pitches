@@ -92,9 +92,10 @@ def draw(p, mandate, gates, sizes):
     c.text(X[2], y + 118, f"Привлечь: {num(a['cac']['value'])} €. Вернётся за {num(m['payback_months'] or 0)} мес. Уходит {num(a['churn']['value'] * 100)}% в месяц", 14, False, CW, lines=2)
     # row 2: money, competitors, breaking points
     y = 292
-    head(X[0], y, f"Деньги с начала, тыс. €, {mandate['horizon_months']} мес.")
     path = m["path"]
     allv = [v for q in path.values() for v in q] + [0]
+    k, unit = (1000, "тыс. €") if max(map(abs, allv)) >= 100_000 else (1, "€")
+    head(X[0], y, f"Деньги с начала, {unit}, {mandate['horizon_months']} мес.")
     hi, lo = max(allv), min(allv)
     px = lambda i: X[0] + 60 + i * 290 / (len(path["p50"]) - 1)
     py = lambda v: y + 22 + (hi - v) / max(1, hi - lo) * 148
@@ -107,7 +108,7 @@ def draw(p, mandate, gates, sizes):
     for ye, q in ends:
         ye = max(ye + 5, last + 17)
         last = ye
-        c.text(X[0] + 356, ye, {"p10": "плохо ", "p50": "", "p90": "хорошо "}[q] + num(round(path[q][-1] / 1000)), 13, q == "p50", 95)
+        c.text(X[0] + 356, ye, {"p10": "плохо ", "p50": "", "p90": "хорошо "}[q] + num(round(path[q][-1] / k)), 13, q == "p50", 95)
     c.text(X[0], py(0) + 5, "0", 13)
     c.text(X[0], y + 190, f"Вероятность убытка: {num(m['loss_probability'] * 100)}%", 14, False, CW)
     head(X[1], y, "Чем решают сейчас")
@@ -145,7 +146,7 @@ def draw(p, mandate, gates, sizes):
     for i, x in enumerate(gtm["milestones"][:4]):
         yr = y + 27 + i * 42
         c.line(X[1], yr - 16, X[1] + CW, yr - 16)
-        c.text(X[1], yr, f"{x['month']} мес., {num(round(x['share'] * m['ask'] / 1000))} тыс. €", 14, True, 165)
+        c.text(X[1], yr, f"{x['month']} мес., {num(round(x['share'] * m['ask']))} €", 14, True, 165)
         c.text(X[1] + 172, yr, p.text(x["goal"]), 14, False, 268, lines=2)
     c.text(X[1], y + 204, "Кого нужно найти: " + p.text(", ".join(t["team"])), 14, False, CW, lines=2)
     head(X[2], y, "Чем это подтверждено")

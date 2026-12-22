@@ -94,7 +94,7 @@ class PlanTest(unittest.TestCase):
 
     def test_too_small_market_kills_and_passes(self):
         def small(d):
-            d["claims/ideas.json"][0].update(value=600, quote="There are 600 independent cafes in the region")
+            d["claims/ideas.json"][0].update(value=200, quote="There are 200 independent cafes in the region")
         p = make(small, stages=["idea"])
         self.assertEqual(p.errors, [])
         self.assertEqual(plan.gates(p)["idea"]["decision"], "kill")
