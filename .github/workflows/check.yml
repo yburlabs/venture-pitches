@@ -1,0 +1,44 @@
+name: check
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - name: Tests of the rules
+        run: python3 -m unittest discover -s tests
+      - name: A plan does not change the rules that judge it
+        if: github.event_name == 'pull_request'
+        run: |
+          changed=$(git diff --name-only "origin/$GITHUB_BASE_REF...HEAD")
+          if echo "$changed" | grep -q '^plans/' && echo "$changed" | grep -vE '^(plans/|PITCHES\.md$)'; then
+            echo "Изменение плана трогает файлы вне plans/ (они выше). Правила меняют отдельным PR."
+            exit 1
+          fi
+      - name: Every plan, by the rules of main
+        run: |
+          rules=.
+          if [ -n "$GITHUB_BASE_REF" ] && git cat-file -e "origin/$GITHUB_BASE_REF:tools/plan.py" 2>/dev/null; then
+            git worktree add -q "$RUNNER_TEMP/rules" "origin/$GITHUB_BASE_REF"
+            rules="$RUNNER_TEMP/rules"
+          fi
+          PLANS_ROOT="$PWD" python3 "$rules/tools/plan.py" check
+      - name: Quotes of the changed plans stand at their sources
+        if: github.event_name == 'pull_request'
+        run: |
+          rules="$RUNNER_TEMP/rules"; [ -d "$rules" ] || rules=.
+          plans=$(git diff --name-only --diff-filter=ACMR "origin/$GITHUB_BASE_REF...HEAD" -- plans | cut -d/ -f1,2 | sort -u | grep -v gitkeep || true)
+          for p in $plans; do PLANS_ROOT="$PWD" python3 "$rules/tools/plan.py" check "$p" --online || bad=1; done
+          exit "${bad:-0}"

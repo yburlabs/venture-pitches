@@ -1,0 +1,165 @@
+"""Draws the pitch: one 1440 x 780 picture, the same bytes for the same data. Text that does not fit is an error."""
+from html import escape
+
+W, H = 1440, 780
+INK, MINT, GREEN, GREY = "#0b0d0c", "#b8f5d0", "#2fae6d", "#66706a"
+NARROW, WIDE = set("ijlrtI1.,:;!|'()[] гт"), set("mwMWжмшщыюфЖМШЩЫЮФД@%")
+
+
+def num(v):
+    v = float(v)
+    if abs(v) >= 1000:
+        return f"{round(v):,}".replace(",", " ")
+    s = f"{v:.2f}".rstrip("0").rstrip(".")
+    return s.replace(".", ",")
+
+
+def width(text, size):
+    return sum(0.36 if c in NARROW else 0.92 if c in WIDE else 0.7 if c.isupper() else 0.585 for c in text) * size
+
+
+class Canvas:
+    def __init__(self):
+        self.out, self.bad = [], []
+
+    def rect(self, x, y, w, h, fill, extra=""):
+        self.out.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="{max(0, w):.1f}" height="{h:.1f}" fill="{fill}" {extra}/>')
+
+    def line(self, x1, y1, x2, y2, color="#c9d0cb"):
+        self.out.append(f'<path d="M{x1:.1f} {y1:.1f}L{x2:.1f} {y2:.1f}" stroke="{color}"/>')
+
+    def text(self, x, y, s, size=14, bold=False, room=None, color=INK, lines=1):
+        """Wraps to `lines` lines inside `room`; what is left over is reported."""
+        s, rows = str(s), [""]
+        k = 1.06 if bold else 1
+        for word in s.split(" "):
+            t = (rows[-1] + " " + word).strip()
+            if room and rows[-1] and width(t, size) * k > room:
+                rows.append(word)
+            else:
+                rows[-1] = t
+        if len(rows) > lines or (room and any(width(r, size) * k > room for r in rows)):
+            self.bad.append(f"не помещается, сократи: {s}")
+        for i, r in enumerate(rows[:lines]):
+            self.out.append(f'<text x="{x:.1f}" y="{y + i * size * 1.28:.1f}" font-size="{size}" fill="{color}"{" font-weight=" + chr(34) + "700" + chr(34) if bold else ""}>{escape(r)}</text>')
+        return y + min(len(rows), lines) * size * 1.28
+
+
+def verdict(p, gates):
+    if gates.get("committee", {}).get("decision") != "go":
+        return "Отказ", gates.get("committee", {}).get("why", "")
+    return "Проверить спрос", gates["committee"]["why"]
+
+
+def draw(p, mandate, gates, sizes):
+    c, m, a, t = Canvas(), p.get("model.json"), p.get("assumptions.json"), p.get("pitch.json")
+    idea, comp, gtm, risks, com = (p.get(f) for f in ("idea.json", "competitors.json", "gtm.json", "risks.json", "committee.json"))
+    X, CW = (28, 500, 972), 440
+    head = lambda x, y, s: c.text(x, y, s, 16, True, CW)
+    c.rect(0, 0, W, H, "#fff")
+    # decision strip
+    c.rect(0, 0, W, 88, MINT)
+    c.text(28, 38, t["title"], 26, True, 480)
+    c.text(28, 66, p.text(t["one_liner"]), 14, False, 500)
+    word, why = verdict(p, gates)
+    be = m["break_even_month"]
+    for x, big, small in ((560, f"{num(m['ask'])} €", "нужно денег"), (755, f"{be} мес." if be else "нет", "до выхода в плюс"), (935, f"{num(m['ltv_cac'])}", "доход к цене клиента"), (1140, word, why)):
+        c.text(x, 38, big, 24, True, 280)
+        c.text(x, 66, small, 14, False, 280)
+    # row 1: problem, market, client economics
+    y = 116
+    head(X[0], y, "Проблема и решение")
+    yy = c.text(X[0], y + 26, p.text(t["problem"]), 14, False, CW, lines=3)
+    yy = c.text(X[0], yy + 6, p.text(t["solution"]), 14, True, CW, lines=2)
+    c.text(X[0], yy + 6, "Почему сейчас: " + p.text(t["why_now"]), 14, False, CW, lines=2)
+    head(X[1], y, "Кто платит и сколько их")
+    need = m["clients_end"]
+    bars = [("Весь сегмент", sizes["customers"]), ("Можем достать", sizes["reachable"]), ("Будет у нас", need)]
+    top = max(v for _, v in bars)
+    for i, (label, v) in enumerate(bars):
+        yb = y + 16 + i * 27
+        c.text(X[1], yb + 15, label, 14, False, 125)
+        c.rect(X[1] + 130, yb + 2, 210 * v / top + 2, 17, GREEN if i == 2 else INK)
+        c.text(X[1] + 352, yb + 15, num(v), 14, True, 90)
+    c.text(X[1], y + 118, f"Рынок снизу {num(sizes['bottom_up'] / 1e6)} млн € в год, сверху {num(sizes['top_down'] / 1e6)} млн €", 14, False, CW, lines=2)
+    head(X[2], y, "Экономика клиента, € в месяц")
+    price, cost = a["price"]["value"], a["variable_cost"]["value"]
+    for i, (label, v, fill) in enumerate((("Цена", price, INK), ("Затраты", cost, GREY), ("Остаётся", m["margin"], GREEN))):
+        yb = y + 16 + i * 27
+        c.text(X[2], yb + 15, label, 14, False, 100)
+        c.rect(X[2] + 105, yb + 2, 235 * max(0, v) / max(price, cost) + 2, 17, fill)
+        c.text(X[2] + 352, yb + 15, num(v), 14, True, 90)
+    c.text(X[2], y + 118, f"Привлечь: {num(a['cac']['value'])} €. Вернётся за {num(m['payback_months'] or 0)} мес. Уходит {num(a['churn']['value'] * 100)}% в месяц", 14, False, CW, lines=2)
+    # row 2: money, competitors, breaking points
+    y = 292
+    head(X[0], y, f"Деньги с начала, тыс. €, {mandate['horizon_months']} мес.")
+    path = m["path"]
+    allv = [v for q in path.values() for v in q] + [0]
+    hi, lo = max(allv), min(allv)
+    px = lambda i: X[0] + 60 + i * 290 / (len(path["p50"]) - 1)
+    py = lambda v: y + 22 + (hi - v) / max(1, hi - lo) * 148
+    pts = lambda q: "L".join(f"{px(i):.1f} {py(v):.1f}" for i, v in enumerate(path[q]))
+    c.out.append(f'<path d="M{pts("p90")}L{"L".join(f"{px(i):.1f} {py(v):.1f}" for i, v in reversed(list(enumerate(path["p10"]))))}Z" fill="{MINT}"/>')
+    c.line(px(0), py(0), px(len(path["p50"]) - 1), py(0), INK)
+    c.out.append(f'<path d="M{pts("p50")}" fill="none" stroke="{INK}" stroke-width="3"/>')
+    ends = sorted(((py(path[q][-1]), q) for q in path))
+    last = -99
+    for ye, q in ends:
+        ye = max(ye + 5, last + 17)
+        last = ye
+        c.text(X[0] + 356, ye, {"p10": "плохо ", "p50": "", "p90": "хорошо "}[q] + num(round(path[q][-1] / 1000)), 13, q == "p50", 95)
+    c.text(X[0], py(0) + 5, "0", 13)
+    c.text(X[0], y + 190, f"Вероятность убытка: {num(m['loss_probability'] * 100)}%", 14, False, CW)
+    head(X[1], y, "Чем решают сейчас")
+    cols = [X[1] + 170 + i * 92 for i in range(3)]
+    for x, s in zip(cols, comp["criteria"]):
+        c.text(x, y + 26, s, 13, False, 88, GREY)
+    for i, (name, row) in enumerate([("Мы", comp["us"])] + [(r["name"], r["scores"]) for r in comp["rows"][:5]]):
+        yr = y + 52 + i * 25
+        c.line(X[1], yr - 17, X[1] + CW, yr - 17)
+        c.text(X[1], yr, name, 14, True, 165)
+        for x, s in zip(cols, row):
+            c.text(x, yr, p.text(str(s)), 14, i == 0, 88)
+    head(X[2], y, "Когда план ломается")
+    names = {"price": "Цена", "variable_cost": "Затраты на клиента", "churn": "Уход в месяц", "cac": "Привлечь клиента", "fixed_cost": "Постоянные затраты", "new_clients": "Новых в месяц"}
+    rows = [(k, m["breaking"][k]) for k in names if m["breaking"][k] is not None]
+    rows = sorted(rows, key=lambda r: abs(r[1] - a[r[0]]["value"]) / max(1e-9, a[r[0]]["value"]))[:5]
+    show = lambda k, v: f"{num(v * 100)}%" if k == "churn" else num(v)
+    c.text(X[2] + 200, y + 26, "в плане", 13, False, 90, GREY)
+    c.text(X[2] + 310, y + 26, "предел", 13, False, 90, GREY)
+    for i, (k, v) in enumerate(rows):
+        yr = y + 52 + i * 25
+        c.line(X[2], yr - 17, X[2] + CW, yr - 17)
+        c.text(X[2], yr, names[k], 14, True, 195)
+        c.text(X[2] + 200, yr, show(k, a[k]["value"]), 14)
+        c.text(X[2] + 310, yr, ("не ниже " if k in ("price", "new_clients") else "не выше ") + show(k, v), 14, False, 130)
+    # row 3: risks, stages, evidence
+    y = 520
+    head(X[0], y, "Риски и когда остановиться")
+    for i, r in enumerate(risks):
+        yr = y + 27 + i * 42
+        c.line(X[0], yr - 16, X[0] + CW, yr - 16)
+        c.text(X[0], yr, r["name"], 14, True, 165, lines=2)
+        c.text(X[0] + 172, yr, p.text(r["stop_rule"]), 14, False, 268, lines=2)
+    head(X[1], y, "На что пойдут деньги")
+    for i, x in enumerate(gtm["milestones"][:4]):
+        yr = y + 27 + i * 42
+        c.line(X[1], yr - 16, X[1] + CW, yr - 16)
+        c.text(X[1], yr, f"{x['month']} мес., {num(round(x['share'] * m['ask'] / 1000))} тыс. €", 14, True, 165)
+        c.text(X[1] + 172, yr, p.text(x["goal"]), 14, False, 268, lines=2)
+    c.text(X[1], y + 204, "Кого нужно найти: " + p.text(", ".join(t["team"])), 14, False, CW, lines=2)
+    head(X[2], y, "Чем это подтверждено")
+    facts = len(p.claims)
+    guess = sum(1 for k in a.values() if k.get("untested"))
+    based = len(a) - guess
+    total, x = facts + based + guess, X[2]
+    for n, fill, extra in ((facts, INK, ""), (based, GREEN, ""), (guess, "#fff", f'stroke="{INK}" stroke-dasharray="4 3"')):
+        c.rect(x, y + 14, CW * n / total, 22, fill, extra)
+        x += CW * n / total
+    yy = c.text(X[2], y + 58, f"Фактов с источником: {facts}. Допущений с фактом: {based}, без проверки: {guess}", 14, False, CW, lines=2)
+    yy = c.text(X[2], yy + 4, "Спрос не проверен на живых клиентах", 14, True, CW)
+    yes, no = com["for"], com["against"]
+    yy = c.text(X[2], yy + 8, "За: " + p.text(t.get("best_for") or yes), 14, False, CW, lines=2)
+    c.text(X[2], yy + 4, "Против: " + p.text(t.get("best_against") or no), 14, False, CW, lines=2)
+    body = "\n".join(c.out)
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family="-apple-system,Helvetica,Arial,sans-serif">\n{body}\n</svg>\n', c.bad
