@@ -1,0 +1,593 @@
+[
+ {
+  "id": "npo-us",
+  "text": "В США 1 596 231 организация 501(c)(3), признанная налоговой (сентябрь 2025).",
+  "quote": "similar organizations [2] 753 4,051 1,596,231",
+  "url": "https://www.irs.gov/pub/irs-pdf/p55b.pdf",
+  "publisher": "Internal Revenue Service",
+  "published": "2026-04",
+  "value": 1596231,
+  "grade": 1,
+  "critical": true,
+  "confirmed_by": "npo-us-2"
+ },
+ {
+  "id": "npo-us-2",
+  "text": "Второй подсчёт, по файлу налоговой за сентябрь 2026: 1 636 144 действующие организации 501(c)(3).",
+  "quote": "there were 1,636,144 active 501(c)(3) organizations across the 50 states and the District of Columbia",
+  "url": "https://www.beaconnonprofit.com/blog/state-of-nonprofits-in-america/",
+  "publisher": "Beacon",
+  "published": "2026-11",
+  "value": 1636144,
+  "grade": 2
+ },
+ {
+  "id": "grant-posts",
+  "text": "На Upwork за 90 дней (март–июнь 2026) вышло 271 объявление с навыком Grant Writing; медиана 40 долларов в час по 86 из них.",
+  "quote": "Grant Writing pays a $40 median (n=86) across 271 postings",
+  "url": "https://upalerts.app/blog/high-paying-writing-skills-upwork",
+  "publisher": "UpAlerts",
+  "published": "2026-06",
+  "value": 271,
+  "grade": 3
+ },
+ {
+  "id": "grant-window",
+  "text": "Окно подсчёта UpAlerts: 90 дней, 15 марта – 13 июня 2026.",
+  "quote": "Across 12,088 Upwork Writing postings (90-day window, 2026-03-15 to 2026-06-13)",
+  "url": "https://upalerts.app/blog/high-paying-writing-skills-upwork",
+  "publisher": "UpAlerts",
+  "published": "2026-06"
+ },
+ {
+  "id": "grant-price",
+  "text": "Upwork называет 400–1200 долларов за заявку в фонд.",
+  "quote": "Foundation grant proposal $400-$1,200 /project",
+  "url": "https://www.upwork.com/hire/grant-writers/",
+  "publisher": "Upwork",
+  "published": "2026-12",
+  "value": 400,
+  "grade": 2,
+  "archive_url": "https://web.archive.org/web/20261218024302/https://www.upwork.com/hire/grant-writers/"
+ },
+ {
+  "id": "grant-hours",
+  "text": "Внештатный автор тратит на полную заявку в фонд 20–40 часов и берёт 1500–5000 долларов.",
+  "quote": "Foundation full proposal $1,500 - $5,000 $50-$125/hr (20-40 hrs)",
+  "url": "https://grantsights.com/blog/how-to-hire-a-grant-writer",
+  "publisher": "GrantSights",
+  "published": "2026-12",
+  "value": 20,
+  "grade": 4
+ },
+ {
+  "id": "grant-ai",
+  "text": "В 2026 году 47,5% опрошенных фондов принимают ИИ в заявках, 45,9% не решили, 6,6% запрещают (61 фонд).",
+  "quote": "In 2026, that number is 47.5%. Most of that movement went toward indecision, not prohibition: 45.9% are still deciding, and only 6.6% don't allow it",
+  "url": "https://www.trytemelio.com/blog/findings-from-our-2026-ai-in-philanthropy-report",
+  "publisher": "Temelio",
+  "published": "2026-11",
+  "value": 0.475,
+  "scale": 0.01,
+  "grade": 3
+ },
+ {
+  "id": "upwork-ai",
+  "text": "Правило Upwork в пересказе: всегда говорить клиенту, что в работе используется ИИ.",
+  "quote": "Always disclose to clients whether you use AI-generated content or tools during a project",
+  "url": "https://beingguru.com/fiverr-and-upwork-ai-disclosure-rules-which-platform-makes-you-tell-the-client/",
+  "publisher": "Being Guru",
+  "published": "2026-10"
+ },
+ {
+  "id": "upwork-pay",
+  "text": "Деньги за сданную работу на Upwork: до 14 дней на приёмку и пять дней удержания.",
+  "quote": "After you submit, your client has 14 days to approve or request changes. Then, your funds go through a five-day security hold",
+  "url": "https://support.upwork.com/hc/en-us/articles/211063718-How-payments-for-milestones-and-fixed-price-contracts-work",
+  "publisher": "Upwork",
+  "published": "2026-12",
+  "value": 14,
+  "grade": 2
+ },
+ {
+  "id": "upwork-fast",
+  "text": "Если на объявление Upwork кого-то наняли в первые 30 дней, то в 69,3% случаев за неделю, в 83,7% за две.",
+  "quote": "69.3% hired within 7 days and 83.7% within 14 days",
+  "url": "https://freelancingstats.com/",
+  "publisher": "Freelancing Stats",
+  "published": "2026-12",
+  "value": 0.837,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "bid-posts",
+  "text": "Автору заявок на закупки на Upwork: медиана 42,5 доллара (155 объявлений за 90 дней) и 32,5 (203).",
+  "quote": "Business Proposal Writing clears a $42.5 median (n=48) across 155 postings, and Proposal Writing pays $32.5 (n=60) over 203 jobs.",
+  "url": "https://upalerts.app/blog/high-paying-writing-skills-upwork",
+  "publisher": "UpAlerts",
+  "published": "2026-06",
+  "value": 32.5,
+  "grade": 3
+ },
+ {
+  "id": "small-primes",
+  "text": "Малых фирм США с прямыми федеральными контрактами: 56 725.",
+  "quote": "The number of small businesses holding prime awards fell from 60,951 to 56,725, down 6.93%",
+  "url": "https://www.supplierdiversity.com/blog/sba-small-business-procurement-scorecard-fy2025/",
+  "publisher": "SupplierDiversity.com",
+  "published": "2026-11",
+  "value": 56725,
+  "grade": 2
+ },
+ {
+  "id": "alerts-us",
+  "text": "Подбор закупок США: HigherGov Starter 500 долларов в год.",
+  "quote": "Starter is $500 per year for one user",
+  "url": "https://bidsparq.com/pricing/highergov",
+  "publisher": "BidSparq",
+  "published": "2026-09",
+  "value": 500,
+  "grade": 3
+ },
+ {
+  "id": "alerts-uk",
+  "text": "Подбор закупок Британии: от 49 фунтов в месяц, из 17 сервисов у восьми есть бесплатный план.",
+  "quote": "Entry prices range from £49 a month at BidScout to £1,399 a year at Contracts Advance, and 8 services have a free plan",
+  "url": "https://bidskim.com/compare",
+  "publisher": "BidSkim",
+  "published": "2026-11",
+  "value": 49,
+  "grade": 3
+ },
+ {
+  "id": "agencies",
+  "text": "Фирм, которые помогают с заявками на гранты, в базе RevenueBase 2186 во всём мире.",
+  "quote": "RevenueBase identified 2,186 company matches for grant writing consulting firms worldwide",
+  "url": "https://revenuebase.ai/companies/browse/grant-writing-consulting-firms",
+  "publisher": "RevenueBase",
+  "published": "2026-11",
+  "value": 2186,
+  "grade": 4
+ },
+ {
+  "id": "eu-lvp-rs",
+  "text": "Малые закупки агентства ЕС открыты физическим и юридическим лицам, в том числе из стран с соглашением об ассоциации.",
+  "quote": "participation is open on equal terms to all natural and legal persons coming within the scope of the EU treaties",
+  "url": "https://www.eulisa.europa.eu/sites/default/files/documents/ex-ante-notice-lisa-2026-lvp-0002.pdf",
+  "publisher": "eu-LISA",
+  "published": "2026-01"
+ },
+ {
+  "id": "eu-saa",
+  "text": "Соглашение ЕС и Сербии (ст. 76): сербские компании допущены к закупкам в ЕС наравне с местными.",
+  "quote": "Serbian companies, whether established in the Community or not, shall be granted access to contract award procedures in the Community pursuant to Community procurement rules",
+  "url": "https://assets.gov.ie/static/documents/b8293441-stabilisation-and-association-agreement-between-the-european-communities-and-.pdf",
+  "publisher": "Government of Ireland",
+  "published": "2008-04"
+ },
+ {
+  "id": "eu-any-value",
+  "text": "Поставщики Сербии допущены к закупкам учреждений ЕС при любой сумме.",
+  "quote": "Serbia, Bosnia and Herzegovina and Kosovo have been granted access to procurement procedures of the Union institutions, agencies and bodies regardless of the value of the purchase",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/docs/7eca31e8-ef6d-4b62-b982-7aa3ac9f57d6-CN/Annex%20I%20-%20Tender%20specifications_V2.pdf",
+  "publisher": "Frontex",
+  "published": "2025-04"
+ },
+ {
+  "id": "ipa-natural",
+  "text": "Проекты IPA III: участвовать могут граждане и фирмы стран из статьи 10.",
+  "quote": "For projects financed under IPA III participation is open to all natural persons who are nationals of and legal persons",
+  "url": "https://ufmsecretariat.org/wp-content/uploads/2026/02/PRAG-2025.1-Full-Version-.pdf",
+  "publisher": "European Commission",
+  "published": "2026-01"
+ },
+ {
+  "id": "ipa-20k",
+  "text": "По правилам грантов ЕС договор до 20 000 евро можно заключить по одному предложению.",
+  "quote": "Contracts with a value of less than or equal to EUR 20 000 may be awarded on the basis of a single tender.",
+  "url": "https://ufmsecretariat.org/wp-content/uploads/2026/02/PRAG-2025.1-Full-Version-.pdf",
+  "publisher": "European Commission",
+  "published": "2026-01",
+  "value": 20000,
+  "grade": 2
+ },
+ {
+  "id": "ipa-guarantee",
+  "text": "По правилам ЕС при договоре до 150 000 евро заказчик может не требовать гарантию исполнения.",
+  "quote": "For contracts of EUR 150 000 or below, the contracting authority may decide",
+  "url": "https://ufmsecretariat.org/wp-content/uploads/2026/02/PRAG-2025.1-Full-Version-.pdf",
+  "publisher": "European Commission",
+  "published": "2026-01",
+  "value": 150000,
+  "grade": 2
+ },
+ {
+  "id": "uk-treaty",
+  "text": "Британия выше порога: договор с Сербией стоит в списке приложения 9 закона о закупках.",
+  "quote": "the Government of the Republic of Serbia, signed at Belgrade on 16 April 2021",
+  "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/9",
+  "publisher": "legislation.gov.uk",
+  "published": "2025-02"
+ },
+ {
+  "id": "uk-below",
+  "text": "Британия ниже порога: закупку можно оставить только местным поставщикам.",
+  "quote": "does not prevent below-threshold contracts being reserved to UK-based suppliers only or UK-based suppliers in a particular region or county of the UK",
+  "url": "https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-define-phase/guidance-treaty-state-suppliers-html",
+  "publisher": "GOV.UK",
+  "published": "2025-02"
+ },
+ {
+  "id": "un-sole",
+  "text": "Секретариат ООН обычно не заключает договоры с предпринимателями без юридического лица.",
+  "quote": "the United Nations typically does not enter into a contractual relationship with this type of legal entity",
+  "url": "https://www.un.org/Depts/ptd/sites/www.un.org.Depts.ptd/files/files/attachment/page/pdf/pm.pdf",
+  "publisher": "United Nations",
+  "published": "2024-06"
+ },
+ {
+  "id": "un-sole-consulting",
+  "text": "Консультации у предпринимателя без юридического лица Секретариат ООН не покупает.",
+  "quote": "Sole proprietorships cannot be contracted to provide consulting services.",
+  "url": "https://www.un.org/Depts/ptd/sites/www.un.org.Depts.ptd/files/files/attachment/page/pdf/pm.pdf",
+  "publisher": "United Nations",
+  "published": "2024-06"
+ },
+ {
+  "id": "ungm-ic",
+  "text": "Портал поставщиков ООН: частное лицо участвует только в наборе индивидуальных консультантов.",
+  "quote": "Individual consultants can only participate in procurement opportunities classified as Call for Individual Consultants",
+  "url": "https://cdn.who.int/media/docs/default-source/procurement/ungm-guide-2026.pdf?sfvrsn=4278b7af_4&download=true",
+  "publisher": "WHO",
+  "published": "2026-10"
+ },
+ {
+  "id": "undp-ic",
+  "text": "ПРООН нанимает физических лиц на удалённую работу: обработка данных, 25 января – 30 апреля 2027.",
+  "quote": "Duty Station: Home-based Duration of assignment: 25 January 2027 - 30 April 2027",
+  "url": "https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52769",
+  "publisher": "UNDP",
+  "published": "2026-12"
+ },
+ {
+  "id": "undp-pay",
+  "text": "ПРООН платит в течение 30 дней после приёмки счёта.",
+  "quote": "Invoices shall be paid within thirty (30) days of the date of their acceptance by UNDP.",
+  "url": "https://procurement-notices.undp.org/view_file.cfm?doc_id=181784",
+  "publisher": "UNDP",
+  "published": "2019-07",
+  "value": 30,
+  "grade": 2
+ },
+ {
+  "id": "osha-turnover",
+  "text": "EU-OSHA в закупке на 40 000 евро: средний оборот за два года выше 30 000 евро.",
+  "quote": "Average yearly turnover of the last two financial years above EUR 30,000.",
+  "url": "https://osha.europa.eu/en/about-eu-osha/procurement/osha2025lvp0002-exa-overview-regulation-policies-strategies-initiatives-and-programmes-prevention-work-related-cardiovascular-diseases-cvds-low-value-procedure",
+  "publisher": "EU-OSHA",
+  "published": "2024-12",
+  "value": 30000,
+  "grade": 2
+ },
+ {
+  "id": "osha-projects",
+  "text": "EU-OSHA в закупке на 60 000 евро: хотя бы один похожий проект за три года.",
+  "quote": "At least one similar (in scope and complexity) project completed in the last three years preceding the deadline",
+  "url": "https://osha.europa.eu/en/about-eu-osha/procurement/osha2025lvp0016-exa-development-osh-wiki-articles-supporting-healthy-workplaces-campaign-together-mental-health-work-2026-28-low-value-procedure",
+  "publisher": "EU-OSHA",
+  "published": "2025-04"
+ },
+ {
+  "id": "eurojust-turnover",
+  "text": "Евроюст: средний оборот за два года выше 30 000 евро.",
+  "quote": "Economic operator(s) must have an average yearly turnover of the last two financial years above EUR 30 000.00",
+  "url": "https://www.eurojust.europa.eu/sites/default/files/assets/files/basic-first-aid-aed-and-firefighting-training-to-eurojust-eurojusthag2026mvp0003.pdf",
+  "publisher": "Eurojust",
+  "published": "2026-01",
+  "value": 30000,
+  "grade": 2
+ },
+ {
+  "id": "cefta-turnover",
+  "text": "Сайт за 25 000 евро на деньги ЕС (CEFTA, 2026): оборот не меньше 25 000 евро в среднем за три закрытых года.",
+  "quote": "for which the accounts have been closed must be not less than 25 000 EUR",
+  "url": "https://cefta.int/wp-content/uploads/2026/09/A-Contract-Notice-CEFTA-2026-12.pdf",
+  "publisher": "CEFTA",
+  "published": "2026-09",
+  "value": 25000,
+  "grade": 2
+ },
+ {
+  "id": "cefta-language",
+  "text": "Та же закупка: заявка только на английском.",
+  "quote": "Tenders must be submitted in English exclusively",
+  "url": "https://cefta.int/wp-content/uploads/2026/09/A-Contract-Notice-CEFTA-2026-12.pdf",
+  "publisher": "CEFTA",
+  "published": "2026-09"
+ },
+ {
+  "id": "np-refs",
+  "text": "Новый сайт города Нови-Пазар за 2,7 млн динаров: допущены фирмы, которые за три года сделали не меньше трёх сайтов городов или общин Сербии.",
+  "quote": "firme koje su tokom prethodne tri godine izradile najmanje tri internet prezentacije gradova ili opština u Srbiji",
+  "url": "https://www.sandzakhaber.net/2026/12/novi-pazar-novi-sajt-27-miliona-dinara/",
+  "publisher": "Sandžak Haber",
+  "published": "2026-12"
+ },
+ {
+  "id": "oks-refs",
+  "text": "Сайт Олимпийского комитета Сербии (2019): не меньше трёх проектов на 3 млн динаров за три года.",
+  "quote": "najmanje 3 projekata (u oblasti izrade web sajta i digitalnih servisa) ukupne vrednosti minimum 3.000.000,00 dinara",
+  "url": "https://oks.org.rs/wp-content/uploads/2020/01/JN-7-2019-konkursna-dokumentacija.pdf",
+  "publisher": "Olimpijski komitet Srbije",
+  "published": "2019-06"
+ },
+ {
+  "id": "rs-criteria",
+  "text": "Заказчик в Сербии может требовать оборот за три года и страхование ответственности, но не обязан.",
+  "quote": "Finansijski kapacitet — minimalni prihod u najviše tri prethodne godine, finansijske pokazatelje, osiguranje od odgovornosti",
+  "url": "https://strazanabavki.rs/vodic/javne-nabavke-srbija",
+  "publisher": "Straža Nabavki",
+  "published": "2026-10"
+ },
+ {
+  "id": "rs-guarantee",
+  "text": "Сербия: обеспечение заявки не больше 3% её суммы.",
+  "quote": "ne može da bude veće od 3% vrednosti ponude bez poreza na dodatu vrednost",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-javnim-nabavkama.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.03,
+  "scale": 0.01,
+  "grade": 1
+ },
+ {
+  "id": "rs-language",
+  "text": "Сербия: заявку подают на сербском.",
+  "quote": "Ponuđač podnosi ponudu na srpskom jeziku.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-javnim-nabavkama.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "rs-threshold",
+  "text": "Сербия: до 1 000 000 динаров закупка товаров и услуг идёт без объявления.",
+  "quote": "čija je procenjena vrednost manja od 1.000.000 dinara",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-javnim-nabavkama.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 1000000,
+  "grade": 1
+ },
+ {
+  "id": "rs-buyers",
+  "text": "На портале закупок Сербии за 12 месяцев до сентября 2026 было 2135 заказчиков.",
+  "quote": "Različitih naručilaca 2.135",
+  "url": "https://strazanabavki.rs/vodic/javne-nabavke-srbija",
+  "publisher": "Straža Nabavki",
+  "published": "2026-10",
+  "value": 2135,
+  "grade": 2
+ },
+ {
+  "id": "rs-one-bid",
+  "text": "В Сербии 47,05% закупок 2025 года кончились одной заявкой.",
+  "quote": "47,05% postupaka javnih nabavki u 2025. završeno sa samo jednom ponudom",
+  "url": "https://medijan.rs/",
+  "publisher": "Medijan",
+  "published": "2026-11",
+  "value": 0.4705,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "rs-pay",
+  "text": "Госзаказчик в Сербии платит не позже 45 дней.",
+  "quote": "Kada je dužnik javni sektor, rok je najviše 45 dana.",
+  "url": "https://elektronskafaktura.rs/e-faktura/zakonski-rok-placanja-fakture/",
+  "publisher": "Elektronska Faktura",
+  "published": "2026-12",
+  "value": 45,
+  "grade": 2
+ },
+ {
+  "id": "fsb-eligibility",
+  "text": "Британия: 43% малых фирм называют барьером завышенные требования к участнику.",
+  "quote": "43 per cent cite unreasonable eligibility requirements as a key barrier to entry",
+  "url": "https://www.fmj.co.uk/bids-from-small-firms-keep-disappearing-into-a-black-hole-says-fsb/",
+  "publisher": "Facilities Management Journal",
+  "published": "2025-12",
+  "value": 0.43,
+  "scale": 0.01,
+  "grade": 3
+ },
+ {
+  "id": "eu-award",
+  "text": "Крупные закупки ЕС: медиана 62 дня до присуждения.",
+  "quote": "from 58 days in 2008-2010 to 62 days in the post-Directives period",
+  "url": "https://www.rehm-verlag.de/__STATIC__/themen/vergaberecht/infoservice-zum-vergaberecht/pdf/self/2025-10-16_evaluation_1760622940000.pdf",
+  "publisher": "European Commission",
+  "published": "2025-10",
+  "value": 62,
+  "grade": 5
+ },
+ {
+  "id": "eu-g2b",
+  "text": "Госзаказчики ЕС в 2025 году платили в среднем через 70,4 дня.",
+  "quote": "Long payment periods remain the norm, with an average of 70.4 days in G2B and 62.5 in B2B in 2025.",
+  "url": "https://cdn.ceps.eu/2026/12/Annual-Report-26_EU_Final_C.pdf",
+  "publisher": "CEPS",
+  "published": "2026-12",
+  "value": 70.4,
+  "grade": 3
+ },
+ {
+  "id": "bid-effort",
+  "text": "Одна заявка занимает в среднем пять дней (малые фирмы Британии).",
+  "quote": "it takes on average five days to prepare a bid",
+  "url": "https://www.fmj.co.uk/bids-from-small-firms-keep-disappearing-into-a-black-hole-says-fsb/",
+  "publisher": "Facilities Management Journal",
+  "published": "2025-12"
+ },
+ {
+  "id": "bid-hours",
+  "text": "Одна заявка: медиана 30–64 часа.",
+  "quote": "At the median, bidders invest 30 to 64 hours per bid",
+  "url": "https://www.procuris.eu/en/blog/oeffentliche-auftraege-gewinnen-kmu",
+  "publisher": "Procuris",
+  "published": "2026-03",
+  "value": 30,
+  "grade": 4
+ },
+ {
+  "id": "win-first",
+  "text": "Новичок на госзакупках США выигрывает около 3% заявок (блог, без метода).",
+  "quote": "The industry-wide win rate for first-time government bidders is roughly 3%",
+  "url": "https://www.sledai.com/blog/is-government-contracting-worth-it/",
+  "publisher": "SLED AI",
+  "published": "2026-08",
+  "value": 0.03,
+  "scale": 0.01,
+  "grade": 6
+ },
+ {
+  "id": "win-au",
+  "text": "Новичок в Австралии выигрывает 16,7% (блог, без метода).",
+  "quote": "first-time bidders achieving a success rate of just 16.7%",
+  "url": "https://www.hma.org.au/2025/09/10/rfp-success-rate/",
+  "publisher": "HMA",
+  "published": "2025-09",
+  "value": 0.167,
+  "scale": 0.01,
+  "grade": 6
+ },
+ {
+  "id": "win-none",
+  "text": "49% малых фирм, подавших 1–9 заявок за три года, не выиграли ничего.",
+  "quote": "49% of SMEs submitting between one and nine public sector bids won nothing at all over three years",
+  "url": "https://www.supply2govtenders.co.uk/small-construction-tenders-uk-a-builders-guide-to-finding-and-winning-public-contracts/",
+  "publisher": "Supply2Gov",
+  "published": "2026-08",
+  "value": 0.49,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "uk-ai",
+  "text": "Британия: ИИ в заявке не запрещён.",
+  "quote": "suppliers' use of AI is not prohibited during the commercial process",
+  "url": "https://www.procurementpathway.civilservice.gov.uk/documents/ppn/ppn-017-improving-transparency-of-ai-use-in-procurement/supplier-engagement",
+  "publisher": "UK Cabinet Office",
+  "published": "2025-02"
+ },
+ {
+  "id": "sepa-rs",
+  "text": "18 банков Сербии проводят платежи SEPA для граждан и фирм.",
+  "quote": "18 domestic commercial banks will carry out SEPA payments for the needs of citizens and businesses",
+  "url": "https://www.telegraf.rs/english/4320490-serbian-central-bank-issues-important-statement-regarding-sepa-payments",
+  "publisher": "Telegraf.rs",
+  "published": "2026-05"
+ },
+ {
+  "id": "rs-base",
+  "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 57172,
+  "grade": 2
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 3
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 1
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "rate-usd",
+  "text": "Курс на 23.12.2026: 1 доллар это 110,3209 динара.",
+  "quote": "USD 840 САД 1 110,3209",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 110.3209,
+  "grade": 1
+ },
+ {
+  "id": "upwork-hire",
+  "text": "Из откликов на Upwork наймом кончаются 3–7%.",
+  "quote": "an Upwork proposal-to-hire rate of 3–7% is structurally normal",
+  "url": "https://wf.gigradar.io/blog/win-rate-calculator",
+  "publisher": "GigRadar",
+  "published": "2026-06",
+  "value": 0.03,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "upwork-bid",
+  "text": "Отклик на Upwork стоит в среднем 2,10 доллара (один исполнитель, три месяца).",
+  "quote": "14 × $0.15 = $2.10",
+  "url": "https://rabiem.com/insights/how-much-do-upwork-connects-cost/",
+  "publisher": "rabiem.com",
+  "published": "2026-12",
+  "value": 2.1,
+  "grade": 4
+ },
+ {
+  "id": "upwork-fee",
+  "text": "Upwork берёт с исполнителя от 0 до 15% оплаты по договору.",
+  "quote": "The fee ranges from 0% to 15% per contract",
+  "url": "https://support.upwork.com/hc/en-us/articles/211062538",
+  "publisher": "Upwork",
+  "published": "2026-12",
+  "value": 0.15,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "upwork-rs",
+  "text": "Upwork выводит деньги на счёт в банке Сербии: от 5 до 10 000 долларов за раз.",
+  "quote": "Serbia Minimum: $5 USD Limit: $10,000 USD",
+  "url": "https://support.upwork.com/hc/en-us/articles/211060578-What-are-the-fees-limits-and-timing-of-Direct-to-Local-Bank-payments",
+  "publisher": "Upwork",
+  "published": "2026-12"
+ }
+]
