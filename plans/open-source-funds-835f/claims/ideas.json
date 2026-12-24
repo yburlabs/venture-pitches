@@ -1,0 +1,951 @@
+[
+ {
+  "id": "rs-base",
+  "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 57172,
+  "grade": 2
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "hosting-price",
+  "text": "Малый сервер: от 4 долларов в месяц.",
+  "quote": "Droplets Starting at $4 /month",
+  "url": "https://www.digitalocean.com/pricing",
+  "publisher": "DigitalOcean",
+  "published": "2026-12",
+  "value": 4,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "rate-usd",
+  "text": "Курс на 23.12.2026: 1 доллар это 110,3209 динара.",
+  "quote": "USD 840 САД 1 110,3209",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 110.3209,
+  "grade": 1
+ },
+ {
+  "id": "paypal-rs",
+  "text": "PayPal по своей документации работает в Сербии: получать и выводить деньги можно.",
+  "quote": "Serbia Send, receive, and withdraw RS",
+  "url": "https://developer.paypal.com/docs/payouts/standard/reference/country-feature/",
+  "publisher": "PayPal",
+  "published": "2026-12"
+ },
+ {
+  "id": "paypal-law",
+  "text": "Нацбанк Сербии: по закону о валютных операциях резидент может получать платежи из-за границы через эмитента электронных денег за электронную куплю-продажу товаров и услуг. Что сюда входит и разработка по договору с оплатой раз в месяц, это наше чтение.",
+  "quote": "rezidenti mogu obavljati platni promet sa inostranstvom i preko izdavaoca elektronskog novca radi plaćanja i naplate po osnovu elektronske kupoprodaje robe i usluga",
+  "url": "https://www.nbs.rs/sr/scripts/showcontent/index.html?id=9879&konverzija=no",
+  "publisher": "Народный банк Сербии",
+  "published": "2016-07",
+  "why_old": "Разъяснение действующей статьи 32 закона, более нового ответа банка не нашли."
+ },
+ {
+  "id": "paypal-fee",
+  "text": "Тариф PayPal для продавца из Сербии: 5,39% за платёж от покупателя вне Европы, 4,69% от покупателя из ЕЭЗ и Британии, плюс фиксированная часть.",
+  "quote": "EEA & UK 4.69% + fixed fee All other markets 5.39% + fixed fee",
+  "url": "https://www.paypalobjects.com/marketing/ua/pdf/row/row-en-merchant-fees-october-28-2026.pdf",
+  "publisher": "PayPal",
+  "published": "2026-10",
+  "value": 0.0539,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "paypal-convert",
+  "text": "Тариф PayPal: пересчёт полученных денег в другую валюту стоит 3% для счёта из Сербии.",
+  "quote": "Montenegro, Serbia, Ukraine 3.0%",
+  "url": "https://www.paypalobjects.com/marketing/ua/pdf/row/row-en-merchant-fees-october-28-2026.pdf",
+  "publisher": "PayPal",
+  "published": "2026-10",
+  "value": 0.03,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "visit-software",
+  "text": "Разработка программ: 1,1% посетителей сайта оставляют заявку или делают другое нужное действие. Среднее по клиентам SEO-фирмы.",
+  "quote": "Software Development 1.1%",
+  "url": "https://firstpagesage.com/reports/b2b-conversion-rates-by-industry-fc/",
+  "publisher": "First Page Sage",
+  "published": "2025-09",
+  "value": 0.011,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "seo-close",
+  "text": "Из заявок, пришедших из поиска, покупают 14,6%.",
+  "quote": "SEO and organic convert at about 14.6%",
+  "url": "https://www.webtonic.io/blog/tax-accounting-marketing-attribution-statistics",
+  "publisher": "Webtonic",
+  "published": "2026-10",
+  "value": 0.146,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "win-hourly",
+  "text": "Найм на один отклик на Upwork: 3,03% у заказов с твёрдой ценой, 1,18% у почасовых (все отрасли, исполнители с любым стажем).",
+  "quote": "Wins per proposal 3.03% 1.18%",
+  "url": "https://uphunt.io/blog/upwork-hourly-vs-fixed-price-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-09",
+  "value": 0.0118,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "win-fixed",
+  "text": "Там же: у заказов с твёрдой ценой наймом кончаются 3,03% откликов.",
+  "quote": "Wins per proposal 3.03% 1.18%",
+  "url": "https://uphunt.io/blog/upwork-hourly-vs-fixed-price-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-09",
+  "value": 0.0303,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "hire-software",
+  "text": "Upwork, веб, мобильная и другая разработка: наймом кончаются 47,3% заказов с твёрдой ценой и 24,4% почасовых; медиана откликов 17 и 26.",
+  "quote": "Web, Mobile & Software Dev 47.3% 24.4% 17 26",
+  "url": "https://uphunt.io/blog/upwork-hourly-vs-fixed-price-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-09",
+  "value": 0.473,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "hire-writing",
+  "text": "Upwork, тексты, куда входят и заявки на гранты: наймом кончаются 31,1% заказов с твёрдой ценой; медиана откликов 6.",
+  "quote": "Writing 31.1% 24.5% 6 13",
+  "url": "https://uphunt.io/blog/upwork-hourly-vs-fixed-price-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-09",
+  "value": 0.311,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "hire-all",
+  "text": "Там же, все виды работ: наймом кончаются 39,4% заказов с твёрдой ценой и 23,8% почасовых.",
+  "quote": "Hire rate (at least one hire) 39.4% 23.8%",
+  "url": "https://uphunt.io/blog/upwork-hourly-vs-fixed-price-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-09",
+  "value": 0.394,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "applicants-all",
+  "text": "Там же, все виды работ: медиана 9 откликов у заказов с твёрдой ценой и 13 у почасовых.",
+  "quote": "Median applicants 9 13",
+  "url": "https://uphunt.io/blog/upwork-hourly-vs-fixed-price-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-09",
+  "value": 9,
+  "grade": 4
+ },
+ {
+  "id": "budget-software",
+  "text": "Бюджеты 37 331 заказа с твёрдой ценой на Upwork за октябрь и ноябрь 2026: в разработке медиана 150 долларов, средняя половина от 30 до 500.",
+  "quote": "Web, Mobile & Software Dev posts a median $150",
+  "url": "https://www.upsight.fyi/blog/upwork-fixed-price-budgets-2026",
+  "publisher": "Upsight",
+  "published": "2026-11",
+  "value": 150,
+  "grade": 4
+ },
+ {
+  "id": "budget-writing",
+  "text": "Там же: у деловых текстов медиана 100 долларов (241 заказ).",
+  "quote": "Professional & Business Writing Writing 241 $100 $40 to $300",
+  "url": "https://www.upsight.fyi/blog/upwork-fixed-price-budgets-2026",
+  "publisher": "Upsight",
+  "published": "2026-11",
+  "value": 100,
+  "grade": 4
+ },
+ {
+  "id": "budget-crowd",
+  "text": "Там же: на заказ в разработке за 1 000–2 500 долларов через 12 часов приходится 60 откликов.",
+  "quote": "In software, a $1,000 to $2,500 fixed job draws 60 proposals at twelve hours",
+  "url": "https://www.upsight.fyi/blog/upwork-fixed-price-budgets-2026",
+  "publisher": "Upsight",
+  "published": "2026-11",
+  "value": 60,
+  "grade": 4
+ },
+ {
+  "id": "job-php",
+  "text": "Вакансия: разработчик на PHP, подрядчик, из любой страны кроме шести мест; 35–50 долларов в час.",
+  "quote": "Base Compensation: $35-$50/hour, depending on qualifications and experience",
+  "url": "https://motunovu.com/php-developer-flex-remote-global/",
+  "publisher": "Motu Novu",
+  "published": "2026-12",
+  "value": 35,
+  "grade": 3
+ },
+ {
+  "id": "job-php-hours",
+  "text": "Та же вакансия (job-php): 15–25 часов в неделю, подрядчик.",
+  "quote": "Type: Independent Contractor Schedule: Flex-Time (15-25 hours / week)",
+  "url": "https://motunovu.com/php-developer-flex-remote-global/",
+  "publisher": "Motu Novu",
+  "published": "2026-12",
+  "value": 15,
+  "grade": 3
+ },
+ {
+  "id": "law-tax-other",
+  "text": "Налог на прочие доходы: 20%.",
+  "quote": "Stopa poreza na ostale prihode iznosi 20%",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.2,
+  "scale": 0.01,
+  "grade": 2,
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html"
+ },
+ {
+  "id": "law-five",
+  "text": "Плату предпринимателю облагают как прочий доход, если с одним клиентом выполнены пять из девяти признаков.",
+  "quote": "dodatno ispunjava najmanje pet od navedenih devet kriterijuma",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html"
+ },
+ {
+  "id": "law-share",
+  "text": "Шестой признак: не меньше 70% дохода за 12 месяцев от одного клиента.",
+  "quote": "najmanje 70% od ukupno ostvarenih prihoda preduzetnika",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.7,
+  "scale": 0.01,
+  "grade": 2,
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html"
+ },
+ {
+  "id": "law-days",
+  "text": "Девятый признак: 130 и больше рабочих дней за 12 месяцев на одного клиента. День считается, даже если работали час.",
+  "quote": "130 ili više radnih dana u periodu od 12 meseci",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 130,
+  "grade": 2,
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html"
+ },
+ {
+  "id": "google-cap",
+  "text": "Google Patch Rewards: не больше 3 заявок в месяц на человека, за пять лет модели это 180. Копия правил Google на стороннем сайте; правила самой Google в google-cap-second.",
+  "quote": "Do not submit more than 3 submissions per month per person",
+  "url": "https://bugbounty.fyi/programs/google-patch-rewards",
+  "publisher": "bugbounty.fyi",
+  "published": "2026-12",
+  "value": 180,
+  "grade": 4,
+  "scale": 60
+ },
+ {
+  "id": "google-cap-second",
+  "text": "То же ограничение в правилах самой Google, их текст открыт в репозитории google/bughunters.",
+  "quote": "3 submissions per month per person",
+  "url": "https://raw.githubusercontent.com/google/bughunters/main/bughunters/articles/about/rules/open-source/patch-rewards-program-rules.md",
+  "publisher": "Google",
+  "published": "2026-12",
+  "value": 180,
+  "grade": 2,
+  "scale": 60
+ },
+ {
+  "id": "google-month",
+  "text": "Награду дают только за правку, которую проект принял и не откатил месяц.",
+  "quote": "work with them to get it accepted into their repository without reverts for one month",
+  "url": "https://bugbounty.fyi/programs/google-patch-rewards",
+  "publisher": "bugbounty.fyi",
+  "published": "2026-12"
+ },
+ {
+  "id": "google-s2",
+  "text": "Уровень S2 (скромная сложность или предположительная польза), проекты первого класса: 2 000 долларов. Таблица из правил самой Google.",
+  "quote": "(S2) Submissions of modest complexity, or for ones that offer fairly speculative gains. $2,000 $500",
+  "url": "https://raw.githubusercontent.com/google/bughunters/main/bughunters/articles/about/rules/open-source/patch-rewards-program-rules.md",
+  "publisher": "Google",
+  "published": "2026-12",
+  "value": 2000,
+  "grade": 2
+ },
+ {
+  "id": "google-s2-low",
+  "text": "Тот же уровень, проекты второго класса: 500 долларов.",
+  "quote": "(S2) Submissions of modest complexity, or for ones that offer fairly speculative gains. $2,000 $500",
+  "url": "https://raw.githubusercontent.com/google/bughunters/main/bughunters/articles/about/rules/open-source/patch-rewards-program-rules.md",
+  "publisher": "Google",
+  "published": "2026-12",
+  "value": 500,
+  "grade": 2
+ },
+ {
+  "id": "google-pool",
+  "text": "За год по январь 2026 программа Patch Rewards выплатила 210 748 долларов всем участникам.",
+  "quote": "It paid $210,748 in the year to January 2026",
+  "url": "https://www.pk-sharma.com/briefing/google-oss-bug-bounty-pause-surge-not-quantified-192-reports-in-2025",
+  "publisher": "P.K. Sharma",
+  "published": "2026-10",
+  "value": 210748,
+  "grade": 4
+ },
+ {
+  "id": "google-paid-500",
+  "text": "Оплаченная правка в ядре Linux, проект первого класса: 500 долларов. Мой подсчёт папки rewarded-patches на 23.12.2026: 28 файлов с суммой, вместе 29 700 долларов. Из них 26 выложены 10–19 декабря 2026, вместе 14 700, среднее 565, медиана 500. Это часть выплат, а не все.",
+  "quote": "### Reward Amount $500.00",
+  "url": "https://raw.githubusercontent.com/google/bughunters/main/patch-rewards-program/rewarded-patches/torvalds/598437195.md",
+  "publisher": "Google",
+  "published": "2026-12",
+  "value": 500,
+  "grade": 1
+ },
+ {
+  "id": "google-paid-100",
+  "text": "Наименьшая выплата в той же папке: 100 долларов.",
+  "quote": "### Reward Amount $100.00",
+  "url": "https://raw.githubusercontent.com/google/bughunters/main/patch-rewards-program/rewarded-patches/kyverno/598449395.md",
+  "publisher": "Google",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 1
+ },
+ {
+  "id": "google-paid-10000",
+  "text": "Наибольшая выплата в той же папке: 10 000 долларов, выложена в декабре 2024.",
+  "quote": "$10000.00 -- complicated, high-impact improvements that almost certainly prevent major vulnerabilities",
+  "url": "https://raw.githubusercontent.com/google/bughunters/main/patch-rewards-program/rewarded-patches/apache/struts/330511857.md",
+  "publisher": "Google",
+  "published": "2024-12",
+  "value": 10000,
+  "grade": 1
+ },
+ {
+  "id": "google-open",
+  "text": "В октябре 2026 года Google принимает заявки в Patch Rewards и отправляет туда исследователей.",
+  "quote": "submit their findings to other VRP programs or to the Patch Rewards Program",
+  "url": "https://www.helpnetsecurity.com/2026/10/05/google-ai-generated-vulnerability-reports-pause/",
+  "publisher": "Help Net Security",
+  "published": "2026-10"
+ },
+ {
+  "id": "google-ai-flood",
+  "text": "Приём отчётов об уязвимостях в открытых проектах Google остановлен из-за потока автоматических отчётов.",
+  "quote": "This pause is due to a significant rise in automated submissions, the vast majority of which are not valid",
+  "url": "https://www.helpnetsecurity.com/2026/10/05/google-ai-generated-vulnerability-reports-pause/",
+  "publisher": "Help Net Security",
+  "published": "2026-10"
+ },
+ {
+  "id": "osc-projects",
+  "text": "Open Source Collective ведёт деньги больше 3 500 открытых проектов.",
+  "quote": "More than 3,500 open source projects are fiscally hosted by Open Source Collective.",
+  "url": "https://oscollective.org/projects/",
+  "publisher": "Open Source Collective",
+  "published": "2026-12",
+  "value": 3500,
+  "grade": 2
+ },
+ {
+  "id": "nlnet-ai-proposals",
+  "text": "NLnet запрещает ИИ при написании заявки и ответах на вопросы.",
+  "quote": "It is not allowed to use generative AI during the writing of proposals, nor when providing answers during the interactive evaluation of proposals.",
+  "url": "https://nlnet.nl/foundation/policies/generativeAI/2.0",
+  "publisher": "NLnet",
+  "published": "2026-10"
+ },
+ {
+  "id": "nlnet-ai-code",
+  "text": "NLnet запрещает ИИ для любых результатов работы, в том числе кода.",
+  "quote": "It is not allowed to use generative AI for producing artefacts of any kind, including code, design, and documentation.",
+  "url": "https://nlnet.nl/foundation/policies/generativeAI/2.0",
+  "publisher": "NLnet",
+  "published": "2026-10"
+ },
+ {
+  "id": "nlnet-ai-partner",
+  "text": "Разработка, где ИИ пишет код вместе с человеком, с программами NLnet несовместима.",
+  "quote": "AI as a 'coding partner' is not a development method that is compatible with our current programmes and the genAI policy.",
+  "url": "https://nlnet.nl/foundation/policies/generativeAI/faq/",
+  "publisher": "NLnet",
+  "published": "2026-12"
+ },
+ {
+  "id": "codesupply-size",
+  "text": "CodeSupply: заявки на 5 000–50 000 евро, следующий срок 3 января 2027.",
+  "quote": "We are seeking project proposals between 5.000 and 50.000 €",
+  "url": "https://nlnet.nl/codesupply/",
+  "publisher": "NLnet",
+  "published": "2026-11",
+  "value": 50000,
+  "grade": 2
+ },
+ {
+  "id": "codesupply-limit",
+  "text": "Не больше 60 000 евро одному заявителю за всю программу.",
+  "quote": "60.000 euro is the absolute hard limit for any applicant for the programme",
+  "url": "https://nlnet.nl/codesupply/faq/",
+  "publisher": "NLnet",
+  "published": "2026-12",
+  "value": 60000,
+  "grade": 2
+ },
+ {
+  "id": "codesupply-time",
+  "text": "Решение через три-пять месяцев после срока вызова.",
+  "quote": "You can expect the process to take between three and five months.",
+  "url": "https://nlnet.nl/codesupply/faq/",
+  "publisher": "NLnet",
+  "published": "2026-12"
+ },
+ {
+  "id": "codesupply-stage",
+  "text": "Вперёд не платят: деньги по этапам.",
+  "quote": "No, the grant is not paid out up front. Instead you divide your project into milestones",
+  "url": "https://nlnet.nl/codesupply/faq/",
+  "publisher": "NLnet",
+  "published": "2026-12"
+ },
+ {
+  "id": "restack-budget",
+  "text": "Restack: 7 млн евро грантов до 2030 года.",
+  "quote": "Between now and 2030 we will award 7 million euro",
+  "url": "https://nlnet.nl/restack/",
+  "publisher": "NLnet",
+  "published": "2026-12",
+  "value": 7000000,
+  "grade": 2,
+  "scale": 1000000
+ },
+ {
+  "id": "nlnet-winners",
+  "text": "Одиннадцатый вызов Commons Fund: 60 грантов из 599 заявок.",
+  "quote": "60 new projects have been awarded grants in the eleventh open call of the NGI Zero Commons Fund (deadline February 2026). This round was very competitive: these free and open source projects were selected from 599 proposals.",
+  "url": "https://nlnet.nl/news/2026/20260808-60-new-projects.html",
+  "publisher": "NLnet",
+  "published": "2026-08",
+  "value": 599,
+  "grade": 1
+ },
+ {
+  "id": "floss-mature",
+  "text": "FLOSS/fund новые и мало используемые проекты пока не рассматривает.",
+  "quote": "Very new projects or projects with minimal usage are not considered for the time being.",
+  "url": "https://floss.fund/faq/",
+  "publisher": "FLOSS/fund",
+  "published": "2026-12"
+ },
+ {
+  "id": "floss-limit",
+  "text": "До 100 000 долларов на проект в год.",
+  "quote": "A project can apply for funding of up to $100,000 in one year.",
+  "url": "https://floss.fund/faq/",
+  "publisher": "FLOSS/fund",
+  "published": "2026-12",
+  "value": 100000,
+  "grade": 2
+ },
+ {
+  "id": "floss-budget",
+  "text": "FLOSS/fund даёт до 1 млн долларов в год.",
+  "quote": "We give up to $1 million per year to support developers and communities",
+  "url": "https://floss.fund/",
+  "publisher": "FLOSS/fund",
+  "published": "2026-12",
+  "value": 1000000,
+  "grade": 2,
+  "scale": 1000000
+ },
+ {
+  "id": "floss-apps",
+  "text": "В первый год FLOSS/fund получил около 300 заявок.",
+  "quote": "Even with just ~300 applications in the first year",
+  "url": "https://floss.fund/blog/second-tranche-2025-anniversary/",
+  "publisher": "FLOSS/fund",
+  "published": "2025-10",
+  "value": 300,
+  "grade": 3
+ },
+ {
+  "id": "otf-range",
+  "text": "OTF: желаемые заявки 50 000–200 000 долларов на 6–12 месяцев.",
+  "quote": "Ideal applicants seek funding between $50,000 and $200,000 for efforts between 6 and 12 months.",
+  "url": "https://www.opentech.fund/funds/internet-freedom-fund/",
+  "publisher": "Open Technology Fund",
+  "published": "2026-12",
+  "value": 50000,
+  "grade": 2
+ },
+ {
+  "id": "otf-rolling",
+  "text": "Приём постоянный, в два этапа.",
+  "quote": "Applications to the Fund go through a two-stage application process and are accepted on a rolling basis",
+  "url": "https://www.opentech.fund/funds/internet-freedom-fund/",
+  "publisher": "Open Technology Fund",
+  "published": "2026-12"
+ },
+ {
+  "id": "otf-who",
+  "text": "Подать может человек любого гражданства.",
+  "quote": "Individuals ages 18+ or organizations (for-profit or nonprofit) irrespective of nationality, creed, or sex are eligible to apply.",
+  "url": "https://www.opentech.fund/funds/internet-freedom-fund/",
+  "publisher": "Open Technology Fund",
+  "published": "2026-12"
+ },
+ {
+  "id": "otf-pay",
+  "text": "Платят по выполнении этапов.",
+  "quote": "Funding is dispersed upon completion of stated objectives, activities, and deliverables",
+  "url": "https://www.opentech.fund/funds/internet-freedom-fund/",
+  "publisher": "Open Technology Fund",
+  "published": "2026-12"
+ },
+ {
+  "id": "otf-projects",
+  "text": "Отчёт OTF за 2024 финансовый год: в разделе Internet Freedom Fund 25 проектов с суммами (подсчёт строк наш), приём постоянный.",
+  "quote": "OTF solicits IFF project proposals on a rolling basis through a fully open, transparent, and competitive process.",
+  "url": "https://www.opentech.fund/wp-content/uploads/2026/06/OTF-Annual-Report-FY-2024.pdf",
+  "publisher": "Open Technology Fund",
+  "published": "2026-06"
+ },
+ {
+  "id": "otf-supported",
+  "text": "Отчёт OTF за 2024 финансовый год: больше 43 проектов за год, за пять лет модели это 215. Это проекты всех фондов OTF, без исследований и срочной помощи; в самом Internet Freedom Fund по моему подсчёту 25 за год.",
+  "quote": "During the reporting period, OTF supported over 43 innovative projects to circumvent censorship",
+  "url": "https://www.opentech.fund/wp-content/uploads/2026/06/OTF-Annual-Report-FY-2024.pdf",
+  "publisher": "Open Technology Fund",
+  "published": "2026-06",
+  "value": 215,
+  "scale": 5,
+  "grade": 2,
+  "critical": true,
+  "confirmed_by": "otf-supported-second"
+ },
+ {
+  "id": "otf-supported-second",
+  "text": "Агентство USAGM, которое платит OTF: больше 450 проектов с 2012 года по ноябрь 2024, то есть около 36 в год.",
+  "quote": "NUMBER OF PROJECTS SUPPORTED 450+",
+  "url": "https://www.usagm.gov/wp-content/uploads/2024/12/USAGM-OTF-OnePager-edited-Nov-2024.pdf",
+  "publisher": "U.S. Agency for Global Media",
+  "published": "2024-12",
+  "value": 450,
+  "grade": 3
+ },
+ {
+  "id": "otf-share",
+  "text": "В 2019 году OTF одобрил 3% заявок в Internet Freedom Fund и Core Infrastructure Fund вместе. Новее доли по этому фонду не нашёл.",
+  "quote": "In calendar year 2019, for instance, OTF was able to fund just 3% of applications submitted to the Internet Freedom and Core Infrastructure Funds.",
+  "url": "https://public.opentech.fund/documents/OTF_FY2018_Annual_Report_FINAL.pdf",
+  "publisher": "Open Technology Fund",
+  "published": "2020-08",
+  "value": 0.03,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "otf-apps",
+  "text": "OTF за всё время получил больше 5 000 заявок во все фонды и программы.",
+  "quote": "5,000+ applications for support received and reviewed",
+  "url": "https://www.opentech.fund/",
+  "publisher": "Open Technology Fund",
+  "published": "2026-12",
+  "value": 5000,
+  "grade": 2
+ },
+ {
+  "id": "otf-notes",
+  "text": "За период отчёта 2018 финансового года: больше 1 500 коротких заявок в Internet Freedom Fund и Core Infrastructure Fund.",
+  "quote": "OTF received over 1,500 concept notes through the Internet Freedom and Core Infrastructure Funds",
+  "url": "https://public.opentech.fund/documents/OTF_FY2018_Annual_Report_FINAL.pdf",
+  "publisher": "Open Technology Fund",
+  "published": "2020-08",
+  "value": 1500,
+  "grade": 2
+ },
+ {
+  "id": "otf-most",
+  "text": "Ответы OTF на вопросы: большинство работ фонда получает от 50 000 до 200 000 долларов.",
+  "quote": "most supported efforts receive between $50,000 and $200,000",
+  "url": "https://guide.opentech.fund/otf-application-guidebook/faq",
+  "publisher": "Open Technology Fund",
+  "published": "2026-12",
+  "value": 50000,
+  "grade": 2
+ },
+ {
+  "id": "otf-first",
+  "text": "OTF отдаёт предпочтение тем, кто подаёт впервые.",
+  "quote": "OTF prioritizes projects coming from individuals or organizations who are applying for the first time",
+  "url": "https://www.opentech.fund/funds/internet-freedom-fund/",
+  "publisher": "Open Technology Fund",
+  "published": "2026-12"
+ },
+ {
+  "id": "otf-time",
+  "text": "Ответ на первую, короткую заявку: через 6–8 недель.",
+  "quote": "Applicants can expect to hear back within approximately 6-8 weeks after submitting a Concept Note.",
+  "url": "https://www.opentech.fund/funds/internet-freedom-fund/",
+  "publisher": "Open Technology Fund",
+  "published": "2026-12"
+ },
+ {
+  "id": "otf-budget",
+  "text": "Конгресс США назначил OTF на 2026 финансовый год 40,5 млн долларов.",
+  "quote": "In the final FY2026 Explanatory Statement, Congress designated $40.5 million for OTF.",
+  "url": "https://www.thefai.org/posts/renewing-support-for-the-open-technology-fund",
+  "publisher": "Foundation for American Innovation",
+  "published": "2026-04",
+  "value": 40500000,
+  "scale": 1000000,
+  "grade": 4
+ },
+ {
+  "id": "otf-court",
+  "text": "Суд в марте 2026 решил, что USAGM незаконно прекратила финансирование OTF.",
+  "quote": "unlawfully terminated the nonprofit organization’s grant funding, a federal judge said",
+  "url": "https://news.bloomberglaw.com/federal-contracting/open-technology-prevails-in-grant-dispute-with-us-media-agency",
+  "publisher": "Bloomberg Law",
+  "published": "2026-03"
+ },
+ {
+  "id": "sovereign-min",
+  "text": "Sovereign Tech Fund: работа должна стоить больше 50 000 евро.",
+  "quote": "The estimated cost of the proposed work must exceed €50,000",
+  "url": "https://www.sovereign.tech/programs/fund",
+  "publisher": "Sovereign Tech Agency",
+  "published": "2026-12",
+  "value": 50000,
+  "grade": 2
+ },
+ {
+  "id": "gem-2027",
+  "text": "Gem Fellowship 2027: заявки до 31 декабря 2026.",
+  "quote": "Apply for a 2027 Gem Fellowship by Dec 31, 2026",
+  "url": "https://gem.coop/fellowship",
+  "publisher": "gem.coop",
+  "published": "2026-12"
+ },
+ {
+  "id": "gem-size",
+  "text": "Награда от 2 500 до 20 000 долларов.",
+  "quote": "members select proposals to fund with $2,500 to $20,000 USD",
+  "url": "https://gem.coop/fellowship",
+  "publisher": "gem.coop",
+  "published": "2026-12",
+  "value": 20000,
+  "grade": 2
+ },
+ {
+  "id": "gem-ai",
+  "text": "Gem: использование ИИ надо прямо назвать.",
+  "quote": "Any AI usage must be explicitly disclosed.",
+  "url": "https://gem.coop/fellowship",
+  "publisher": "gem.coop",
+  "published": "2026-12"
+ },
+ {
+  "id": "graphql-size",
+  "text": "GraphQL Community Grant: от 1 000 до 10 000 долларов.",
+  "quote": "Applications are expected to be between $1,000 and $10,000 USD.",
+  "url": "https://graphql.org/foundation/community-grant/",
+  "publisher": "GraphQL Foundation",
+  "published": "2026-12",
+  "value": 10000,
+  "grade": 2
+ },
+ {
+  "id": "graphql-repeat",
+  "text": "Одна открытая заявка за раз, но сколько угодно раз.",
+  "quote": "You may only have one grant application open at a time, but otherwise as frequently as you like.",
+  "url": "https://graphql.org/foundation/community-grant/",
+  "publisher": "GraphQL Foundation",
+  "published": "2026-12"
+ },
+ {
+  "id": "wikimedia-limit",
+  "text": "Wikimedia: один человек получает не больше 10 000 долларов за финансовый год.",
+  "quote": "The total fund amount an individual can access per fiscal year (e.g. July 1, 2023 - June 30, 2024) is up to USD 10,000.",
+  "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+  "publisher": "Wikimedia Foundation",
+  "published": "2026-12",
+  "value": 10000,
+  "grade": 2
+ },
+ {
+  "id": "wikimedia-2027",
+  "text": "Очередной цикл Rapid Fund: срок 1 февраля 2027.",
+  "quote": "Cycle 4 (Deadline: February 1, 2027)",
+  "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+  "publisher": "Wikimedia Foundation",
+  "published": "2026-12"
+ },
+ {
+  "id": "wikimedia-tech",
+  "text": "В 2025–26 финансовом году технические рецензенты Wikimedia разобрали 35 заявок и одобрили 19.",
+  "quote": "The P&T reviewers reviewed 35 applications. We approved 13 Rapid and 6 General Support",
+  "url": "https://diff.wikimedia.org/2026/08/31/fy25-26-annual-funding-programs-reflections-learnings/",
+  "publisher": "Diff (Wikimedia)",
+  "published": "2026-08",
+  "value": 35,
+  "grade": 3
+ },
+ {
+  "id": "horizon-2027",
+  "text": "Вызов Horizon Europe по кибербезопасности 2027 года: открытие 2 марта, срок 15 сентября 2027.",
+  "quote": "Opening: 2 March 2027 Deadline(s): 15 September 2027",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-6-civil-security-for-society_horizon-2026-2027_en.pdf",
+  "publisher": "Европейская комиссия",
+  "published": "2026-12"
+ },
+ {
+  "id": "horizon-core",
+  "text": "Основные задачи проекта в субподряд не отдают.",
+  "quote": "states that core tasks should not be subcontracted",
+  "url": "https://www.grant360.eu/blog/project-management/subcontracting-in-horizon-europe-without-putting-your-grant-at-risk",
+  "publisher": "Grant360",
+  "published": "2026-10"
+ },
+ {
+  "id": "horizon-ai",
+  "text": "Форма заявки Horizon Europe: ИИ можно, но надо сказать, какие инструменты и как использованы.",
+  "quote": "must be transparent in disclosing which AI tools were used and how they were utilized",
+  "url": "https://webgate.ec.europa.eu/circabc-ewpp/d/d/workspace/SpacesStore/7ba9433d-1bae-4e6f-94d1-a53086d6f110/download",
+  "publisher": "Европейская комиссия",
+  "published": "2025-07"
+ },
+ {
+  "id": "upwork-jobs",
+  "text": "Архив за октябрь 2025: на Upwork 2 087 объявлений с меткой Open Source, среди них есть и не про код.",
+  "quote": "Check out a sample of the 2,087 Open Source jobs posted on Upwork",
+  "url": "https://www.upwork.com/freelance-jobs/open-source/",
+  "publisher": "Upwork",
+  "published": "2025-10",
+  "value": 2087,
+  "grade": 5,
+  "archive_url": "https://web.archive.org/web/20251006162718/https://www.upwork.com/freelance-jobs/open-source/"
+ },
+ {
+  "id": "upwork-grants",
+  "text": "Архив за декабрь 2025: на Upwork 174 объявления для авторов заявок на гранты.",
+  "quote": "Check out a sample of the 174 Grant Writer jobs posted on Upwork",
+  "url": "https://www.upwork.com/freelance-jobs/grant-writing/",
+  "publisher": "Upwork",
+  "published": "2025-12",
+  "value": 174,
+  "grade": 5,
+  "archive_url": "https://web.archive.org/web/20251206162556/https://www.upwork.com/freelance-jobs/grant-writing/"
+ },
+ {
+  "id": "cra-firms",
+  "text": "Оценка Еврокомиссии: 388 532 предприятия в секторе при узком охвате ИТ-услуг.",
+  "quote": "number of enterprises operating in this sector is 388 532",
+  "url": "https://www.astrid-online.it/static/upload/impa/impact_assessment_cyber_resilience_act.pdf",
+  "publisher": "Европейская комиссия",
+  "published": "2022-09",
+  "value": 388532,
+  "grade": 2,
+  "why_old": "Оценка влияния самого закона, новее счёта Комиссии нет."
+ },
+ {
+  "id": "cra-firms-second",
+  "text": "Другой издатель по тому же документу: 615 272 изготовителя и изделия в широком охвате.",
+  "quote": "the population it is spread over, 615,272 manufacturers and products",
+  "url": "https://venvera.com/learn/cyber-resilience-act-compliance-cost",
+  "publisher": "Venvera",
+  "published": "2026-12",
+  "value": 615272,
+  "grade": 4
+ },
+ {
+  "id": "cra-price",
+  "text": "Действующая услуга сопровождения CRA: 149 евро в месяц на фирму.",
+  "quote": "149 € / Monat je Unternehmen",
+  "url": "https://smartamber.com/",
+  "publisher": "SmartAmber",
+  "published": "2026-12",
+  "value": 149,
+  "grade": 2
+ },
+ {
+  "id": "cra-price-family",
+  "text": "Там же: 390 евро в месяц на семейство изделий.",
+  "quote": "390 € / Monat je Produktfamilie",
+  "url": "https://smartamber.com/",
+  "publisher": "SmartAmber",
+  "published": "2026-12",
+  "value": 390,
+  "grade": 2
+ },
+ {
+  "id": "cra-tool-price",
+  "text": "Инструмент наблюдения за уязвимостями для команд: 49 евро в месяц.",
+  "quote": "For teams · €49/month",
+  "url": "https://crawatch.dev/",
+  "publisher": "CRA Watch",
+  "published": "2026-12",
+  "value": 49,
+  "grade": 2
+ },
+ {
+  "id": "seo-new-pages",
+  "text": "Только 1,74% новых страниц за год попадают в первую десятку Google (миллион случайных страниц). Это страницы, а не сайты.",
+  "quote": "Only 1.74% of newly published pages rank in the top 10 within a year",
+  "url": "https://ahrefs.com/blog/how-long-does-it-take-to-rank/",
+  "publisher": "Ahrefs",
+  "published": "2025-05",
+  "value": 0.0174,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "patchstack-pool",
+  "text": "Patchstack, ноябрь 2026: 1 547 принятых отчётов на общий фонд 10 000 долларов в месяц.",
+  "quote": "1,547 Validated reports $10,000 Monthly bounty pool",
+  "url": "https://patchstack.com/database/leaderboard/november-2026",
+  "publisher": "Patchstack",
+  "published": "2026-12",
+  "value": 1547,
+  "grade": 1
+ },
+ {
+  "id": "patchstack-accept",
+  "text": "Patchstack, январь–март 2026, по таблице участника разбора отчётов: принято 1 722 отчёта из 5 629, то есть 31%; в марте 13,5%.",
+  "quote": "January 2026 699 724 240 1,663 41% February 2026 772 1145 224 2,141 35.98% March 2026 251 1145 429 1,825 13.5%",
+  "url": "https://dhakal-ananda.com.np/misc/silent-death-of-oss-bb/",
+  "publisher": "Dhakal’s Infosec Blog",
+  "published": "2026-04",
+  "value": 0.135,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "tenstorrent-auto",
+  "text": "Tenstorrent может отстранить того, кто участвует «обманными или автоматическими средствами».",
+  "quote": "participates by fraudulent, deceptive, or automated means",
+  "url": "https://docs.tenstorrent.com/bounty_terms.html",
+  "publisher": "Tenstorrent",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-norm",
+  "text": "Прочие доходы: облагается доход за вычетом 20% нормированных расходов.",
+  "quote": "Oporezivi prihod za prihode iz stava 1. ovog člana čini bruto prihod umanjen za normirane troškove u visini od 20%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.2,
+  "grade": 2,
+  "scale": 0.01,
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html"
+ },
+ {
+  "id": "law-unregistered",
+  "text": "Кто ведёт деятельность без регистрации, платит налог как с предпринимательского дохода.",
+  "quote": "kao i svako drugo fizičko lice koje obavlja delatnost nezavisno od toga da li je ta delatnost registrovana",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html"
+ },
+ {
+  "id": "codesupply-budget",
+  "text": "Открытые вызовы CodeSupply: 400 000 евро на всю программу.",
+  "quote": "(400 000 € to be precise) is reserved for open calls",
+  "url": "https://nlnet.nl/codesupply/",
+  "publisher": "NLnet",
+  "published": "2026-11",
+  "value": 400000,
+  "grade": 2
+ },
+ {
+  "id": "sovereign-apps",
+  "text": "Sovereign Tech Fund за всё время (на 2024 год) получил 500 заявок на 114 млн евро.",
+  "quote": "it has received 500 applications for funding, with a total volume of 114 million euros to date",
+  "url": "https://www.heise.de/en/news/More-than-funding-Sovereign-Tech-Fund-to-become-an-agency-10003941.html",
+  "publisher": "heise online",
+  "published": "2024-10",
+  "value": 500,
+  "grade": 5
+ },
+ {
+  "id": "gem-target",
+  "text": "Gem в 2026 году дал 8 стипендий и ищет деньги на 15.",
+  "quote": "In 2026, we funded 8 fellowships. We’re looking for other companies to support this year’s Gem Fellowship program, and aiming to fund 15 fellowships this year.",
+  "url": "https://gem.coop/fellowship/sponsor",
+  "publisher": "gem.coop",
+  "published": "2026-12",
+  "value": 15,
+  "grade": 2
+ },
+ {
+  "id": "wikimedia-grants",
+  "text": "В 2025–26 финансовом году Wikimedia дала 295 грантов Rapid Fund.",
+  "quote": "Rapid Fund grants 295",
+  "url": "https://meta.wikimedia.org/wiki/Community_Resources/Reports/Community_Funds_Distribution_Report_2025-2026",
+  "publisher": "Wikimedia Foundation",
+  "published": "2026-08",
+  "value": 295,
+  "grade": 1
+ }
+]
