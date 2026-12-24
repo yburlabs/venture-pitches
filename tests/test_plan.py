@@ -1,8 +1,10 @@
+import gzip
 import copy
 import pathlib
 import sys
 import tempfile
 import unittest
+import urllib.error
 import unittest.mock
 
 HERE = pathlib.Path(__file__).resolve().parent
@@ -168,6 +170,34 @@ class PlanTest(unittest.TestCase):
             with unittest.mock.patch.dict("os.environ", BASE_ROOT=str(base)):
                 plan.online(p)
             self.assertEqual(len(asked), 2)
+
+    def test_online_asks_again_and_unpacks(self):
+        quotes = " ".join(c["quote"] for c in fixture.files()["claims/ideas.json"]).encode()
+
+        def run(answer):
+            """answer(n, url): the bytes or the error of the n-th question to this address."""
+            asked = {}
+
+            def fake(req, timeout):
+                n = asked[req.full_url] = asked.get(req.full_url, 0) + 1
+                x = answer(n, req.full_url)
+                if isinstance(x, Exception):
+                    raise x
+                page = unittest.mock.MagicMock()
+                page.__enter__.return_value.read.return_value = x
+                page.__enter__.return_value.headers = {"Content-Type": "text/html"}
+                return page
+            p = make(stages=UPTO["idea"])
+            with unittest.mock.patch("urllib.request.urlopen", fake), unittest.mock.patch.object(plan, "PAUSES", (0, 0, 0)):
+                plan.online(p)
+            return p.errors, max(asked.values())
+        down, gone = urllib.error.URLError("no name"), lambda u: urllib.error.HTTPError(u, 404, "NOT FOUND", {}, None)
+        self.assertEqual(run(lambda n, u: quotes if n == 3 else down), ([], 3))  # the third try answers
+        self.assertEqual(run(lambda n, u: gzip.compress(quotes) if "archive" in u else down), ([], 1))
+        errors, most = run(lambda n, u: gone(u) if "archive" in u else b"other text")
+        self.assertEqual((len(errors), most), (3, 1))  # a clear "no" is not asked again
+        errors, most = run(lambda n, u: down)
+        self.assertEqual((len(errors), most), (3, 3))
 
     # ideas
 

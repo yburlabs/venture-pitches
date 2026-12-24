@@ -22,8 +22,11 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
+import zlib
 
 import model
 import pitch
@@ -718,25 +721,41 @@ def proven_before(p):
     return [c for t in texts if t for c in json.loads(t)]
 
 
+PAUSES = (0, 5, 20)  # seconds before each try: a site or a name server that failed once usually answers the next time
+
+
+def read(url):
+    """The text of a page. The web archive sends some copies compressed without being asked."""
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; quote-check)"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        raw, kind = r.read(20_000_000), r.headers.get("Content-Type", "")
+    if raw[:2] == b"\x1f\x8b":
+        raw = zlib.decompressobj(31).decompress(raw, 50_000_000)
+    return plain(raw, kind, url)
+
+
 def online(p):
     """A quote must stand at its address, in the copy named by archive_url, or in the newest copy the web archive has."""
     old = proven_before(p)
 
     def look(c):
-        seen, url = [], c.get("url") or ""
-        for u in filter(None, (url, c.get("archive_url"), f"https://web.archive.org/web/{datetime.date.today().year}id_/{url}")):
-            if not u.startswith(("https://", "http://")):
-                continue
-            try:
-                req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (compatible; quote-check)"})
-                with urllib.request.urlopen(req, timeout=40) as r:
-                    text = plain(r.read(20_000_000), r.headers.get("Content-Type", ""), u)
-                if squash(c["quote"]) in squash(text):
-                    return None
-                seen.append("цитаты нет на странице")
-            except Exception as e:
-                seen.append(f"{type(e).__name__}: {e}")
-        return "; ".join(seen)
+        url, seen = c.get("url") or "", {}
+        todo = [u for u in (url, c.get("archive_url"), f"https://web.archive.org/web/{datetime.date.today().year}id_/{url}") if u and u.startswith(("https://", "http://"))]
+        for pause in PAUSES:
+            time.sleep(pause)
+            for u in list(todo):
+                try:
+                    if squash(c["quote"]) in squash(read(u)):
+                        return None
+                    seen[u] = "цитаты нет на странице"
+                    todo.remove(u)
+                except Exception as e:
+                    seen[u] = f"{type(e).__name__}: {e}"
+                    if isinstance(e, urllib.error.HTTPError) and e.code not in (408, 425, 429) and e.code < 500:
+                        todo.remove(u)  # the site has answered: asking again changes nothing
+            if not todo:
+                break
+        return "; ".join(seen.values())
 
     for cid, c in p.claims.items():
         a = c.get("archive_url")
