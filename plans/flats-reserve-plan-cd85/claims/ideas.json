@@ -1,0 +1,342 @@
+[
+ {
+  "id": "rtm-count",
+  "text": "Действующих компаний Right to Manage (RTM) на февраль 2026 года по данным реестра компаний. Это компании с любым размером дома.",
+  "quote": "there are 9,746 active RTM companies (as at February 2026)",
+  "value": 9746,
+  "critical": true,
+  "confirmed_by": "rtm-count-2023",
+  "url": "https://assets.publishing.service.gov.uk/media/69bc2383f7b1c24d8e23ce9a/Annex_2_-_Commonhold_Conversions.pdf",
+  "publisher": "GOV.UK",
+  "published": "2026-03"
+ },
+ {
+  "id": "rtm-count-2023",
+  "text": "Вторая оценка того же порядка: чуть больше 8 200 действующих компаний RTM в 2023 году. Издатель взял её из оценки последствий закона, это не независимый подсчёт.",
+  "quote": "there were just over 8,200 active RTM companies in 2023",
+  "value": 8200,
+  "url": "https://www.leaseholdknowledge.com/how-freeholders-are-manipulating-government-data-to-block-reforms/",
+  "publisher": "Leasehold Knowledge Partnership",
+  "published": "2026-05"
+ },
+ {
+  "id": "rmc-no-data",
+  "text": "Надёжных данных о числе компаний самоуправления жильцов (RMC) нет.",
+  "quote": "there is no similarly good data on the number of RMCs",
+  "url": "https://www.leaseholdknowledge.com/how-freeholders-are-manipulating-government-data-to-block-reforms/",
+  "publisher": "Leasehold Knowledge Partnership",
+  "published": "2026-05"
+ },
+ {
+  "id": "gov-mandate",
+  "text": "Правительство намерено законом сделать резервные фонды обязательными в Англии. Закон ещё не действует.",
+  "quote": "The government will legislate within the Commonhold and Leasehold Reform Bill to mandate reserve funds",
+  "url": "https://www.gov.uk/government/consultations/strengthening-leaseholder-protections-over-charges-and-services-consultation/outcome/government-response-to-the-strengthening-leaseholder-protections-over-charges-and-services-consultation-further-service-charge-measures",
+  "publisher": "GOV.UK",
+  "published": "2026-11"
+ },
+ {
+  "id": "gov-england-only",
+  "text": "Ответ правительства относится к внедрению только в Англии, если не указано другое. Министры Уэльса определят свой подход отдельно.",
+  "quote": "this response by the UK government relates to implementation in England only except where indicated. Welsh Ministers will consider the consultation findings separately and determine their own approach to implementation in Wales",
+  "url": "https://www.gov.uk/government/consultations/strengthening-leaseholder-protections-over-charges-and-services-consultation/outcome/government-response-to-the-strengthening-leaseholder-protections-over-charges-and-services-consultation-further-service-charge-measures",
+  "publisher": "GOV.UK",
+  "published": "2026-11"
+ },
+ {
+  "id": "gov-phase-in",
+  "text": "Требование в Англии будут вводить поэтапно, несколько лет.",
+  "quote": "We will phase in the requirement to have reserve funds over a number of years",
+  "url": "https://www.gov.uk/government/consultations/strengthening-leaseholder-protections-over-charges-and-services-consultation/outcome/government-response-to-the-strengthening-leaseholder-protections-over-charges-and-services-consultation-further-service-charge-measures",
+  "publisher": "GOV.UK",
+  "published": "2026-11"
+ },
+ {
+  "id": "gov-exemptions",
+  "text": "Исключения по типу арендодателя ещё не решены.",
+  "quote": "The government will also continue to consider the case for exemptions by landlord type",
+  "url": "https://www.gov.uk/government/consultations/strengthening-leaseholder-protections-over-charges-and-services-consultation/outcome/government-response-to-the-strengthening-leaseholder-protections-over-charges-and-services-consultation-further-service-charge-measures",
+  "publisher": "GOV.UK",
+  "published": "2026-11"
+ },
+ {
+  "id": "commonhold-study",
+  "text": "Для commonhold (другая форма владения) правительство планирует периодическое исследование резервного фонда квалифицированным специалистом.",
+  "quote": "periodically undertake ‘reserve fund studies’ by an appropriately qualified person",
+  "url": "https://www.gov.uk/government/publications/guide-to-the-commonhold-and-leasehold-reform-bill/guide-to-the-commonhold-and-leasehold-reform-bill",
+  "publisher": "GOV.UK",
+  "published": "2026-11"
+ },
+ {
+  "id": "ppm-need",
+  "text": "Отраслевая памятка: каждому зданию нужен план плановых работ на годы вперёд с ценами.",
+  "quote": "All buildings should have a costed long-term planned preventative maintenance (PPM) plan",
+  "url": "https://www.tpi.org.uk/media/q45msjbp/reserve-funds-information-sheet-v1.pdf",
+  "publisher": "The Property Institute",
+  "published": "2026-06"
+ },
+ {
+  "id": "lease-provision",
+  "text": "Резервный фонд в доме зависит от того, предусмотрен ли он договором аренды квартиры (lease).",
+  "quote": "Whether your block of flats has a reserve fund will depend on whether there is provision for one in your lease",
+  "url": "https://www.tpi.org.uk/media/q45msjbp/reserve-funds-information-sheet-v1.pdf",
+  "publisher": "The Property Institute",
+  "published": "2026-06"
+ },
+ {
+  "id": "no-fund-bill",
+  "text": "Пример из той же памятки: без фонда каждый владелец платит крупный разовый счёт.",
+  "quote": "each resident owning a flat at that time would have to make a one-off payment of £9,000",
+  "value": 9000,
+  "url": "https://www.tpi.org.uk/media/q45msjbp/reserve-funds-information-sheet-v1.pdf",
+  "publisher": "The Property Institute",
+  "published": "2026-06"
+ },
+ {
+  "id": "plan-cost",
+  "text": "Подробный план работ с ценами от сюрвейера стоит £500–3000 в зависимости от размера дома. Это оценка фирмы сюрвейеров, которая такие планы продаёт.",
+  "quote": "the detailed plan and cost schedule should only cost between £500-£3000",
+  "value": 500,
+  "why_old": "Страница живая и остаётся в архиве 2026 года. Более свежей цены такого плана с открытым текстом не нашли.",
+  "archive_url": "https://web.archive.org/web/20260516081005/https://www.flat-living.co.uk/a-planned-maintenance-programme-could-save-you-time-and-money/",
+  "url": "https://www.flat-living.co.uk/?p=10311",
+  "publisher": "Flat Living",
+  "published": "2021-11"
+ },
+ {
+  "id": "price-us",
+  "text": "В США программа для резервного фонда сообщества от 79 долларов в месяц. Это рынок США, не британская цена.",
+  "quote": "Standalone access starts at $79/m.",
+  "value": 79,
+  "url": "https://www.propfusion.com/pricing",
+  "publisher": "PropFusion",
+  "published": "2026-12"
+ },
+ {
+  "id": "price-levyboard",
+  "text": "Британская программа управления небольшим домом: £15 в месяц до 15 квартир.",
+  "quote": "Single Development is £15 a month for up to 15 flats, or £150 a year.",
+  "value": 15,
+  "url": "https://levyboard.co.uk/",
+  "publisher": "LevyBoard",
+  "published": "2026-12"
+ },
+ {
+  "id": "price-levyboard-advice",
+  "text": "Тот же поставщик советует искать цену ниже £30 в месяц на дом. Это совет продавца.",
+  "quote": "Look for pricing under £30/month per block.",
+  "value": 30,
+  "url": "https://levyboard.co.uk/blog/service-charge-software-guide/",
+  "publisher": "LevyBoard",
+  "published": "2026-05"
+ },
+ {
+  "id": "paddle-countries",
+  "text": "Paddle работает с продавцами программ из любой страны, кроме перечисленных на странице. Сербии в этом списке нет (проверено 2026-12-24).",
+  "quote": "Paddle works with software businesses anywhere in the world with the exception of the unsupported countries listed below.",
+  "url": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+  "publisher": "Paddle",
+  "published": "2026-12"
+ },
+ {
+  "id": "paddle-fee",
+  "text": "Комиссия платёжного сервиса: 5% и 50 центов с платежа.",
+  "quote": "5% + 50¢ per Checkout transaction",
+  "value": 5,
+  "url": "https://www.paddle.com/pricing",
+  "publisher": "Paddle",
+  "published": "2026-12"
+ },
+ {
+  "id": "rs-base",
+  "text": "Низшая база взносов предпринимателя в Сербии на 2027 год, динаров в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "value": 57172,
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12"
+ },
+ {
+  "id": "rs-base-gazette",
+  "text": "Та же база по приказу министра финансов в официальной газете, номер 123 от 11 декабря 2026 года.",
+  "quote": "najniža mesečna je 57.172 dinara, najviša mesečna 816.740 dinara",
+  "value": 57172,
+  "url": "https://genge.rs/vesti/osnovice-doprinosa-2027-najniza-57172-dinara",
+  "publisher": "GENGE",
+  "published": "2026-12"
+ },
+ {
+  "id": "rs-contributions",
+  "text": "Взносы с низшей базы за месяц: пенсия 13 721,28, здоровье 5 888,72, безработица 428,79 динара, вместе 20 038,79. Страница называет взносами 22 019,09, но эта сумма включает и налог.",
+  "quote": "Doprinos za penzijsko i invalidsko osiguranje iznosi 13.721,28 dinara, doprinos za zdravstveno osiguranje 5.888,72 dinara, dok doprinos za osiguranje za slučaj nezaposlenosti iznosi 428,79 dinara",
+  "value": 13721.28,
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12"
+ },
+ {
+  "id": "rs-salary-tax",
+  "text": "Налог на личную зарплату предпринимателя с низшей базы, динаров в месяц.",
+  "quote": "Porez na zaradu, po stopi od 10 odsto, iznosi 1.980,30 dinara",
+  "value": 1980.3,
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12"
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "value": 0.1,
+  "scale": 0.01,
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия для предприемника в ИТ с книгами и личной зарплатой: 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "value": 15000,
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Tim011",
+  "published": "2026-12"
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агента, который пишет код и тексты: 100 долларов в месяц без налогов.",
+  "quote": "For all-day work $100 Per month",
+  "value": 100,
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12"
+ },
+ {
+  "id": "hosting-price",
+  "text": "Виртуальный сервер от 4 долларов в месяц.",
+  "quote": "Droplets Starting at $4 /month",
+  "value": 4,
+  "url": "https://www.digitalocean.com/pricing",
+  "publisher": "DigitalOcean",
+  "published": "2026-12"
+ },
+ {
+  "id": "rate-eur",
+  "text": "Средний курс евро на 23.12.2026, динаров.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "value": 117.8007,
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12"
+ },
+ {
+  "id": "rate-gbp",
+  "text": "Средний курс фунта на 23.12.2026, динаров.",
+  "quote": "GBP 826 Велика Британија 1 140,7248",
+  "value": 140.7248,
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12"
+ },
+ {
+  "id": "rate-usd",
+  "text": "Средний курс доллара на 23.12.2026, динаров.",
+  "quote": "USD 840 САД 1 110,3209",
+  "value": 110.3209,
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12"
+ },
+ {
+  "id": "mtd-count",
+  "text": "Индивидуальные предприниматели и арендодатели в Великобритании, которые с 2026 года сдают квартальные отчёты по Making Tax Digital.",
+  "quote": "More than 864,000 sole traders and landlords within scope of Making Tax Digital",
+  "value": 864000,
+  "url": "https://www.gov.uk/government/news/deadline-approaches-for-first-making-tax-digital-quarterly-update",
+  "publisher": "GOV.UK",
+  "published": "2026-07"
+ },
+ {
+  "id": "mtd-free",
+  "text": "Для простых дел есть бесплатные программы с ограничениями.",
+  "quote": "free products are available for those with simple tax affairs",
+  "url": "https://www.gov.uk/guidance/find-software-thats-compatible-with-making-tax-digital-for-income-tax",
+  "publisher": "GOV.UK",
+  "published": "2026-07"
+ },
+ {
+  "id": "parish-count",
+  "text": "Приходские и городские советы в Англии.",
+  "quote": "There are 10,000 parish and town councils in England",
+  "value": 10000,
+  "url": "https://www.nalc.gov.uk/about-local-councils",
+  "publisher": "National Association of Local Councils",
+  "published": "2026-12"
+ },
+ {
+  "id": "parish-price",
+  "text": "Сайт приходского совета от £78 в год с налогом и сертификатом.",
+  "quote": "A website on our system costs £78 per year including an SSL certificate.",
+  "value": 78,
+  "url": "https://parish-council.com/",
+  "publisher": "parish-council.com",
+  "published": "2026-12"
+ },
+ {
+  "id": "parish-price-wcag",
+  "text": "Доступный сайт совета (WCAG 2.2 AA): £250 в год и £250 за настройку, без НДС.",
+  "quote": "manage it yourself £250 / year £250 One Off Setup Accessible WCAG 2.2 AA website",
+  "value": 250,
+  "url": "https://pearspace.uk/home",
+  "publisher": "Pear Space",
+  "published": "2026-12"
+ },
+ {
+  "id": "hall-count",
+  "text": "Сельские общественные залы в Англии.",
+  "quote": "England’s 10,000+ village halls",
+  "value": 10000,
+  "archive_url": "https://web.archive.org/web/20260815040430/https://acre.org.uk/vibrant-village-halls/",
+  "url": "https://acre.org.uk/vibrant-village-halls/",
+  "publisher": "ACRE",
+  "published": "2026-05"
+ },
+ {
+  "id": "hall-price",
+  "text": "Бронирование и счета для зала: £10 в месяц плюс НДС.",
+  "quote": "£10 / month + VAT (Just £120 / year + VAT paid annually)",
+  "value": 10,
+  "url": "https://hallbookingonline.com/pricing/",
+  "publisher": "Hall Booking Online",
+  "published": "2026-12"
+ },
+ {
+  "id": "hall-price-2",
+  "text": "Другая система бронирования зала: от £195 в год с НДС.",
+  "quote": "Booking System Only £195 per year incl VAT",
+  "value": 195,
+  "url": "https://www.hallmaster.co.uk/pricing",
+  "publisher": "Hallmaster",
+  "published": "2026-12"
+ },
+ {
+  "id": "shops-count",
+  "text": "Магазины в собственности местных жителей в Великобритании на конец 2025 года.",
+  "quote": "467 SHOPS 215 PUBS",
+  "value": 467,
+  "archive_url": "https://web.archive.org/web/20260717085946id_/https://plunkett.co.uk/wp-content/uploads/Plunkett-Impact-Report-2026.pdf",
+  "url": "https://plunkett.co.uk/wp-content/uploads/Plunkett-Impact-Report-2026.pdf",
+  "publisher": "Plunkett UK",
+  "published": "2026-06"
+ },
+ {
+  "id": "shops-volunteers",
+  "text": "Сельское общественное предприятие обычно держится на 25 добровольцах и 4 сотрудниках.",
+  "quote": "Rural community businesses typically engage 25 volunteers and 4 staff.",
+  "value": 25,
+  "archive_url": "https://web.archive.org/web/20260717085946id_/https://plunkett.co.uk/wp-content/uploads/Plunkett-Impact-Report-2026.pdf",
+  "url": "https://plunkett.co.uk/wp-content/uploads/Plunkett-Impact-Report-2026.pdf",
+  "publisher": "Plunkett UK",
+  "published": "2026-06"
+ }
+]
