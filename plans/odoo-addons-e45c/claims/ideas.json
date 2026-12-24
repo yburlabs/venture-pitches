@@ -1,0 +1,509 @@
+[
+ {
+  "id": "odoo-customers",
+  "text": "У Odoo больше 250 000 клиентов и 23 000 партнёров.",
+  "quote": "Today, Odoo serves over 250,000 customers in 190 countries across five continents, with more than 28 million users and 23,000 partners.",
+  "url": "https://www.generalatlantic.com/media-article/odoo-becomes-europes-latest-decacorn-with-e300m-follow-on-investment-from-general-atlantic-and-summit-partners/",
+  "publisher": "General Atlantic",
+  "published": "2026-12",
+  "value": 250000,
+  "grade": 3,
+  "critical": true,
+  "confirmed_by": "odoo-customers-summit"
+ },
+ {
+  "id": "odoo-customers-summit",
+  "text": "То же число у второго инвестора (сообщение о сделке у них общее).",
+  "quote": "Today, Odoo serves over 250,000 customers in 190 countries across five continents, with more than 28 million users and 23,000 partners.",
+  "url": "https://www.summitpartners.com/news/odoo-300m-follow-on-investment-summit-partners-general-atlantic",
+  "publisher": "Summit Partners",
+  "published": "2026-12",
+  "value": 250000,
+  "grade": 3
+ },
+ {
+  "id": "odoo-firms",
+  "text": "В Odoo работает около 5000 бухгалтерских фирм.",
+  "quote": "PwC Belgium, Deloitte Belgium, and KPMG Belgium all use Odoo to service their clients along with close to 5,000 other accounting firms worldwide.",
+  "url": "https://www.odoo.com/blog/business-hacks-1/quickbooks-alternative-2323",
+  "publisher": "Odoo",
+  "published": "2026-07",
+  "value": 5000,
+  "grade": 3
+ },
+ {
+  "id": "faq-commission",
+  "text": "Комиссия каталога 30%.",
+  "quote": "Odoo S.A. takes a 30% commission on all sales on Odoo Apps",
+  "url": "https://apps.odoo.com/apps/faq",
+  "publisher": "Odoo Apps",
+  "published": "2026-12",
+  "value": 0.3,
+  "grade": 2,
+  "scale": 0.01
+ },
+ {
+  "id": "faq-payout",
+  "text": "Выплата автору, когда накопилось 400 евро.",
+  "quote": "During each month, we will close the POs that have reached or exceeded 400 euros unredeemed sales.",
+  "url": "https://apps.odoo.com/apps/faq",
+  "publisher": "Odoo Apps",
+  "published": "2026-12",
+  "value": 400,
+  "grade": 2
+ },
+ {
+  "id": "faq-swift",
+  "text": "Деньги идут международным переводом SWIFT.",
+  "quote": "since we are making international SWIFT transfers, the payment may take several days or weeks",
+  "url": "https://apps.odoo.com/apps/faq",
+  "publisher": "Odoo Apps",
+  "published": "2026-12"
+ },
+ {
+  "id": "faq-invoice",
+  "text": "Выплаты идут автоматически раз в месяц или по счёту автора.",
+  "quote": "You can either opt-in for automatic monthly payments or manually send us an invoice.",
+  "url": "https://apps.odoo.com/apps/faq",
+  "publisher": "Odoo Apps",
+  "published": "2026-12"
+ },
+ {
+  "id": "faq-versions",
+  "text": "Каждая версия модуля продаётся отдельно.",
+  "quote": "Starting version 13.0, Every version of the module is sold separately.",
+  "url": "https://apps.odoo.com/apps/faq",
+  "publisher": "Odoo Apps",
+  "published": "2026-12"
+ },
+ {
+  "id": "faq-support",
+  "text": "Автор обязан только исправлять ошибки, мешающие работе по описанию.",
+  "quote": "The module author is expected to fix any bug that would prevent the app from working as advertised on its description page.",
+  "url": "https://apps.odoo.com/apps/faq",
+  "publisher": "Odoo Apps",
+  "published": "2026-12"
+ },
+ {
+  "id": "faq-price",
+  "text": "Каталог советует начинать с цены 100 евро.",
+  "quote": "We think 100 euros is a good starting point.",
+  "url": "https://apps.odoo.com/apps/faq",
+  "publisher": "Odoo Apps",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 4
+ },
+ {
+  "id": "faq-online",
+  "text": "Модули с кодом на Python нельзя поставить на Odoo Online.",
+  "quote": "Third-party apps sold on Odoo Apps cannot be used on Odoo Online, unless they are data-modules (that do not include any python files).",
+  "url": "https://apps.odoo.com/apps/faq",
+  "publisher": "Odoo Apps",
+  "published": "2026-12"
+ },
+ {
+  "id": "faq-no-review",
+  "text": "Каталог проверяет не каждый модуль.",
+  "quote": "We do not currently review every module published, but we do take action when users report abusive behavior.",
+  "url": "https://apps.odoo.com/apps/faq",
+  "publisher": "Odoo Apps",
+  "published": "2026-12"
+ },
+ {
+  "id": "rules-no-clone",
+  "text": "Копии модулей Enterprise запрещены.",
+  "quote": "The module cannot be a clone of our Enterprise modules",
+  "url": "https://apps.odoo.com/apps/vendor-guidelines",
+  "publisher": "Odoo Apps",
+  "published": "2026-12"
+ },
+ {
+  "id": "rules-enterprise",
+  "text": "Модуль не должен нарушать соглашение о подписке Enterprise.",
+  "quote": "Your App should not end up breaking the Odoo Enterprise Subscription Agreement",
+  "url": "https://apps.odoo.com/apps/vendor-guidelines",
+  "publisher": "Odoo Apps",
+  "published": "2026-12"
+ },
+ {
+  "id": "rules-licence",
+  "text": "Советуют лицензии LGPL-3 для открытых модулей и OPL-1 для закрытых.",
+  "quote": "For open source apps: LGPL-3 For proprietary apps: OPL-1",
+  "url": "https://apps.odoo.com/apps/vendor-guidelines",
+  "publisher": "Odoo Apps",
+  "published": "2026-12"
+ },
+ {
+  "id": "rules-min-price",
+  "text": "Наименьшая цена платного модуля 9 евро.",
+  "quote": "The minimum price for an app is 9 EUR.",
+  "url": "https://apps.odoo.com/apps/vendor-guidelines",
+  "publisher": "Odoo Apps",
+  "published": "2026-12",
+  "value": 9,
+  "grade": 2
+ },
+ {
+  "id": "rules-currency",
+  "text": "Покупателю показывают цену в его валюте.",
+  "quote": "we sell apps in the currency of the end user",
+  "url": "https://apps.odoo.com/apps/vendor-guidelines",
+  "publisher": "Odoo Apps",
+  "published": "2026-12"
+ },
+ {
+  "id": "claims-period",
+  "text": "Покупатель может предъявить претензию в течение двух месяцев.",
+  "quote": "Claims are allowed within the first two months after the purchase date.",
+  "url": "https://apps.odoo.com/apps/sales-conditions",
+  "publisher": "Odoo Apps",
+  "published": "2026-12"
+ },
+ {
+  "id": "claims-answer",
+  "text": "Автору дают 15 дней на решение претензии.",
+  "quote": "The vendor has then 15 days starting this date to settle the claim",
+  "url": "https://apps.odoo.com/apps/sales-conditions",
+  "publisher": "Odoo Apps",
+  "published": "2026-12",
+  "value": 15,
+  "grade": 2
+ },
+ {
+  "id": "licence-community",
+  "text": "Odoo Community открыт по лицензии LGPLv3.",
+  "quote": "Odoo 19 Community Edition is licensed under LGPL version 3 (also known as LGPLv3).",
+  "url": "https://www.odoo.com/documentation/19.0/legal/licenses.html",
+  "publisher": "Odoo",
+  "published": "2026-12"
+ },
+ {
+  "id": "licence-enterprise",
+  "text": "Код Enterprise можно запускать и менять только с подпиской.",
+  "quote": "can only be used (executed, modified, executed after modifications) with a valid Odoo Enterprise Subscription for the correct number of users.",
+  "url": "https://www.odoo.com/documentation/19.0/legal/licenses.html",
+  "publisher": "Odoo",
+  "published": "2026-12"
+ },
+ {
+  "id": "enterprise-price",
+  "text": "Enterprise Custom в ЕС: 44,9 евро за пользователя в месяц при оплате за год.",
+  "quote": "Enterprise Custom €44.90 billed yearly (€35.90 in the first year), €56.90 monthly",
+  "url": "https://erpconsulting.pro/blog/odoo-implementation-cost",
+  "publisher": "ERP Consulting",
+  "published": "2026-11",
+  "value": 44.9,
+  "grade": 3
+ },
+ {
+  "id": "odoo-standard-online",
+  "text": "Тариф Standard не берёт свои модули: это только Odoo Online.",
+  "quote": "The standard plan is hosted on Odoo Online, our cloud infrastructure to host databases without custom modules.",
+  "url": "https://www.odoo.com/pricing",
+  "publisher": "Odoo",
+  "published": "2026-12"
+ },
+ {
+  "id": "odoo-support",
+  "text": "Обычная поддержка версии длится три года.",
+  "quote": "Odoo supports every major version in two phases: Standard support covers the first three years after release.",
+  "url": "https://www.odoo.com/documentation/19.0/administration/standard_extended_support.html",
+  "publisher": "Odoo",
+  "published": "2026-12"
+ },
+ {
+  "id": "odoo-peppol",
+  "text": "Электронные счета Peppol есть в Community бесплатно.",
+  "quote": "Peppol registration is free and available in Odoo Community.",
+  "url": "https://www.odoo.com/documentation/19.0/applications/finance/accounting/customer_invoices/electronic_invoicing.html",
+  "publisher": "Odoo",
+  "published": "2026-12"
+ },
+ {
+  "id": "odoo-ksef",
+  "text": "Отправка в польскую KSeF есть в самом Odoo.",
+  "quote": "Integration module for KSeF to support Polish e-Invoicing requirements",
+  "url": "https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations/poland.html",
+  "publisher": "Odoo",
+  "published": "2026-12"
+ },
+ {
+  "id": "oca-modules",
+  "text": "Сообщество OCA даёт больше 20 000 бесплатных модулей.",
+  "quote": "+20 000 Odoo Modules High quality Odoo modules created and well tested by the community",
+  "url": "https://odoo-community.org/",
+  "publisher": "Odoo Community Association",
+  "published": "2026-12",
+  "value": 20000,
+  "grade": 4
+ },
+ {
+  "id": "odoo-maintenance",
+  "text": "Odoo берёт за поддержку своего кода 16 евро за 100 строк в месяц, с переносом на новые версии.",
+  "quote": "We offer a maintenance contract at 16€ / 100 lines of custom code / month",
+  "url": "https://www.odoo.com/page/developers-on-demand",
+  "publisher": "Odoo",
+  "published": "2026-12",
+  "value": 16,
+  "grade": 4
+ },
+ {
+  "id": "support-plan",
+  "text": "Партнёр берёт за поддержку 190 евро в месяц за 5 часов.",
+  "quote": "Basic gives 5 hours a month for €190 with a first response within 8 business hours",
+  "url": "https://erpconsulting.pro/blog/odoo-implementation-cost",
+  "publisher": "ERP Consulting",
+  "published": "2026-11",
+  "value": 190,
+  "grade": 2
+ },
+ {
+  "id": "partner-hour",
+  "text": "Час того же партнёра стоит 35–40 евро.",
+  "quote": "Our rate is €35–40 per hour",
+  "url": "https://erpconsulting.pro/blog/odoo-implementation-cost",
+  "publisher": "ERP Consulting",
+  "published": "2026-11",
+  "value": 40,
+  "grade": 2
+ },
+ {
+  "id": "white-label-rate",
+  "text": "Подрядчик для партнёров берёт от 20 евро в час.",
+  "quote": "Partner Up to 160 hrs / month From € 20 / hr",
+  "url": "https://thoughtlogik.com/white-label-odoo-developers-europe/",
+  "publisher": "ThoughtLogik",
+  "published": "2026-09",
+  "value": 20,
+  "grade": 2
+ },
+ {
+  "id": "port-price-firm",
+  "text": "Фирма переносит модуль на новую версию от 400 евро.",
+  "quote": "Free audit, test run on a copy first, porting from €400 per module.",
+  "url": "https://ramira.fr/en/blog/migrate-odoo-module/",
+  "publisher": "Ramira",
+  "published": "2026-10",
+  "value": 400,
+  "grade": 2
+ },
+ {
+  "id": "port-hours",
+  "text": "Перенос простого модуля на одну версию занимает 8–15 часов.",
+  "quote": "A simple module (10 models, few views, no JS) takes 8 to 15 hours per version jump to port.",
+  "url": "https://octurasolutions.com/tools/odoo-upgrade-cost-calculator",
+  "publisher": "Octura Solutions",
+  "published": "2026-05",
+  "value": 8,
+  "grade": 4
+ },
+ {
+  "id": "trobz-purchases",
+  "text": "В нише модулей со шрифтами у всех платных карточек вместе 278 покупок (31 июля 2026).",
+  "quote": "uptake is small in absolute terms: 278 purchases across every paid listing",
+  "url": "https://trobz.com/insights/apps-store-font-modules-in-odoo/",
+  "publisher": "Trobz",
+  "published": "2026-07",
+  "value": 278,
+  "grade": 3
+ },
+ {
+  "id": "trobz-reports",
+  "text": "Из них 143 покупки у модулей отчётов.",
+  "quote": "Paid demand goes to reports, 143 of the 278 purchases recorded across the set",
+  "url": "https://trobz.com/insights/apps-store-font-modules-in-odoo/",
+  "publisher": "Trobz",
+  "published": "2026-07",
+  "value": 143,
+  "grade": 3
+ },
+ {
+  "id": "trobz-counter",
+  "text": "У бесплатных карточек каталог показывает загрузки, у платных покупки.",
+  "quote": "The store publishes downloads for free listings and purchases for paid ones, never both",
+  "url": "https://trobz.com/insights/apps-store-font-modules-in-odoo/",
+  "publisher": "Trobz",
+  "published": "2026-07"
+ },
+ {
+  "id": "upwork-hire",
+  "text": "Из откликов на Upwork наймом кончаются 3–7%.",
+  "quote": "an Upwork proposal-to-hire rate of 3–7% is structurally normal",
+  "url": "https://wf.gigradar.io/blog/win-rate-calculator",
+  "publisher": "GigRadar",
+  "published": "2026-06",
+  "value": 0.03,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "upwork-bid",
+  "text": "Отклик на Upwork стоит в среднем 2,10 доллара (один исполнитель, три месяца).",
+  "quote": "14 × $0.15 = $2.10",
+  "url": "https://rabiem.com/insights/how-much-do-upwork-connects-cost/",
+  "publisher": "rabiem.com",
+  "published": "2026-12",
+  "value": 2.1,
+  "grade": 4
+ },
+ {
+  "id": "upwork-fee",
+  "text": "Upwork берёт с исполнителя от 0 до 15% оплаты по договору.",
+  "quote": "The fee ranges from 0% to 15% per contract",
+  "url": "https://support.upwork.com/hc/en-us/articles/211062538",
+  "publisher": "Upwork",
+  "published": "2026-12",
+  "value": 0.15,
+  "grade": 2,
+  "scale": 0.01,
+  "archive_url": "https://web.archive.org/web/20261220015547/https://support.upwork.com/hc/en-us/articles/211062538"
+ },
+ {
+  "id": "upwork-rs",
+  "text": "Upwork выводит деньги на счёт в банке Сербии: от 5 до 10 000 долларов за раз.",
+  "quote": "Serbia Minimum: $5 USD Limit: $10,000 USD",
+  "url": "https://support.upwork.com/hc/en-us/articles/211060578-What-are-the-fees-limits-and-timing-of-Direct-to-Local-Bank-payments",
+  "publisher": "Upwork",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261223022119/https://support.upwork.com/hc/en-us/articles/211060578-What-are-the-fees-limits-and-timing-of-Direct-to-Local-Bank-payments"
+ },
+ {
+  "id": "rs-base",
+  "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 57172,
+  "grade": 2
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "grade": 2,
+  "scale": 0.01,
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html"
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "rate-usd",
+  "text": "Курс на 23.12.2026: 1 доллар это 110,3209 динара.",
+  "quote": "USD 840 САД 1 110,3209",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 110.3209,
+  "grade": 1
+ },
+ {
+  "id": "paypal-fee",
+  "text": "Комиссия PayPal за платёж от покупателя вне Европы: 5,39% (плюс фиксированная часть).",
+  "quote": "PayPal charges 5.39 percent to receive payments from buyers outside Europe",
+  "url": "https://alidropship.com/ai-dropshipping-in-serbia/",
+  "publisher": "AliDropship",
+  "published": "2026-09",
+  "value": 0.0539,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "churn-software",
+  "text": "У подписок с выручкой 25–100 долларов с клиента медианный отток 7,1% в месяц.",
+  "quote": "$25-$100 7.1% 7.0% 5.7%",
+  "url": "https://chartmogul.com/benchmarks/",
+  "publisher": "ChartMogul",
+  "published": "2026-11",
+  "value": 0.071,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "seo-rank",
+  "text": "В первую десятку поиска за год выходит 1,74% новых страниц.",
+  "quote": "Only 1.74% of newly published pages rank in the top 10 within a year",
+  "url": "https://ahrefs.com/blog/how-long-does-it-take-to-rank-in-google-and-how-old-are-top-ranking-pages/",
+  "publisher": "Ahrefs",
+  "published": "2025-05",
+  "value": 0.0174,
+  "grade": 3,
+  "scale": 0.01
+ },
+ {
+  "id": "trobz-cards",
+  "text": "Платных карточек в этой нише 80.",
+  "quote": "all 80 paid ones carry purchases or nothing",
+  "url": "https://trobz.com/insights/apps-store-font-modules-in-odoo/",
+  "publisher": "Trobz",
+  "published": "2026-07",
+  "value": 80,
+  "grade": 3
+ },
+ {
+  "id": "mail-direct",
+  "text": "Из адресатов холодных писем купили 0,006%, один из 17 788.",
+  "quote": "Became a paying customer 7 0.006% 17,788",
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "value": 6e-05,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "seo-visit",
+  "text": "Заявку оставляют 2,6–2,7% посетителей из поиска (сайты бухгалтерских фирм).",
+  "quote": "Organic search visitors from SEO convert at about 2.6% to 2.7%",
+  "url": "https://www.progeektech.com/post/realistic-website-conversion-rate-accounting-firm-2026",
+  "publisher": "ProGeekTech",
+  "published": "2026-08",
+  "value": 0.026,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "seo-close",
+  "text": "Из заявок, пришедших из поиска, покупают 14,6%.",
+  "quote": "SEO and organic convert at about 14.6%",
+  "url": "https://www.webtonic.io/blog/tax-accounting-marketing-attribution-statistics",
+  "publisher": "Webtonic",
+  "published": "2026-10",
+  "value": 0.146,
+  "grade": 4,
+  "scale": 0.01
+ }
+]
