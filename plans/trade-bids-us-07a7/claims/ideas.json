@@ -195,7 +195,7 @@
  },
  {
   "id": "ai-takeoff",
-  "text": "Лучшая общая модель ИИ набирает 34 из 100 на подсчёте по настоящим чертежам без инструментов.",
+  "text": "Лучшая общая модель ИИ набирает 34 из 100 на подсчёте по настоящим чертежам без инструментов (тест Togal.AI). В другом тесте, от Handoff, такие модели набирают в основном 40–60 из 100; статья пишет, что тесты расходятся. Оба теста сделали продавцы программ подсчёта.",
   "quote": "The top general-purpose model on it scores 34.0",
   "value": 34.0,
   "url": "https://www.constructionindustry.ai/analysis/togal-constructions-last-exam-takeoff-benchmark-frontier-models/",
