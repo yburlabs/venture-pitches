@@ -248,24 +248,43 @@
  },
  {
   "id": "steam-net",
-  "text": "Союз игровой индустрии Сербии: из цены 20 долларов автору до налогов Сербии остаётся около 7, это 35%.",
-  "quote": "$20 × 0.7 (Steam) × 0.7 (regional pricing) × 0.8 (launch discount) × 0.95 (refunds) × 0.94 (withholding tax) ≈ $7",
-  "url": "https://sga.rs/en/news/steam-101-from-first-account-to-first-year-of-sales-a-guide-for-indie-developers/",
-  "publisher": "Serbian Games Association",
-  "published": "2026-09",
+  "text": "Из цены 19,99 доллара автору остаётся около 7, это 35%: вычтены скидки, местные цены, налог с продаж, возвраты и доля Steam. Удержание налога в США не вычтено. Расчётный пример по играм.",
+  "quote": "A $19.99 game with typical assumptions keeps about $7 per copy.",
+  "url": "https://flockbay.com/blog/steam-revenue-share/",
+  "publisher": "Flockbay",
+  "published": "2026-12",
   "value": 7,
-  "grade": 4
+  "grade": 5
  },
  {
-  "id": "steam-serbia",
-  "text": "Steam работает с авторами из Сербии и удерживает 30% с продаж покупателям в США: договора о двойном налоге нет.",
-  "quote": "Since Serbia and the US do not have a double taxation avoidance treaty, Valve is required to pay a 30% tax on our behalf for every copy sold to a US customer",
-  "url": "https://sga.rs/en/news/steam-101-from-first-account-to-first-year-of-sales-a-guide-for-indie-developers/",
-  "publisher": "Serbian Games Association",
-  "published": "2026-09",
-  "value": 0.3,
-  "grade": 4,
+  "id": "steam-net-2",
+  "text": "Вторая оценка выше: автору остаётся 41–45% цены витрины, тоже до удержания налога в США.",
+  "quote": "roughly 41-45% of list price",
+  "url": "https://www.steampageanalyzer.com/tools/steam-fee-calculator",
+  "publisher": "Steam Page Analyzer",
+  "published": "2026-12",
+  "value": 0.41,
+  "grade": 5,
   "scale": 0.01
+ },
+ {
+  "id": "steam-tax",
+  "text": "Если у страны автора нет договора с США о налоге на доход, Steam удерживает 30% с выплат за продажи в США.",
+  "quote": "We will be required by the IRS to withhold 30% of your revenue share payment",
+  "url": "https://partner.steamgames.com/doc/finance/taxfaq",
+  "publisher": "Valve",
+  "published": "2026-12",
+  "value": 0.3,
+  "grade": 2,
+  "scale": 0.01
+ },
+ {
+  "id": "rs-us-treaty",
+  "text": "В списке налоговых договоров Сербии США нет: после Великобритании сразу идёт Вьетнам.",
+  "quote": "United Kingdom 5/15 10 10 1983 Vietnam 10/15 10 10 2014",
+  "url": "https://taxsummaries.pwc.com/serbia/corporate/withholding-taxes",
+  "publisher": "PwC",
+  "published": "2026-08"
  },
  {
   "id": "steam-fee",
