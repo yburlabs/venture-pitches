@@ -1,0 +1,619 @@
+[
+ {
+  "id": "doola-formed",
+  "text": "doola сообщает, что открыла больше 32 000 компаний. Это слова самого сервиса, счёт за все годы: часть уже закрыта, часть с владельцами из США или с несколькими участниками.",
+  "quote": "32,000+ Businesses Formed",
+  "url": "https://www.doola.com/",
+  "publisher": "doola",
+  "published": "2026-12",
+  "value": 32000,
+  "grade": 5,
+  "critical": true,
+  "confirmed_by": "firstbase-formed"
+ },
+ {
+  "id": "firstbase-formed",
+  "text": "Другой такой же сервис, Firstbase, сообщает о 30 000 открытых компаний. Это его собственный счёт, а не проверка doola: порядок величины у двух сервисов один.",
+  "quote": "30,000+ companies started with Firstbase",
+  "url": "https://www.firstbase.io/",
+  "publisher": "Firstbase",
+  "published": "2026-12",
+  "value": 30000,
+  "grade": 5
+ },
+ {
+  "id": "atlas-2025",
+  "text": "Stripe Atlas открыл в 2025 году 23 000 компаний.",
+  "quote": "Looking at our data from the 23,000 companies that incorporated in 2025",
+  "url": "https://stripe.com/blog/stripe-atlas-startups-in-2025-year-in-review",
+  "publisher": "Stripe",
+  "published": "2025-12",
+  "value": 23000,
+  "grade": 3
+ },
+ {
+  "id": "atlas-us",
+  "text": "56% компаний Atlas находятся в США, значит, около 44% за границей. Там много корпораций, а не компаний с одним участником.",
+  "quote": "56% of Atlas startups are based in the US",
+  "url": "https://stripe.com/blog/stripe-atlas-startups-in-2025-year-in-review",
+  "publisher": "Stripe",
+  "published": "2025-12",
+  "value": 0.56,
+  "grade": 3,
+  "scale": 0.01
+ },
+ {
+  "id": "ptin-foreign",
+  "text": "IRS: форму 8946 подают иностранцы без номера SSN, которые хотят готовить налоговые отчёты за плату.",
+  "quote": "Form 8946 is used by foreign persons without a social security number (SSN) who want to prepare tax returns for compensation.",
+  "url": "https://www.irs.gov/pub/irs-pdf/f8946.pdf",
+  "publisher": "IRS",
+  "published": "2025-10"
+ },
+ {
+  "id": "ptin-outside",
+  "text": "IRS: иностранец с PTIN без SSN не вправе готовить отчёты за плату в самих США.",
+  "quote": "If you’re a foreign preparer that resides outside of the U.S. and you obtain a PTIN without a Social Security number, you are not authorized to prepare returns in the U.S. for compensation.",
+  "url": "https://www.irs.gov/pub/irs-pdf/f8946.pdf",
+  "publisher": "IRS",
+  "published": "2025-10"
+ },
+ {
+  "id": "ptin-required",
+  "text": "Без PTIN готовить налоговый отчёт за плату нельзя.",
+  "quote": "You must have a PTIN to prepare a tax return for compensation.",
+  "url": "https://www.irs.gov/pub/irs-pdf/f8946.pdf",
+  "publisher": "IRS",
+  "published": "2025-10"
+ },
+ {
+  "id": "ptin-any",
+  "text": "Любой с номером PTIN вправе готовить федеральные отчёты.",
+  "quote": "Any tax professional with an IRS preparer tax identification number (PTIN) is authorized to prepare federal tax returns.",
+  "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications",
+  "publisher": "IRS",
+  "published": "2026-01"
+ },
+ {
+  "id": "ptin-no-represent",
+  "text": "Подготовитель с одним PTIN не представляет клиента перед IRS.",
+  "quote": "have no authority to represent clients before the IRS",
+  "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications",
+  "publisher": "IRS",
+  "published": "2026-01"
+ },
+ {
+  "id": "law-outside",
+  "text": "Свод правил США: кто готовит отчёт за пределами США, считается подготовителем при любом гражданстве и месте жительства.",
+  "quote": "A person who prepares a return or claim for refund outside the United States is a tax return preparer, regardless of the person's nationality, residence, or the location of the person's place of business",
+  "url": "https://www.law.cornell.edu/cfr/text/26/301.7701-15",
+  "publisher": "Cornell Law School, 26 CFR 301.7701-15",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-no-diploma",
+  "text": "Свод правил США: подготовителю не нужны диплом и профессиональный статус.",
+  "quote": "A person may be a tax return preparer without regard to educational qualifications and professional status requirements",
+  "url": "https://www.law.cornell.edu/cfr/text/26/301.7701-15",
+  "publisher": "Cornell Law School, 26 CFR 301.7701-15",
+  "published": "2026-12"
+ },
+ {
+  "id": "program-preparer",
+  "text": "Записка IRS: по Revenue Ruling 85-189 подготовителем может быть и автор программы, которую налогоплательщики купили, чтобы составить отчёт.",
+  "quote": "applies Treasury Regulation section 301.7701-15(a)(1) to a person, X, who created a computer program that taxpayers purchased to prepare and print a Form 1040",
+  "url": "https://www.irs.gov/pub/irs-lafa/20032601f.pdf",
+  "publisher": "IRS",
+  "published": "2003-06"
+ },
+ {
+  "id": "ptin-fee",
+  "text": "PTIN стоит 18,75 доллара в год.",
+  "quote": "The fee to renew or obtain a PTIN is $18.75 for 2027.",
+  "url": "https://www.irs.gov/tax-professionals/frequently-asked-questions-ptin-application-renewal-assistance",
+  "publisher": "IRS",
+  "published": "2026-10",
+  "value": 18.75,
+  "grade": 2
+ },
+ {
+  "id": "penalty-25000",
+  "text": "IRS: штраф 25 000 долларов за форму 5472, которую не подали в срок или подали не так. Его платит компания владельца.",
+  "quote": "A penalty of $25,000 will be assessed on any reporting corporation that fails to file Form 5472 when due and in the manner prescribed.",
+  "url": "https://www.irs.gov/instructions/i5472",
+  "publisher": "IRS",
+  "published": "2026-12",
+  "value": 25000,
+  "grade": 2,
+  "critical": true,
+  "confirmed_by": "penalty-welfo"
+ },
+ {
+  "id": "penalty-welfo",
+  "text": "Ту же сумму называет налоговая фирма, которая работает с русскоязычными владельцами.",
+  "quote": "штраф за неподачу $25 000",
+  "url": "https://welfo.us/insights/otkrytie-kompanii-v-ssha-inostrantsu/",
+  "publisher": "Welfo",
+  "published": "2026-12",
+  "value": 25000,
+  "grade": 4
+ },
+ {
+  "id": "penalty-incomplete",
+  "text": "IRS: сильно неполная форма считается неподанной.",
+  "quote": "Filing a substantially incomplete Form 5472 constitutes a failure to file Form 5472.",
+  "url": "https://www.irs.gov/instructions/i5472",
+  "publisher": "IRS",
+  "published": "2026-12"
+ },
+ {
+  "id": "preparer-penalty",
+  "text": "Свой штраф подготовителя: 1000 долларов или 50% платы, но только если занижен налог.",
+  "quote": "The penalty is $1,000 or 50% (whichever is greater) of the tax preparer’s income to prepare the tax return or claim",
+  "url": "https://www.irs.gov/payments/tax-preparer-penalties",
+  "publisher": "IRS",
+  "published": "2026-12",
+  "value": 1000,
+  "grade": 2
+ },
+ {
+  "id": "direct-guarantee",
+  "text": "Ближайший продавец при своей ошибке исправляет форму бесплатно и платит CPA за защиту.",
+  "quote": "If an IRS penalty is caused by our error, we correct your filing free and pay a CPA to defend you",
+  "url": "https://www.5472direct.com/form-5472/filing-services-compared",
+  "publisher": "5472Direct",
+  "published": "2026-12"
+ },
+ {
+  "id": "insurance-us",
+  "text": "Страховка ответственности подготовителя отчётов в США: в среднем 34 доллара в месяц.",
+  "quote": "costs an average of $34 per month",
+  "url": "https://www.insureon.com/finance-accounting-business-insurance/tax-preparers/cost",
+  "publisher": "Insureon",
+  "published": "2026-08",
+  "value": 34,
+  "grade": 5,
+  "archive_url": "https://web.archive.org/web/20260816033942id_/https://www.insureon.com/finance-accounting-business-insurance/tax-preparers/cost"
+ },
+ {
+  "id": "insurance-rs",
+  "text": "Сербский посредник: пример полиса профессиональной ответственности с покрытием только в Сербии и Европе, без США.",
+  "quote": "Teritorijalno pokriće: Srbija i Evropa",
+  "url": "https://vib.rs/osiguranje-od-profesionalne-odgovornosti-vodic/",
+  "publisher": "VIB",
+  "published": "2026-12"
+ },
+ {
+  "id": "direct-113",
+  "text": "5472Direct: 113 подач в первом сезоне, 2026 года. Туда входит и форма самого основателя, а один клиент мог подать за несколько лет.",
+  "quote": "Our times are the record of 113 filings in the 2026 season.",
+  "url": "https://www.5472direct.com/pricing",
+  "publisher": "5472Direct",
+  "published": "2026-12",
+  "value": 113,
+  "grade": 3
+ },
+ {
+  "id": "direct-season",
+  "text": "У 5472Direct 2026 год был первым сезоном. Первые подачи проверил один человек, PTIN он получил позже.",
+  "quote": "In the 2026 season, our first, I reviewed more than 100 filings by hand, for owners from more than 60 countries.",
+  "url": "https://www.5472direct.com/about",
+  "publisher": "5472Direct",
+  "published": "2026-12"
+ },
+ {
+  "id": "direct-price",
+  "text": "5472Direct берёт 199 долларов с отправкой факсом и 149 без неё.",
+  "quote": "Form 5472 filing: $199 faxed or $149 self-send",
+  "url": "https://www.5472direct.com/pricing",
+  "publisher": "5472Direct",
+  "published": "2026-12",
+  "value": 199,
+  "grade": 2
+ },
+ {
+  "id": "price-range",
+  "text": "За одну форму за один год просят от 49 до 547 долларов.",
+  "quote": "US$49 to US$547 for one LLC and one tax year filed on time, sent to the IRS.",
+  "url": "https://www.5472direct.com/pricing",
+  "publisher": "5472Direct",
+  "published": "2026-12",
+  "value": 547,
+  "grade": 3
+ },
+ {
+  "id": "reviews-direct",
+  "text": "У 5472Direct 18 отзывов на Trustpilot.",
+  "quote": "4.6 on Trustpilot from 18 reviews",
+  "url": "https://www.5472direct.com/form-5472/filing-services-compared",
+  "publisher": "5472Direct",
+  "published": "2026-12",
+  "value": 18,
+  "grade": 3
+ },
+ {
+  "id": "reviews-edetax",
+  "text": "У Edetax 11 отзывов на Trustpilot. У пяти продавцов из той же таблицы профиля нет.",
+  "quote": "Trustpilot : 4.4 from 11 reviews",
+  "url": "https://www.5472direct.com/form-5472/filing-services-compared",
+  "publisher": "5472Direct",
+  "published": "2026-12",
+  "value": 11,
+  "grade": 3
+ },
+ {
+  "id": "reviews-prep",
+  "text": "У Form5472 Prep 2 отзыва на Trustpilot.",
+  "quote": "Trustpilot : 3.8 from 2 reviews",
+  "url": "https://www.5472direct.com/form-5472/filing-services-compared",
+  "publisher": "5472Direct",
+  "published": "2026-12",
+  "value": 2,
+  "grade": 3
+ },
+ {
+  "id": "price-declara",
+  "text": "Новый продавец Declara5472: 149 долларов за год, на испанском, португальском и английском, с подготовителем с PTIN.",
+  "quote": "Presentar el Formulario 5472 con el 1120 pro forma cuesta US$149 todo incluido con Declara5472",
+  "url": "https://declara5472.com/cuanto-cuesta-formulario-5472",
+  "publisher": "Declara5472",
+  "published": "2026-12",
+  "value": 149,
+  "grade": 2
+ },
+ {
+  "id": "price-desk",
+  "text": "Новый продавец 5472desk: 100 долларов за подготовку и факс.",
+  "quote": "Form 5472 and pro forma 1120, prepared and faxed for $100",
+  "url": "https://5472desk.com/",
+  "publisher": "5472desk",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "price-foreignllctax",
+  "text": "ForeignLLCTax: 49 долларов за форму, которую клиент заполняет сам.",
+  "quote": "ForeignLLCTax.com $49 one-time",
+  "url": "https://foreignllctax.com/",
+  "publisher": "ForeignLLCTax",
+  "published": "2026-12",
+  "value": 49,
+  "grade": 2
+ },
+ {
+  "id": "price-cpa",
+  "text": "Подача с подписью CPA: 448 долларов.",
+  "quote": "FORM 5472 — CPA PREPARED & FILED $448 All-In",
+  "url": "https://www.form5472.online/",
+  "publisher": "Form5472.online",
+  "published": "2026-12",
+  "value": 448,
+  "grade": 2
+ },
+ {
+  "id": "price-doola",
+  "text": "Сервис регистрации doola: пакет за 1999 долларов в год плюс сбор штата.",
+  "quote": "$1,999 /yr + State Fees",
+  "url": "https://www.doola.com/pricing/",
+  "publisher": "doola",
+  "published": "2026-12",
+  "value": 1999,
+  "grade": 2
+ },
+ {
+  "id": "price-close",
+  "text": "Закрытие компании в Вайоминге под ключ: от 199 евро плюс сбор штата.",
+  "quote": "The service starts at €199, with state fees billed at cost.",
+  "url": "https://llcplace.app/en/blog/how-to-dissolve-a-wyoming-llc",
+  "publisher": "LLC Place",
+  "published": "2026-12",
+  "value": 199,
+  "grade": 2
+ },
+ {
+  "id": "price-ru",
+  "text": "На русском: от 450 долларов в год за форму 5472 и форму 1120.",
+  "quote": "для LLC с одним владельцем-иностранцем без деятельности в США — от $450 в год",
+  "url": "https://welfo.us/insights/otkrytie-kompanii-v-ssha-inostrantsu/",
+  "publisher": "Welfo",
+  "published": "2026-12",
+  "value": 450,
+  "grade": 2
+ },
+ {
+  "id": "price-sr",
+  "text": "На сербском: 200 долларов в год.",
+  "quote": "$200 godišnje kroz nas (obuhvata do 3 Forme 5472)",
+  "url": "https://usllc.rs/cena-otvaranja-llc",
+  "publisher": "USLLC.rs",
+  "published": "2026-12",
+  "value": 200,
+  "grade": 2
+ },
+ {
+  "id": "price-tr",
+  "text": "На турецком: 350 долларов за подготовку и факс.",
+  "quote": "Form 5472 + Pro Forma 1120 · Hazırlama + IRS Faks $350",
+  "url": "https://amerikahizmetleri.com/federal-vergi-beyani",
+  "publisher": "Amerika Hizmetleri",
+  "published": "2026-12",
+  "value": 350,
+  "grade": 2
+ },
+ {
+  "id": "price-es",
+  "text": "На испанском четыре сервиса с открытыми ценами просят от 360 до 697 долларов за год.",
+  "quote": "cobran de US$360 a US$697 por el año",
+  "url": "https://declara5472.com/cuanto-cuesta-formulario-5472",
+  "publisher": "Declara5472",
+  "published": "2026-12",
+  "value": 697,
+  "grade": 3
+ },
+ {
+  "id": "price-pt",
+  "text": "На португальском: 249 долларов в год.",
+  "quote": "Form 5472 US$ 249 /ano",
+  "url": "https://corpohelper.com/pt/",
+  "publisher": "CorpoHelper",
+  "published": "2026-12",
+  "value": 249,
+  "grade": 2
+ },
+ {
+  "id": "partner-direct",
+  "text": "5472Direct платит 35% с заказов нового клиента за первый сезон: 69,65 доллара с подачи за 199.",
+  "quote": "You earn $69.65 on a $199 filing",
+  "url": "https://www.5472direct.com/affiliates",
+  "publisher": "5472Direct",
+  "published": "2026-12",
+  "value": 69.65,
+  "grade": 2
+ },
+ {
+  "id": "partner-direct-wise",
+  "text": "5472Direct платит партнёрам раз в месяц через Wise на счёт Wise или в местный банк.",
+  "quote": "Paid in USD via Wise to your Wise balance or local bank account",
+  "url": "https://www.5472direct.com/affiliates",
+  "publisher": "5472Direct",
+  "published": "2026-12"
+ },
+ {
+  "id": "partner-cpa",
+  "text": "Form5472.online платит 25% обычной цены, и с каждого продления тоже.",
+  "quote": "earn 25% of the regular price of everything they buy, including every annual renewal",
+  "url": "https://www.form5472.online/partners",
+  "publisher": "Form5472.online",
+  "published": "2026-12",
+  "value": 0.25,
+  "grade": 2,
+  "scale": 0.01
+ },
+ {
+  "id": "partner-cpa-bank",
+  "text": "Form5472.online переводит комиссию в любой банк мира.",
+  "quote": "bank wire to any bank in the world",
+  "url": "https://www.form5472.online/partners",
+  "publisher": "Form5472.online",
+  "published": "2026-12"
+ },
+ {
+  "id": "partner-northwest",
+  "text": "Northwest платит 100 долларов за клиента на услуги агента и 150 за открытие компании.",
+  "quote": "$100 per signup for registered agent services $150 per signup for business formation",
+  "url": "https://www.northwestregisteredagent.com/affiliate-program",
+  "publisher": "Northwest Registered Agent",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "partner-firstbase",
+  "text": "Firstbase платил 40 долларов за каждую открытую компанию. Это копия 2024 года, сейчас страница не открывается.",
+  "quote": "earn $40 for each incorporation",
+  "url": "https://www.firstbase.io/partners",
+  "publisher": "Firstbase",
+  "published": "2024-05",
+  "value": 40,
+  "grade": 5,
+  "archive_url": "https://web.archive.org/web/20240516085006id_/https://www.firstbase.io/partners"
+ },
+ {
+  "id": "partner-codes",
+  "text": "Фирмы покупают у 5472Direct подачи оптом по 129 долларов.",
+  "quote": "Prepay $129 per filing for firms in our pilot.",
+  "url": "https://www.5472direct.com/partners",
+  "publisher": "5472Direct",
+  "published": "2026-12",
+  "value": 129,
+  "grade": 2
+ },
+ {
+  "id": "partner-form",
+  "text": "Партнёр не из США подаёт форму W-8BEN, значит, иностранцев берут. Сербия в условиях не названа.",
+  "quote": "Before your first payout we need your payment details and a Form W-8BEN, W-8BEN-E or W-9.",
+  "url": "https://www.5472direct.com/affiliates",
+  "publisher": "5472Direct",
+  "published": "2026-12"
+ },
+ {
+  "id": "wiki-views",
+  "text": "Статью Form 5472 в английской Википедии в августе 2026 открыли 257 раз, это самый большой месяц за год. В апреле 162. Это косвенный признак спроса, не число запросов.",
+  "quote": "\"timestamp\":\"2026080100\",\"access\":\"all-access\",\"agent\":\"user\",\"views\":257",
+  "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Form_5472/monthly/2025110100/2026120100",
+  "publisher": "Wikimedia Foundation",
+  "published": "2026-12",
+  "value": 257,
+  "grade": 3
+ },
+ {
+  "id": "no-efile",
+  "text": "Компания с одним участником-иностранцем не может подать 5472 электронно, только факсом или почтой.",
+  "quote": "If you are a foreign-owned U.S. DE, you cannot file Form 5472 electronically.",
+  "url": "https://www.irs.gov/instructions/i5472",
+  "publisher": "IRS",
+  "published": "2026-12"
+ },
+ {
+  "id": "paypal-rs",
+  "text": "PayPal по своей документации работает в Сербии: получать и выводить деньги можно.",
+  "quote": "Serbia Send, receive, and withdraw RS",
+  "url": "https://developer.paypal.com/docs/payouts/standard/reference/country-feature/",
+  "publisher": "PayPal",
+  "published": "2026-12"
+ },
+ {
+  "id": "paypal-law",
+  "text": "Нацбанк Сербии: по закону о валютных операциях резидент может получать платежи из-за границы за товары и услуги через эмитента электронных денег.",
+  "quote": "rezidenti mogu obavljati platni promet sa inostranstvom i preko izdavaoca elektronskog novca radi plaćanja i naplate po osnovu elektronske kupoprodaje robe i usluga",
+  "url": "https://www.nbs.rs/sr/scripts/showcontent/index.html?id=9879&konverzija=no",
+  "publisher": "Народный банк Сербии",
+  "published": "2016-07",
+  "why_old": "Разъяснение действующей статьи 32 закона, более нового ответа банка не нашли."
+ },
+ {
+  "id": "paypal-fee",
+  "text": "Комиссия PayPal за платёж от покупателя вне Европы: 5,39% (плюс фиксированная часть).",
+  "quote": "PayPal charges 5.39 percent to receive payments from buyers outside Europe",
+  "url": "https://alidropship.com/ai-dropshipping-in-serbia/",
+  "publisher": "AliDropship",
+  "published": "2026-09",
+  "value": 0.0539,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "paddle-no-services",
+  "text": "Paddle не подходит тем, чьё главное предложение это услуги людей.",
+  "quote": "If your company’s primary offering is human services (such as consultation, support, or design services)",
+  "url": "https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle",
+  "publisher": "Paddle",
+  "published": "2026-12"
+ },
+ {
+  "id": "paddle-countries",
+  "text": "Paddle работает с продавцами программ из любой страны, кроме перечисленных; Сербии в списке нет.",
+  "quote": "Paddle works with software businesses anywhere in the world with the exception of the unsupported countries listed below.",
+  "url": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+  "archive_url": "https://web.archive.org/web/20260610005908id_/https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+  "publisher": "Paddle",
+  "published": "2026-12"
+ },
+ {
+  "id": "paddle-fee",
+  "text": "Комиссия Paddle: 5% и 50 центов с платежа.",
+  "quote": "5% + 50¢ per Checkout transaction",
+  "url": "https://www.paddle.com/pricing",
+  "publisher": "Paddle",
+  "published": "2026-12",
+  "value": 0.05,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "seo-new-pages",
+  "text": "Только 1,74% новых страниц за год попадают в первую десятку Google.",
+  "quote": "Only 1.74% of newly published pages rank in the top 10 within a year",
+  "url": "https://ahrefs.com/blog/how-long-does-it-take-to-rank/",
+  "publisher": "Ahrefs",
+  "published": "2025-05",
+  "value": 0.0174,
+  "scale": 0.01,
+  "grade": 3
+ },
+ {
+  "id": "seo-visit",
+  "text": "На сайте бухгалтерской фирмы заявку оставляют 2,6–2,7% посетителей из поиска.",
+  "quote": "Organic search visitors from SEO convert at about 2.6% to 2.7%",
+  "url": "https://www.progeektech.com/post/realistic-website-conversion-rate-accounting-firm-2026",
+  "publisher": "ProGeekTech",
+  "published": "2026-08",
+  "value": 0.026,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "seo-close",
+  "text": "Из заявок, пришедших из поиска, покупают 14,6%.",
+  "quote": "SEO and organic convert at about 14.6%",
+  "url": "https://www.webtonic.io/blog/tax-accounting-marketing-attribution-statistics",
+  "publisher": "Webtonic",
+  "published": "2026-10",
+  "value": 0.146,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "rs-base",
+  "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 57172,
+  "grade": 2
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "hosting-price",
+  "text": "Малый сервер: от 4 долларов в месяц.",
+  "quote": "Droplets Starting at $4 /month",
+  "url": "https://www.digitalocean.com/pricing",
+  "publisher": "DigitalOcean",
+  "published": "2026-12",
+  "value": 4,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "rate-usd",
+  "text": "Курс на 23.12.2026: 1 доллар это 110,3209 динара.",
+  "quote": "USD 840 САД 1 110,3209",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 110.3209,
+  "grade": 1
+ }
+]
