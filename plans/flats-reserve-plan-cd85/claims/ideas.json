@@ -29,15 +29,23 @@
  },
  {
   "id": "gov-mandate",
-  "text": "Правительство намерено законом сделать резервные фонды обязательными. Закон ещё не действует.",
+  "text": "Правительство намерено законом сделать резервные фонды обязательными в Англии. Закон ещё не действует.",
   "quote": "The government will legislate within the Commonhold and Leasehold Reform Bill to mandate reserve funds",
   "url": "https://www.gov.uk/government/consultations/strengthening-leaseholder-protections-over-charges-and-services-consultation/outcome/government-response-to-the-strengthening-leaseholder-protections-over-charges-and-services-consultation-further-service-charge-measures",
   "publisher": "GOV.UK",
   "published": "2026-11"
  },
  {
+  "id": "gov-england-only",
+  "text": "Ответ правительства относится к внедрению только в Англии, если не указано другое. Министры Уэльса определят свой подход отдельно.",
+  "quote": "this response by the UK government relates to implementation in England only except where indicated. Welsh Ministers will consider the consultation findings separately and determine their own approach to implementation in Wales",
+  "url": "https://www.gov.uk/government/consultations/strengthening-leaseholder-protections-over-charges-and-services-consultation/outcome/government-response-to-the-strengthening-leaseholder-protections-over-charges-and-services-consultation-further-service-charge-measures",
+  "publisher": "GOV.UK",
+  "published": "2026-11"
+ },
+ {
   "id": "gov-phase-in",
-  "text": "Требование будут вводить поэтапно, несколько лет.",
+  "text": "Требование в Англии будут вводить поэтапно, несколько лет.",
   "quote": "We will phase in the requirement to have reserve funds over a number of years",
   "url": "https://www.gov.uk/government/consultations/strengthening-leaseholder-protections-over-charges-and-services-consultation/outcome/government-response-to-the-strengthening-leaseholder-protections-over-charges-and-services-consultation-further-service-charge-measures",
   "publisher": "GOV.UK",
