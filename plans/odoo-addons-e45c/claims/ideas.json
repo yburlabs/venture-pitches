@@ -22,14 +22,12 @@
   "grade": 3
  },
  {
-  "id": "odoo-firms",
-  "text": "В Odoo работает около 5000 бухгалтерских фирм.",
-  "quote": "PwC Belgium, Deloitte Belgium, and KPMG Belgium all use Odoo to service their clients along with close to 5,000 other accounting firms worldwide.",
-  "url": "https://www.odoo.com/blog/business-hacks-1/quickbooks-alternative-2323",
-  "publisher": "Odoo",
-  "published": "2026-07",
-  "value": 5000,
-  "grade": 3
+  "id": "odoo-firm-access",
+  "text": "Бухгалтерская фирма получает доступ к базам Odoo своих клиентов, не становясь у каждого платным пользователем.",
+  "quote": "allowing a firm to access the Odoo databases of its clients without it automatically becoming",
+  "url": "https://www.auguria.fr/en/blog/blog-5/free-odoo-access-for-accountants-264",
+  "publisher": "Auguria",
+  "published": "2026-01"
  },
  {
   "id": "faq-commission",
@@ -270,12 +268,12 @@
  },
  {
   "id": "white-label-rate",
-  "text": "Подрядчик для партнёров берёт от 20 евро в час.",
-  "quote": "Partner Up to 160 hrs / month From € 20 / hr",
-  "url": "https://thoughtlogik.com/white-label-odoo-developers-europe/",
-  "publisher": "ThoughtLogik",
-  "published": "2026-09",
-  "value": 20,
+  "text": "Подрядчик продаёт партнёрам Odoo часы пакетами: в самом большом пакете (100 часов) час стоит около 28 долларов.",
+  "quote": "Effective package rate ~$32/hr ~$30/hr ~$28/hr",
+  "url": "https://shop.aalogics.com/odoo-tech-partner-success-packages",
+  "publisher": "AALogics",
+  "published": "2026-12",
+  "value": 28,
   "grade": 2
  },
  {
@@ -339,12 +337,12 @@
  },
  {
   "id": "upwork-bid",
-  "text": "Отклик на Upwork стоит в среднем 2,10 доллара (один исполнитель, три месяца).",
-  "quote": "14 × $0.15 = $2.10",
-  "url": "https://rabiem.com/insights/how-much-do-upwork-connects-cost/",
-  "publisher": "rabiem.com",
-  "published": "2026-12",
-  "value": 2.1,
+  "text": "Отклик на Upwork стоит 2,25 доллара: медиана 1040 откликов за месяц, большая часть у одного агентства.",
+  "quote": "Across 1,040 proposals the median asked 15 Connects, $2.25, and nothing asked more than 27.",
+  "url": "https://www.upsight.fyi/blog/upwork-connects-per-proposal",
+  "publisher": "Upsight",
+  "published": "2026-11",
+  "value": 2.25,
   "grade": 4
  },
  {
