@@ -8,6 +8,7 @@ import { homedir } from "node:os";
 import { pathToFileURL } from "node:url";
 
 const PRODUCT = "Venture pitches";
+const MCP_NAME = "polymath-selfhosted";
 const PROJECT = "yburlabs/venture-pitches";
 const GITHUB = "https://api.github.com";
 const CLIENT = "pitches";
@@ -166,17 +167,13 @@ async function main() {
   if (!claudeToken) throw new Error("пустой токен Claude");
 
   const admin = { email: setting("MCP_SERVICE_EMAIL") || "admin@polymath.local", password: setting("MCP_SERVICE_PASSWORD") || "polymath-dev" };
-  const ids = await setUp({ http, admin, model, graphs, githubToken, claudeToken });
-  const connect = `${home}/repo/.claude/skills/selfhosted/mcp-connect.sh`;
-  for (const [name, id] of Object.entries(ids)) {
-    try {
-      execFileSync("sh", [connect, id], { stdio: ["ignore", "ignore", "pipe"] });
-      console.log(`✓ MCP polymath-selfhosted-${name}`);
-    } catch (error) {
-      console.log(`! MCP ${name}: ${String(error.stderr ?? error.message).trim().slice(0, 200)}`);
-    }
-  }
-  console.log("Готово. Открой новую сессию Claude Code в этой папке: она увидит восемь скоупов.");
+  await setUp({ http, admin, model, graphs, githubToken, claudeToken });
+  // One connection for every product and scope: the person signs in through the browser, no token is kept here.
+  const mcp = `https://${host && host !== "0.0.0.0" ? host : "127.0.0.1"}:${setting("SELFHOSTED_EDGE_PORT")}/mcp`; // the sign-in page is on this address
+  const known = JSON.parse(existsSync(`${homedir()}/.claude.json`) ? readFileSync(`${homedir()}/.claude.json`, "utf8") : "{}").mcpServers ?? {};
+  if (!known[MCP_NAME]) execFileSync("claude", ["mcp", "add", "--scope", "user", "--transport", "http", MCP_NAME, mcp], { stdio: "ignore" });
+  console.log(`✓ MCP ${MCP_NAME}`);
+  console.log(`Готово. Один раз войди: claude mcp login ${MCP_NAME}. Затем открой Claude Code в папке этого репозитория.`);
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) main().catch((error) => { console.error(`Ошибка: ${error.message}`); process.exitCode = 1; });
