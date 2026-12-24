@@ -80,6 +80,16 @@
   "grade": 2
  },
  {
+  "id": "cleanup-8795",
+  "text": "Чистка книг за срок до шести месяцев с несколькими счетами у той же фирмы: 8795 долларов.",
+  "quote": "Many months of clean-up, with multiple accounts $ 8,795",
+  "url": "https://modledger.com/bookkeeping-services/",
+  "publisher": "ModLedger",
+  "published": "2026-12",
+  "value": 8795,
+  "grade": 2
+ },
+ {
   "id": "retail-247",
   "text": "Месячное ведение малого бизнеса у фирмы: от 247 долларов в месяц (до 25 операций) и разовая настройка.",
   "quote": "$ 247 per Month Full Service Bookkeeping",
@@ -120,6 +130,14 @@
   "value": 0.06,
   "grade": 1,
   "scale": 0.01
+ },
+ {
+  "id": "desktop-outlook",
+  "text": "На финансовый 2027 год Intuit ждёт небольшого спада выручки Desktop из-за ухода клиентов в Online.",
+  "quote": "For Desktop Ecosystem, we expect revenue to decline in the low single digits primarily due to the continued migration of customers",
+  "url": "https://investors.intuit.com/_assets/_47c34c4bdc3a2daa838f135a69c13d29/intuit/db/946/10378/webcast_transcript/Q4+FY26+Earnings+Script.pdf",
+  "publisher": "Intuit",
+  "published": "2026-08"
  },
  {
   "id": "desktop-2023",
@@ -205,6 +223,14 @@
   "quote": "Taking reasonable steps to select and retain service providers that are capable of maintaining appropriate safeguards",
   "url": "https://www.law.cornell.edu/cfr/text/16/314.4",
   "publisher": "Legal Information Institute, Cornell",
+  "published": "2026-12"
+ },
+ {
+  "id": "state-license",
+  "text": "В штате Вашингтон ведение учёта разрешено и без лицензии CPA, если не выпускать заключений (RCW 18.04.345, действующий закон).",
+  "quote": "Nothing in this chapter prohibits any person or firm composed of persons not holding a license under this chapter from offering or rendering to the public bookkeeping, accounting, tax services",
+  "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=18.04.345",
+  "publisher": "Washington State Legislature",
   "published": "2026-12"
  },
  {
