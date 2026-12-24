@@ -1,0 +1,173 @@
+[
+ {
+  "id": "cust-agent-fee",
+  "text": "Траты и кого нанимают: управляющая фирма. В домах, которые ведёт сама Temphis, медиана платы около £420 с квартиры в год с НДС. Это данные одной фирмы о своих домах; сколько из них управляют сами жильцы, не сказано.",
+  "quote": "In the blocks we manage, half pay a management fee of between £300 and £540 per flat per year including VAT, and the middle figure is about £420.",
+  "value": 420,
+  "url": "https://www.temphis.com/block-management-fees",
+  "publisher": "Temphis",
+  "published": "2026-12"
+ },
+ {
+  "id": "cust-reserve-typical",
+  "text": "Траты: там, где дом собирает резервный фонд, взнос обычно £110–360 с квартиры в год. Это оценка управляющей фирмы.",
+  "quote": "Where blocks collect a reserve, the typical contribution is £110 to £360 per flat a year.",
+  "value": 110,
+  "url": "https://www.temphis.com/service-charge-budgets",
+  "publisher": "Temphis",
+  "published": "2026-10"
+ },
+ {
+  "id": "cust-survey-price",
+  "text": "Траты и кого нанимают: сюрвейера. План работ на десять лет для одного дома в Лондоне стоит от £1,150 плюс НДС. Это цена одной фирмы.",
+  "quote": "Starting fees begin from £1,150 plus VAT",
+  "value": 1150,
+  "url": "https://www.hampsteadcharteredsurveyors.co.uk/services/planned-maintenance-surveys-london",
+  "publisher": "Hampstead Chartered Surveyors",
+  "published": "2026-12"
+ },
+ {
+  "id": "cust-own-money",
+  "text": "Жалобы и траты: в деле трибунала директор и жилец компании-владельца дома пишет, что за срочный ремонт заплатил £1395 своими деньгами, потому что у компании нет резервного фонда. Это один дом со спором сторон.",
+  "quote": "I paid £1395 from my personal account since Lonestar does not have a Reserve Fund.",
+  "value": 1395,
+  "url": "https://assets.publishing.service.gov.uk/media/698da17c43eb912f2e15b317/12_and_14_Abercorn_20251222.pdf",
+  "publisher": "First-tier Tribunal (GOV.UK)",
+  "published": "2025-12"
+ },
+ {
+  "id": "cust-roof-quotes",
+  "text": "Траты и кого нанимают: компания жильцов дома из четырёх квартир получила на замену всей крыши предложения подрядчиков от £34,000 до £55,000.",
+  "quote": "had obtained quotations between £34,000 and £55,000 for this",
+  "value": 34000,
+  "url": "https://assets.publishing.service.gov.uk/media/698326a3f13d4f72241ca9a8/Determination-01_10_2025_10_18.pdf",
+  "publisher": "First-tier Tribunal (GOV.UK)",
+  "published": "2025-09"
+ },
+ {
+  "id": "cust-fund-by-affordability",
+  "text": "В том же доме три жильца согласились собирать £3,600 в год. Трибунал записал, что этого не хватит, но сумма казалась им посильной.",
+  "quote": "They had in effect agreed a figure of £3,600 per year. That would not build up enough, but would equate to £75 per month",
+  "value": 3600,
+  "url": "https://assets.publishing.service.gov.uk/media/698326a3f13d4f72241ca9a8/Determination-01_10_2025_10_18.pdf",
+  "publisher": "First-tier Tribunal (GOV.UK)",
+  "published": "2025-09"
+ },
+ {
+  "id": "cust-amp-none",
+  "text": "Небольшое большинство ответивших на вопрос консультации (собственники зданий, управляющие и представители компаний жильцов) обычно не готовят планы работ по зданию и не дают их арендаторам квартир. Директоров отдельно не считали.",
+  "quote": "A small majority of respondents answering these questions (landlords, managing agents and representatives of RMCs/RtMs) stated that they do not routinely prepare AMPs or provide them to leaseholders.",
+  "url": "https://www.gov.uk/government/consultations/strengthening-leaseholder-protections-over-charges-and-services-consultation/outcome/government-response-to-the-strengthening-leaseholder-protections-over-charges-and-services-consultation-further-service-charge-measures",
+  "publisher": "GOV.UK",
+  "published": "2026-11"
+ },
+ {
+  "id": "cust-amp-barriers",
+  "text": "Жалобы: те же участники консультации называли главными помехами планам работ стоимость, нехватку людей и неполные данные о здании.",
+  "quote": "Cost, staff capacity and data limitations were cited as the main reasons why AMPs were not more widely prepared or shared.",
+  "url": "https://www.gov.uk/government/consultations/strengthening-leaseholder-protections-over-charges-and-services-consultation/outcome/government-response-to-the-strengthening-leaseholder-protections-over-charges-and-services-consultation-further-service-charge-measures",
+  "publisher": "GOV.UK",
+  "published": "2026-11"
+ },
+ {
+  "id": "cust-amp-outsourced",
+  "text": "Кого нанимают: большинство ответивших на консультацию поручают план работ сюрвейерам или специалистам-консультантам.",
+  "quote": "Most respondents reported that the preparation of AMPs is outsourced to surveyors or specialist consultants.",
+  "url": "https://www.gov.uk/government/consultations/strengthening-leaseholder-protections-over-charges-and-services-consultation/outcome/government-response-to-the-strengthening-leaseholder-protections-over-charges-and-services-consultation-further-service-charge-measures",
+  "publisher": "GOV.UK",
+  "published": "2026-11"
+ },
+ {
+  "id": "cust-lease-topics",
+  "text": "Поиск: о чём спрашивают службу консультаций по аренде квартир Leasehold Advisory Service. Первыми идут сборы за обслуживание (30%), управление и ремонт. Это все обращения, а не только от директоров.",
+  "quote": "Top enquiry types Service charges (30%) Management (17%) Disrepair (16%)",
+  "value": 30,
+  "url": "https://lease-advice.org/about-us/data",
+  "publisher": "Leasehold Advisory Service",
+  "published": "2026-12"
+ },
+ {
+  "id": "cust-rs-online-law",
+  "text": "В Сербии продавать услуги через интернет может только тот, кто зарегистрирован для такой деятельности.",
+  "quote": "Pružanje usluga informacionog društva u komercijalne svrhe može obavljati pravno ili fizičko lice koje je registrovano za obavljanje određene delatnosti u skladu sa zakonom",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_elektronskoj_trgovini.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "cust-apr-fee",
+  "text": "Пошлина за регистрацию предпринимателя в Сербии: 2500 динаров.",
+  "quote": "Visina naknade za registraciju osnivanja preduzetnika iznosi 2.500,00 dinara.",
+  "value": 2500,
+  "url": "https://www.apr.gov.rs/registri/preduzetnici/naknade.2066.html",
+  "publisher": "Агенција за привредне регистре",
+  "published": "2026-12"
+ },
+ {
+  "id": "cust-apr-close",
+  "text": "Пошлина за закрытие предпринимателя в Сербии: 1400 динаров.",
+  "quote": "Visina naknade za brisanje preduzetnika iznosi 1.400,00 dinara.",
+  "value": 1400,
+  "url": "https://www.apr.gov.rs/registri/preduzetnici/naknade.2066.html",
+  "publisher": "Агенција за привредне регистре",
+  "published": "2026-12"
+ },
+ {
+  "id": "cust-paddle-sole",
+  "text": "Paddle не требует проверки бизнеса у частных лиц и индивидуальных предпринимателей. Другие проверки аккаунта остаются.",
+  "quote": "Business verification (not required for individuals or sole traders)",
+  "url": "https://www.paddle.com/help/start/account-verification/what-is-account-verification",
+  "publisher": "Paddle",
+  "published": "2026-12"
+ },
+ {
+  "id": "cust-paddle-software",
+  "text": "Через Paddle нельзя собирать деньги, если за ними нет настоящей программы или услуги: пожертвования, краудфандинг и подобное.",
+  "quote": "Where there is no bona fide software or service sold, including but not limited to donations, crowdfunding",
+  "url": "https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle",
+  "publisher": "Paddle",
+  "published": "2026-04"
+ },
+ {
+  "id": "cust-paddle-refund",
+  "text": "Продавец не возвращает деньги покупателю сам: он сообщает Paddle, и возврат делает Paddle.",
+  "quote": "you will not make this payment directly to the Buyer but will inform Paddle of what you have agreed and Paddle will make the relevant refund",
+  "url": "https://www.paddle.com/legal/terms",
+  "publisher": "Paddle",
+  "published": "2026-12"
+ },
+ {
+  "id": "cust-paddle-refund-rights",
+  "text": "Если продавец даёт покупателю больше прав на возврат, чем правила Paddle, действуют более широкие права.",
+  "quote": "If local consumer protection laws or a Supplier of a Product provides you with additional or non-waivable rights, the highest level of rights will always apply.",
+  "url": "https://www.paddle.com/legal/refund-policy",
+  "publisher": "Paddle",
+  "published": "2026-03"
+ },
+ {
+  "id": "cust-paddle-refund-cost",
+  "text": "При возврате продавец отдаёт Paddle всю сумму возврата и расходы Paddle на него.",
+  "quote": "Paddle is entitled to receive from you: (i) the full amount of the refund or Chargeback; (ii) any fees and expenses incurred by Paddle in processing the refund or Chargeback",
+  "url": "https://www.paddle.com/legal/terms",
+  "publisher": "Paddle",
+  "published": "2026-12"
+ },
+ {
+  "id": "cust-uk-vat",
+  "text": "Основная ставка НДС в Великобритании: 20%.",
+  "quote": "The standard VAT rate is 20%",
+  "value": 20,
+  "url": "https://www.gov.uk/vat-rates",
+  "publisher": "GOV.UK",
+  "published": "2026-12"
+ },
+ {
+  "id": "cust-pecr",
+  "text": "Правило Великобритании о согласии на рекламные письма относится к письмам отдельным лицам (individual subscribers).",
+  "quote": "This regulation applies to the transmission of unsolicited communications by means of electronic mail to individual subscribers.",
+  "why_old": "Это действующий текст правила на официальном сайте законодательства.",
+  "url": "https://www.legislation.gov.uk/uksi/2003/2426/regulation/22",
+  "publisher": "legislation.gov.uk",
+  "published": "2003-12"
+ }
+]
