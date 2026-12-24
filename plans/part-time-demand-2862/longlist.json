@@ -25,7 +25,7 @@
     "hours_once": 0,
     "hours_client": 43,
     "price": 1217,
-    "variable_cost": 180.72,
+    "variable_cost": 211.83,
     "stay": 1.0,
     "churn": 0.109
    }
@@ -54,9 +54,9 @@
     "hours_once": 60,
     "hours_client": 15,
     "price_once": 1500,
-    "cost_once": 222.75,
+    "cost_once": 261.09,
     "price": 600,
-    "variable_cost": 89.1,
+    "variable_cost": 104.44,
     "stay": 0.3,
     "churn": 0.109
    }
@@ -79,15 +79,15 @@
     "ramp_months": 2,
     "audience": 177,
     "contacts_month": 3,
-    "conversion": 0.0303,
+    "conversion": 0.019,
     "cost_contact": 0,
     "hours_contact": 2,
     "hours_once": 50,
     "hours_client": 5,
     "price_once": 1200,
-    "cost_once": 178.2,
+    "cost_once": 208.87,
     "price": 200,
-    "variable_cost": 29.7,
+    "variable_cost": 34.81,
     "stay": 0.3,
     "churn": 0.109
    }
@@ -116,7 +116,7 @@
     "hours_once": 6,
     "hours_client": 0,
     "price_once": 280,
-    "cost_once": 41.58
+    "cost_once": 48.74
    }
   },
   {
@@ -143,7 +143,7 @@
     "hours_once": 0.5,
     "hours_client": 0,
     "price_once": 28,
-    "cost_once": 4.16
+    "cost_once": 4.87
    }
   },
   {
@@ -162,19 +162,19 @@
     "launch_monthly": 126,
     "launch_months": 1,
     "ramp_months": 2,
-    "audience": 826,
-    "contacts_month": 14,
-    "conversion": 0.0056,
+    "audience": 885,
+    "contacts_month": 15,
+    "conversion": 0.0034,
     "cost_contact": 0,
     "hours_contact": 2,
     "hours_once": 0,
     "hours_client": 65,
     "price": 2129,
-    "variable_cost": 316.16,
+    "variable_cost": 370.57,
     "stay": 1.0,
     "churn": 0.109
    },
-   "checked": "Клиенты: 763 тысячи покупателей на Upwork (upwork-clients), это верхняя оценка; фирм с подходящей вакансией около 14 в месяц, свой счёт. Цена: нижний край вакансии, 35 долларов в час и 15 часов в неделю (job-php, job-php-hours). Канал: 9 вакансий на открытых досках по 0,21% (hire-small) и 5 проектов на бирже по 1,18% (win-hourly), вместе 0,56%. Для самой биржи проектов доля взята с другой биржи. Два часа на отклик с образцом: допущение."
+   "checked": "Клиенты: 15 в месяц, свой счёт: 7 фирм на Himalayas, 3 на двух других досках, 5 проектов на бирже. Цена: нижний край вакансии, 35 долларов в час и 15 часов в неделю (job-php, job-php-hours). Канал: 10 вакансий по 0,21% (hire-small) и 5 проектов по 0,6%, вместе 0,34%. 0,6% это наша оценка из win-hourly, hire-software, hire-all и applicants-all, untested. Два часа на отклик с образцом: допущение."
   },
   {
    "title": "Любая удалённая работа по вакансиям на неполную занятость",
@@ -192,19 +192,19 @@
     "launch_monthly": 126,
     "launch_months": 1,
     "ramp_months": 2,
-    "audience": 1947,
-    "contacts_month": 33,
-    "conversion": 0.0036,
+    "audience": 2301,
+    "contacts_month": 39,
+    "conversion": 0.0026,
     "cost_contact": 0,
     "hours_contact": 2,
     "hours_once": 0,
     "hours_client": 65,
     "price": 1217,
-    "variable_cost": 180.72,
+    "variable_cost": 211.83,
     "stay": 1.0,
     "churn": 0.109
    },
-   "checked": "Сначала насчитали 40 вакансий в месяц. После проверки осталось 33: убраны объявления на немецком и французском, полная занятость, кандидаты только из США и повтор одного проекта. С 40 и прежней долей 0,40% прибыли хватало (12 900), но не хватало часов: 175 из 160. Цена: 20 долларов в час × 65 часов, вторая снизу из восьми названных (ниже только 1000 фунтов в месяц). Канал: 28 по 0,21% (hire-small) и 5 по 1,18% (win-hourly)."
+   "checked": "Клиенты: 39 в месяц, свой счёт: 27 фирм на Himalayas, 7 на двух других досках, 5 проектов на бирже. Цена: 20 долларов в час × 65 часов, вторая снизу из восьми названных. Канал: 34 по 0,21% (hire-small) и 5 по 0,6% (оценка для почасовой разработки, untested), вместе 0,26%. Прибыли хватило бы с цены 1879 евро или с доли 0,6%."
   },
   {
    "title": "Программы, данные и дизайн с готовым образцом под вакансию",
@@ -222,19 +222,19 @@
     "launch_monthly": 126,
     "launch_months": 1,
     "ramp_months": 2,
-    "audience": 1239,
-    "contacts_month": 21,
-    "conversion": 0.0044,
+    "audience": 1475,
+    "contacts_month": 25,
+    "conversion": 0.0029,
     "cost_contact": 0,
     "hours_contact": 2,
     "hours_once": 0,
     "hours_client": 65,
     "price": 1217,
-    "variable_cost": 180.72,
+    "variable_cost": 211.83,
     "stay": 1.0,
     "churn": 0.109
    },
-   "checked": "16 вакансий и 5 проектов в месяц, свой счёт. Цена: 20 долларов в час × 65 часов, вторая снизу из шести названных. Доли те же: 0,21% (hire-small) и 1,18% (win-hourly)."
+   "checked": "Клиенты: 25 в месяц, свой счёт: 7 фирм с разработкой и 6 с дизайном на Himalayas, 7 на двух других досках (все, верхняя оценка), 5 проектов на бирже. Цена: 20 долларов в час × 65 часов, вторая снизу из шести названных. Доли те же: 0,21% (hire-small) и 0,6% (оценка, untested), вместе 0,29%."
   },
   {
    "title": "Письмо с готовой услугой фирме, которая ищет сотрудника",
@@ -260,7 +260,7 @@
     "hours_once": 0,
     "hours_client": 65,
     "price": 2129,
-    "variable_cost": 316.16,
+    "variable_cost": 370.57,
     "stay": 1.0,
     "churn": 0.109
    }
@@ -281,18 +281,19 @@
     "launch_monthly": 126,
     "launch_months": 3,
     "ramp_months": 12,
-    "audience": 11400,
-    "contacts_month": 200,
-    "conversion": 0.00038,
+    "audience": 1311,
+    "contacts_month": 23,
+    "conversion": 0.0016,
     "cost_contact": 0,
     "hours_contact": 0.02,
     "hours_once": 0,
     "hours_client": 40,
     "price": 1195,
-    "variable_cost": 177.46,
+    "variable_cost": 208.0,
     "stay": 1.0,
     "churn": 0.109
-   }
+   },
+   "checked": "Раньше стояла доля 0,038% на 200 посетителей без объяснения. Исправлено по источникам: заявку оставляют 1,1% посетителей сайтов разработки (visit-software), покупают 14,6% заявок (seo-close), вместе 0,16%. Посетителей 23 в месяц: поиск дал хотя бы одного клиента за год у 36% агентств (agency-search), это 0,45 клиента в год, если они приходят случайно. С 200 посетителями строка держалась бы, но это 3,9 клиента в год, почти в девять раз больше; источника для 200 нет. Цена 1195 евро близка к подписке за 995 фунтов (queue-price)."
   },
   {
    "title": "Проекты по разработке только с биржи проектов без комиссии",
@@ -312,17 +313,17 @@
     "ramp_months": 2,
     "audience": 295,
     "contacts_month": 5,
-    "conversion": 0.0118,
+    "conversion": 0.006,
     "cost_contact": 0,
     "hours_contact": 2,
     "hours_once": 0,
     "hours_client": 65,
     "price": 2129,
-    "variable_cost": 316.16,
+    "variable_cost": 370.57,
     "stay": 1.0,
     "churn": 0.109
    },
-   "checked": "Подходят 2 из 22 проектов первой страницы за 11 дней, это около 5 в месяц: выборка мала. Бесплатно 10 откликов в месяц (fm-price). Доля 1,18% взята с Upwork (win-hourly). Своя у биржи не больше 9%: 11 откликов на заметный проект (fm-applications)."
+   "checked": "Подходят 2 из 22 проектов первой страницы за 11 дней, это около 5 в месяц: выборка мала. Бесплатно 10 откликов в месяц (fm-price). Доля 0,6% это наша оценка для почасовой разработки на Upwork (win-hourly, hire-software), untested. Своя у биржи не больше 9%: 11 откликов на заметный проект (fm-applications)."
   },
   {
    "title": "Настройка и ведение HubSpot для агентств",
@@ -348,7 +349,7 @@
     "hours_once": 0,
     "hours_client": 40,
     "price": 1195,
-    "variable_cost": 177.46,
+    "variable_cost": 208.0,
     "stay": 1.0,
     "churn": 0.109
    }
@@ -377,7 +378,7 @@
     "hours_once": 0,
     "hours_client": 30,
     "price": 900,
-    "variable_cost": 133.65,
+    "variable_cost": 156.65,
     "stay": 1.0,
     "churn": 0.109
    }
@@ -406,7 +407,7 @@
     "hours_once": 0,
     "hours_client": 40,
     "price": 900,
-    "variable_cost": 133.65,
+    "variable_cost": 156.65,
     "stay": 1.0,
     "churn": 0.206
    }
@@ -435,7 +436,7 @@
     "hours_once": 0,
     "hours_client": 40,
     "price": 1195,
-    "variable_cost": 177.46,
+    "variable_cost": 208.0,
     "stay": 1.0,
     "churn": 0.109
    }
@@ -464,7 +465,7 @@
     "hours_once": 0,
     "hours_client": 43,
     "price": 1217,
-    "variable_cost": 180.72,
+    "variable_cost": 211.83,
     "stay": 1.0,
     "churn": 0.109
    }
@@ -493,9 +494,9 @@
     "hours_once": 15,
     "hours_client": 2,
     "price_once": 400,
-    "cost_once": 59.4,
+    "cost_once": 69.62,
     "price": 80,
-    "variable_cost": 11.88,
+    "variable_cost": 13.92,
     "stay": 0.4,
     "churn": 0.05
    }
@@ -524,7 +525,7 @@
     "hours_once": 0,
     "hours_client": 65,
     "price": 2129,
-    "variable_cost": 316.16,
+    "variable_cost": 370.57,
     "stay": 1.0,
     "churn": 0.109
    }
@@ -553,7 +554,7 @@
     "hours_once": 0,
     "hours_client": 65,
     "price": 2129,
-    "variable_cost": 316.16,
+    "variable_cost": 370.57,
     "stay": 1.0,
     "churn": 0.109
    }
@@ -609,7 +610,7 @@
     "hours_once": 30,
     "hours_client": 0,
     "price_once": 1500,
-    "cost_once": 222.75
+    "cost_once": 261.09
    }
   },
   {
@@ -663,7 +664,7 @@
     "hours_once": 0,
     "hours_client": 65,
     "price": 2129,
-    "variable_cost": 316.16,
+    "variable_cost": 370.57,
     "stay": 1.0,
     "churn": 0.109
    }
@@ -692,7 +693,7 @@
     "hours_once": 0,
     "hours_client": 18,
     "price": 600,
-    "variable_cost": 89.1,
+    "variable_cost": 104.44,
     "stay": 1.0,
     "churn": 0.109
    }
@@ -721,11 +722,11 @@
     "hours_once": 0,
     "hours_client": 65,
     "price": 2129,
-    "variable_cost": 316.16,
+    "variable_cost": 370.57,
     "stay": 1.0,
     "churn": 0.109
    },
-   "checked": "У руководителей на неполную занятость первый клиент пришёл по знакомству у 70% (fractional-source), но сколько знакомых пришлось обойти, опрос не говорит. 100 знакомых фирм и доля 2%: допущения. Цена та же, что в вакансии (job-php)."
+   "checked": "Клиенты: 100 знакомых фирм это допущение, источника нет; 763 тысячи на Upwork (upwork-clients) только верхняя оценка покупателей. Доля 2%, то есть 1,2 клиента в год: untested. У агентств связи основателей дали хотя бы одного клиента за год у 80% (agency-network), это около 1,6 в год, если клиенты приходят случайно; но агентства уже работают, а мы начинаем. Цена та же, что в вакансии (job-php, job-php-hours)."
   },
   {
    "title": "Дешёвая поддержка сайтов для малых НКО",
@@ -751,7 +752,7 @@
     "hours_once": 0,
     "hours_client": 4,
     "price": 150,
-    "variable_cost": 22.27,
+    "variable_cost": 26.11,
     "stay": 1.0,
     "churn": 0.036
    }
@@ -774,13 +775,13 @@
     "ramp_months": 2,
     "audience": 118,
     "contacts_month": 2,
-    "conversion": 0.0118,
+    "conversion": 0.006,
     "cost_contact": 0,
     "hours_contact": 3,
     "hours_once": 0,
     "hours_client": 65,
     "price": 2129,
-    "variable_cost": 316.16,
+    "variable_cost": 370.57,
     "stay": 1.0,
     "churn": 0.109
    }
@@ -803,15 +804,15 @@
     "ramp_months": 2,
     "audience": 295,
     "contacts_month": 5,
-    "conversion": 0.0303,
+    "conversion": 0.019,
     "cost_contact": 0,
     "hours_contact": 2,
     "hours_once": 12,
     "hours_client": 18,
     "price_once": 300,
-    "cost_once": 44.55,
+    "cost_once": 52.22,
     "price": 600,
-    "variable_cost": 89.1,
+    "variable_cost": 104.44,
     "stay": 0.3,
     "churn": 0.109
    }
@@ -834,13 +835,13 @@
     "ramp_months": 2,
     "audience": 472,
     "contacts_month": 8,
-    "conversion": 0.0303,
+    "conversion": 0.019,
     "cost_contact": 0,
     "hours_contact": 2,
     "hours_once": 12,
     "hours_client": 0,
     "price_once": 300,
-    "cost_once": 44.55
+    "cost_once": 52.22
    }
   },
   {
@@ -859,17 +860,17 @@
     "launch_monthly": 126,
     "launch_months": 1,
     "ramp_months": 2,
-    "audience": 826,
-    "contacts_month": 14,
-    "conversion": 0.0056,
+    "audience": 885,
+    "contacts_month": 15,
+    "conversion": 0.0034,
     "cost_contact": 0,
     "hours_contact": 2,
     "hours_once": 15,
     "hours_client": 65,
     "price_once": 100,
-    "cost_once": 14.85,
+    "cost_once": 17.41,
     "price": 2129,
-    "variable_cost": 316.16,
+    "variable_cost": 370.57,
     "stay": 0.5,
     "churn": 0.109
    }
@@ -898,7 +899,7 @@
     "hours_once": 0,
     "hours_client": 8,
     "price": 300,
-    "variable_cost": 44.55,
+    "variable_cost": 52.22,
     "stay": 1.0,
     "churn": 0.109
    }
@@ -927,7 +928,7 @@
     "hours_once": 0,
     "hours_client": 40,
     "price": 550,
-    "variable_cost": 81.67,
+    "variable_cost": 95.73,
     "stay": 1.0,
     "churn": 0.109
    }
@@ -956,9 +957,9 @@
     "hours_once": 50,
     "hours_client": 15,
     "price_once": 1500,
-    "cost_once": 222.75,
+    "cost_once": 261.09,
     "price": 600,
-    "variable_cost": 89.1,
+    "variable_cost": 104.44,
     "stay": 0.3,
     "churn": 0.109
    }
@@ -987,7 +988,7 @@
     "hours_once": 0,
     "hours_client": 0.02,
     "price": 9,
-    "variable_cost": 1.35,
+    "variable_cost": 1.58,
     "stay": 1.0,
     "churn": 0.15
    }
@@ -1016,7 +1017,7 @@
     "hours_once": 0,
     "hours_client": 0.05,
     "price": 18,
-    "variable_cost": 5.7,
+    "variable_cost": 6.16,
     "stay": 1.0,
     "churn": 0.15
    }
@@ -1045,7 +1046,7 @@
     "hours_once": 0,
     "hours_client": 30,
     "price": 1195,
-    "variable_cost": 177.46,
+    "variable_cost": 208.0,
     "stay": 1.0,
     "churn": 0.109
    }
@@ -1074,9 +1075,9 @@
     "hours_once": 15,
     "hours_client": 6,
     "price_once": 500,
-    "cost_once": 74.25,
+    "cost_once": 87.03,
     "price": 250,
-    "variable_cost": 37.12,
+    "variable_cost": 43.52,
     "stay": 0.3,
     "churn": 0.109
    }

@@ -1,25 +1,24 @@
 [
  {
   "id": "upwork-clients",
-  "text": "На Upwork 763 тысячи активных клиентов (июнь 2026). Это фирмы и люди, которые покупают любую внештатную работу: верхняя оценка, а не число фирм с открытой вакансией. Статья пересказывает отчёт самой площадки.",
-  "quote": "763,000 active clients (June 2026)",
-  "url": "https://en.wikipedia.org/wiki/Upwork",
-  "publisher": "Wikipedia",
-  "published": "2026-11",
+  "text": "На Upwork 763 тысячи активных клиентов (июнь 2026). Это фирмы и люди, которые покупают любую внештатную работу: верхняя оценка, а не число знакомых фирм или фирм с открытой вакансией. Пресс-релиз самой площадки.",
+  "quote": "Active clients (1) of 763,000",
+  "url": "https://www.manilatimes.net/2026/08/11/tmt-newswire/globenewswire/upwork-reports-second-quarter-2026-financial-results/2402471",
+  "publisher": "Upwork (пресс-релиз, The Manila Times)",
+  "published": "2026-08",
   "value": 763000,
   "grade": 5,
   "critical": true,
-  "confirmed_by": "fiverr-buyers"
+  "confirmed_by": "upwork-clients-press"
  },
  {
-  "id": "fiverr-buyers",
-  "text": "На Fiverr 2,4 миллиона покупателей за год, на 25,8% меньше, чем год назад.",
-  "quote": "Annual active buyers as of September 30, 2026, fell 25.8% year over year to 2.4 million",
-  "url": "https://www.staffingindustry.com/news/global-daily-news/fiverr-q3-revenue-falls-158-amid-downturn-in-marketplace-segment",
-  "publisher": "Staffing Industry Analysts",
-  "published": "2026-11",
-  "value": 2400000,
-  "scale": 1000000,
+  "id": "upwork-clients-press",
+  "text": "То же число в прессе: 763 тысячи активных клиентов, на 4% меньше, чем год назад. Статья пересказывает отчёт компании, это не отдельный счёт.",
+  "quote": "Active clients fell 4% to 763,000",
+  "url": "https://thenextweb.com/news/upwork-q2-2026-ai-disruption-guidance-cut",
+  "publisher": "The Next Web",
+  "published": "2026-08",
+  "value": 763000,
   "grade": 5
  },
  {
@@ -62,6 +61,38 @@
   "published": "2026-09",
   "value": 0.0303,
   "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "hire-software",
+  "text": "Upwork, веб, мобильная и другая разработка: наймом кончаются 47,3% заказов с твёрдой ценой и 24,4% почасовых; медиана откликов 17 и 26.",
+  "quote": "Web, Mobile & Software Dev 47.3% 24.4% 17 26",
+  "url": "https://uphunt.io/blog/upwork-hourly-vs-fixed-price-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-09",
+  "value": 0.244,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "hire-all",
+  "text": "Там же, все виды работ: наймом кончаются 39,4% заказов с твёрдой ценой и 23,8% почасовых.",
+  "quote": "Hire rate (at least one hire) 39.4% 23.8%",
+  "url": "https://uphunt.io/blog/upwork-hourly-vs-fixed-price-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-09",
+  "value": 0.238,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "applicants-all",
+  "text": "Там же, все виды работ: медиана 9 откликов у заказов с твёрдой ценой и 13 у почасовых.",
+  "quote": "Median applicants 9 13",
+  "url": "https://uphunt.io/blog/upwork-hourly-vs-fixed-price-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-09",
+  "value": 13,
   "grade": 4
  },
  {
@@ -338,7 +369,7 @@
  },
  {
   "id": "paypal-law",
-  "text": "Нацбанк Сербии: по закону о валютных операциях резидент может получать платежи из-за границы за товары и услуги через эмитента электронных денег.",
+  "text": "Нацбанк Сербии: по закону о валютных операциях резидент может получать платежи из-за границы через эмитента электронных денег за электронную куплю-продажу товаров и услуг. Что сюда входит и разработка по договору с оплатой раз в месяц, это наше чтение.",
   "quote": "rezidenti mogu obavljati platni promet sa inostranstvom i preko izdavaoca elektronskog novca radi plaćanja i naplate po osnovu elektronske kupoprodaje robe i usluga",
   "url": "https://www.nbs.rs/sr/scripts/showcontent/index.html?id=9879&konverzija=no",
   "publisher": "Народный банк Сербии",
@@ -347,14 +378,25 @@
  },
  {
   "id": "paypal-fee",
-  "text": "Комиссия PayPal за платёж от покупателя вне Европы: 5,39% (плюс фиксированная часть).",
-  "quote": "PayPal charges 5.39 percent to receive payments from buyers outside Europe",
-  "url": "https://alidropship.com/ai-dropshipping-in-serbia/",
-  "publisher": "AliDropship",
-  "published": "2026-09",
+  "text": "Тариф PayPal для продавца из Сербии: 5,39% за платёж от покупателя вне Европы, 4,69% от покупателя из ЕЭЗ и Британии, плюс фиксированная часть.",
+  "quote": "EEA & UK 4.69% + fixed fee All other markets 5.39% + fixed fee",
+  "url": "https://www.paypalobjects.com/marketing/ua/pdf/row/row-en-merchant-fees-october-28-2026.pdf",
+  "publisher": "PayPal",
+  "published": "2026-10",
   "value": 0.0539,
   "scale": 0.01,
-  "grade": 4
+  "grade": 2
+ },
+ {
+  "id": "paypal-convert",
+  "text": "Тариф PayPal: пересчёт полученных денег в другую валюту стоит 3% для счёта из Сербии.",
+  "quote": "Montenegro, Serbia, Ukraine 3.0%",
+  "url": "https://www.paypalobjects.com/marketing/ua/pdf/row/row-en-merchant-fees-october-28-2026.pdf",
+  "publisher": "PayPal",
+  "published": "2026-10",
+  "value": 0.03,
+  "scale": 0.01,
+  "grade": 2
  },
  {
   "id": "rate-eur",
@@ -397,5 +439,48 @@
   "value": 0.146,
   "scale": 0.01,
   "grade": 4
+ },
+ {
+  "id": "agency-network",
+  "text": "Опрос 55 независимых агентств: личные связи основателей дали хотя бы одного клиента за год у 80%. Сколько фирм для этого обошли, не сказано.",
+  "quote": "the founders' own network brought in at least one client at 80% of agencies in the last 12 months",
+  "url": "https://www.hausadvisors.com/blog/agency-lead-generation-benchmarks",
+  "publisher": "Haus Advisors",
+  "published": "2026-12",
+  "value": 0.8,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "agency-search",
+  "text": "Там же: поиск дал хотя бы одного клиента за год у 36% агентств.",
+  "quote": "Then came search or SEO at 36%",
+  "url": "https://www.hausadvisors.com/blog/agency-lead-generation-benchmarks",
+  "publisher": "Haus Advisors",
+  "published": "2026-12",
+  "value": 0.36,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "visit-software",
+  "text": "Разработка программ: 1,1% посетителей сайта оставляют заявку или делают другое нужное действие. Среднее по клиентам SEO-фирмы.",
+  "quote": "Software Development 1.1%",
+  "url": "https://firstpagesage.com/reports/b2b-conversion-rates-by-industry-fc/",
+  "publisher": "First Page Sage",
+  "published": "2025-09",
+  "value": 0.011,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "queue-price",
+  "text": "Подписка на разработку, задачи по одной: от 995 фунтов в месяц.",
+  "quote": "Unlimited requests, worked through one at a time. From £995 /month",
+  "url": "https://www.unlimiteddev.io/",
+  "publisher": "Unlimited Dev",
+  "published": "2026-12",
+  "value": 995,
+  "grade": 2
  }
 ]
