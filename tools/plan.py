@@ -893,6 +893,17 @@ def all_plans():
     return sorted(d for d in (ROOT / "plans").iterdir() if d.is_dir())
 
 
+def settled(d):
+    """Is this plan in main already and the same here? The rules may have changed since; whoever works on another plan cannot fix it."""
+    git = lambda *a: subprocess.run(["git", "-C", str(d), *a], capture_output=True, text=True)
+    for main in ("origin/main", "main"):
+        base = git("merge-base", main, "HEAD")
+        if base.returncode == 0:
+            base = base.stdout.strip()
+            return git("cat-file", "-e", f"{base}:./").returncode == 0 and git("diff", "--quiet", base, "--", ".").returncode == 0 and not git("status", "--porcelain", "--", ".").stdout
+    return False
+
+
 def gallery():
     good, bad, rows = [], [], []
     for d in all_plans():
@@ -969,6 +980,9 @@ def main(args):
             p = check(d)
             if "--online" in args:
                 online(p)
+            if p.errors and not paths and settled(p.dir):
+                print(f"прежний {p.dir.name}: принят по прежним правилам, здесь не менялся")
+                continue
             print(f"{'ОШИБКА' if p.errors else 'ok'} {p.dir.name} (этап: {p.stage()})")
             for e in p.errors:
                 print(f"  - {e}")
