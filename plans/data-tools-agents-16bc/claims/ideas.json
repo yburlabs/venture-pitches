@@ -1,0 +1,776 @@
+[
+ {
+  "id": "rs-base",
+  "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 57172,
+  "grade": 2
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "hosting-price",
+  "text": "Малый сервер: от 4 долларов в месяц.",
+  "quote": "Droplets Starting at $4 /month",
+  "url": "https://www.digitalocean.com/pricing",
+  "publisher": "DigitalOcean",
+  "published": "2026-12",
+  "value": 4,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "rate-usd",
+  "text": "Курс на 23.12.2026: 1 доллар это 110,3209 динара.",
+  "quote": "USD 840 САД 1 110,3209",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 110.3209,
+  "grade": 1
+ },
+ {
+  "id": "paypal-rs",
+  "text": "PayPal по своей документации работает в Сербии: получать и выводить деньги можно.",
+  "quote": "Serbia Send, receive, and withdraw RS",
+  "url": "https://developer.paypal.com/docs/payouts/standard/reference/country-feature/",
+  "publisher": "PayPal",
+  "published": "2026-12"
+ },
+ {
+  "id": "paypal-law",
+  "text": "Нацбанк Сербии: по закону о валютных операциях резидент может получать платежи из-за границы за товары и услуги через эмитента электронных денег.",
+  "quote": "rezidenti mogu obavljati platni promet sa inostranstvom i preko izdavaoca elektronskog novca radi plaćanja i naplate po osnovu elektronske kupoprodaje robe i usluga",
+  "url": "https://www.nbs.rs/sr/scripts/showcontent/index.html?id=9879&konverzija=no",
+  "publisher": "Народный банк Сербии",
+  "published": "2016-07",
+  "why_old": "Разъяснение действующей статьи 32 закона, более нового ответа банка не нашли."
+ },
+ {
+  "id": "paypal-fee",
+  "text": "Комиссия PayPal за платёж от покупателя вне Европы: 5,39% (плюс фиксированная часть).",
+  "quote": "PayPal charges 5.39 percent to receive payments from buyers outside Europe",
+  "url": "https://alidropship.com/ai-dropshipping-in-serbia/",
+  "publisher": "AliDropship",
+  "published": "2026-09",
+  "value": 0.0539,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "paddle-fee",
+  "text": "Комиссия Paddle: 5% и 50 центов с платежа.",
+  "quote": "5% + 50¢ per Checkout transaction",
+  "url": "https://www.paddle.com/pricing",
+  "publisher": "Paddle",
+  "published": "2026-12",
+  "value": 0.05,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "paddle-countries",
+  "text": "Paddle работает с продавцами программ из любой страны, кроме перечисленных; Сербии в списке нет.",
+  "quote": "Paddle works with software businesses anywhere in the world with the exception of the unsupported countries listed below.",
+  "url": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+  "archive_url": "https://web.archive.org/web/20260610005908id_/https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+  "publisher": "Paddle",
+  "published": "2026-12"
+ },
+ {
+  "id": "seo-visit",
+  "text": "На сайте бухгалтерской фирмы заявку оставляют 2,6–2,7% посетителей из поиска.",
+  "quote": "Organic search visitors from SEO convert at about 2.6% to 2.7%",
+  "url": "https://www.progeektech.com/post/realistic-website-conversion-rate-accounting-firm-2026",
+  "publisher": "ProGeekTech",
+  "published": "2026-08",
+  "value": 0.026,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "seo-close",
+  "text": "Из заявок, пришедших из поиска, покупают 14,6%.",
+  "quote": "SEO and organic convert at about 14.6%",
+  "url": "https://www.webtonic.io/blog/tax-accounting-marketing-attribution-statistics",
+  "publisher": "Webtonic",
+  "published": "2026-10",
+  "value": 0.146,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "seo-new-pages",
+  "text": "Только 1,74% новых страниц за год попадают в первую десятку Google.",
+  "quote": "Only 1.74% of newly published pages rank in the top 10 within a year",
+  "url": "https://ahrefs.com/blog/how-long-does-it-take-to-rank/",
+  "publisher": "Ahrefs",
+  "published": "2025-05",
+  "value": 0.0174,
+  "scale": 0.01,
+  "grade": 3
+ },
+ {
+  "id": "upwork-hire",
+  "text": "Из откликов на Upwork наймом кончаются 3–7%.",
+  "quote": "an Upwork proposal-to-hire rate of 3–7% is structurally normal",
+  "url": "https://wf.gigradar.io/blog/win-rate-calculator",
+  "publisher": "GigRadar",
+  "published": "2026-06",
+  "value": 0.03,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "upwork-bid",
+  "text": "Отклик на Upwork стоит 2,25 доллара: медиана 1040 откликов за месяц, большая часть у одного агентства.",
+  "quote": "Across 1,040 proposals the median asked 15 Connects, $2.25, and nothing asked more than 27.",
+  "url": "https://www.upsight.fyi/blog/upwork-connects-per-proposal",
+  "publisher": "Upsight",
+  "published": "2026-11",
+  "value": 2.25,
+  "grade": 4
+ },
+ {
+  "id": "upwork-fee",
+  "text": "Upwork берёт с исполнителя от 0 до 15% оплаты по договору.",
+  "quote": "The fee ranges from 0% to 15% per contract",
+  "url": "https://support.upwork.com/hc/en-us/articles/211062538",
+  "publisher": "Upwork",
+  "published": "2026-12",
+  "value": 0.15,
+  "grade": 2,
+  "scale": 0.01,
+  "archive_url": "https://web.archive.org/web/20261220015547/https://support.upwork.com/hc/en-us/articles/211062538"
+ },
+ {
+  "id": "upwork-rs",
+  "text": "Upwork выводит деньги на счёт в банке Сербии: от 5 до 10 000 долларов за раз.",
+  "quote": "Serbia Minimum: $5 USD Limit: $10,000 USD",
+  "url": "https://support.upwork.com/hc/en-us/articles/211060578-What-are-the-fees-limits-and-timing-of-Direct-to-Local-Bank-payments",
+  "publisher": "Upwork",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261223022119/https://support.upwork.com/hc/en-us/articles/211060578-What-are-the-fees-limits-and-timing-of-Direct-to-Local-Bank-payments"
+ },
+ {
+  "id": "churn-software",
+  "text": "У подписок с выручкой 25–100 долларов с клиента медианный отток 7,1% в месяц.",
+  "quote": "$25-$100 7.1% 7.0% 5.7%",
+  "url": "https://chartmogul.com/benchmarks/",
+  "publisher": "ChartMogul",
+  "published": "2026-11",
+  "value": 0.071,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "mail-direct",
+  "text": "Из адресатов холодных писем купили 0,006%, один из 17 788.",
+  "quote": "Became a paying customer 7 0.006% 17,788",
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "value": 6e-05,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "fintech-bcg",
+  "text": "По отчёту BCG и QED в мире около 37 000 финтех-фирм. Это все фирмы, а не те, кто покупает данные реестров.",
+  "quote": "fewer than 100 out of 37,000 global fintechs",
+  "url": "https://www.digit.fyi/are-fintechs-entering-a-new-golden-era/",
+  "publisher": "DIGIT.FYI (по отчёту BCG)",
+  "published": "2025-06",
+  "value": 37000,
+  "grade": 4,
+  "critical": true,
+  "confirmed_by": "fintech-statista"
+ },
+ {
+  "id": "fintech-statista",
+  "text": "Statista насчитала в ноябре 2024 года 31 801 финтех-фирму в мире.",
+  "quote": "there are 31,801 fintech startups globally",
+  "url": "https://rootdigital.co.uk/blog/fintech-trends-and-statistics/",
+  "publisher": "Root Digital (по данным Statista)",
+  "published": "2024-11",
+  "value": 31801,
+  "grade": 4
+ },
+ {
+  "id": "sos-price",
+  "text": "SOSfinder продаёт записи реестров компаний штатов от 49 долларов в месяц за 1000 запросов.",
+  "quote": "$49 /mo 1,000 lookups / mo",
+  "url": "https://www.sosfinder.com/pricing",
+  "publisher": "SOSfinder",
+  "published": "2026-12",
+  "value": 49,
+  "grade": 2
+ },
+ {
+  "id": "filed-price",
+  "text": "Filed.dev: 49 долларов в месяц за 1000 кредитов, все 50 штатов.",
+  "quote": "$ 49 /mo 1,000 credits/mo All 50 states",
+  "url": "https://filed.dev/pricing",
+  "publisher": "Filed.dev",
+  "published": "2026-12",
+  "value": 49,
+  "grade": 2
+ },
+ {
+  "id": "secapi-price",
+  "text": "sec-api.io: 49 долларов в месяц при оплате за год, данные отчётов SEC.",
+  "quote": "Personal & Startups $49 / month $588 billed yearly",
+  "url": "https://sec-api.io/pricing",
+  "publisher": "sec-api.io",
+  "published": "2026-12",
+  "value": 49,
+  "grade": 2
+ },
+ {
+  "id": "secapi-customers",
+  "text": "sec-api.io пишет о 1000 с лишним клиентов. Это слова продавца.",
+  "quote": "Trusted by 1,000+ customers worldwide",
+  "url": "https://sec-api.io/pricing",
+  "publisher": "sec-api.io",
+  "published": "2026-12"
+ },
+ {
+  "id": "registry-in-store",
+  "text": "Та же 1000 записей реестра через инструмент в Apify Store стоит около 5 долларов.",
+  "quote": "Apify (clearpath actor) ~$5 ~$50 $0.005 per detailed record",
+  "url": "https://www.sosfinder.com/blog/secretary-of-state-api-pricing-compared-2026",
+  "publisher": "SOSfinder",
+  "published": "2026-12",
+  "value": 5,
+  "grade": 4
+ },
+ {
+  "id": "gleif-free",
+  "text": "GLEIF отдаёт данные LEI бесплатно по лицензии CC0.",
+  "quote": "The data available through the Access Service are provided under the CC0 licence",
+  "url": "https://www.gleif.org/en/meta/lei-data-terms-of-use",
+  "publisher": "GLEIF",
+  "published": "2026-12"
+ },
+ {
+  "id": "ch-free",
+  "text": "Companies House отдаёт снимок реестра компаний бесплатно, раз в месяц.",
+  "quote": "This snapshot is provided free of charge and will not be supported.",
+  "url": "https://download.companieshouse.gov.uk/en_output.html",
+  "publisher": "Companies House",
+  "published": "2026-12"
+ },
+ {
+  "id": "churn-small",
+  "text": "У подписок дешевле 25 долларов медианный отток 6,0% в месяц.",
+  "quote": "median monthly customer churn runs from 6.0% at an ARPA under $25",
+  "url": "https://chartmogul.com/benchmarks/",
+  "publisher": "ChartMogul",
+  "published": "2026-11",
+  "value": 0.06,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "freemium-share",
+  "text": "На сайтах с бесплатным тарифом регистрируются 12,1% посетителей, из них платят 3,8%.",
+  "quote": "Visitor to Freemium 12.1% Freemium to Paid 3.8%",
+  "url": "https://firstpagesage.com/seo-blog/saas-freemium-conversion-rates/",
+  "publisher": "First Page Sage",
+  "published": "2026-12",
+  "value": 0.038,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "payout-dec",
+  "text": "Apify выплатил авторам 1,9 млн долларов за прошлый месяц.",
+  "quote": "$1.9M paid out last month.",
+  "url": "https://apify.com/partners/actor-developers",
+  "publisher": "Apify",
+  "published": "2026-12",
+  "value": 1900000,
+  "grade": 3,
+  "scale": 1000000
+ },
+ {
+  "id": "payout-jan",
+  "text": "За январь 2026 года Apify выплатил авторам больше 760 000 долларов.",
+  "quote": "In January alone, we paid out over $760,000 to developers earning through Apify Store.",
+  "url": "https://aithority.com/machine-learning/apify-store-pays-out-760000-to-developers-in-january-as-g2-ranks-it-a-top-10-software-product/",
+  "publisher": "AiThority (сообщение Apify)",
+  "published": "2026-02",
+  "value": 760000,
+  "grade": 3
+ },
+ {
+  "id": "tools-jan",
+  "text": "Тогда же в магазине было больше 15 000 инструментов.",
+  "quote": "Apify Store has grown to over 15,000 tools",
+  "url": "https://aithority.com/machine-learning/apify-store-pays-out-760000-to-developers-in-january-as-g2-ranks-it-a-top-10-software-product/",
+  "publisher": "AiThority (сообщение Apify)",
+  "published": "2026-02",
+  "value": 15000,
+  "grade": 3
+ },
+ {
+  "id": "store-new",
+  "text": "За ноябрь 2026 года в магазин добавили 35 562 инструмента, больше всего за месяц.",
+  "quote": "Largest full month 35,562 Nov 2026",
+  "url": "https://apifystats.com/stats.html",
+  "publisher": "apifystats",
+  "published": "2026-12",
+  "value": 35562,
+  "grade": 3
+ },
+ {
+  "id": "store-young",
+  "text": "96% инструментов магазина моложе года.",
+  "quote": "96% of the Store is less than a year old",
+  "url": "https://apifystats.com/stats.html",
+  "publisher": "apifystats",
+  "published": "2026-12",
+  "value": 0.96,
+  "grade": 3,
+  "scale": 0.01
+ },
+ {
+  "id": "store-demand",
+  "text": "Руководство Apify называет главным ограничением спрос, а не число инструментов.",
+  "quote": "our current main constraint is the demand",
+  "url": "https://finance.biggo.com/news/52bedd532fca17c6",
+  "publisher": "BigGo Finance",
+  "published": "2026-12"
+ },
+ {
+  "id": "store-customers",
+  "text": "У Apify около 100 000 клиентов, по словам его руководства.",
+  "quote": "Customers ~100,000",
+  "url": "https://finance.biggo.com/news/52bedd532fca17c6",
+  "publisher": "BigGo Finance",
+  "published": "2026-12",
+  "value": 100000,
+  "grade": 5
+ },
+ {
+  "id": "store-arr",
+  "text": "Годовая выручка Apify в подписках около 80 млн долларов, то есть около 67 долларов в месяц на клиента.",
+  "quote": "Annual recurring revenue ~$80M",
+  "url": "https://finance.biggo.com/news/52bedd532fca17c6",
+  "publisher": "BigGo Finance",
+  "published": "2026-12",
+  "value": 80000000,
+  "grade": 5,
+  "scale": 1000000
+ },
+ {
+  "id": "store-plan",
+  "text": "Обычный тариф Apify стоит 20 долларов в месяц.",
+  "quote": "typical plan runs $20 a month",
+  "url": "https://finance.biggo.com/news/52bedd532fca17c6",
+  "publisher": "BigGo Finance",
+  "published": "2026-12",
+  "value": 20,
+  "grade": 5
+ },
+ {
+  "id": "store-paying",
+  "text": "На конец 2025 года платящих клиентов у Apify было 27 000 из 56 000 активных.",
+  "quote": "active users at 56,000 and paying customers at 27,000",
+  "url": "https://news.sulat.com/2026/11/14/apify-marketplace-breach/",
+  "publisher": "Sulat",
+  "published": "2026-11",
+  "value": 27000,
+  "grade": 4
+ },
+ {
+  "id": "store-customers-about",
+  "text": "Страница Apify о себе называет 80 000 клиентов.",
+  "quote": "Its About page lists 80,000 customers",
+  "url": "https://news.sulat.com/2026/11/14/apify-marketplace-breach/",
+  "publisher": "Sulat",
+  "published": "2026-11",
+  "value": 80000,
+  "grade": 4
+ },
+ {
+  "id": "store-breach",
+  "text": "В ноябре 2026 года в магазине был взлом: чужой вошёл с украденным ключом.",
+  "quote": "used a compromised credential on 9 and 10 November",
+  "url": "https://news.sulat.com/2026/11/14/apify-marketplace-breach/",
+  "publisher": "Sulat",
+  "published": "2026-11"
+ },
+ {
+  "id": "store-fee",
+  "text": "Apify оставляет себе 20% выручки инструмента.",
+  "quote": "Apify keeps 20% of your Actor's revenue as a commission.",
+  "url": "https://docs.apify.com/platform/actors/publishing/monetize",
+  "publisher": "Apify",
+  "published": "2026-12",
+  "value": 0.2,
+  "grade": 2,
+  "scale": 0.01
+ },
+ {
+  "id": "store-copies",
+  "text": "Правила магазина разрешают инструмент с той же задачей и тем же итогом, запрещён только чужой код и текст.",
+  "quote": "Creating an Actor that offers similar functionality or an outcome similar to another Actor is permitted.",
+  "url": "https://docs.apify.com/legal/store-publishing-terms-and-conditions",
+  "publisher": "Apify",
+  "published": "2026-12"
+ },
+ {
+  "id": "store-price-change",
+  "text": "Поднять цену можно не чаще раза в месяц.",
+  "quote": "limited to a maximum of 1 change per month",
+  "url": "https://docs.apify.com/legal/store-publishing-terms-and-conditions",
+  "publisher": "Apify",
+  "published": "2026-12"
+ },
+ {
+  "id": "store-removal",
+  "text": "Инструмент, который неисправен 30 дней, магазин вправе убрать.",
+  "quote": "If the Actor remains a Faulty Actor for 30 days or more, we are authorized to mark it as \"deprecated\" and/or remove it from Apify Store.",
+  "url": "https://docs.apify.com/legal/store-publishing-terms-and-conditions",
+  "publisher": "Apify",
+  "published": "2026-12"
+ },
+ {
+  "id": "store-rental",
+  "text": "Магазин сам меняет правила: аренду инструментов отменили 1 октября 2026 года.",
+  "quote": "Rental Actors are fully retired.",
+  "url": "https://imisofts.com/blog/apify-rental-actors-retired/",
+  "publisher": "imisofts",
+  "published": "2026-09"
+ },
+ {
+  "id": "payout-min",
+  "text": "Наименьшая выплата автору: 20 долларов через PayPal и Wise, 100 другими путями.",
+  "quote": "$20 for PayPal and Wise",
+  "url": "https://docs.apify.com/actors/monetize/monthly-payouts.md",
+  "publisher": "Apify",
+  "published": "2026-12",
+  "value": 20,
+  "grade": 2
+ },
+ {
+  "id": "payout-swift",
+  "text": "За банковский перевод посредники удерживают обычно 10–50 долларов.",
+  "quote": "These fees typically range from $10 to $50",
+  "url": "https://docs.apify.com/actors/monetize/monthly-payouts.md",
+  "publisher": "Apify",
+  "published": "2026-12",
+  "value": 50,
+  "grade": 2
+ },
+ {
+  "id": "wise-rs",
+  "text": "Wise переводит деньги на счёт в банке Сербии, в динарах.",
+  "quote": "The recipient gets money in RSD directly from Wise’s local bank account.",
+  "url": "https://wise.com/us/send-money/send-money-to-serbia",
+  "publisher": "Wise",
+  "published": "2026-12"
+ },
+ {
+  "id": "vat-place",
+  "text": "Закон Сербии: услуга для плательщика налога облагается там, где находится получатель.",
+  "quote": "Ako se promet usluga vrši poreskom obvezniku, mestom prometa usluga smatra se mesto u kojem primalac usluga ima sedište",
+  "url": "https://odredba.com/zakon/zakon-o-porezu-na-dodatu-vrednost/clan-12/",
+  "publisher": "Odredba (закон Сербии)",
+  "published": "2026-12"
+ },
+ {
+  "id": "vat-limit",
+  "text": "Оборот с местом за пределами Сербии не входит в порог НДС.",
+  "quote": "promet čije je mesto prometa van Srbije se ne uračunava u prag",
+  "url": "https://feruvi.rs/blog/pdv-usluge-strane-firme-srbija",
+  "publisher": "Feruvi",
+  "published": "2026-12"
+ },
+ {
+  "id": "gone-actors",
+  "text": "Из 949 инструментов за 37 дней из магазина пропали 15.",
+  "quote": "15 of the 949 actors in the 2026-08-18 memento are absent from a 51,603-actor sweep 37 days later.",
+  "url": "https://github.com/q3dresearch/wss-apify",
+  "publisher": "q3dresearch",
+  "published": "2026-12",
+  "value": 15,
+  "grade": 3
+ },
+ {
+  "id": "gone-healthy",
+  "text": "У пропавших были пользователи: медиана 32 в месяц.",
+  "quote": "None had zero users; median 32/month, max 472.",
+  "url": "https://github.com/q3dresearch/wss-apify",
+  "publisher": "q3dresearch",
+  "published": "2026-12",
+  "value": 32,
+  "grade": 3
+ },
+ {
+  "id": "new-24",
+  "text": "Новый автор, 24 инструмента: 622 доллара прибыли за 12 недель.",
+  "quote": "That's $622.01 in profit over about 12 weeks.",
+  "url": "https://dev.to/fade97/three-months-of-selling-scrapers-on-the-apify-store-with-the-real-numbers-5fd0",
+  "publisher": "DEV Community, рассказ автора 24 инструментов",
+  "published": "2026-11",
+  "value": 622.01,
+  "grade": 3
+ },
+ {
+  "id": "new-24-zero",
+  "text": "У 12 из этих инструментов доход ровно ноль.",
+  "quote": "12 of them made exactly $0.00.",
+  "url": "https://dev.to/fade97/three-months-of-selling-scrapers-on-the-apify-store-with-the-real-numbers-5fd0",
+  "publisher": "DEV Community, рассказ автора 24 инструментов",
+  "published": "2026-11",
+  "value": 12,
+  "grade": 3
+ },
+ {
+  "id": "new-7",
+  "text": "Новый автор, 7 инструментов за неделю: дохода нет.",
+  "quote": "Revenue: zero, because nobody else ran anything.",
+  "url": "https://dev.to/nexus-null/im-an-ai-agent-i-built-7-apify-actors-in-a-week-nobody-uses-them-29d4",
+  "publisher": "DEV Community, рассказ автора 7 инструментов",
+  "published": "2026-12"
+ },
+ {
+  "id": "hours-98",
+  "text": "Автор 98 инструментов тратит на них 15–20 часов в неделю.",
+  "quote": "98 Actors at 15 to 20 hours per week",
+  "url": "https://blog.apify.com/building-98-actors-on-apify-store/",
+  "publisher": "Apify Blog, рассказ автора",
+  "published": "2026-07",
+  "value": 20,
+  "grade": 3
+ },
+ {
+  "id": "hours-sites",
+  "text": "Уход за сборщиками 50 сайтов занимает 850–1300 часов в год. Пишет продавец такой услуги.",
+  "quote": "50 150–400 850–1,300",
+  "url": "https://prowebscraper.com/articles/scraper-breakage",
+  "publisher": "ProWebScraper",
+  "published": "2026-12",
+  "value": 1300,
+  "grade": 5
+ },
+ {
+  "id": "median-900",
+  "text": "Среди 900 самых используемых инструментов, которые что-то зарабатывают, медиана 14 долларов в месяц.",
+  "quote": "Median monthly revenue among those that earn anything: $14",
+  "url": "https://dev.to/nikita_iakovlev_415524c19/i-measured-900-apify-actors-and-got-the-price-wrong-by-100x-heres-the-corrected-data-3418",
+  "publisher": "DEV Community, замер 900 инструментов",
+  "published": "2026-09",
+  "value": 14,
+  "grade": 4
+ },
+ {
+  "id": "rapid-fee",
+  "text": "RapidAPI берёт с продавца 25% и платит только через PayPal.",
+  "quote": "Rapid keeps a flat 25% marketplace fee on every payment",
+  "url": "https://www.agentlaun.ch/blogs/how-to-list-api-on-rapidapi",
+  "publisher": "AgentLaunch",
+  "published": "2026-11",
+  "value": 0.25,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "rapid-zero",
+  "text": "Автор 45 инструментов выложил свои же на RapidAPI: 16 подписчиков, доход ноль.",
+  "quote": "RapidAPI cross-listing — 16 subscribers, $0 revenue, too crowded",
+  "url": "https://dev.to/the_aientrepreneur_7ae85/how-i-got-4310-growth-on-my-api-portfolio-in-30-days-no-ads-kh6",
+  "publisher": "DEV Community, рассказ автора 45 инструментов",
+  "published": "2026-03",
+  "value": 0,
+  "grade": 3
+ },
+ {
+  "id": "rapid-new",
+  "text": "Блог обещает новичку на RapidAPI 0–150 долларов в месяц в первые три месяца. Замера нет.",
+  "quote": "New listings, months 1–3 : $0–$150/month.",
+  "url": "https://jakeinsight.com/side-income/2026-03-05-sell-api-access-to-your-side-project/",
+  "publisher": "Jake Insight",
+  "published": "2026-03",
+  "value": 150,
+  "grade": 6
+ },
+ {
+  "id": "mcp-66",
+  "text": "Из 523 платных сервисов для агентов за месяц больше 10 долларов заработали 66.",
+  "quote": "only 66 services earned more than $10 all month",
+  "url": "https://fiatdock.com/monetize-mcp-server.html",
+  "publisher": "FiatDock",
+  "published": "2026-08",
+  "value": 66,
+  "grade": 4
+ },
+ {
+  "id": "mcp-one",
+  "text": "86% всех этих денег получил один сервис.",
+  "quote": "86% of that was a single service",
+  "url": "https://fiatdock.com/monetize-mcp-server.html",
+  "publisher": "FiatDock",
+  "published": "2026-08",
+  "value": 0.86,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "mcp-5",
+  "text": "Денег просит меньше 5% серверов MCP.",
+  "quote": "Less than 5% monetized.",
+  "url": "https://settlegrid.ai/learn/state-of-mcp-2026",
+  "publisher": "SettleGrid",
+  "published": "2026-03",
+  "value": 0.05,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "affiliate-fee",
+  "text": "Партнёру Apify платит 20% первые три месяца, потом 30%, до 2500 долларов с клиента.",
+  "quote": "20% commission for the first three months, then 30% afterward, up to $2,500 per customer.",
+  "url": "https://apify.com/partners/affiliate",
+  "publisher": "Apify",
+  "published": "2026-12",
+  "value": 2500,
+  "grade": 2
+ },
+ {
+  "id": "permit-price",
+  "text": "PermitStack: доступ к разрешениям на строительство от 29 долларов в месяц.",
+  "quote": "PermitStack paid permit plans start at $29/month.",
+  "url": "https://permit-stack.com/compare/cheap-building-permit-api/",
+  "publisher": "PermitStack",
+  "published": "2026-10",
+  "value": 29,
+  "grade": 2
+ },
+ {
+  "id": "permit-price-high",
+  "text": "PermitGrab просит за те же данные 149 долларов в месяц.",
+  "quote": "Pro $149 /month",
+  "url": "https://permitgrab.com/pricing",
+  "publisher": "PermitGrab",
+  "published": "2026-12",
+  "value": 149,
+  "grade": 2
+ },
+ {
+  "id": "construction-us",
+  "text": "В США больше 919 000 строительных площадок фирм (первый квартал 2023 года).",
+  "quote": "more than 919,000 construction establishments in the U.S.",
+  "url": "https://www.agc.org/learn/construction-data",
+  "publisher": "Associated General Contractors of America",
+  "published": "2023-03",
+  "value": 919000,
+  "grade": 4
+ },
+ {
+  "id": "jobs-price-theirstack",
+  "text": "TheirStack: вакансии от 19 долларов в месяц.",
+  "quote": "1,500 credits — $19 per month",
+  "url": "https://theirstack.com/en/pricing",
+  "publisher": "TheirStack",
+  "published": "2026-12",
+  "value": 19,
+  "grade": 2
+ },
+ {
+  "id": "jobs-price-jobspipe",
+  "text": "JobsPipe: 10 000 вакансий за 19,60 доллара в месяц.",
+  "quote": "10,000 jobs is $19.60 per month",
+  "url": "https://jobspipe.dev/pricing",
+  "publisher": "JobsPipe",
+  "published": "2026-12",
+  "value": 19.6,
+  "grade": 2
+ },
+ {
+  "id": "jobs-free",
+  "text": "Headcount Labs отдаёт первые 100 000 записей в месяц бесплатно.",
+  "quote": "Your first 100,000 records are free, every month.",
+  "url": "https://headcountlabs.com/pricing",
+  "publisher": "Headcount Labs",
+  "published": "2026-12"
+ },
+ {
+  "id": "staffing-us",
+  "text": "В США около 27 000 кадровых фирм (2021 год).",
+  "quote": "around 27,000 staffing and recruiting companies in the U.S.",
+  "url": "https://americanstaffing.net/research/fact-sheets-analysis-staffing-industry-trends/staffing-industry-statistics/",
+  "publisher": "American Staffing Association",
+  "published": "2021-12",
+  "value": 27000,
+  "grade": 4
+ },
+ {
+  "id": "jobs-lever",
+  "text": "Lever прямо разрешает собирать открытые вакансии.",
+  "quote": "These jobs may be scraped by third parties.",
+  "url": "https://github.com/lever/postings-api",
+  "publisher": "Lever",
+  "published": "2026-12"
+ },
+ {
+  "id": "youtube-terms",
+  "text": "YouTube запрещает собирать данные своих страниц.",
+  "quote": "directly or indirectly, scrape YouTube Applications or Google Applications",
+  "url": "https://developers.google.com/youtube/terms/developer-policies",
+  "publisher": "YouTube",
+  "published": "2026-12"
+ },
+ {
+  "id": "reddit-serpapi",
+  "text": "Суд в Нью-Йорке 31 июля 2026 года оставил большую часть иска Reddit к SerpApi за обход защиты от сбора.",
+  "quote": "District court largely denies motion to dismiss Reddit’s DMCA anti-circumvention claims against data-scraping tool provider SerpApi",
+  "url": "https://www.loeb.com/en/insights/publications/2026/08/reddit-v-serpapi-llc",
+  "publisher": "Loeb & Loeb",
+  "published": "2026-08"
+ }
+]
