@@ -1,0 +1,239 @@
+[
+ {
+  "id": "new-apps-newest",
+  "text": "Из 100 самых новых приложений для Jira на 21 октября 2026 года у среднего по порядку 0 установок, 10 и больше только у одного.",
+  "quote": "Of the 100 newest Jira apps on 21 October, the median had 0 installs , only one had 10 or more",
+  "url": "https://simplify-software.org/blog/atlassian-marketplace-2026-growth-ratings-gaps",
+  "publisher": "Simplify",
+  "published": "2026-10",
+  "value": 0
+ },
+ {
+  "id": "new-apps-year",
+  "text": "У приложений, вышедших в 2025–2026 годах (случайные 100), медиана 2 установки, среднее 9,4.",
+  "quote": "Atlassian Recent 2025-26 0.7950 Exact unbucketed 49.5% 67.3% 2 9.4",
+  "url": "https://saascity.io/blog/indie-saas-marketplace-inequality-index-study",
+  "publisher": "SaaSCity",
+  "published": "2026-12",
+  "value": 2
+ },
+ {
+  "id": "old-leaders",
+  "text": "Из 100 самых продаваемых приложений 68 вышли до 2016 года и только три с 2022 года.",
+  "quote": "68 of the 100 best-selling apps were listed before 2016. Only three were listed since 2022.",
+  "url": "https://flower-bpm.com/blog/marketplace-prices",
+  "publisher": "Flower",
+  "published": "2026-12",
+  "value": 68
+ },
+ {
+  "id": "median-sales",
+  "text": "Приложение в середине списка продаёт примерно на 5000 долларов в год (оценка).",
+  "quote": "The app in the middle of the list sells about $5,000 a year.",
+  "url": "https://flower-bpm.com/blog/marketplace-prices",
+  "publisher": "Flower",
+  "published": "2026-12",
+  "value": 5000
+ },
+ {
+  "id": "flower-price",
+  "text": "Половина платных облачных приложений для команды от 11 до 100 человек стоит от 0,40 до 1,25 доллара за пользователя в месяц, медиана 0,70.",
+  "quote": "half of all paid cloud apps cost between $0.40 and $1.25 per user and month. The median is $0.70.",
+  "url": "https://flower-bpm.com/blog/marketplace-prices",
+  "publisher": "Flower",
+  "published": "2026-12",
+  "value": 0.7
+ },
+ {
+  "id": "saascity-price",
+  "text": "Медианная начальная цена платного приложения Atlassian из случайной выборки: 6,49 доллара в месяц.",
+  "quote": "Atlassian Random mid-tier 79.0% 37.0% 39.0% 3.0% 21.0% 75 $6.49/mo",
+  "url": "https://saascity.io/blog/indie-saas-marketplace-inequality-index-study",
+  "publisher": "SaaSCity",
+  "published": "2026-12",
+  "value": 6.49
+ },
+ {
+  "id": "sr-price",
+  "text": "ScriptRunner for Jira в облаке: для 100 пользователей 2,50 доллара за пользователя.",
+  "quote": "Cloud Team size Price 10 Free 100 USD 2.50 per user",
+  "url": "https://www.adaptavist.com/atlassian/scriptrunner",
+  "publisher": "Adaptavist",
+  "published": "2026-12",
+  "value": 2.5
+ },
+ {
+  "id": "sr-customers",
+  "text": "Издатель ScriptRunner пишет о более чем 20 000 клиентов.",
+  "quote": "Highly rated on Atlassian Marketplace And trusted by over 20,000+ customers.",
+  "url": "https://www.scriptrunnerhq.com/",
+  "publisher": "ScriptRunner",
+  "published": "2026-12",
+  "value": 20000,
+  "critical": true,
+  "confirmed_by": "sr-installs"
+ },
+ {
+  "id": "sr-installs",
+  "text": "У ScriptRunner больше 34 000 установок.",
+  "quote": "ScriptRunner alone has more than 34,000 installs",
+  "url": "https://www.peeklogic-connector.com/blog/top-apps-for-jira",
+  "publisher": "Peeklogic",
+  "published": "2026-10",
+  "value": 34000
+ },
+ {
+  "id": "votes-portal",
+  "text": "Запрос о полях только для чтения на портале JSM набрал 1725 голосов.",
+  "quote": "view-only fields in the customer portal ( JSDCLOUD-4328 ) 1,725",
+  "url": "https://simplify-software.org/blog/atlassian-marketplace-2026-growth-ratings-gaps",
+  "publisher": "Simplify",
+  "published": "2026-10",
+  "value": 1725
+ },
+ {
+  "id": "votes-email",
+  "text": "Запрос о журнале исходящих писем JSM набрал 1514 голосов.",
+  "quote": "outgoing email logs ( JSDCLOUD-4698 ) 1,514",
+  "url": "https://simplify-software.org/blog/atlassian-marketplace-2026-growth-ratings-gaps",
+  "publisher": "Simplify",
+  "published": "2026-10",
+  "value": 1514
+ },
+ {
+  "id": "votes-milestone",
+  "text": "Запрос о вехах на плане Jira набрал 2425 голосов.",
+  "quote": "milestones for basic roadmaps ( JRACLOUD-91595 ) 2,425",
+  "url": "https://simplify-software.org/blog/atlassian-marketplace-2026-growth-ratings-gaps",
+  "publisher": "Simplify",
+  "published": "2026-10",
+  "value": 2425
+ },
+ {
+  "id": "marketplace-size",
+  "text": "На конец июня 2026 года больше 40% клиентов Atlassian имели хотя бы одно приложение каталога; облачных приложений больше 6000.",
+  "quote": "more than 40% of Atlassian customers had at least one Marketplace app installed. The ecosystem includes more than 6,000 Cloud apps",
+  "url": "https://www.atlassian.com/blog/teamwork/atlassian-marketplace-7-billion",
+  "publisher": "Atlassian",
+  "published": "2026-10",
+  "value": 6000
+ },
+ {
+  "id": "dc-eol",
+  "text": "Data Center прекращает работу 28 марта 2029 года.",
+  "quote": "End of life for impacted Data Center products* will take place on March 28, 2029",
+  "url": "https://www.atlassian.com/licensing/data-center-end-of-life",
+  "publisher": "Atlassian",
+  "published": "2026-12",
+  "value": 2029
+ },
+ {
+  "id": "forge-share",
+  "text": "С 2026 года партнёр получает 100% выручки приложений на Forge до 1 млн долларов за всё время.",
+  "quote": "partners will receive 100% of gross revenue earned on Forge, up to $1 million in lifetime Forge revenue",
+  "url": "https://developer.atlassian.com/platform/marketplace/pricing-payment-and-billing/",
+  "publisher": "Atlassian",
+  "published": "2026-12",
+  "value": 1,
+  "scale": 0.01
+ },
+ {
+  "id": "payout-threshold",
+  "text": "Atlassian платит после накопления 500 долларов, в течение 30 дней после конца месяца.",
+  "quote": "We owe you remittance for your sales after you reach $500 USD in profit.",
+  "url": "https://developer.atlassian.com/platform/marketplace/pricing-payment-and-billing/",
+  "publisher": "Atlassian",
+  "published": "2026-12",
+  "value": 500
+ },
+ {
+  "id": "payout-eft",
+  "text": "Выплата идёт электронным переводом на счёт на имя партнёра.",
+  "quote": "Atlassian will make payments to that account via Electronic Funds Transfer",
+  "url": "https://www.atlassian.com/licensing/marketplace/partneragreement",
+  "publisher": "Atlassian",
+  "published": "2026-12"
+ },
+ {
+  "id": "serbia-vendor",
+  "text": "В каталоге есть издатель Layerwise Labs, который называет себя компанией из Нови-Сада, Сербия.",
+  "quote": "Every release is tested live on Jira Cloud, and you get direct support from the developer. Based in Novi Sad, Serbia.",
+  "url": "https://ampin.app/vendors/from-serbia",
+  "publisher": "Ampin",
+  "published": "2026-12"
+ },
+ {
+  "id": "serbia-app-paid",
+  "text": "Приложение Layerwise Labs продаётся с оплатой через Atlassian.",
+  "quote": "\"status\":\"public\",\"paymentModel\":\"atlassian\"",
+  "url": "https://marketplace.atlassian.com/rest/2/addons/com.layerwiselabs.routine/versions/latest",
+  "publisher": "Atlassian Marketplace",
+  "published": "2026-12"
+ },
+ {
+  "id": "churn-software",
+  "text": "У подписок с выручкой 25-100 долларов с клиента медианный отток 7,1% в месяц.",
+  "quote": "$25-$100 7.1% 7.0% 5.7%",
+  "url": "https://chartmogul.com/benchmarks/",
+  "publisher": "ChartMogul",
+  "published": "2026-11",
+  "value": 0.071,
+  "scale": 0.01
+ },
+ {
+  "id": "rs-base",
+  "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 57172
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007
+ },
+ {
+  "id": "rate-usd",
+  "text": "Курс на 23.12.2026: 1 доллар это 110,3209 динара.",
+  "quote": "USD 840 САД 1 110,3209",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 110.3209
+ }
+]
