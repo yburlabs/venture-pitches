@@ -221,12 +221,21 @@
  },
  {
   "id": "de-upgrade",
-  "text": "Перенос с Joomla 3 на 5 или 6 у немецкой студии: 950–1800 евро.",
-  "quote": "Migration Joomla 3 auf Joomla 5/6, Template bleibt ähnlich 950–1.800 €",
-  "url": "https://www.thelake-webservice.de/leistungen/joomla-update-migration.html",
-  "publisher": "The Lake Webservice",
+  "text": "Перенос с Joomla 3 на 5 у немецкой студии: от 1600 евро, цена ориентировочная.",
+  "quote": "Joomla 3→5 Migration ab 1.600 €",
+  "url": "https://www.storetown-media.de/joomla-agentur/",
+  "publisher": "Storetown Media",
   "published": "2026-12",
-  "value": 950
+  "value": 1600
+ },
+ {
+  "id": "de-upgrade-low",
+  "text": "Перенос сайта на Joomla у другой немецкой студии: от 190 евро без НДС, по объёму работ; версии не названы.",
+  "quote": "Joomla Migration ab 190,00 aufwandsabhängig",
+  "url": "https://www.joomla-update-mm.de/joomla-service.html",
+  "publisher": "joomla-update-mm.de",
+  "published": "2026-12",
+  "value": 190
  },
  {
   "id": "agencies",
