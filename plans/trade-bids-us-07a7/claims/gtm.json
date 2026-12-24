@@ -1,0 +1,299 @@
+[
+ {
+  "id": "list-hvac",
+  "text": "Адресов почты подрядчиков по отоплению и вентиляции в США в продаже: 35 374. Есть ли среди них те, кто подаёт заявки по чертежам, страница не говорит.",
+  "quote": "35,374 CONTACTS Deduplicated by email address",
+  "url": "https://sales.co/hvac-contractors-email-list",
+  "publisher": "Sales.co",
+  "published": "2026-11",
+  "value": 35374,
+  "grade": 3
+ },
+ {
+  "id": "list-roof",
+  "text": "То же для кровельщиков: 24 758.",
+  "quote": "24,758 CONTACTS Deduplicated by email address",
+  "url": "https://sales.co/roofers-email-list",
+  "publisher": "Sales.co",
+  "published": "2026-11",
+  "value": 24758,
+  "grade": 3
+ },
+ {
+  "id": "list-plumb",
+  "text": "То же для сантехников: 23 832.",
+  "quote": "23,832 CONTACTS Deduplicated by email address",
+  "url": "https://sales.co/plumbers-email-list",
+  "publisher": "Sales.co",
+  "published": "2026-11",
+  "value": 23832,
+  "grade": 3
+ },
+ {
+  "id": "list-electro",
+  "text": "То же для электриков: 12 310.",
+  "quote": "12,310 CONTACTS Deduplicated by email address",
+  "url": "https://sales.co/electricians-email-list",
+  "publisher": "Sales.co",
+  "published": "2026-11",
+  "value": 12310,
+  "grade": 3
+ },
+ {
+  "id": "phone-hvac",
+  "text": "Записей с телефоном в том же списке по отоплению и вентиляции: 35 282.",
+  "quote": "35,282 records carry a phone number",
+  "url": "https://sales.co/hvac-contractors-email-list",
+  "publisher": "Sales.co",
+  "published": "2026-11",
+  "value": 35282,
+  "grade": 3
+ },
+ {
+  "id": "phone-roof",
+  "text": "Записей с телефоном в списке кровельщиков: 24 714.",
+  "quote": "24,714 records carry a phone number",
+  "url": "https://sales.co/roofers-email-list",
+  "publisher": "Sales.co",
+  "published": "2026-11",
+  "value": 24714,
+  "grade": 3
+ },
+ {
+  "id": "phone-plumb",
+  "text": "Записей с телефоном в списке сантехников: 23 779.",
+  "quote": "23,779 records carry a phone number",
+  "url": "https://sales.co/plumbers-email-list",
+  "publisher": "Sales.co",
+  "published": "2026-11",
+  "value": 23779,
+  "grade": 3
+ },
+ {
+  "id": "phone-electro",
+  "text": "Записей с телефоном в списке электриков: 12 292.",
+  "quote": "12,292 records carry a phone number",
+  "url": "https://sales.co/electricians-email-list",
+  "publisher": "Sales.co",
+  "published": "2026-11",
+  "value": 12292,
+  "grade": 3
+ },
+ {
+  "id": "list-price",
+  "text": "Один список стоит 295 долларов один раз.",
+  "quote": "PLUMBERS EMAIL LIST 23,832 contacts · $295",
+  "url": "https://sales.co/electricians-email-list",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "value": 295,
+  "grade": 2
+ },
+ {
+  "id": "sender-price",
+  "text": "Программа рассылки: 39 долларов в месяц за 2000 адресатов и 6000 писем.",
+  "quote": "Base $39 /month Choose Base 2,000 contacts 6,000 Email sends",
+  "url": "https://www.smartlead.ai/pricing",
+  "publisher": "Smartlead",
+  "published": "2026-12",
+  "value": 39,
+  "grade": 2
+ },
+ {
+  "id": "mailbox-price",
+  "text": "Почтовый ящик для рассылки: 4,5 доллара в месяц.",
+  "quote": "$13/domain/year $4.5/mailbox/month",
+  "url": "https://www.smartlead.ai/pricing",
+  "publisher": "Smartlead",
+  "published": "2026-12",
+  "value": 4.5,
+  "grade": 2
+ },
+ {
+  "id": "domain-price",
+  "text": "Домен для рассылки: 13 долларов в год.",
+  "quote": "$13/domain/year $4.5/mailbox/month",
+  "url": "https://www.smartlead.ai/pricing",
+  "publisher": "Smartlead",
+  "published": "2026-12",
+  "value": 13,
+  "grade": 2
+ },
+ {
+  "id": "mail-to-meeting",
+  "text": "Из ответивших на письмо с интересом на встречу записываются в среднем 10–15%, у хороших команд больше 20%.",
+  "quote": "positive reply to booked meeting averages 10 to 15 percent with good teams above 20",
+  "url": "https://theoutboundgame.com/cold-email-benchmarks/",
+  "publisher": "The Outbound Game",
+  "published": "2026-07",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "mail-to-meeting-high",
+  "text": "Другая оценка той же доли: 15–25% ответивших с интересом.",
+  "quote": "typically works out to 15-25% of positive replies actually converting into a booked call",
+  "url": "https://prospectai.co/resources/insights/cold-email-meeting-booked-rate-benchmark-2026",
+  "publisher": "ProspectAI",
+  "published": "2026-09",
+  "value": 0.15,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "meeting-show",
+  "text": "На назначенную встречу приходят в среднем 70–80%.",
+  "quote": "Meeting attendance rate 70–80% 85–90% 90%+",
+  "url": "https://updately.ai/blog/cost-per-meeting-benchmarks-2026",
+  "publisher": "Updately, по отчёту ORRJO",
+  "published": "2026-11",
+  "value": 0.7,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "meeting-need",
+  "text": "Покупку всерьёз обсуждают в среднем после 30–40% встреч.",
+  "quote": "Meeting → qualified opportunity 30–40% 45–55% 60%+",
+  "url": "https://updately.ai/blog/cost-per-meeting-benchmarks-2026",
+  "publisher": "Updately, по отчёту ORRJO",
+  "published": "2026-11",
+  "value": 0.4,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "meeting-services",
+  "text": "Там же для профессиональных услуг: до обсуждения покупки доходят 50–60% встреч, платят 25–35% из них.",
+  "quote": "Professional services 50–60% 25–35%",
+  "url": "https://updately.ai/blog/cost-per-meeting-benchmarks-2026",
+  "publisher": "Updately, по отчёту ORRJO",
+  "published": "2026-11",
+  "value": 0.6,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "meeting-win",
+  "text": "Из тех, кто обсуждает покупку, в среднем платят 15–22%.",
+  "quote": "Opportunity → closed-won 15–22% 25–30% 35%+",
+  "url": "https://updately.ai/blog/cost-per-meeting-benchmarks-2026",
+  "publisher": "Updately, по отчёту ORRJO",
+  "published": "2026-11",
+  "value": 0.15,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "call-construction",
+  "text": "Холодные звонки в стройке и недвижимости: 11 228 наборов, дозвонились в 11,5%, встречу назначили в 0,36% наборов. Продавали разное, не подсчёты.",
+  "quote": "Real estate and construction 11,228 11.5% 0.36% 5.5%",
+  "url": "https://salessourcers.com/research/cold-calling-benchmark/",
+  "publisher": "SalesSourcers",
+  "published": "2026-12",
+  "value": 0.0036,
+  "scale": 0.01,
+  "grade": 3
+ },
+ {
+  "id": "call-speed",
+  "text": "Вручную набирают 15–25 номеров в час. Это слова продавцов программ: независимого замера нет, об этом говорит сама страница.",
+  "quote": "Manual click-to-call 15 to 25 Kixie, JustCall, CallingAgency",
+  "url": "https://justcall.io/blog/auto-dialer-benchmarks-2026.html",
+  "publisher": "JustCall",
+  "published": "2026-12",
+  "value": 15,
+  "grade": 4
+ },
+ {
+  "id": "call-price",
+  "text": "Звонок на номер в США: 0,014 доллара за минуту.",
+  "quote": "Make Calls United States & Canada $0.0140 / min",
+  "url": "https://www.twilio.com/en-us/voice/pricing/us",
+  "publisher": "Twilio",
+  "published": "2026-12",
+  "value": 0.014,
+  "grade": 2
+ },
+ {
+  "id": "call-law",
+  "text": "Правила телемаркетинга США звонков от фирмы к фирме почти не касаются; запрет обмана остаётся.",
+  "quote": "Telephone calls between a telemarketer and any business to induce the purchase of goods or services",
+  "url": "https://www.law.cornell.edu/cfr/text/16/310.6",
+  "publisher": "Cornell Law School, 16 CFR 310.6",
+  "published": "2026-12"
+ },
+ {
+  "id": "upwork-jobs",
+  "text": "На Upwork открыто 27 заказов с меткой подсчёта по чертежам. Самые старые из показанных размещены месяц назад.",
+  "quote": "Check out a sample of the 27 On-Screen Takeoff jobs posted on Upwork",
+  "url": "https://www.upwork.com/freelance-jobs/on-screen-takeoff/",
+  "publisher": "Upwork",
+  "published": "2025-10",
+  "value": 27,
+  "grade": 3,
+  "archive_url": "https://web.archive.org/web/20251008102832/https://www.upwork.com/freelance-jobs/on-screen-takeoff/"
+ },
+ {
+  "id": "upwork-hire",
+  "text": "Из откликов на Upwork наймом кончаются 3–7%.",
+  "quote": "an Upwork proposal-to-hire rate of 3–7% is structurally normal",
+  "url": "https://wf.gigradar.io/blog/win-rate-calculator",
+  "publisher": "GigRadar",
+  "published": "2026-06",
+  "value": 0.03,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "upwork-budget",
+  "text": "Из заказов Upwork с твёрдой ценой 1000 долларов и больше обещают 12,5% (все отрасли, 37 331 заказ).",
+  "quote": "12.5% post $1,000 or more 4,681 of 37,331",
+  "url": "https://www.upsight.fyi/blog/upwork-fixed-price-budgets-2026",
+  "publisher": "Upsight",
+  "published": "2026-12",
+  "value": 0.125,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "upwork-bid",
+  "text": "Отклик на Upwork стоит в среднем 2,10 доллара (один исполнитель, три месяца).",
+  "quote": "14 × $0.15 = $2.10",
+  "url": "https://rabiem.com/insights/how-much-do-upwork-connects-cost/",
+  "publisher": "rabiem.com",
+  "published": "2026-12",
+  "value": 2.1,
+  "grade": 4
+ },
+ {
+  "id": "upwork-fee",
+  "text": "Upwork берёт с исполнителя от 0 до 15% оплаты по договору.",
+  "quote": "The fee ranges from 0% to 15% per contract",
+  "url": "https://support.upwork.com/hc/en-us/articles/211062538",
+  "publisher": "Upwork",
+  "published": "2026-12",
+  "value": 0.15,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "upwork-rs",
+  "text": "Upwork выводит деньги на счёт в банке Сербии: от 5 до 10 000 долларов за раз.",
+  "quote": "Serbia Minimum: $5 USD Limit: $10,000 USD",
+  "url": "https://support.upwork.com/hc/en-us/articles/211060578-What-are-the-fees-limits-and-timing-of-Direct-to-Local-Bank-payments",
+  "publisher": "Upwork",
+  "published": "2026-12"
+ },
+ {
+  "id": "ads-lead",
+  "text": "Заявка из поисковой рекламы для стройки и ремонта домов стоит 90,92 доллара. Рекламу дают сами подрядчики, заявки приходят от домовладельцев.",
+  "quote": "2024: $82.27 2025: $90.92 2026: $90.92",
+  "url": "https://www.theedigital.com/blog/google-ads-benchmarks",
+  "publisher": "TheeDigital",
+  "published": "2026-10",
+  "value": 90.92,
+  "grade": 5
+ }
+]
