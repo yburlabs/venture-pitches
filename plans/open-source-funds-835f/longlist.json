@@ -18,16 +18,16 @@
     "contacts_month": 3,
     "conversion": 0.2,
     "cost_contact": 0,
-    "hours_contact": 0,
+    "hours_contact": 15,
     "ramp_months": 3,
     "launch_months": 3,
     "customers": 180,
-    "price_once": 1171,
-    "cost_once": 140.5,
-    "hours_once": 15,
+    "price_once": 529,
+    "cost_once": 63.5,
+    "hours_once": 0,
     "hours_client": 0
    },
-   "checked": "Клиенты: не больше 3 заявок в месяц на человека, за пять лет 180 (google-cap, google-cap-second). Цена: середина уровня S2 между двумя классами проектов, 1 250 долларов (google-s2, google-s2-low), по правилам самой Google. Всего по программе 210 748 долларов за год (google-pool). Канал: программа самой Google открыта (google-open). Доля принятых и оплаченных заявок не найдена: 0,2 предположение."
+   "checked": "Клиенты: не больше 3 заявок в месяц на человека, за пять лет 180 (google-cap, google-cap-second). Цена: среднее 26 выплат, которые Google выложила 10–19 декабря 2026, 565 долларов (подсчёт в google-paid-500). Это часть выплат: в папке 29 700 долларов, а за год по январь 2026 программа выплатила 210 748 (google-pool). Две выплаты декабря 2024, 5 000 и 10 000 долларов (google-paid-10000), в среднее не взял: им два года, с ними было бы 1 061 доллар и NPV около −400 евро. Канал: программа открыта (google-open). Доля оплаченных заявок не найдена: 0,2 предположение. 15 часов стоят на каждой заявке, а не только на оплаченной."
   },
   {
    "title": "Отчёты об уязвимостях в дополнениях WordPress за долю из фонда Patchstack",
@@ -44,7 +44,7 @@
     "launch_monthly": 126,
     "audience": 6000,
     "contacts_month": 100,
-    "conversion": 0.6,
+    "conversion": 0.31,
     "cost_contact": 0,
     "hours_contact": 1,
     "ramp_months": 3,
@@ -54,7 +54,8 @@
     "cost_once": 1.0,
     "hours_once": 0,
     "hours_client": 0
-   }
+   },
+   "checked": "Клиенты: 1 547 принятых отчётов за ноябрь 2026, за пять лет около 90 000 (patchstack-pool). Цена: 10 000 долларов на 1 547 отчётов, около 6 евро. Доля принятых: 31% за январь–март 2026 (patchstack-accept), раньше стояло 0,6 без источника. Канал: площадка самой Patchstack."
   },
   {
    "title": "Задачи с наградой на биржах bounty",
@@ -103,14 +104,15 @@
     "hours_contact": 0.05,
     "ramp_months": 12,
     "launch_months": 3,
-    "customers": 2000,
+    "customers": 3500,
     "price": 149,
     "variable_cost": 26.9,
     "stay": 1,
     "churn": 0.05,
     "hours_once": 5,
     "hours_client": 4
-   }
+   },
+   "checked": "Клиенты: больше 3 500 проектов у Open Source Collective (osc-projects); это верхняя граница, сколько из них получают плохие отчёты и готовы платить, не нашёл. Цена: такой услуги с открытой ценой для открытых проектов не нашёл (искал поиском цены разбора отчётов для мейнтейнеров); 149 евро взяты у похожей услуги для фирм (cra-price). Канал: общение в сообществах; доля 0,16% посчитана для посетителей сайта (visit-software, seo-close), для сообществ доли не нашёл, это предположение."
   },
   {
    "title": "Обучающий курс о том, почему отчёты и патчи отклоняют",
@@ -214,13 +216,13 @@
     "hours_contact": 30,
     "ramp_months": 1,
     "launch_months": 6,
-    "customers": 125,
+    "customers": 215,
     "price_once": 46825,
     "cost_once": 5619.0,
     "hours_once": 1400,
     "hours_client": 0
    },
-   "checked": "Клиенты: в отчёте за 2024 финансовый год 25 проектов фонда, за пять лет 125 (otf-projects: мой подсчёт строк отчёта). Цена: низ желаемой вилки, 50 000 долларов (otf-range). Канал: приём заявок постоянный, в два этапа (otf-rolling). Долю одобренных фонд не публикует: искал на странице фонда, в отчёте за 2024 год и поиском. 3% предположение."
+   "checked": "Клиенты: больше 43 проектов OTF за 2024 финансовый год, за пять лет 215 (otf-supported, otf-supported-second). Это все фонды OTF; в самом Internet Freedom Fund 25 за год по моему подсчёту (otf-projects), то есть 125. На расчёт это не влияет: 30 заявок дают меньше одного контракта. Цена: 50 000 долларов, низ того, что получает большинство (otf-most). Доля: 3% заявок в 2019 году в этом фонде и Core Infrastructure Fund вместе (otf-share); новее не нашёл. Канал: приём постоянный, в два этапа (otf-rolling)."
   },
   {
    "title": "Доля в гранте мейнтейнера за работу по безопасности",
@@ -368,7 +370,7 @@
    "pattern": "Pay Per Use",
    "channel": "Existing Platforms",
    "client": "Автор открытого проекта, у которого нет времени на бумаги.",
-   "pays_now": "Пишет сам; наёмный автор заявок берёт 400–1 200 долларов.",
+   "pays_now": "Пишет сам или нанимает автора на бирже.",
    "income": "платная помощь с заявками",
    "numbers": {
     "hours_team": 160,
@@ -377,17 +379,18 @@
     "launch_monthly": 126,
     "audience": 2400,
     "contacts_month": 40,
-    "conversion": 0.0118,
+    "conversion": 0.036,
     "cost_contact": 1.5,
     "hours_contact": 0.5,
     "ramp_months": 6,
     "launch_months": 2,
-    "customers": 2087,
-    "price_once": 750,
-    "cost_once": 130.5,
-    "hours_once": 25,
+    "customers": 174,
+    "price_once": 94,
+    "cost_once": 16.4,
+    "hours_once": 3,
     "hours_client": 0
-   }
+   },
+   "checked": "Работа с твёрдой ценой, поэтому доля и цена тоже для твёрдой цены. Доля 3,6%: 3,03% (win-fixed) × 31,1/39,4 (hire-writing, hire-all) × 9/6 (applicants-all, hire-writing), заказы на тексты. Цена: медиана деловых текстов 100 долларов (budget-writing). Прежние 750 евро ничем не подтверждены. Клиенты: 174 объявления для авторов заявок в архиве страницы Upwork за декабрь 2025 (upwork-grants), среди них есть и не про открытый код."
   },
   {
    "title": "Сервис отчётов о работе по этапам из истории репозитория",
@@ -660,18 +663,18 @@
     "launch_monthly": 126,
     "audience": 2400,
     "contacts_month": 40,
-    "conversion": 0.0118,
+    "conversion": 0.019,
     "cost_contact": 1.5,
     "hours_contact": 0.5,
     "ramp_months": 6,
     "launch_months": 2,
     "customers": 2087,
-    "price_once": 1200,
-    "cost_once": 208.8,
-    "hours_once": 30,
+    "price_once": 140,
+    "cost_once": 24.4,
+    "hours_once": 4,
     "hours_client": 0
    },
-   "checked": "Клиенты: 2 087 объявлений с меткой Open Source на Upwork в архиве за октябрь 2025 (upwork-jobs), среди них есть и не про код. Цена: 30 часов по 35–50 долларов (job-php-hours). Канал: заявка на Upwork, доля побед 1,18% (win-hourly)."
+   "checked": "Оплата по этапам это заказ с твёрдой ценой, поэтому доля и цена взяты для твёрдой цены в разработке. Доля 1,9%: 3,03% (win-fixed) × 47,3/39,4 (hire-software, hire-all) × 9/17 (applicants-all, hire-software), тот же способ, что в плане part-time-demand-2862. Цена: медиана 150 долларов (budget-software), часы уменьшены под неё. При прежних 1 200 евро и доле 1,9% NPV был бы около 4 000 евро, но доля посчитана по обычным заказам, а на заказ за 1 000–2 500 долларов откликов 60 (budget-crowd) вместо 32 в среднем по разработке: доля упала бы примерно до 1%, NPV около −3 400. Клиенты: 2 087 объявлений с меткой Open Source на Upwork в архиве за октябрь 2025 (upwork-jobs), среди них есть и не про код."
   },
   {
    "title": "Закрытие хвоста задач открытого проекта по абонементу",
@@ -688,7 +691,7 @@
     "launch_monthly": 126,
     "audience": 2400,
     "contacts_month": 40,
-    "conversion": 0.0118,
+    "conversion": 0.006,
     "cost_contact": 1.5,
     "hours_contact": 0.5,
     "ramp_months": 6,
@@ -700,7 +703,8 @@
     "churn": 0.05,
     "hours_once": 3,
     "hours_client": 4
-   }
+   },
+   "checked": "Работа по часам каждый месяц, поэтому доля для почасовых заказов в разработке, 0,6%: 1,18% (win-hourly) × 24,4/23,8 × 13/26 (hire-software, hire-all, applicants-all), как в плане part-time-demand-2862. Клиенты: upwork-jobs. Цену 131 евро в месяц не подтвердил."
   },
   {
    "title": "Проверка кода, написанного агентами, в открытых зависимостях фирмы",
@@ -885,13 +889,13 @@
     "contacts_month": 3,
     "conversion": 0.2,
     "cost_contact": 0,
-    "hours_contact": 0,
+    "hours_contact": 20,
     "ramp_months": 3,
     "launch_months": 3,
     "customers": 200,
     "price_once": 468,
     "cost_once": 56.2,
-    "hours_once": 20,
+    "hours_once": 0,
     "hours_client": 0
    }
   },

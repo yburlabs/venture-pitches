@@ -144,8 +144,102 @@
   "grade": 4
  },
  {
+  "id": "win-fixed",
+  "text": "Там же: у заказов с твёрдой ценой наймом кончаются 3,03% откликов.",
+  "quote": "Wins per proposal 3.03% 1.18%",
+  "url": "https://uphunt.io/blog/upwork-hourly-vs-fixed-price-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-09",
+  "value": 0.0303,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "hire-software",
+  "text": "Upwork, веб, мобильная и другая разработка: наймом кончаются 47,3% заказов с твёрдой ценой и 24,4% почасовых; медиана откликов 17 и 26.",
+  "quote": "Web, Mobile & Software Dev 47.3% 24.4% 17 26",
+  "url": "https://uphunt.io/blog/upwork-hourly-vs-fixed-price-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-09",
+  "value": 0.473,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "hire-writing",
+  "text": "Upwork, тексты, куда входят и заявки на гранты: наймом кончаются 31,1% заказов с твёрдой ценой; медиана откликов 6.",
+  "quote": "Writing 31.1% 24.5% 6 13",
+  "url": "https://uphunt.io/blog/upwork-hourly-vs-fixed-price-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-09",
+  "value": 0.311,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "hire-all",
+  "text": "Там же, все виды работ: наймом кончаются 39,4% заказов с твёрдой ценой и 23,8% почасовых.",
+  "quote": "Hire rate (at least one hire) 39.4% 23.8%",
+  "url": "https://uphunt.io/blog/upwork-hourly-vs-fixed-price-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-09",
+  "value": 0.394,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "applicants-all",
+  "text": "Там же, все виды работ: медиана 9 откликов у заказов с твёрдой ценой и 13 у почасовых.",
+  "quote": "Median applicants 9 13",
+  "url": "https://uphunt.io/blog/upwork-hourly-vs-fixed-price-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-09",
+  "value": 9,
+  "grade": 4
+ },
+ {
+  "id": "budget-software",
+  "text": "Бюджеты 37 331 заказа с твёрдой ценой на Upwork за октябрь и ноябрь 2026: в разработке медиана 150 долларов, средняя половина от 30 до 500.",
+  "quote": "Web, Mobile & Software Dev posts a median $150",
+  "url": "https://www.upsight.fyi/blog/upwork-fixed-price-budgets-2026",
+  "publisher": "Upsight",
+  "published": "2026-11",
+  "value": 150,
+  "grade": 4
+ },
+ {
+  "id": "budget-writing",
+  "text": "Там же: у деловых текстов медиана 100 долларов (241 заказ).",
+  "quote": "Professional & Business Writing Writing 241 $100 $40 to $300",
+  "url": "https://www.upsight.fyi/blog/upwork-fixed-price-budgets-2026",
+  "publisher": "Upsight",
+  "published": "2026-11",
+  "value": 100,
+  "grade": 4
+ },
+ {
+  "id": "budget-crowd",
+  "text": "Там же: на заказ в разработке за 1 000–2 500 долларов через 12 часов приходится 60 откликов.",
+  "quote": "In software, a $1,000 to $2,500 fixed job draws 60 proposals at twelve hours",
+  "url": "https://www.upsight.fyi/blog/upwork-fixed-price-budgets-2026",
+  "publisher": "Upsight",
+  "published": "2026-11",
+  "value": 60,
+  "grade": 4
+ },
+ {
+  "id": "job-php",
+  "text": "Вакансия: разработчик на PHP, подрядчик, из любой страны кроме шести мест; 35–50 долларов в час.",
+  "quote": "Base Compensation: $35-$50/hour, depending on qualifications and experience",
+  "url": "https://motunovu.com/php-developer-flex-remote-global/",
+  "publisher": "Motu Novu",
+  "published": "2026-12",
+  "value": 35,
+  "grade": 3
+ },
+ {
   "id": "job-php-hours",
-  "text": "Та же вакансия: 15–25 часов в неделю, подрядчик.",
+  "text": "Та же вакансия (job-php): 15–25 часов в неделю, подрядчик.",
   "quote": "Type: Independent Contractor Schedule: Flex-Time (15-25 hours / week)",
   "url": "https://motunovu.com/php-developer-flex-remote-global/",
   "publisher": "Motu Novu",
@@ -206,9 +300,7 @@
   "published": "2026-12",
   "value": 180,
   "grade": 4,
-  "scale": 60,
-  "critical": true,
-  "confirmed_by": "google-cap-second"
+  "scale": 60
  },
  {
   "id": "google-cap-second",
@@ -260,6 +352,36 @@
   "grade": 4
  },
  {
+  "id": "google-paid-500",
+  "text": "Оплаченная правка в ядре Linux, проект первого класса: 500 долларов. Мой подсчёт папки rewarded-patches на 23.12.2026: 28 файлов с суммой, вместе 29 700 долларов. Из них 26 выложены 10–19 декабря 2026, вместе 14 700, среднее 565, медиана 500. Это часть выплат, а не все.",
+  "quote": "### Reward Amount $500.00",
+  "url": "https://raw.githubusercontent.com/google/bughunters/main/patch-rewards-program/rewarded-patches/torvalds/598437195.md",
+  "publisher": "Google",
+  "published": "2026-12",
+  "value": 500,
+  "grade": 1
+ },
+ {
+  "id": "google-paid-100",
+  "text": "Наименьшая выплата в той же папке: 100 долларов.",
+  "quote": "### Reward Amount $100.00",
+  "url": "https://raw.githubusercontent.com/google/bughunters/main/patch-rewards-program/rewarded-patches/kyverno/598449395.md",
+  "publisher": "Google",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 1
+ },
+ {
+  "id": "google-paid-10000",
+  "text": "Наибольшая выплата в той же папке: 10 000 долларов, выложена в декабре 2024.",
+  "quote": "$10000.00 -- complicated, high-impact improvements that almost certainly prevent major vulnerabilities",
+  "url": "https://raw.githubusercontent.com/google/bughunters/main/patch-rewards-program/rewarded-patches/apache/struts/330511857.md",
+  "publisher": "Google",
+  "published": "2024-12",
+  "value": 10000,
+  "grade": 1
+ },
+ {
   "id": "google-open",
   "text": "В октябре 2026 года Google принимает заявки в Patch Rewards и отправляет туда исследователей.",
   "quote": "submit their findings to other VRP programs or to the Patch Rewards Program",
@@ -274,6 +396,16 @@
   "url": "https://www.helpnetsecurity.com/2026/10/05/google-ai-generated-vulnerability-reports-pause/",
   "publisher": "Help Net Security",
   "published": "2026-10"
+ },
+ {
+  "id": "osc-projects",
+  "text": "Open Source Collective ведёт деньги больше 3 500 открытых проектов.",
+  "quote": "More than 3,500 open source projects are fiscally hosted by Open Source Collective.",
+  "url": "https://oscollective.org/projects/",
+  "publisher": "Open Source Collective",
+  "published": "2026-12",
+  "value": 3500,
+  "grade": 2
  },
  {
   "id": "nlnet-ai-proposals",
@@ -438,6 +570,105 @@
   "published": "2026-06"
  },
  {
+  "id": "otf-supported",
+  "text": "Отчёт OTF за 2024 финансовый год: больше 43 проектов за год, за пять лет модели это 215. Это проекты всех фондов OTF, без исследований и срочной помощи; в самом Internet Freedom Fund по моему подсчёту 25 за год.",
+  "quote": "During the reporting period, OTF supported over 43 innovative projects to circumvent censorship",
+  "url": "https://www.opentech.fund/wp-content/uploads/2026/06/OTF-Annual-Report-FY-2024.pdf",
+  "publisher": "Open Technology Fund",
+  "published": "2026-06",
+  "value": 215,
+  "scale": 5,
+  "grade": 2,
+  "critical": true,
+  "confirmed_by": "otf-supported-second"
+ },
+ {
+  "id": "otf-supported-second",
+  "text": "Агентство USAGM, которое платит OTF: больше 450 проектов с 2012 года по ноябрь 2024, то есть около 36 в год.",
+  "quote": "NUMBER OF PROJECTS SUPPORTED 450+",
+  "url": "https://www.usagm.gov/wp-content/uploads/2024/12/USAGM-OTF-OnePager-edited-Nov-2024.pdf",
+  "publisher": "U.S. Agency for Global Media",
+  "published": "2024-12",
+  "value": 450,
+  "grade": 3
+ },
+ {
+  "id": "otf-share",
+  "text": "В 2019 году OTF одобрил 3% заявок в Internet Freedom Fund и Core Infrastructure Fund вместе. Новее доли по этому фонду не нашёл.",
+  "quote": "In calendar year 2019, for instance, OTF was able to fund just 3% of applications submitted to the Internet Freedom and Core Infrastructure Funds.",
+  "url": "https://public.opentech.fund/documents/OTF_FY2018_Annual_Report_FINAL.pdf",
+  "publisher": "Open Technology Fund",
+  "published": "2020-08",
+  "value": 0.03,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "otf-apps",
+  "text": "OTF за всё время получил больше 5 000 заявок во все фонды и программы.",
+  "quote": "5,000+ applications for support received and reviewed",
+  "url": "https://www.opentech.fund/",
+  "publisher": "Open Technology Fund",
+  "published": "2026-12",
+  "value": 5000,
+  "grade": 2
+ },
+ {
+  "id": "otf-notes",
+  "text": "За период отчёта 2018 финансового года: больше 1 500 коротких заявок в Internet Freedom Fund и Core Infrastructure Fund.",
+  "quote": "OTF received over 1,500 concept notes through the Internet Freedom and Core Infrastructure Funds",
+  "url": "https://public.opentech.fund/documents/OTF_FY2018_Annual_Report_FINAL.pdf",
+  "publisher": "Open Technology Fund",
+  "published": "2020-08",
+  "value": 1500,
+  "grade": 2
+ },
+ {
+  "id": "otf-most",
+  "text": "Ответы OTF на вопросы: большинство работ фонда получает от 50 000 до 200 000 долларов.",
+  "quote": "most supported efforts receive between $50,000 and $200,000",
+  "url": "https://guide.opentech.fund/otf-application-guidebook/faq",
+  "publisher": "Open Technology Fund",
+  "published": "2026-12",
+  "value": 50000,
+  "grade": 2
+ },
+ {
+  "id": "otf-first",
+  "text": "OTF отдаёт предпочтение тем, кто подаёт впервые.",
+  "quote": "OTF prioritizes projects coming from individuals or organizations who are applying for the first time",
+  "url": "https://www.opentech.fund/funds/internet-freedom-fund/",
+  "publisher": "Open Technology Fund",
+  "published": "2026-12"
+ },
+ {
+  "id": "otf-time",
+  "text": "Ответ на первую, короткую заявку: через 6–8 недель.",
+  "quote": "Applicants can expect to hear back within approximately 6-8 weeks after submitting a Concept Note.",
+  "url": "https://www.opentech.fund/funds/internet-freedom-fund/",
+  "publisher": "Open Technology Fund",
+  "published": "2026-12"
+ },
+ {
+  "id": "otf-budget",
+  "text": "Конгресс США назначил OTF на 2026 финансовый год 40,5 млн долларов.",
+  "quote": "In the final FY2026 Explanatory Statement, Congress designated $40.5 million for OTF.",
+  "url": "https://www.thefai.org/posts/renewing-support-for-the-open-technology-fund",
+  "publisher": "Foundation for American Innovation",
+  "published": "2026-04",
+  "value": 40500000,
+  "scale": 1000000,
+  "grade": 4
+ },
+ {
+  "id": "otf-court",
+  "text": "Суд в марте 2026 решил, что USAGM незаконно прекратила финансирование OTF.",
+  "quote": "unlawfully terminated the nonprofit organization’s grant funding, a federal judge said",
+  "url": "https://news.bloomberglaw.com/federal-contracting/open-technology-prevails-in-grant-dispute-with-us-media-agency",
+  "publisher": "Bloomberg Law",
+  "published": "2026-03"
+ },
+ {
   "id": "sovereign-min",
   "text": "Sovereign Tech Fund: работа должна стоить больше 50 000 евро.",
   "quote": "The estimated cost of the proposed work must exceed €50,000",
@@ -555,6 +786,17 @@
   "archive_url": "https://web.archive.org/web/20251006162718/https://www.upwork.com/freelance-jobs/open-source/"
  },
  {
+  "id": "upwork-grants",
+  "text": "Архив за декабрь 2025: на Upwork 174 объявления для авторов заявок на гранты.",
+  "quote": "Check out a sample of the 174 Grant Writer jobs posted on Upwork",
+  "url": "https://www.upwork.com/freelance-jobs/grant-writing/",
+  "publisher": "Upwork",
+  "published": "2025-12",
+  "value": 174,
+  "grade": 5,
+  "archive_url": "https://web.archive.org/web/20251206162556/https://www.upwork.com/freelance-jobs/grant-writing/"
+ },
+ {
   "id": "cra-firms",
   "text": "Оценка Еврокомиссии: 388 532 предприятия в секторе при узком охвате ИТ-услуг.",
   "quote": "number of enterprises operating in this sector is 388 532",
@@ -625,6 +867,17 @@
   "published": "2026-12",
   "value": 1547,
   "grade": 1
+ },
+ {
+  "id": "patchstack-accept",
+  "text": "Patchstack, январь–март 2026, по таблице участника разбора отчётов: принято 1 722 отчёта из 5 629, то есть 31%; в марте 13,5%.",
+  "quote": "January 2026 699 724 240 1,663 41% February 2026 772 1145 224 2,141 35.98% March 2026 251 1145 429 1,825 13.5%",
+  "url": "https://dhakal-ananda.com.np/misc/silent-death-of-oss-bb/",
+  "publisher": "Dhakal’s Infosec Blog",
+  "published": "2026-04",
+  "value": 0.135,
+  "scale": 0.01,
+  "grade": 4
  },
  {
   "id": "tenstorrent-auto",
