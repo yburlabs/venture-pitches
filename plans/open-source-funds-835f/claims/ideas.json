@@ -199,7 +199,7 @@
  },
  {
   "id": "google-cap",
-  "text": "Google Patch Rewards: не больше 3 заявок в месяц на человека, за пять лет модели это 180. Копия правил Google на стороннем сайте: саму страницу без JavaScript прочитать нельзя.",
+  "text": "Google Patch Rewards: не больше 3 заявок в месяц на человека, за пять лет модели это 180. Копия правил Google на стороннем сайте; правила самой Google в google-cap-second.",
   "quote": "Do not submit more than 3 submissions per month per person",
   "url": "https://bugbounty.fyi/programs/google-patch-rewards",
   "publisher": "bugbounty.fyi",
@@ -212,13 +212,13 @@
  },
  {
   "id": "google-cap-second",
-  "text": "То же ограничение в новости другого издателя.",
-  "quote": "Submissions are capped at 3 submissions per month per person",
-  "url": "https://otontechnology.com/google-oss-vrp-pauses-product-vulnerability-reports/",
-  "publisher": "Oton Technology",
-  "published": "2026-10",
+  "text": "То же ограничение в правилах самой Google, их текст открыт в репозитории google/bughunters.",
+  "quote": "3 submissions per month per person",
+  "url": "https://raw.githubusercontent.com/google/bughunters/main/bughunters/articles/about/rules/open-source/patch-rewards-program-rules.md",
+  "publisher": "Google",
+  "published": "2026-12",
   "value": 180,
-  "grade": 4,
+  "grade": 2,
   "scale": 60
  },
  {
@@ -231,23 +231,23 @@
  },
  {
   "id": "google-s2",
-  "text": "Уровень S2 (скромная или предположительная польза), проекты первого класса: 2 000 долларов.",
-  "quote": "S2, modest or speculative gains $2,000 $500",
-  "url": "https://otontechnology.com/google-oss-vrp-pauses-product-vulnerability-reports/",
-  "publisher": "Oton Technology",
-  "published": "2026-10",
+  "text": "Уровень S2 (скромная сложность или предположительная польза), проекты первого класса: 2 000 долларов. Таблица из правил самой Google.",
+  "quote": "(S2) Submissions of modest complexity, or for ones that offer fairly speculative gains. $2,000 $500",
+  "url": "https://raw.githubusercontent.com/google/bughunters/main/bughunters/articles/about/rules/open-source/patch-rewards-program-rules.md",
+  "publisher": "Google",
+  "published": "2026-12",
   "value": 2000,
-  "grade": 4
+  "grade": 2
  },
  {
   "id": "google-s2-low",
   "text": "Тот же уровень, проекты второго класса: 500 долларов.",
-  "quote": "S2, modest or speculative gains $2,000 $500",
-  "url": "https://otontechnology.com/google-oss-vrp-pauses-product-vulnerability-reports/",
-  "publisher": "Oton Technology",
-  "published": "2026-10",
+  "quote": "(S2) Submissions of modest complexity, or for ones that offer fairly speculative gains. $2,000 $500",
+  "url": "https://raw.githubusercontent.com/google/bughunters/main/bughunters/articles/about/rules/open-source/patch-rewards-program-rules.md",
+  "publisher": "Google",
+  "published": "2026-12",
   "value": 500,
-  "grade": 4
+  "grade": 2
  },
  {
   "id": "google-pool",
@@ -606,13 +606,13 @@
   "grade": 2
  },
  {
-  "id": "seo-zero",
-  "text": "У 62,4% новых SaaS через год не было заметного трафика из поиска (718 продуктов).",
-  "quote": "62.4% of SaaS startups had no measurable organic traffic after approximately one year.",
-  "url": "https://getprolinks.com/saas-startups-link-building/",
-  "publisher": "GetProLinks",
-  "published": "2026-09",
-  "value": 0.624,
+  "id": "seo-new-pages",
+  "text": "Только 1,74% новых страниц за год попадают в первую десятку Google (миллион случайных страниц). Это страницы, а не сайты.",
+  "quote": "Only 1.74% of newly published pages rank in the top 10 within a year",
+  "url": "https://ahrefs.com/blog/how-long-does-it-take-to-rank/",
+  "publisher": "Ahrefs",
+  "published": "2025-05",
+  "value": 0.0174,
   "grade": 4,
   "scale": 0.01
  },
