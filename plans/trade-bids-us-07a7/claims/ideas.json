@@ -1,0 +1,429 @@
+[
+ {
+  "id": "firms-238-small",
+  "text": "Фирм специальных строительных работ (NAICS 238) в США с числом работников меньше 20: 456 123. Census SUSB за 2022 год, строка «United States, <20».",
+  "quote": "00,238,33,456123",
+  "value": 456123,
+  "url": "https://www2.census.gov/programs-surveys/susb/tables/2022/us_state_naics_detailedsizes_2022.txt",
+  "publisher": "U.S. Census Bureau",
+  "published": "2025-04",
+  "grade": 1,
+  "critical": true,
+  "confirmed_by": "firms-238-bls"
+ },
+ {
+  "id": "firms-238-bls",
+  "text": "Частных заведений специальных строительных работ в США в 2025 году: 592 340. Это заведения всех размеров, не фирмы меньше 20 человек: другой счёт того же порядка.",
+  "quote": "\"US000\",\"5\",\"238\",\"15\",\"0\",\"2025\",\"A\",\"\",592340",
+  "value": 592340,
+  "url": "https://data.bls.gov/cew/data/api/2025/a/industry/238.csv",
+  "publisher": "Bureau of Labor Statistics",
+  "published": "2026-08",
+  "grade": 1
+ },
+ {
+  "id": "cs-single",
+  "text": "Разовый подсчёт одной специальности: от 129 долларов.",
+  "quote": "Up to 15 pages $129 16 to 25 pages $169 26 to 40 pages $219",
+  "value": 129,
+  "url": "https://countersheet.com/terms",
+  "publisher": "Countersheet",
+  "published": "2026-11",
+  "grade": 2
+ },
+ {
+  "id": "cs-desk",
+  "text": "Абонемент с разбором приглашений и подсчётами: до четырёх в месяц за 540 долларов.",
+  "quote": "Up to 4 takeoffs a month $540 a month",
+  "value": 540,
+  "url": "https://countersheet.com/terms",
+  "publisher": "Countersheet",
+  "published": "2026-11",
+  "grade": 2
+ },
+ {
+  "id": "cs-desk-8",
+  "text": "Там же: до восьми подсчётов в месяц за 880 долларов.",
+  "quote": "Up to 8 takeoffs a month $880 a month",
+  "value": 880,
+  "url": "https://countersheet.com/terms",
+  "publisher": "Countersheet",
+  "published": "2026-11",
+  "grade": 2
+ },
+ {
+  "id": "cs-free",
+  "text": "Первый подсчёт новому клиенту даром.",
+  "quote": "Your first takeoff is free: one trade, a set up to 100 pages, once per business.",
+  "url": "https://countersheet.com/terms",
+  "publisher": "Countersheet",
+  "published": "2026-11"
+ },
+ {
+  "id": "cs-liability",
+  "text": "Ответственность за подсчёт не больше платы за него.",
+  "quote": "Our total liability for any takeoff is limited to the fee you paid for it",
+  "url": "https://countersheet.com/terms",
+  "publisher": "Countersheet",
+  "published": "2026-11"
+ },
+ {
+  "id": "leeds-month",
+  "text": "Месячный план другой сметной фирмы: от 1450 долларов, до восьми подсчётов или смет.",
+  "quote": "$1,450 starting price per month, cancel anytime Up to 8 estimates or takeoffs per month",
+  "value": 1450,
+  "url": "https://leedsestimating.com/",
+  "publisher": "Leeds Estimating",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "leeds-liability",
+  "text": "Сметная фирма не отвечает за проигранные заявки.",
+  "quote": "We are not liable for lost profits, lost bids",
+  "url": "https://leedsestimating.com/terms",
+  "publisher": "Leeds Estimating",
+  "published": "2026-12"
+ },
+ {
+  "id": "bidmere-month",
+  "text": "Ещё один месячный план: 1395 долларов, до шести заявок.",
+  "quote": "Starter is $1,395 per month for up to 6 bids",
+  "value": 1395,
+  "url": "https://bidmere.com/",
+  "publisher": "Bidmere",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "cts-month",
+  "text": "Месячный пакет подсчётов: от 1350 долларов, 4–6 проектов одной специальности.",
+  "quote": "Monthly takeoff package Price Starting From $1,350 4 to 6 Plans a Month (Single Trade)",
+  "value": 1350,
+  "url": "https://constructiontakeoffservices.com/pricing/",
+  "publisher": "Construction Takeoff Services",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "porch-one",
+  "text": "Подготовка одной заявки на госторги в месяц вместе с клиентом: 299 долларов.",
+  "quote": "Your own bid team for 1 bid a month. You pick your number and sign. $299 a month",
+  "value": 299,
+  "url": "https://porchrocket.com/pricing",
+  "publisher": "PorchRocket",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "stb-first",
+  "text": "Оплату только за поданную первую заявку уже предлагают.",
+  "quote": "Your first bid: pay only if you submit it.",
+  "url": "https://sealthebid.com/pricing",
+  "publisher": "Seal the Bid",
+  "published": "2026-12"
+ },
+ {
+  "id": "nw-price",
+  "text": "Программа сама собирает приглашения на торги и оценивает их: от 149 долларов в месяц.",
+  "quote": "Starter $149 /mo Billed month-to-month",
+  "value": 149,
+  "url": "https://www.getnextwin.com/",
+  "publisher": "NextWin",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "bidnav-price",
+  "text": "Программа учёта приглашений с разбором писем: от 49 долларов в месяц.",
+  "quote": "Starter Up to 3 users $ 49 /month",
+  "value": 49,
+  "url": "https://www.bidnav.co/",
+  "publisher": "BidNav",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "subq-setup",
+  "text": "Настройка допуска в ISNetworld у консультанта: от 895 долларов и 600 в год.",
+  "quote": "Setup + Maintenance from $895 + $600/yr",
+  "value": 895,
+  "url": "https://subqualified.com/",
+  "publisher": "SubQualified",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "isn-members",
+  "text": "Участников ISNetworld по всему миру, подрядчиков и поставщиков: 90 000.",
+  "quote": "900 Hiring Clients and 90,000 active contractors and suppliers around the world",
+  "value": 90000,
+  "url": "https://www.isnetworld.com/en/about-isn",
+  "publisher": "ISN",
+  "published": "2026-12",
+  "grade": 3
+ },
+ {
+  "id": "submittal-price",
+  "text": "Папка согласования материалов: 149–299 долларов.",
+  "quote": "Submittal Package Preparation $149 – $299 typical trade submittal package",
+  "value": 149,
+  "url": "https://builddeskpartners.com/pricing",
+  "publisher": "BuildDesk Partners",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "hours-sub",
+  "text": "Заявка субподрядчика по специальности занимает 8–20 часов. Это ориентир автора, не замер.",
+  "quote": "Specialty subcontractor (electrical, mechanical, drywall) 8–20 hours",
+  "value": 20,
+  "url": "https://getninja.us/how-many-projects-can-one-estimator-handle/",
+  "publisher": "GetNinja",
+  "published": "2026-12",
+  "grade": 6
+ },
+ {
+  "id": "hours-manual",
+  "text": "Ручной подсчёт у субподрядчика: 10–15 часов, с программой 2–3.",
+  "quote": "Digital takeoff tools compress the same 10 to 15 hour process down to 2 to 3 hours",
+  "value": 15,
+  "url": "https://assemblepro.com/blog/why-small-subcontractors-lose-bids",
+  "publisher": "AssemblePro",
+  "published": "2026-12",
+  "grade": 6
+ },
+ {
+  "id": "ai-takeoff",
+  "text": "Лучшая общая модель ИИ набирает 34 из 100 на подсчёте по настоящим чертежам без инструментов.",
+  "quote": "The top general-purpose model on it scores 34.0",
+  "value": 34.0,
+  "url": "https://www.constructionindustry.ai/analysis/togal-constructions-last-exam-takeoff-benchmark-frontier-models/",
+  "publisher": "Construction Industry AI",
+  "published": "2026-10",
+  "grade": 4
+ },
+ {
+  "id": "mail-construction",
+  "text": "Холодные письма в стройке и недвижимости: 0,69% ответили с интересом, на встречу записался один из 12 547 (0,008%). Предлагали разное, не подсчёты; в группе есть и фирмы недвижимости.",
+  "quote": "Real estate & construction 12,547 161 (1.28%) 87 (0.69%) 1 (0.008%)",
+  "value": 0.0069,
+  "scale": 0.01,
+  "url": "https://sales.co/industries/construction",
+  "publisher": "Sales.co",
+  "published": "2026-11",
+  "grade": 3
+ },
+ {
+  "id": "mail-meeting-low",
+  "text": "Другое исследование 28 400 адресатов: медиана 0,34% встреч.",
+  "quote": "0.34% Median meeting-booked rate",
+  "url": "https://visionary-marketing.co.uk/blog/b2b-cold-email-statistics-2026",
+  "publisher": "Visionary Marketing",
+  "published": "2026-04",
+  "value": 0.0034,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "mail-meeting",
+  "text": "Холодные письма фирмам: встреча в среднем с 1,1% адресатов.",
+  "quote": "Meeting booked rate < 0.3% 1.1% 2% 3.5%+",
+  "url": "https://www.revenueboost.net/blog/cold-email-statistics-2026",
+  "publisher": "Revenue Boost",
+  "published": "2026-04",
+  "value": 0.011,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "proposal-20",
+  "text": "Из отправленных предложений принимают около 20% (все отрасли).",
+  "quote": "against an industry average close rate of roughly 20%",
+  "url": "https://www.hausadvisors.com/blog/agency-sales-statistics",
+  "publisher": "Haus Advisors",
+  "published": "2026-12",
+  "value": 0.2,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "mail-limit",
+  "text": "С одного ящика лучше слать 20–49 писем в день.",
+  "quote": "Sending 20–49 emails per day per email account achieves +27% higher reply rates",
+  "url": "https://hunter.io/the-state-of-cold-email",
+  "publisher": "Hunter",
+  "published": "2026-12",
+  "value": 49,
+  "grade": 4
+ },
+ {
+  "id": "mail-law",
+  "text": "Письма фирмам без согласия можно слать в США и Великобритании, пока адресат не откажется; в Германии, Канаде и Австралии нужно согласие.",
+  "quote": "B2B cold email is opt-out under CAN-SPAM, the UK's PECR, the CCPA, the LGPD and Singapore's PDPA: you can send until people object. Germany's UWG, CASL, POPIA and Australia's Spam Act need consent first",
+  "url": "https://ken.so/cold-email-laws",
+  "publisher": "Kenso",
+  "published": "2026-10"
+ },
+ {
+  "id": "site-email",
+  "text": "Почту на сайте показывают 68,5% из 2117 сайтов подрядчиков США. Это не сайты на старых CMS.",
+  "quote": "Show at least one email address 1,451 68.5% of all 2,117 sites",
+  "url": "https://www.osprey.solutions/blog/contractor-business-email-gmail-2026",
+  "publisher": "Osprey Solutions",
+  "published": "2026-10",
+  "value": 0.685,
+  "scale": 0.01,
+  "grade": 3
+ },
+ {
+  "id": "churn-software",
+  "text": "У подписок с выручкой 25-100 долларов с клиента медианный отток 7,1% в месяц.",
+  "quote": "$25-$100 7.1% 7.0% 5.7%",
+  "url": "https://chartmogul.com/benchmarks/",
+  "publisher": "ChartMogul",
+  "published": "2026-11",
+  "value": 0.071,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "agency-churn",
+  "text": "Агентства до десяти человек теряют 44,3% клиентов в год. Это маркетинговые агентства, для ведения сайтов замера не нашли.",
+  "quote": "agencies with 1 to 10 employees lose 44.3% of their clients annually",
+  "url": "https://focus-digital.co/average-marketing-agency-churn/",
+  "publisher": "Focus Digital",
+  "published": "2026-10",
+  "value": 0.443,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "bluebeam-core",
+  "text": "Программа для обмера по чертежу: 330 долларов в год за место.",
+  "quote": "Core For essential markups, measurements and collaboration $330 Per user, billed annually",
+  "value": 330,
+  "url": "https://www.bluebeam.com/pricing/",
+  "publisher": "Bluebeam",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "planswift-price",
+  "text": "Программа подсчёта и сметы: 2000 долларов в год за место.",
+  "quote": "PlanSwift Essential $2,000 / year · 1 seat",
+  "value": 2000,
+  "url": "https://www.planswift.com/pricing/",
+  "publisher": "PlanSwift",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "rsmeans-price",
+  "text": "Справочник строительных цен: от 408 долларов в год. Для подсчёта количеств не нужен.",
+  "quote": "Starting at $408.00 /yr",
+  "value": 408,
+  "url": "https://www.rsmeans.com/products/online/tiers",
+  "publisher": "RSMeans",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "paypal-rs",
+  "text": "PayPal по своей документации работает в Сербии: получать и выводить деньги можно.",
+  "quote": "Serbia Send, receive, and withdraw RS",
+  "url": "https://developer.paypal.com/docs/payouts/standard/reference/country-feature/",
+  "publisher": "PayPal",
+  "published": "2026-12"
+ },
+ {
+  "id": "paypal-law",
+  "text": "Нацбанк Сербии: по закону о валютных операциях резидент может получать платежи из-за границы за товары и услуги через эмитента электронных денег.",
+  "quote": "rezidenti mogu obavljati platni promet sa inostranstvom i preko izdavaoca elektronskog novca radi plaćanja i naplate po osnovu elektronske kupoprodaje robe i usluga",
+  "url": "https://www.nbs.rs/sr/scripts/showcontent/index.html?id=9879&konverzija=no",
+  "publisher": "Народный банк Сербии",
+  "published": "2016-07",
+  "why_old": "Разъяснение действующей статьи 32 закона, более нового ответа банка не нашли."
+ },
+ {
+  "id": "paypal-fee",
+  "text": "Комиссия PayPal за платёж от покупателя вне Европы: 5,39% (плюс фиксированная часть).",
+  "quote": "PayPal charges 5.39 percent to receive payments from buyers outside Europe",
+  "url": "https://alidropship.com/ai-dropshipping-in-serbia/",
+  "publisher": "AliDropship",
+  "published": "2026-09",
+  "value": 0.0539,
+  "scale": 0.01,
+  "grade": 3
+ },
+ {
+  "id": "paddle-no-services",
+  "text": "Paddle не подходит тем, чьё главное предложение это услуги людей.",
+  "quote": "If your company’s primary offering is human services (such as consultation, support, or design services)",
+  "url": "https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle",
+  "publisher": "Paddle",
+  "published": "2026-12"
+ },
+ {
+  "id": "rs-base",
+  "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 57172,
+  "grade": 2
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 3
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 1
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "rate-usd",
+  "text": "Курс на 23.12.2026: 1 доллар это 110,3209 динара.",
+  "quote": "USD 840 САД 1 110,3209",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 110.3209,
+  "grade": 1
+ }
+]
