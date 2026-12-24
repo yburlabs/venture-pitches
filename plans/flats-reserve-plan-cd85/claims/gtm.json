@@ -1,0 +1,108 @@
+[
+ {
+  "id": "gtm-cac-payback",
+  "text": "Отчёт по B2B-программам: при годовом чеке клиента до $5 000 цена привлечения окупается в середине за 11 месяцев. Это компании разных отраслей и стран, не программы для домов.",
+  "quote": "Sub-$5K ACV: 11-month median.",
+  "value": 11,
+  "url": "https://www.getaleph.com/answers/cac-payback-period-saas-2026",
+  "publisher": "Aleph и Benchmarkit",
+  "published": "2026-06"
+ },
+ {
+  "id": "gtm-sales-cycle",
+  "text": "Почти половина компаний-разработчиков со средней ценой до $25 получает оплату за 7 дней от появления контакта. Это программы вообще, а не продажи советам директоров.",
+  "quote": "Nearly half of companies with <$25 ASP close within 7 days.",
+  "value": 7,
+  "url": "https://chartmogul.com/reports/saas-go-to-market-report/",
+  "publisher": "ChartMogul",
+  "published": "2025-06"
+ },
+ {
+  "id": "gtm-trial-levyboard",
+  "text": "Похожий британский сервис для домов даёт 30 дней бесплатно до первой оплаты. Это срок на пробу, а не измеренная длина сделки.",
+  "quote": "Start with LevyBoard Free for 30 days, no card needed, and nothing is charged during the trial.",
+  "value": 30,
+  "url": "https://levyboard.co.uk/",
+  "publisher": "LevyBoard",
+  "published": "2026-12"
+ },
+ {
+  "id": "gtm-peer-letters",
+  "text": "Другой британский сервис для самоуправления пишет директорам новых компаний RTM бумажные письма. Результат рассылки не опубликован.",
+  "quote": "If you are a director of a Right to Manage company formed in the last 12 months, we may write to you by post. These letters are marketing.",
+  "url": "https://blockhub52.co.uk/privacy/",
+  "publisher": "BlockHub52",
+  "published": "2026-12"
+ },
+ {
+  "id": "gtm-peer-partners",
+  "text": "Тот же сервис обращается и к организациям, которые помогают компаниям домов, например к юристам. Результат не опубликован.",
+  "quote": "If you work for an organisation that helps RTM or RMC companies, such as a firm of solicitors, we may contact you at work",
+  "url": "https://blockhub52.co.uk/privacy/",
+  "publisher": "BlockHub52",
+  "published": "2026-12"
+ },
+ {
+  "id": "gtm-accountant-reach",
+  "text": "Лондонская бухгалтерская фирма заявляет о многолетнем опыте со счетами service charge многих сотен домов с квартирами. Услугу она предлагает владельцам зданий и управляющим агентам; сколько среди домов с самоуправлением и сколько домов у неё сейчас, не сказано.",
+  "quote": "years of experience in dealing with the preparation, certification and auditing of service charge accounts for many hundreds of blocks of flats",
+  "archive_url": "https://web.archive.org/web/20260904134359/https://www.glazers.co.uk/business-services/audit-and-accounting/property-management-support/",
+  "url": "https://www.glazers.co.uk/business-services/audit-and-accounting/property-management-support/",
+  "publisher": "Glazers",
+  "published": "2026-12"
+ },
+ {
+  "id": "gtm-new-pages",
+  "text": "Только 1,74% новых страниц за год попадают в первую десятку поиска Google.",
+  "quote": "Only 1.74% of newly published pages rank in the top 10 within a year",
+  "value": 0.0174,
+  "scale": 0.01,
+  "url": "https://ahrefs.com/blog/how-long-does-it-take-to-rank/",
+  "publisher": "Ahrefs",
+  "published": "2025-05"
+ },
+ {
+  "id": "gtm-email-companies",
+  "text": "Правило PECR о рекламных письмах по электронной почте не действует для адресатов-организаций (corporate subscribers). Отправитель не скрывается и даёт адрес для отказа.",
+  "quote": "The PECR rule on direct marketing by electronic mail does not apply to corporate subscribers.",
+  "archive_url": "https://web.archive.org/web/20261216062128/https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/",
+  "url": "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/",
+  "publisher": "ICO",
+  "published": "2026-12"
+ },
+ {
+  "id": "gtm-post-no-names",
+  "text": "Письмо организации без имени адресата не обрабатывает личные данные, и UK GDPR к такой рассылке не применяется.",
+  "quote": "If you do not know the name of the person you are sending direct marketing to at a business, then you are not processing personal data",
+  "archive_url": "https://web.archive.org/web/20261216062128/https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/",
+  "url": "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/",
+  "publisher": "ICO",
+  "published": "2026-12"
+ },
+ {
+  "id": "gtm-registry-data",
+  "text": "Реестр компаний бесплатно отдаёт выгрузку основных данных действующих компаний.",
+  "quote": "This snapshot is provided free of charge and will not be supported.",
+  "url": "https://download.companieshouse.gov.uk/en_output.html",
+  "publisher": "Companies House",
+  "published": "2026-12"
+ },
+ {
+  "id": "gtm-letter-price",
+  "text": "Печать и отправка одного письма по Великобритании первым классом через онлайн-сервис: £2,57 с НДС.",
+  "quote": "Service Charge £ 0.25 Sub Total £ 2.14 VAT £ 0.43 Total Price £ 2.57",
+  "value": 2.57,
+  "url": "https://www.pc2paper.co.uk/send-letters/postage-prices.aspx",
+  "publisher": "PC2Paper",
+  "published": "2026-12"
+ },
+ {
+  "id": "gtm-company-costs",
+  "text": "Договоры аренды редко разрешают брать расходы самой компании дома из service charge, особенно у RTM.",
+  "quote": "It’s rare for leases to allow the costs of running an RMC to be recovered from the service charges — especially if it’s an RTM.",
+  "why_old": "Памятка отраслевого объединения, редакция декабря 2020 года, открыта на его сайте. Речь об устройстве договоров аренды, которые заключают на десятилетия.",
+  "url": "https://www.tpi.org.uk/media/nmeahq2x/tpi-advice-note-understanding-rmcs.pdf",
+  "publisher": "The Property Institute",
+  "published": "2020-12"
+ }
+]
