@@ -201,6 +201,39 @@ class PlanTest(unittest.TestCase):
 
     # ideas
 
+    def test_ideas_differ_in_channel_and_income(self):
+        def same(key, value, n=30):
+            return lambda d: [x.update({key: value}) for x in d["longlist.json"]["ideas"][:n]]
+        self.broken("разных каналов", same("channel", "письма"), stages=UPTO["idea"])
+        self.broken("можно не больше", same("channel", "письма", 20), stages=UPTO["idea"])
+        self.broken("способов заработка", same("income", "подписка"), stages=UPTO["idea"])
+        self.broken("одно из", same("income", "магия", 1), stages=UPTO["idea"])
+        self.broken("нужно поле channel", lambda d: d["longlist.json"]["ideas"][0].pop("channel"), stages=UPTO["idea"])
+
+    def test_a_merged_list_keeps_the_rules_of_its_day(self):
+        d = fixture.files()
+        for x in d["longlist.json"]["ideas"]:
+            x.pop("channel")
+        root = fixture.write(tempfile.mkdtemp(), {k: v for k, v in d.items() if k in plan.STAGES["idea"]})
+        base = pathlib.Path(tempfile.mkdtemp())
+        fixture.write(base / "plans" / root.name, {"longlist.json": d["longlist.json"]})
+        self.assertTrue(plan.check(root).errors)
+        with unittest.mock.patch.dict("os.environ", BASE_ROOT=str(base)):
+            self.assertEqual(plan.check(root).errors, [])
+
+    def test_need_shows_what_the_budget_allows(self):
+        text = plan.bounds("start", 440).splitlines()
+        self.assertIn("не проходит", text[-2])  # 3 months of 440 before the first sale are more than 1000
+        self.assertIn("от 1", text[2])
+        self.assertNotIn("не проходит", plan.bounds("start", 10))
+
+    def test_need_works_for_any_budget(self):
+        for ask in (1, 1000, 50_000, 5_000_000, 3_000_000_000):
+            with unittest.mock.patch.dict(plan.MANDATES, any={"title": "x", "currency": "$", "max_ask": ask}):
+                tight, wide = plan.bounds("any", ask * 0.44), plan.bounds("any", ask * 0.02)
+            self.assertEqual(tight.count("не проходит"), 2, tight)  # slow kinds of business open up with the money
+            self.assertEqual(wide.count("не проходит"), 0, wide)
+
     def test_longlist_is_wide(self):
         self.broken("не меньше 30", lambda d: d["longlist.json"]["ideas"].pop(), stages=UPTO["idea"])
 

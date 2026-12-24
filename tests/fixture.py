@@ -25,7 +25,7 @@ def row(title, angle, k, **change):
         "customers": 60000, "price": 49 * k, "variable_cost": 9 * k, "churn": 0.03, "fixed_cost": 40 * k, "launch_cost": 100 * k, "launch_months": 1, "ramp_months": 3,
         "contacts_month": 200, "audience": 30000, "conversion": 0.03, "cost_contact": 0.6 * k, "cost_client": 0,
     }
-    return {"title": title, "angle": angle, "client": "Кофейня", "pays_now": "Списывает запасы", "numbers": {**numbers, **change}}
+    return {"title": title, "angle": angle, "channel": "партнёры касс", "income": "подписка", "client": "Кофейня", "pays_now": "Списывает запасы", "numbers": {**numbers, **change}}
 
 
 def files(scale=1, mandate="start"):
@@ -38,7 +38,7 @@ def files(scale=1, mandate="start"):
             claim("waste", "Потери запасов", f"cafes lose {plain(140 * k)} euros of stock every month", "food.example", 140 * k),
         ],
         "longlist.json": {"field": "Кофейни", "ideas": [row("Учёт запасов", "работа клиента", k)] + [
-            row(f"Идея {i}", ("перемена", "дорогая замена", "перенос", "жалобы")[i % 4], k, price=(10 + i) * k) for i in range(1, 30)]},
+            row(f"Идея {i}", ("перемена", "дорогая замена", "перенос", "жалобы")[i % 4], k, price=(10 + i) * k) | {"channel": ("поиск", "письма", "партнёры касс", "площадка")[i % 4], "income": ("подписка", "услуга", "разовая продажа")[i % 3]} for i in range(1, 30)]},
         "idea.json": {
             "mandate": mandate, "chosen": "Учёт запасов",
             "title": "Учёт запасов для кофеен", "customer": "Владелец одной-трёх кофеен", "problem": "Запасы портятся", "today": "Таблица",

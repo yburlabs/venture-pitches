@@ -2,6 +2,7 @@
 
   python3 tools/plan.py check [plans/<slug> ...] [--online]   every rule; --online also finds each quote at its source
   python3 tools/plan.py status plans/<slug>                   the stage and the gate decisions, as JSON
+  python3 tools/plan.py need <profile> <costs a month>       how much any business must sell to pass on this budget
   python3 tools/plan.py rank plans/<slug>                     the ideas of longlist.json and the channels, the strongest first
   python3 tools/plan.py model plans/<slug>                    writes model.json
   python3 tools/plan.py audit plans/<slug>                    writes the empty rows of audit.json, keeps the ones still valid
@@ -52,6 +53,11 @@ MEASURED = {"price", "churn", "audience", "cost_contact"}  # numbers of the mark
 VERDICTS = {"go": "Сходится", "kill": "Не сходится", "unproven": "Не доказано", "return": "Возврат фактов", "redo": "Проверить заново"}
 
 
+def wanted_profit(m):
+    """Enough to live on, when the mandate says so, and to return the whole budget in time."""
+    return max(m.get("min_profit_year", 0), m["max_ask"] * 12 / m["max_payback_months"])
+
+
 class Plan:
     def __init__(self, path):
         self.dir, self.errors, self.data = pathlib.Path(path).resolve(), [], {}
@@ -64,8 +70,7 @@ class Plan:
         if name not in MANDATES and self.data:
             self.err(f"idea: mandate должен называть профиль из config/mandates: {', '.join(sorted(MANDATES))}")
         self.m = {**RULES, **MANDATES.get(name, next(iter(MANDATES.values())))}
-        # Enough to live on, when the mandate says so, and to return the whole budget in time.
-        self.profit = max(self.m.get("min_profit_year", 0), self.m["max_ask"] * 12 / self.m["max_payback_months"])
+        self.profit = wanted_profit(self.m)
         self.claims, self.file = {}, {}
         for name in sorted(n for n in self.data if n.startswith("claims/")):
             for c in self.data[name]:
@@ -213,6 +218,26 @@ def idea_safety(p):
     return lambda x: model.margin_of_safety(screen(x), p.m, p.profit, float(x["numbers"]["customers"]))
 
 
+INCOME = ("разовая продажа", "подписка", "услуга", "комиссия", "аренда", "реклама")
+
+
+def check_variety(p, rows):
+    """Thirty goods sold one way are one idea: they all fall together."""
+    if p.get("longlist.json") in base_files(p, "longlist.json"):
+        return  # merged before, by the rules of that day
+    for key, word, least in (("channel", "каналов", p.m["min_idea_channels"]), ("income", "способов заработка", p.m["min_incomes"])):
+        names = [str(x.get(key) or "").strip().lower() for x in rows]
+        top = max(set(names), key=names.count)
+        if "" in names:
+            p.err(f"longlist: у каждой идеи нужно поле {key}")
+        elif len(set(names)) < least:
+            p.err(f"longlist: нужно не меньше {least} разных {word} ({key}), есть {len(set(names))}")
+        elif names.count(top) > len(rows) * p.m["max_same_share"]:
+            p.err(f"longlist: «{top}» у {names.count(top)} идей из {len(rows)}, а можно не больше чем у {p.m['max_same_share']:.0%} ({key})")
+        if key == "income" and set(names) - {*INCOME, ""}:
+            p.err(f"longlist.income: одно из {', '.join(INCOME)}")
+
+
 def check_idea(p):
     d, rows = p.get("idea.json"), p.get("longlist.json").get("ideas") or []
     p.need("idea", d, "mandate", "title", "chosen", "customer", "problem", "today", "solution", "why_now", "spend_claims", "customers_claim", "method", "why")
@@ -223,6 +248,8 @@ def check_idea(p):
         p.err("longlist: названия идей повторяются")
     if len({x.get("angle") for x in rows}) < p.m["min_angles"]:
         p.err(f"longlist: нужно не меньше {p.m['min_angles']} разных углов поиска (angle)")
+    if rows:
+        check_variety(p, rows)
     for x in rows:
         p.need(f"longlist {x.get('title')}", x, "title", "angle", "client", "pays_now", "numbers")
         n = x.get("numbers") or {}
@@ -710,15 +737,20 @@ def squash_url(u):
     return re.sub(r"^https?://(www\.)?|/$", "", urllib.parse.unquote(u).lower())
 
 
-def proven_before(p):
-    """Facts that stand unchanged on the main branch: their quotes were found there already."""
+def base_files(p, pattern):
+    """What the files of this plan hold on the main branch."""
     if os.environ.get("BASE_ROOT"):
-        texts = [f.read_text() for f in (pathlib.Path(os.environ["BASE_ROOT"]) / "plans" / p.dir.name / "claims").glob("*.json")]
+        texts = [f.read_text() for f in (pathlib.Path(os.environ["BASE_ROOT"]) / "plans" / p.dir.name).glob(pattern)]
     else:  # on an agent's machine: what origin/main holds
         git = lambda *a: subprocess.run(["git", "-C", str(p.dir), *a], capture_output=True, text=True).stdout
-        folder = f"plans/{p.dir.name}/claims/"
-        texts = [git("show", f"origin/main:{n}") for n in git("ls-tree", "--full-tree", "--name-only", "origin/main", folder).split()]
-    return [c for t in texts if t for c in json.loads(t)]
+        names = git("ls-tree", "-r", "--full-tree", "--name-only", "origin/main", f"plans/{p.dir.name}/").split()
+        texts = [git("show", f"origin/main:{n}") for n in names if pathlib.PurePath(n).match(pattern)]
+    return [json.loads(t) for t in texts if t]
+
+
+def proven_before(p):
+    """Facts that stand unchanged on the main branch: their quotes were found there already."""
+    return [c for facts in base_files(p, "claims/*.json") for c in facts]
 
 
 PAUSES = (0, 5, 20)  # seconds before each try: a site or a name server that failed once usually answers the next time
@@ -792,6 +824,34 @@ def gallery():
     return out
 
 
+def bounds(name, costs):
+    """The least a business has to earn on this budget, whatever it sells, before any price of finding clients."""
+    m = {**RULES, **MANDATES[name]}
+    profit = wanted_profit(m)
+
+    def least(**k):
+        a = {"price": 1, "variable_cost": 0, "fixed_cost": costs, "launch_cost": 0, "launch_months": 0, "ramp_months": 1, "audience": 1e15, "conversion": 1, "cost_contact": 0, "cost_client": 0, **k}
+        ok = lambda x: not model.fails({**a, "contacts_month": x}, m, profit, 1e18)
+        lo, hi = 0.0, 100.0 * (m["max_ask"] + profit + 12 * costs)
+        if not ok(hi):
+            return None
+        for _ in range(60):
+            mid = (lo + hi) / 2
+            lo, hi = (lo, mid) if ok(mid) else (mid, hi)
+        return hi
+    kinds = (
+        ("Разовые продажи и услуги, продаём сразу", {"churn": 1}),
+        ("Разовые продажи и услуги, 3 месяца подготовки и год разгона", {"churn": 1, "launch_months": 3, "ramp_months": 12}),
+        ("Подписка с оттоком 5%, продаём сразу", {"churn": 0.05}),
+        ("Подписка с оттоком 5%, 3 месяца подготовки и год разгона", {"churn": 0.05, "launch_months": 3, "ramp_months": 12}),
+    )
+    out = [f"Профиль {name}: денег {pitch.num(m['max_ask'])} {m['currency']}, постоянные расходы {pitch.num(costs)} в месяц.", "Сколько новые клиенты каждого месяца должны приносить в месяц после затрат на них:"]
+    for title, k in kinds:
+        x = least(**k)
+        out.append(f"- {title}: " + ("не проходит при любых продажах" if x is None else f"от {pitch.num(round(x, 2) if x < 100 else round(x))} {m['currency']}"))
+    return "\n".join([*out, "Это нижняя граница: без цены привлечения и без запаса. Область бери там, где достижимо хотя бы вдвое больше."])
+
+
 def rank(p):
     rows = p.get("longlist.json").get("ideas") or []
     for safety, x in ranked(rows, idea_safety(p)):
@@ -846,6 +906,9 @@ def main(args):
         (p.dir / "pitch.svg").write_text(svg)
         print("\n".join(problems + p.errors) or "экран собран")
         return 1 if problems or p.errors else 0
+    if cmd == "need" and len(paths) == 2 and paths[0] in MANDATES:
+        print(bounds(paths[0], float(paths[1])))
+        return 0
     if cmd == "rank" and paths:
         rank(Plan(paths[0]))
         return 0
