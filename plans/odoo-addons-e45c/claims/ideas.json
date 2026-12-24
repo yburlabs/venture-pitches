@@ -367,6 +367,47 @@
   "archive_url": "https://web.archive.org/web/20261223022119/https://support.upwork.com/hc/en-us/articles/211060578-What-are-the-fees-limits-and-timing-of-Direct-to-Local-Bank-payments"
  },
  {
+  "id": "upwork-odoo-hour",
+  "text": "В заказах по Odoo на Upwork медиана предложенной клиентом ставки 25 долларов в час (105 заказов, четверти 15 и 32). Это не оплаченная ставка, и работы по Odoo любые, не только поддержка.",
+  "quote": "Odoo,259,3.6,105,15,25,",
+  "url": "https://raw.githubusercontent.com/droopboop/upwork-jobs-data/v2026.11/data/rates-by-skill.csv",
+  "publisher": "flconsole",
+  "published": "2026-11",
+  "value": 25,
+  "grade": 3
+ },
+ {
+  "id": "upwork-odoo-fixed",
+  "text": "Заказы по Odoo с твёрдой ценой на Upwork: медиана 200 долларов (84 заказа, четверти 67 и 1000).",
+  "quote": "105,15,25,32,84,67,200",
+  "url": "https://raw.githubusercontent.com/droopboop/upwork-jobs-data/v2026.11/data/rates-by-skill.csv",
+  "publisher": "flconsole",
+  "published": "2026-11",
+  "value": 200,
+  "grade": 3
+ },
+ {
+  "id": "upwork-odoo-jobs",
+  "text": "Заказов по Odoo на Upwork в наборе за 72 дня (14 сентября – 24 ноября 2026): 259, около 108 в месяц. Набор может видеть не все заказы биржи.",
+  "quote": "0.4517,0.6486 Odoo,259",
+  "url": "https://raw.githubusercontent.com/droopboop/upwork-jobs-data/v2026.11/data/rates-by-skill.csv",
+  "publisher": "flconsole",
+  "published": "2026-11",
+  "value": 259,
+  "grade": 3
+ },
+ {
+  "id": "win-novice",
+  "text": "У новичков на Upwork наймом часто кончаются 2% откликов. Блог продавца программы для откликов, способ замера не назван.",
+  "quote": "At 2%, which is common for newer freelancers or those applying too late",
+  "url": "https://useoutbid.com/blog/upwork-connects-cost-per-proposal-2026",
+  "publisher": "Outbid",
+  "published": "2026-03",
+  "value": 0.02,
+  "scale": 0.01,
+  "grade": 6
+ },
+ {
   "id": "rs-base",
   "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
   "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
@@ -451,6 +492,17 @@
   "scale": 0.01
  },
  {
+  "id": "churn-large",
+  "text": "У подписок с выручкой 500–1000 долларов с клиента медианный отток 3,5% в месяц.",
+  "quote": "$500-$1,000 3.5% 3.1% 1.1%",
+  "url": "https://chartmogul.com/benchmarks/",
+  "publisher": "ChartMogul",
+  "published": "2026-11",
+  "value": 0.035,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
   "id": "seo-rank",
   "text": "В первую десятку поиска за год выходит 1,74% новых страниц.",
   "quote": "Only 1.74% of newly published pages rank in the top 10 within a year",
@@ -503,5 +555,16 @@
   "value": 0.146,
   "grade": 4,
   "scale": 0.01
+ },
+ {
+  "id": "seo-all",
+  "text": "В среднем по отраслям из 1000 посетителей из поиска Google покупают 2,6: 1,9% оставляют заявку, 13,6% из них покупают.",
+  "quote": "Google organic 1.9% 13.6% 2.6",
+  "url": "https://firstpagesage.com/seo-blog/conversion-rate-benchmarks/",
+  "publisher": "First Page Sage",
+  "published": "2026-11",
+  "value": 0.0026,
+  "scale": 0.001,
+  "grade": 4
  }
 ]
