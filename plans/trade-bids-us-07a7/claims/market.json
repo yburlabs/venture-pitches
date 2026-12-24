@@ -1,0 +1,68 @@
+[
+ {
+  "id": "firms-238-small-2023",
+  "text": "Фирм специальных строительных работ (NAICS 238) в США с числом работников меньше 20: 464 664. Census SUSB за 2023 год, строка «United States, <20», файл вышел 21 декабря 2026 года.",
+  "quote": "00,238,33,464664",
+  "value": 464664,
+  "url": "https://www2.census.gov/programs-surveys/susb/tables/2023/us_state_naics_detailedsizes_2023.txt",
+  "publisher": "U.S. Census Bureau",
+  "published": "2026-12",
+  "grade": 1,
+  "critical": true,
+  "confirmed_by": "firms-238-bls"
+ },
+ {
+  "id": "firms-b2b",
+  "text": "Среди покупателей другие фирмы есть у 42,1% строительных фирм США с работниками. Это вся стройка, а не только NAICS 238; данные за 2021 год.",
+  "quote": "69.8% of all employer firms reported individuals, 42.1% reported other businesses, and 15.1% reported government",
+  "value": 0.421,
+  "scale": 0.01,
+  "url": "https://www.cpwr.com/wp-content/uploads/CPWR_Construction_Chart_Book-7th.pdf",
+  "publisher": "CPWR",
+  "published": "2025-09",
+  "grade": 3
+ },
+ {
+  "id": "planhub-subs",
+  "text": "PlanHub, площадка строительных торгов, пишет, что в её каталоге больше 400 000 субподрядчиков. Число продавца, без проверки; фирмы всех размеров.",
+  "quote": "Connect with 400,000+ subcontractors and 30,000+ suppliers",
+  "value": 400000,
+  "url": "https://planhub.com/",
+  "publisher": "PlanHub",
+  "published": "2026-12",
+  "grade": 6
+ },
+ {
+  "id": "spend-ytd",
+  "text": "За десять месяцев 2026 года на стройку в США потратили на 2,8% меньше, чем за те же месяцы 2025 года (погрешность ±1,0%).",
+  "quote": "construction spending amounted to $1,841.9 billion, 2.8 percent (±1.0 percent) below the $1,895.5 billion for the same period in 2025",
+  "value": 0.028,
+  "scale": 0.01,
+  "url": "https://www.census.gov/construction/c30/pdf/release.pdf",
+  "publisher": "U.S. Census Bureau",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "spend-no-dc",
+  "text": "Частные нежилые стройки без дата-центров: в октябре 2026 года траты на 3,8% меньше, чем год назад. Дата-центры выросли на 94%.",
+  "quote": "Data center construction soared 94% y/y; all other private nonresidential spending combined fell 3.8%",
+  "value": 0.038,
+  "scale": 0.01,
+  "url": "https://constructioncitizen.com/blog/agcs-data-digest-nov-23-dec-1-2026/2612041",
+  "publisher": "AGC, Construction Citizen",
+  "published": "2026-12",
+  "grade": 3
+ },
+ {
+  "id": "takeoff-software",
+  "text": "Программы для сметы и подсчёта используют 71% опрошенных субподрядчиков, годом раньше 62%. Опрос Billd, декабрь 2023 года, почти 700 руководителей; Billd даёт субподрядчикам деньги на материалы.",
+  "quote": "Estimating and takeoff software are now used by 71% of respondents, compared with 62% just one year ago",
+  "value": 0.71,
+  "scale": 0.01,
+  "url": "https://billd.com/pdf/2024-National-Subcontractor-Market-Report.pdf",
+  "publisher": "Billd",
+  "published": "2024-04",
+  "grade": 4
+ }
+]
