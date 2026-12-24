@@ -493,6 +493,28 @@ class PlanTest(unittest.TestCase):
         g = self.decides("unproven", "finance", lambda d: d["assumptions.json"]["launch_cost"].update(value=640), "80%")
         self.assertTrue(any("launch_cost" in x for x in g["missing"]), g)
 
+    def test_an_old_plan_does_not_stop_a_new_one(self):
+        import subprocess
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            root = pathlib.Path(tmp)
+            git = lambda *a: subprocess.run(["git", "-C", tmp, "-c", "user.name=t", "-c", "user.email=t@example.com", *a], check=True, capture_output=True)
+            old, new = root / "plans/old", root / "plans/new"
+            old.mkdir(parents=True)
+            (old / "idea.json").write_text("{}")
+            git("init", "-q", "-b", "main")
+            git("add", ".")
+            git("commit", "-qm", "x")
+            git("checkout", "-qb", "work")
+            new.mkdir()
+            (new / "idea.json").write_text("{}")
+            self.assertEqual((plan.settled(old), plan.settled(new)), (True, False))
+            git("add", ".")
+            git("commit", "-qm", "y")
+            self.assertFalse(plan.settled(new))
+            (old / "idea.json").write_text('{"title": "x"}')
+            self.assertFalse(plan.settled(old))
+
     # model
 
     def test_every_rule_names_its_source(self):
