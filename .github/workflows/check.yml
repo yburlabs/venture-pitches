@@ -17,7 +17,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
-      - name: Tests of the rules
+      - run: python3 -m pip install -q numpy-financial==1.0.0
+      - name: Tests of the rules, NPV against the library
         run: python3 -m unittest discover -s tests
       - name: A plan does not change the rules that judge it
         if: github.event_name == 'pull_request'

@@ -1,4 +1,5 @@
 import gzip
+import json
 import copy
 import pathlib
 import sys
@@ -80,11 +81,11 @@ class PlanTest(unittest.TestCase):
 
     def test_any_budget(self):
         breaking = []
-        for scale, cur in ((0.001, "$"), (1, "€"), (5_000_000, "$")):
+        for scale, cur in ((0.001, "$"), (1, "€"), (777_700, "$"), (5_000_000, "$"), (77_770_000, "€")):
             plan.MANDATES["test"] = {"currency": cur, "geography": "X", "max_ask": 1000 * scale, "conditions": ""}
             p = make(data=fixture.files(scale, "test"))
             self.assertEqual((p.errors, {g["decision"] for g in plan.gates(p).values()}), ([], {"go"}), scale)
-            breaking.append([k for k, v in p.get("model.json")["breaking"].items() if v is not None])
+            breaking.append([k for k, v in p.get("model.json")["switching"].items() if v is not None])
             plan.MANDATES["test"]["max_ask"] = 90 * scale
             p = make(data=fixture.files(scale, "test"), stages=UPTO["idea"])
             self.assertIn("больше денег", plan.gates(p)["idea"]["why"], scale)
@@ -101,8 +102,18 @@ class PlanTest(unittest.TestCase):
     def test_critical_claim_needs_another_publisher(self):
         self.broken("другого издателя", lambda d: d["claims/ideas.json"][1].update(url="https://www.stats.example/x"))
 
-    def test_old_source(self):
-        self.broken("вне срока", lambda d: d["claims/ideas.json"][2].update(published="2015-01"))
+    def test_a_fact_with_a_number_needs_a_grade(self):
+        self.broken("grade", lambda d: d["claims/ideas.json"][0].pop("grade"), stages=UPTO["idea"])
+        self.broken("в будущем", lambda d: d["claims/ideas.json"][2].update(published="2190-01"))
+        self.broken("idea.month", lambda d: d["idea.json"].update(month="2190-01"), stages=UPTO["idea"])
+
+    def test_the_grade_is_the_worst_of_source_and_age(self):
+        p = make(lambda d: d["idea.json"].update(month="2026-10"), stages=UPTO["idea"])
+        for published, own, want in (("2026-10", 1, 1), ("2025-11", 1, 1), ("2025-10", 1, 2), ("2025-10", 4, 4), ("2022-01", 1, 5), ("2015-01", 1, 6), ("2026-12", 2, 2)):
+            self.assertEqual(plan.quality(p, {"published": published, "grade": own}), want, published)
+        self.assertEqual(plan.grade(p, {"untested": True}), 6)
+        self.assertEqual(plan.grade(p, {"grade": 5, "from": [{"claim": "waste"}]}), 5)  # a guess on the way from the fact
+        self.assertIsNone(plan.grade(p, {"value": 200}))
 
     def test_unsupported_fact_or_number_returns(self):
         self.decides("return", "audit", words="rival", unsupported=["rival"])
@@ -116,16 +127,6 @@ class PlanTest(unittest.TestCase):
         p = make(stages=UPTO["audit"], after=swap)
         self.assertEqual((p.errors, plan.gates(p)["audit"]["decision"]), ([], "redo"))
         self.assertEqual([r["id"] for r in plan.audit_rows(p) if not r["verdict"]], ["rival"])
-
-    def test_old_fact_already_on_main_passes(self):
-        d = fixture.files()
-        d["claims/ideas.json"][2].update(published="2015-01")
-        root = fixture.write(tempfile.mkdtemp(), {k: v for k, v in d.items() if k in plan.STAGES["idea"]})
-        base = pathlib.Path(tempfile.mkdtemp())
-        fixture.write(base / "plans" / root.name, {"claims/ideas.json": d["claims/ideas.json"]})
-        self.assertTrue(plan.check(root).errors)
-        with unittest.mock.patch.dict("os.environ", BASE_ROOT=str(base)):
-            self.assertEqual(plan.check(root).errors, [])
 
     def test_sites(self):
         for a, b, same in (("https://www.stat.gov.rs/x", "https://www.apr.gov.rs", False), ("https://bbc.co.uk", "https://tesco.co.uk", False), ("https://blog.a.com", "https://www.a.com", True), ("https://a.rs", "https://www.a.rs", True)):
@@ -201,30 +202,32 @@ class PlanTest(unittest.TestCase):
 
     # ideas
 
-    def test_ideas_differ_in_channel_and_income(self):
-        def same(key, value, n=30):
-            return lambda d: [x.update({key: value}) for x in d["longlist.json"]["ideas"][:n]]
-        self.broken("разных каналов", same("channel", "письма"), stages=UPTO["idea"])
-        self.broken("можно не больше", same("channel", "письма", 20), stages=UPTO["idea"])
-        self.broken("способов заработка", same("income", "подписка"), stages=UPTO["idea"])
-        self.broken("одно из", same("income", "магия", 1), stages=UPTO["idea"])
-        self.broken("нужно поле channel", lambda d: d["longlist.json"]["ideas"][0].pop("channel"), stages=UPTO["idea"])
+    def test_ideas_come_from_every_source_with_different_patterns(self):
+        rows = lambda d: d["longlist.json"]["ideas"]
+        self.broken("нужно не меньше 5 идей", lambda d: rows(d).pop(), stages=UPTO["idea"])
+        self.broken("разных моделей", lambda d: rows(d)[1].update(pattern="Subscription"), stages=UPTO["idea"])
+        for key in ("source", "pattern", "channel"):
+            self.broken(f"{key} из списка", lambda d: rows(d)[1].update({key: "магия"}), stages=UPTO["idea"])
 
-    def test_a_merged_list_keeps_the_rules_of_its_day(self):
-        d = fixture.files()
-        for x in d["longlist.json"]["ideas"]:
-            x.pop("channel")
-        root = fixture.write(tempfile.mkdtemp(), {k: v for k, v in d.items() if k in plan.STAGES["idea"]})
-        base = pathlib.Path(tempfile.mkdtemp())
-        fixture.write(base / "plans" / root.name, {"longlist.json": d["longlist.json"]})
-        self.assertTrue(plan.check(root).errors)
-        with unittest.mock.patch.dict("os.environ", BASE_ROOT=str(base)):
-            self.assertEqual(plan.check(root).errors, [])
+    def test_how_a_client_pays(self):
+        n = lambda d: d["longlist.json"]["ideas"][0]["numbers"]
+        self.broken("клиент не платит", lambda d: n(d).update(price=0, stay=0, price_once=0), stages=UPTO["idea"])
+        self.broken("для платы в месяц", lambda d: n(d).update(stay=0), stages=UPTO["idea"])
+        self.broken("модель не знает", lambda d: n(d).update(magic=1), stages=UPTO["idea"])
+        self.broken("hours_contact", lambda d: n(d).pop("hours_contact"), stages=UPTO["idea"])
+
+        def once(d):
+            for x in d["longlist.json"]["ideas"]:
+                for k in ("price", "variable_cost", "stay", "churn"):
+                    x["numbers"].pop(k)
+                x["numbers"]["price_once"] = 400
+            d["longlist.json"]["ideas"][0]["numbers"]["price_once"] = 500
+        self.decides("go", "idea", once)
 
     def test_need_shows_what_the_budget_allows(self):
         text = plan.bounds("start", 440).splitlines()
         self.assertIn("не проходит", text[-2])  # 3 months of 440 before the first sale are more than 1000
-        self.assertIn("от 1", text[2])
+        self.assertIn("от 1", text[2])  # 12 000 a year and 440 a month: 1 440 a month
         self.assertNotIn("не проходит", plan.bounds("start", 10))
 
     def test_need_works_for_any_budget(self):
@@ -234,13 +237,18 @@ class PlanTest(unittest.TestCase):
             self.assertEqual(tight.count("не проходит"), 2, tight)  # slow kinds of business open up with the money
             self.assertEqual(wide.count("не проходит"), 0, wide)
 
-    def test_longlist_is_wide(self):
-        self.broken("не меньше 30", lambda d: d["longlist.json"]["ideas"].pop(), stages=UPTO["idea"])
-
     def test_the_strongest_idea_is_taken(self):
-        better = fixture.row("Лучше", "жалобы", 1, price=90)
-        self.broken("запас прочности больше", lambda d: d["longlist.json"]["ideas"].append(better), stages=UPTO["idea"])
-        self.decides("go", "idea", lambda d: d["longlist.json"]["ideas"].append({**better, "out": "нужна лицензия"}))
+        def add(**more):
+            def change(d):
+                d["longlist.json"]["ideas"].append({**fixture.row("Лучше", "демография", "Auction", 1, price=90), **more})
+            return change
+        self.broken("«Лучше» сильнее", add(), stages=UPTO["idea"])
+        self.decides("go", "idea", add(out="нужна лицензия"))
+
+        def unreal(d):  # a larger NPV that does not hold does not win
+            add()(d)
+            d["longlist.json"]["ideas"][-1]["numbers"]["hours_client"] = 50
+        self.decides("go", "idea", unreal)
 
     def test_too_small_market_kills_and_passes(self):
         def small(d):
@@ -252,25 +260,18 @@ class PlanTest(unittest.TestCase):
 
     # market and channel
 
-    def test_estimates_apart_need_a_reason(self):
-        wide = lambda d: d["market.json"]["cross_check"].update(factor=50)
-        self.broken("расходятся", wide, stages=UPTO["market"])
-
-        def told(d):
-            wide(d)
-            d["market.json"]["cross_check"]["why_apart"] = "считает и сети"
-        self.decides("go", "market", told)
-
     def test_the_smaller_estimate_decides(self):
-        g = self.decides("unproven", "market", lambda d: d["market.json"]["cross_check"].update(factor=0.01, why_apart="другой охват"))
+        g = self.decides("unproven", "market", lambda d: d["market.json"]["cross_check"].update(factor=0.004))
         self.assertTrue(any(x.startswith("market:") for x in g["missing"]), g)
 
-    def test_no_second_estimate_is_unproven(self):
+    def test_no_second_estimate_is_the_worst_evidence(self):
         def none(d):
             d["market.json"].pop("cross_check")
             d["market.json"]["cross_missing"] = "искали в реестрах"
-        g = self.decides("unproven", "market", none)
-        self.assertIn("market: независимая вторая оценка числа клиентов", g["missing"])
+            d["market.json"]["reachable_share"] = {"value": 0.5, "why": "касса", "from": [{"claim": "waste", "factor": 0.5 / 140}]}
+        p = make(none, stages=UPTO["market"])
+        self.assertEqual(p.errors, [])
+        self.assertAlmostEqual(plan.market_sizes(p)["low"], 58500 * 0.5 * 0.6)  # the smaller of the two confirmed counts
 
     def test_second_estimate_by_spend(self):
         def spend(d):
@@ -284,45 +285,57 @@ class PlanTest(unittest.TestCase):
     def test_weak_channel_kills(self):
         def weak(d):
             for c in d["gtm.json"]["channels"]:
-                c["steps"][1].update(value=0.002, worst=0.001, best=0.003)
+                c["steps"][1].update(value=0.002)
                 c["steps"][1]["from"][0]["factor"] = 0.002 / 0.15
         self.decides("kill", "market", weak)
         p = make(weak, stages=UPTO["finance"])  # a correction that stops a plan can be merged
         self.assertEqual((p.errors, list(plan.gates(p))), ([], ["idea", "market"]))
 
-    def test_step_without_source_is_unproven(self):
-        def guess(d):
+    def test_a_weak_source_is_unproven_and_named(self):
+        def dear(d, **change):
             for c in d["gtm.json"]["channels"]:
-                c["steps"][1].update(value=0.05, worst=0.02, best=0.06, untested=True)
-                c["steps"][1].pop("from")
-        g = self.decides("unproven", "market", guess)
-        self.assertIn("go-to-market: Платит", g["missing"])
+                c["cost_contact"]["value"] *= 3
+                c["contacts_month"]["value"] = 80
+                c["steps"][1] = {"name": "Платит", **change}
+        guess = {"value": 0.15, "why": "?", "untested": True}
+        known = fixture.num(0.15, "trial")
+        self.decides("go", "market", lambda d: dear(d, **known))
+        g = self.decides("unproven", "market", lambda d: dear(d, **guess), "источников")
+        self.assertIn("go-to-market: Партнёры касс: Платит (источник 6 из 6)", g["missing"])
 
-    def test_the_strongest_channel_is_main(self):
-        self.broken("gtm.main", lambda d: d["gtm.json"].update(main="Поиск"), stages=UPTO["market"])
+    def test_the_strongest_channel_is_first(self):
+        self.broken("канал «Партнёры касс» сильнее", lambda d: d["gtm.json"].update(use=["Поиск"]), stages=UPTO["market"])
+        self.broken("gtm.use", lambda d: d["gtm.json"].update(use=["Реклама"]), stages=UPTO["market"])
 
-    def test_no_time_for_contacts(self):
-        self.broken("не хватает часов", lambda d: d["gtm.json"]["hours_month"].update(value=10), stages=UPTO["market"])
+    def test_several_channels_together(self):
+        one, two = make(stages=UPTO["finance"]), make(lambda d: d["gtm.json"].update(use=["Партнёры касс", "Поиск"]), stages=UPTO["finance"])
+        self.assertEqual((one.errors, two.errors), ([], []))
+        self.assertAlmostEqual(two.get("model.json")["new_clients"], 2 * one.get("model.json")["new_clients"])
 
-    def test_spread_is_wide_enough(self):
-        self.broken("хотя бы в 2 раза", lambda d: d["gtm.json"]["channels"][0]["contacts_month"].update(worst=180), stages=UPTO["market"])
-        self.broken("хотя бы в 1.2 раза", lambda d: d["gtm.json"]["channels"][0]["steps"][0].update(worst=0.19), stages=UPTO["market"])
-        self.broken("ноль без источника", lambda d: d["gtm.json"]["channels"][0]["cost_client"].update(worst=0), stages=UPTO["market"])
-        self.broken("не бывает нулём", lambda d: d["assumptions.json"]["fixed_cost"].update(value=0, worst=1e-9, best=0), stages=UPTO["finance"])
+        def bad(d):
+            d["gtm.json"]["use"].append("Поиск")
+            d["gtm.json"]["channels"][2]["cost_contact"]["value"] = 100
+        self.broken("уменьшает NPV", bad, stages=UPTO["market"])
+
+    def test_every_channel_of_the_book_is_thought_about(self):
+        self.broken("нужны все каналы", lambda d: d["gtm.json"]["all_channels"].pop(), stages=UPTO["market"])
+        self.broken("ровно 3", lambda d: d["gtm.json"]["all_channels"][0].update(column="A"), stages=UPTO["market"])
+        self.broken("считает каждый", lambda d: d["gtm.json"]["channels"].pop(), stages=UPTO["market"])
+
+    def test_no_time_for_the_work(self):
+        self.decides("kill", "market", lambda d: d["gtm.json"]["hours_month"].update(value=10), "часов")
+        self.decides("kill", "finance", lambda d: d["assumptions.json"]["hours_client"].update(value=5), "часов")
+
+    def test_a_zero_is_audited(self):
+        self.decides("return", "audit", words="ноль Партнёры касс: cost_client", unsupported=["ноль Партнёры касс: cost_client"])
+        self.decides("return", "audit", words="план Партнёры касс: contacts_month", unsupported=["план Партнёры касс: contacts_month"])
 
     def test_a_number_comes_out_of_its_facts(self):
         self.broken("из фактов выходит", lambda d: d["assumptions.json"]["churn"].update({"from": [{"claim": "waste", "factor": 1}]}), stages=UPTO["finance"])
 
         def summed(d):
-            d["assumptions.json"]["fixed_cost"] = {"value": 43.8, "worst": 43.8, "best": 43.8, "why": "сумма", "from": [{"claim": "waste", "factor": 0.2}, {"claim": "rival", "factor": 0.2}]}
+            d["assumptions.json"]["fixed_cost"] = {"value": 43.8, "why": "сумма", "from": [{"claim": "waste", "factor": 0.2}, {"claim": "rival", "factor": 0.2}]}
         self.decides("go", "finance", summed)
-
-    def test_one_site_is_one_price_anchor(self):
-        def twice(d):
-            d["claims/competitors.json"].append(fixture.claim("rival2", "Та же цена", "plans start at 79 euros per month", "rival.example", 79, publisher="Rival Inc"))
-            d["customers.json"]["price_anchors"] = [{"claim": c, "factor": 1, "why": "в месяц"} for c in ("rival", "rival2")]
-            d["customers.json"]["price_anchors"][1]["claim"] = "rival2"
-        self.decides("unproven", "rivals", twice, "1 из 2")
 
     def test_screen_text_is_checked_where_it_is_written(self):
         self.assertEqual(make(lambda d: d["competitors.json"]["rows"][0].update(name="1С"), stages=UPTO["rivals"]).errors, [])
@@ -334,30 +347,33 @@ class PlanTest(unittest.TestCase):
             self.assertTrue(make(stages=UPTO["idea"], after=lambda r: fixture.write(r, {name: value})).errors, name)
         for change in ({"published": 2026}, {"scale": "1 million"}, {"url": ["x"]}):
             self.assertTrue(make(stages=UPTO["idea"], after=lambda r: fixture.write(r, {"claims/ideas.json": [{**c, **change} for c in fixture.files()["claims/ideas.json"]]})).errors, change)
-        self.broken("factor", stages=UPTO["rivals"], after=lambda r: fixture.write(r, {"customers.json": {**fixture.files()["customers.json"], "price_anchors": [{"claim": "waste", "factor": "1", "why": "x"}]}}))
+        self.broken("factor", stages=UPTO["rivals"], after=lambda r: fixture.write(r, {"customers.json": {**fixture.files()["customers.json"], "price_anchors": [{"name": "x", "claim": "waste", "factor": "1", "per": "month", "why": "x"}]}}))
 
     def test_monthly_audience_limits_contacts(self):
-        a = model.collapse({"contacts_month": 200, "audience": 50, "flow": 50, "step:a": 0.5, "step:b": 0.1}, 60)
-        self.assertEqual((a["contacts_month"], a["audience"], a["conversion"]), (50, 3000, 0.05))
+        flat = {**dict.fromkeys(model.OWN, 0), "0:contacts_month": 200, "0:audience": 50, "0:monthly": True, "0:cost_contact": 0, "0:cost_client": 0, "0:hours_contact": 0, "0:step:a": 0.5, "0:step:b": 0.1}
+        ch = model.collapse(flat, 60)["channels"][0]
+        self.assertEqual((ch["contacts_month"], ch["audience"], ch["conversion"]), (50, 3000, 0.05))
 
     # price, money, decision
 
-    def test_price_nobody_pays_is_unproven(self):
-        g = self.decides("unproven", "rivals", lambda d: d["customers.json"]["price_anchors"].pop(), "1 из 2")
+    def test_a_price_above_the_alternative_needs_a_proven_difference(self):
+        low = lambda d: (d["claims/competitors.json"][0].update(value=30, quote="plans start at 30 euros per month"), d["assumptions.json"]["price"]["from"][0].update(factor=49 / 30))
+        g = self.decides("unproven", "rivals", low, "выше, чем доказано")
         self.assertTrue(g["missing"][0].startswith("customers:"))
+
+        def better(d):
+            low(d)
+            d["customers.json"]["differentiation"] = [{"per": "month", "value": 42, "why": "меньше списаний", "from": [{"claim": "waste", "factor": 0.3}]}]
+        self.decides("go", "rivals", better)
 
     def test_assumption_without_basis(self):
         self.broken("untested", lambda d: d["assumptions.json"]["fixed_cost"].pop("untested"))
 
     def test_bad_economics_kills_and_passes(self):
-        self.decides("kill", "finance", lambda d: d["assumptions.json"]["variable_cost"].update(value=48, worst=96, best=40))
+        self.decides("kill", "finance", lambda d: d["assumptions.json"]["variable_cost"].update(value=48.9))
 
-    def test_scattered_scenarios_kill(self):
-        plan.RULES["max_loss_probability"], old = 0, plan.RULES["max_loss_probability"]
-        try:
-            self.decides("kill", "finance", lambda d: d["assumptions.json"]["price"].update(worst=1), "сценариев")
-        finally:
-            plan.RULES["max_loss_probability"] = old
+    def test_money_for_eight_cases_of_ten(self):
+        self.decides("kill", "finance", lambda d: d["assumptions.json"]["launch_cost"].update(value=650, worst=2500), "80%")
 
     def test_objection_with_a_fact_is_calculated(self):
         p = make(lambda d: (d["claims/committee.json"][0].update(value=0.6, quote="cafes cancel at 60 percent a month"), d["committee.json"]["objections"][0].update(value=0.6)))
@@ -369,13 +385,13 @@ class PlanTest(unittest.TestCase):
     def test_objection_to_a_monthly_audience(self):
         def monthly(d):
             for c in d["gtm.json"]["channels"]:
-                c["audience"] = fixture.num(600, 400, 700, "tills", 0.02, per="month")
+                c["audience"] = fixture.num(600, "tills", 0.02, per="month")
             d["committee.json"]["objections"][0] = {"role": "клиент", "text": "меньше запросов", "input": "audience", "value": 500, "claims": ["churn2"]}
         p = make(monthly)
         self.assertEqual((p.errors, plan.gates(p)["committee"]["decision"]), ([], "go"))
 
     def test_later_numbers_do_not_change_an_earlier_gate(self):
-        p = make(lambda d: d["assumptions.json"]["variable_cost"].update(value=48, worst=96, best=40), stages=UPTO["finance"])
+        p = make(lambda d: d["assumptions.json"]["variable_cost"].update(value=48.9), stages=UPTO["finance"])
         self.assertEqual([g["decision"] for g in plan.gates(p).values()], ["go", "go", "go", "kill"])
 
     # screen
@@ -392,48 +408,169 @@ class PlanTest(unittest.TestCase):
     def test_text_too_long(self):
         self.broken("не помещается", lambda d: d["pitch.json"].update(problem="очень длинное описание " * 20))
 
+    # loopholes an independent review found
+
+    def test_every_number_is_audited(self):
+        p = make(stages=UPTO["finance"])
+        rows = plan.audited(p)
+        for k in plan.spec(p):
+            self.assertTrue(k.endswith(":monthly") or any(plan.label(p, k) in r for r in rows), k)
+        self.assertIn("план hours_month", rows)
+        self.assertIn("число reachable_share", rows)
+        self.assertIn("оценка fixed_cost", rows)
+        two = make(lambda d: d["gtm.json"].update(use=["Партнёры касс", "Поиск"]), stages=UPTO["finance"])
+        self.assertIn("отдельно Поиск", plan.audited(two))
+
+    def test_a_worse_source_never_helps(self):
+        a = quick()
+        good, bad = model.corrected(a, {}, plan.RULES), model.corrected(a, {"0:step:x": 6}, plan.RULES)
+        self.assertLess(model.npv(bad, 60, 0.5), model.npv(good, 60, 0.5))
+        clients = lambda x: sum(m["new"] for m in model.simulate(model.planned(x), 60))
+        self.assertAlmostEqual(clients(bad), clients(good))  # the market and the hours are asked for all of them
+        for g in range(1, 7):  # a worse price source never helps either, whatever the funnel is
+            one, two = (model.corrected(a, {"price": x, "0:step:x": g}, plan.RULES) for x in (max(1, g - 1), g))
+            self.assertLessEqual(model.npv(two, 60, 0.5), model.npv(one, 60, 0.5) + 1e-6)
+        self.assertEqual(bad["variable_cost"], good["variable_cost"])
+
+    def test_one_channel_is_counted_once(self):
+        def copy(d):
+            d["gtm.json"]["channels"][1] = {**d["gtm.json"]["channels"][0], "name": "Партнёры ещё"}
+        self.broken("один раз", copy, stages=UPTO["market"])
+
+        def silent(d):
+            d["gtm.json"]["use"].append("Поиск")
+            d["gtm.json"]["channels"][2].pop("apart")
+        self.broken("apart", silent, stages=UPTO["market"])
+
+    def test_a_weak_price_source_proves_less(self):
+        self.decides("unproven", "rivals", lambda d: [c.update(grade=6) for c in d["claims/competitors.json"] if c["id"] in ("rival", "setup")] and d["customers.json"]["price_anchors"].pop())
+
+    def test_a_setup_fee_against_a_monthly_rival(self):
+        self.decides("go", "rivals", lambda d: d["customers.json"]["price_anchors"].pop())
+        self.broken("один факт", lambda d: d["customers.json"]["price_anchors"].append({**d["customers.json"]["price_anchors"][0], "per": "once"}), stages=UPTO["rivals"])
+
+    def test_payments_of_different_kinds_are_compared_over_the_same_time(self):
+        p = make(stages=UPTO["rivals"])
+        self.assertGreater(plan.paid(p, 0, 390), plan.paid(p, 5000, 0))  # a subscription is dearer than a licence
+        self.assertLess(plan.paid(p, 1500, 0), plan.paid(p, 0, 100))  # a payment instead of a contractor
+
+    def test_tariffs_of_one_rival_are_not_added(self):
+        def tariffs(d):
+            d["claims/competitors.json"].append({**d["claims/competitors.json"][0], "id": "rival2"})
+            d["customers.json"]["price_anchors"].append({**d["customers.json"]["price_anchors"][0], "claim": "rival2"})
+        self.broken("другого тарифа", tariffs, stages=UPTO["rivals"])
+        self.broken("уже посчитан", lambda d: d["customers.json"].update(differentiation=[{"per": "month", "value": 79, "why": "x", "from": [{"claim": "rival", "factor": 1}]}]), stages=UPTO["rivals"])
+
+    def test_thin_margin_lives_on_volume(self):
+        a = quick(price_once=90, cost_once=67, price=0, variable_cost=0, stay=0)
+        b = model.corrected(a, {"0:step:x": 6}, plan.RULES)
+        self.assertAlmostEqual(model.ltv(b, 60, 0.5), 23)
+
+    def test_a_confirmation_has_its_own_number(self):
+        def silent(d):
+            x = next(c for c in d["claims/ideas.json"] if c.get("confirmed_by"))
+            next(c for c in d["claims/ideas.json"] if c["id"] == x["confirmed_by"]).pop("value")
+        self.broken("своё число", silent, stages=UPTO["idea"])
+
+        def small(d):
+            x = next(c for c in d["claims/ideas.json"] if c.get("confirmed_by"))
+            next(c for c in d["claims/ideas.json"] if c["id"] == x["confirmed_by"]).update(value=500, quote="about 500 independent cafes operate")
+        self.decides("unproven", "market", small)
+
+    def test_a_longer_launch_is_paid(self):
+        a = quick(launch_months=6, launch_monthly=120)
+        need = lambda g: model.money_needed(b := model.corrected(a, {"launch_months": g}, plan.RULES), model.simulate(b, 60))
+        self.assertGreaterEqual(need(6), need(1) + 240)
+
+    def test_committee_checks_the_money_with_the_same_confidence(self):
+        p = make()
+        self.assertAlmostEqual(plan.money(p), p.get("model.json")["ask"], places=2)
+        more = {"input": "launch_cost", "value": 930}
+        self.assertEqual(model.fails(plan.objected(p, more, plan.numbers(p)), p.m, plan.market_sizes(p)["low"], plan.own_hours(p)), [])
+        self.assertGreater(plan.money(p, more), p.m["max_ask"])
+
+    def test_money_short_only_after_correction_is_unproven(self):
+        g = self.decides("unproven", "finance", lambda d: d["assumptions.json"]["launch_cost"].update(value=640), "80%")
+        self.assertTrue(any("launch_cost" in x for x in g["missing"]), g)
+
     # model
 
+    def test_every_rule_names_its_source(self):
+        for k, x in json.loads((HERE.parent / "config/rules.json").read_text()).items():
+            self.assertTrue(x["what"] and x["source"], k)
+            self.assertTrue(x.get("url", "").startswith("https://") or x["source"].startswith(("техническая настройка", "форма экрана", "наше применение", "выбор владельца")), k)
+
     def test_two_calculations_agree(self):
-        a = {k: float(v) for k, v in fixture.row("x", "y", 1)["numbers"].items() if k in model.INPUTS}
         money = {k for k, (what, _) in model.INPUTS.items() if what.startswith("деньги")}
-        for churn, wait, ramp, audience, scale in ((0.0, 0, 3, 30000, 1), (0.03, 6, 1, 700, 1e-3), (0.5, 24, 2.5, 5000, 1e6), (1.0, 80, 3, 10, 1), (0.1, 2, 90, 4000, 1), (1.0, 0, 0, 1000, 1)):
-            b = {k: v * scale if k in money else v for k, v in {**a, "churn": churn, "launch_months": wait, "ramp_months": ramp, "audience": audience, "cost_client": 5}.items()}
+        for churn, stay, wait, ramp, audience, scale in ((0.0, 1, 0, 3, 30000, 1), (0.03, 0.4, 6, 1, 700, 1e-3), (0.5, 1, 24, 2.5, 5000, 1e6), (1.0, 0, 80, 3, 10, 1), (0.1, 0.9, 2, 90, 4000, 1), (0, 0, 0, 0, 1000, 1)):
+            b = quick(churn=churn, stay=stay, launch_months=wait, ramp_months=ramp, audience=audience, cost_client=5)
+            b["channels"].append({**b["channels"][0], "audience": 300, "conversion": 0.2, "cost_contact": 4})
+            up = lambda d: {k: v * scale if k in money else v for k, v in d.items()}
+            b = {**up({k: v for k, v in b.items() if k != "channels"}), "channels": [up(c) for c in b["channels"]]}
             one, two = model.simulate(b, 60)[-1]["total"], model.total_by_cohorts(b, 60)
             self.assertLess(abs(one - two), 1e-9 * model.a_size(b, 60), (churn, wait, ramp))
 
-    def test_share_of_the_market_over_the_whole_plan(self):
-        a = {k: float(v) for k, v in fixture.row("x", "y", 1)["numbers"].items() if k in model.INPUTS}
-        m = {**plan.RULES, "max_ask": 1000}
-        over = lambda a, customers: "нужно больше клиентов, чем можно взять на рынке" in model.fails(a, m, 0, customers)
-        self.assertTrue(over({**a, "churn": 1}, 3000))  # about 340 single sales in five years, 10 % is 300
-        self.assertFalse(over({**a, "churn": 1}, 4000))
-        burst = {**a, "contacts_month": 5000, "audience": 40000, "ramp_months": 1}
-        self.assertTrue(over(burst, 5000))  # a peak in the first year counts, not only the last year
+    def test_npv_is_the_library_one(self):
+        try:
+            import numpy_financial
+        except ImportError:
+            self.skipTest("нет numpy-financial")
+        for wait in (0, 4):
+            a = quick(launch_months=wait)
+            flows = [-a["launch_cost"], *(m["flow"] for m in model.simulate(a, 60))]
+            self.assertAlmostEqual(model.npv(a, 60, 0.5), numpy_financial.npv(1.5 ** (1 / 12) - 1, flows), places=6)
 
-    def test_bounds_are_one_case_in_ten(self):
+    def test_setup_fee_and_then_a_subscription(self):
+        a = quick(price_once=850, cost_once=0, price=84, variable_cost=0, stay=0.5, churn=0)
+        self.assertAlmostEqual(model.ltv(a, 60, 0), 850 + 0.5 * 84 * 60)
+        self.assertAlmostEqual(model.ltv({**a, "churn": 1}, 60, 0.5), 850 + 0.5 * 84)
+        self.assertAlmostEqual(model.ltv({**a, "stay": 0}, 60, 0.5), 850)
+
+    def test_monthly_costs_start_with_sales(self):
+        a = quick(launch_months=4, launch_cost=100, launch_monthly=25, fixed_cost=1000, contacts_month=0)
+        self.assertEqual([round(m["flow"]) for m in model.simulate(a, 6)], [-25, -25, -25, -25, -1000, -1000])
+
+    def test_optimism_is_corrected_as_the_guidance_says(self):
+        a = quick()
+        b = model.corrected(a, {"fixed_cost": 6, "launch_months": 5, "price": 2, "churn": 4, "0:step:x": 3, "0:cost_contact": 1}, plan.RULES)
+        self.assertAlmostEqual(b["fixed_cost"], a["fixed_cost"] * 1.4)
+        self.assertEqual(b["launch_months"], 2)  # 1.25 months: the second one is paid too
+        self.assertAlmostEqual(b["price"], a["price"] * 0.95)  # the income is corrected once, by its worst source
+        self.assertAlmostEqual(b["price"] * b["channels"][0]["conversion"], a["price"] * a["channels"][0]["conversion"] * 0.85)
+        self.assertEqual(b["churn"], a["churn"])
+        self.assertEqual(b["channels"][0]["cost_contact"], a["channels"][0]["cost_contact"])
+
+    def test_no_more_clients_than_there_are(self):
+        m = {**plan.RULES, "max_ask": 1000}
+        over = lambda customers: "нужно больше клиентов, чем есть на рынке" in model.fails(quick(), m, customers)
+        self.assertTrue(over(340))  # about 348 clients in five years
+        self.assertFalse(over(350))
+
+    def test_bounds_are_the_named_percentiles(self):
         import random
-        lo, hi = model.edges(10, 6, 12)
+        lo, hi = model.edges(10, 6, 12, 0.15)
         r = random.Random(2)
         xs = [r.triangular(lo, hi, 10) for _ in range(40000)]
-        self.assertAlmostEqual(sum(x < 6 for x in xs) / 40000, 0.1, delta=0.01)
-        self.assertAlmostEqual(sum(x > 12 for x in xs) / 40000, 0.1, delta=0.01)
-        self.assertEqual(model.edges(5, 5, 5), (5, 5))
+        self.assertAlmostEqual(sum(x < 6 for x in xs) / 40000, 0.15, delta=0.01)
+        self.assertAlmostEqual(sum(x > 12 for x in xs) / 40000, 0.15, delta=0.01)
+        self.assertEqual(model.edges(5, 5, 5, 0.15), (5, 5))
 
     def test_channel_runs_dry(self):
-        a = {k: float(v) for k, v in fixture.row("x", "y", 1)["numbers"].items() if k in model.INPUTS}
-        path = model.simulate({**a, "audience": 1000}, 60)
-        self.assertAlmostEqual(sum(m["new"] for m in path), 1000 * a["conversion"])
+        path = model.simulate(quick(audience=1000), 60)
+        self.assertAlmostEqual(sum(m["new"] for m in path), 1000 * 0.03)
         self.assertEqual(path[-1]["new"], 0)
 
-    def test_margin_of_safety(self):
-        a = {k: float(v) for k, v in fixture.row("x", "y", 1)["numbers"].items() if k in model.INPUTS}
-        m = {**plan.RULES, "max_ask": 1000}
-        s = model.margin_of_safety(a, m, 5000)
-        self.assertGreater(s, 1)
-        self.assertFalse(model.fails(model.worsen(a, s), m, 5000))
-        self.assertTrue(model.fails(model.worsen(a, s + 0.01), m, 5000))
-        self.assertLess(model.margin_of_safety({**a, "price": 10}, m, 5000), 1)
+    def test_switching_value(self):
+        a = quick()
+        for key in ("price", "conversion", "fixed_cost", "launch_cost"):
+            k = model.switching(a, key, lambda x: model.npv(x, 60, 0.5) >= 0)
+            self.assertAlmostEqual(model.npv(model.scaled(a, key, k), 60, 0.5), 0, delta=1)
+        self.assertIsNone(model.switching(quick(price=1, price_once=0), "price", lambda x: model.npv(x, 60, 0.5) >= 0))
+
+
+def quick(**change):
+    """The quick numbers of the example idea as the inputs of the model."""
+    return plan.screen(fixture.row("x", "y", "z", 1, **change))
 
 
 if __name__ == "__main__":

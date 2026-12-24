@@ -1,39 +1,66 @@
 """One financial model for every plan, so pitches can be compared. Two independent calculations must agree.
 
-Clients are not a guess: they come out of one sales channel. Contacts x conversion = new clients, and a channel ends
-when everybody in it has been contacted.
+The formulas are the usual ones: a funnel for each sales channel, monthly cohorts of clients, NPV, LTV and CAC, the
+profitability index and switching values. The thresholds and their sources are in config/rules.json.
 """
+import math
 import random
 
-INPUTS = {  # name: (what it is, direction in which it gets worse); money is in the currency of the mandate
-    "price": ("деньги в месяц с клиента", -1),
-    "variable_cost": ("деньги в месяц на клиента", 1),
-    "churn": ("доля клиентов в месяц; 1 = разовая покупка", 1),
-    "fixed_cost": ("деньги в месяц", 1),
-    "launch_cost": ("деньги до первых продаж", 1),
+OWN = {  # name: (what it is, direction in which it gets worse); money is in the currency of the mandate
+    "price_once": ("деньги с клиента один раз, в начале", -1),
+    "cost_once": ("деньги на клиента один раз, в начале", 1),
+    "price": ("деньги в месяц с клиента, который остался платить", -1),
+    "variable_cost": ("деньги в месяц на такого клиента", 1),
+    "stay": ("доля новых клиентов, которые платят каждый месяц", -1),
+    "churn": ("доля таких клиентов, которая уходит за месяц", 1),
+    "fixed_cost": ("деньги в месяц с начала продаж", 1),
+    "launch_cost": ("деньги один раз, чтобы начать", 1),
+    "launch_monthly": ("деньги в месяц до первых продаж", 1),
     "launch_months": ("месяцев до первых продаж", 1),
     "ramp_months": ("месяцев до полного темпа продаж", 1),
-    "contacts_month": ("новых людей или фирм в канале в месяц, когда темп полный", -1),
+    "hours_once": ("часов своей работы на нового клиента", 1),
+    "hours_client": ("часов своей работы в месяц на клиента, который платит каждый месяц", 1),
+}
+CHANNEL = {
     "audience": ("сколько людей или фирм есть в канале за весь срок плана", -1),
+    "contacts_month": ("новых людей или фирм в канале в месяц, когда темп полный", -1),
     "conversion": ("доля контактов, которые заплатят", -1),
     "cost_contact": ("деньги за один контакт", 1),
     "cost_client": ("деньги за одну продажу: комиссия, подключение", 1),
+    "hours_contact": ("часов своей работы на один контакт", 1),
 }
-OWN = ["price", "variable_cost", "churn", "fixed_cost", "launch_cost", "launch_months", "ramp_months"]
+INPUTS = {**OWN, **CHANNEL}
+SHARES = {"stay", "churn", "conversion"}
+
+
+def ltv(a, months, rate_year):
+    """What one new client leaves over the horizon, discounted, before the price of finding him."""
+    keep = (1 - a["churn"]) / (1 + rate_year) ** (1 / 12)
+    kept = months if keep == 1 else (1 - keep**months) / (1 - keep)
+    return a["price_once"] - a["cost_once"] + a["stay"] * (a["price"] - a["variable_cost"]) * kept
+
+
+def cac(ch):
+    return ch["cost_contact"] / ch["conversion"] + ch["cost_client"] if ch["conversion"] else None
 
 
 def simulate(a, months):
-    """Month by month: contacts, clients and the money accumulated from zero."""
+    """Month by month: contacts, clients, hours of own work and the money accumulated from zero."""
     wait = round(a["launch_months"])
-    left, clients, total, out = a["audience"], 0.0, 0.0 if wait else -a["launch_cost"], []
+    left, clients, total, out = [ch["audience"] for ch in a["channels"]], 0.0, -a["launch_cost"], []
     for t in range(1, months + 1):
-        contacts = min(left, a["contacts_month"] * min(1.0, max(0, t - wait) / max(1.0, a["ramp_months"])))
-        left -= contacts
-        new = contacts * a["conversion"]
-        clients = clients * (1 - a["churn"]) + new
-        flow = clients * (a["price"] - a["variable_cost"]) - a["fixed_cost"] - contacts * a["cost_contact"] - new * a["cost_client"] - (a["launch_cost"] / wait if t <= wait else 0)
+        pace, new, spent, hours = min(1.0, max(0, t - wait) / max(1.0, a["ramp_months"])), 0.0, 0.0, 0.0
+        for i, ch in enumerate(a["channels"]):
+            contacts = min(left[i], ch["contacts_month"] * pace)
+            left[i] -= contacts
+            won = contacts * ch["conversion"]
+            new += won
+            spent += contacts * ch["cost_contact"] + won * ch["cost_client"]
+            hours += contacts * ch["hours_contact"]
+        clients = clients * (1 - a["churn"]) + new * a["stay"]
+        flow = clients * (a["price"] - a["variable_cost"]) + new * (a["price_once"] - a["cost_once"]) - spent - (a["fixed_cost"] if t > wait else a["launch_monthly"])
         total += flow
-        out.append({"new": new, "clients": clients, "flow": flow, "total": total})
+        out.append({"new": new, "clients": clients, "flow": flow, "total": total, "hours": hours + new * a["hours_once"] + clients * a["hours_client"]})
     return out
 
 
@@ -41,31 +68,30 @@ def total_by_cohorts(a, months):
     """The second calculation: sums every monthly cohort over its life, sharing no code with simulate()."""
     margin, keep, ramp = a["price"] - a["variable_cost"], 1 - a["churn"], max(1.0, a["ramp_months"])
     wait, whole = round(a["launch_months"]), int(max(1.0, a["ramp_months"]))
+    selling = max(0, months - wait)
 
-    def contacted(k):  # everybody contacted in the first k months of sales
+    def contacted(ch, k):  # everybody contacted in the first k months of sales
         n = min(k, whole)
-        return min(a["audience"], a["contacts_month"] * (n * (n + 1) / 2 / ramp + max(0, k - whole)))
+        return min(ch["audience"], ch["contacts_month"] * (n * (n + 1) / 2 / ramp + max(0, k - whole)))
 
-    total = -a["launch_cost"] * (min(1, months / wait) if wait else 1) - a["fixed_cost"] * months
-    for start in range(1, months - wait + 1):
-        size = contacted(start) - contacted(start - 1)
-        life = months - wait - start + 1
+    total = -a["launch_cost"] - a["launch_monthly"] * min(wait, months) - a["fixed_cost"] * selling
+    for start in range(1, selling + 1):
+        life = selling - start + 1
         kept = life if keep == 1 else (1 - keep**life) / (1 - keep)
-        total += size * (a["conversion"] * (margin * kept - a["cost_client"]) - a["cost_contact"])
+        client = a["price_once"] - a["cost_once"] + a["stay"] * margin * kept
+        for ch in a["channels"]:
+            size = contacted(ch, start) - contacted(ch, start - 1)
+            total += size * (ch["conversion"] * (client - ch["cost_client"]) - ch["cost_contact"])
     return total
 
 
 def npv(a, months, rate_year, path=None):
     r = (1 + rate_year) ** (1 / 12)
-    return (0 if round(a["launch_months"]) else -a["launch_cost"]) + sum(m["flow"] / r**t for t, m in enumerate(path or simulate(a, months), 1))
+    return -a["launch_cost"] + sum(m["flow"] / r**t for t, m in enumerate(path or simulate(a, months), 1))
 
 
 def money_needed(a, path):
-    return max(0.0, 0.0 if round(a["launch_months"]) else a["launch_cost"], -min(m["total"] for m in path))
-
-
-def cac(a):
-    return a["cost_contact"] / a["conversion"] + a["cost_client"] if a["conversion"] else None
+    return max(0.0, a["launch_cost"], -min(m["total"] for m in path))
 
 
 def break_even(path):
@@ -74,60 +100,38 @@ def break_even(path):
     return bad + 1 if bad < len(path) else None
 
 
-def served_year(path):
-    """The most different clients served in any twelve months: old ones at the start and everybody new since."""
-    most = 0
-    for end in range(min(12, len(path)), len(path) + 1):
-        before = path[end - 13] if end > 12 else None
-        old = before["clients"] if before and before["clients"] > before["new"] * (1 + 1e-9) else 0
-        most = max(most, old + sum(m["new"] for m in path[max(0, end - 12):end]))
-    return most
+def planned(a):
+    """The same plan with as many clients as it hopes for: they are the ones who need the market and the hours."""
+    return {**a, "channels": [{**ch, "conversion": ch["conversion"] / ch.get("sure", 1)} for ch in a["channels"]]}
 
 
-def fails(a, m, profit, customers=None):
+def fails(a, m, customers=None, hours=None):
     """Every reason why these numbers do not make a business within the mandate. Nothing left: the numbers hold."""
-    path, margin, out = simulate(a, m["horizon_months"]), a["price"] - a["variable_cost"], []
-    if margin <= 0:
+    months, rate, out = m["horizon_months"], m["discount_rate_year"], []
+    path, value, full = simulate(a, months), ltv(a, months, rate), simulate(planned(a), months)
+    if value <= 0:
         return ["клиент приносит меньше, чем стоит"]
-    price_of_client = cac(a)
-    if price_of_client is None or (price_of_client and margin / max(a["churn"], 1e-9) < m["min_ltv_cac"] * price_of_client):
+    if any(cac(ch) is None or value < m["min_ltv_cac"] * cac(ch) for ch in a["channels"]):
         out.append(f"доход с клиента меньше {m['min_ltv_cac']} цен привлечения")
     if money_needed(a, path) > m["max_ask"]:
         out.append("нужно больше денег, чем есть")
-    if npv(a, m["horizon_months"], m["discount_rate_year"], path) < 0:
+    if npv(a, months, rate, path) < 0:
         out.append("стоимость бизнеса ниже нуля")
-    month = break_even(path)
-    if month is None or month > m["max_break_even_months"]:
-        out.append("поздно выходит в плюс или уходит обратно в минус")
-    if sum(x["flow"] for x in path[-12:]) < profit:
-        out.append("канал не даёт нужной прибыли в год")
-    sold = sum(x["new"] for x in path)
-    if customers is not None and (sold > customers or max(served_year(path), sold if a["churn"] == 1 else 0) > customers * m["max_market_share"]):
-        out.append("нужно больше клиентов, чем можно взять на рынке")
+    if sum(x["flow"] for x in path[-12:]) < m.get("min_profit_year", 0):
+        out.append("нет нужной прибыли в год")
+    if customers is not None and sum(x["new"] for x in full) > customers * (1 + 1e-9):
+        out.append("нужно больше клиентов, чем есть на рынке")
+    if hours is not None and max(x["hours"] for x in full) > hours * (1 + 1e-9):
+        out.append("не хватает своих часов на продажи и работу")
     return out
 
 
-def worsen(a, k):
-    """Everything goes wrong at once by the factor k."""
-    out = {n: a[n] * k if INPUTS[n][1] > 0 else a[n] / k for n in INPUTS}
-    out["churn"], out["conversion"] = min(1.0, out["churn"]), min(1.0, out["conversion"])
-    return out
-
-
-def margin_of_safety(a, m, profit, customers=None):
-    """How many times worse everything may get at once while the numbers still hold; below 1 they do not hold now."""
-    holds = lambda i: not fails(worsen(a, i / 100), m, profit, customers)
-    if holds(100):
-        return next((i - 1 for i in range(101, 501) if not holds(i)), 500) / 100
-    return next((i for i in range(99, 0, -1) if holds(i)), 0) / 100
-
-
-def edges(value, low, high):
-    """The ends of a triangle in which `low` and `high` are passed in one case out of ten each, as the plan means them."""
+def edges(value, low, high, q):
+    """The ends of a triangle in which `low` and `high` are passed with the chance `q` each."""
     left, right = value - low, high - value
     u, w = left, right
     for _ in range(80):
-        u, w = (left + (0.1 * u * (u + w)) ** 0.5 if left else 0.0), (right + (0.1 * w * (u + w)) ** 0.5 if right else 0.0)
+        u, w = (left + (q * u * (u + w)) ** 0.5 if left else 0.0), (right + (q * w * (u + w)) ** 0.5 if right else 0.0)
     return value - u, value + w
 
 
@@ -136,79 +140,136 @@ def quantile(values, q):
     return s[min(len(s) - 1, int(q * len(s)))]
 
 
-def breaking_value(base, key, months, rate):
-    """The value of one input at which NPV reaches zero while the others hold; None if it never does up to 1000x."""
-    worse = INPUTS[key][1]
-    good, bad = base[key], (0.0 if worse < 0 else (1.0 if key == "churn" else base[key] * 1000))
-    if npv(base, months, rate) <= 0 or npv({**base, key: bad}, months, rate) > 0:
+def scaled(a, key, k):
+    """The same plan with one number k times as large; a number of the channels changes in all of them."""
+    top = 1.0 if key in SHARES else math.inf
+    if key in OWN:
+        return {**a, key: min(top, a[key] * k)}
+    return {**a, "channels": [{**ch, key: min(top, ch[key] * k)} for ch in a["channels"]]}
+
+
+def switching(a, key, holds):
+    """How many times this number has to get worse for the plan to stop passing while the others stay; None: it never does."""
+    base = [a[key]] if key in OWN else [ch[key] for ch in a["channels"]]
+    good, bad = 1.0, 0.0 if INPUTS[key][1] < 0 else 1000.0
+    if not any(base) or not holds(a) or holds(scaled(a, key, bad)):
         return None
-    for _ in range(60):
+    for _ in range(40):
         mid = (good + bad) / 2
-        good, bad = (mid, bad) if npv({**base, key: mid}, months, rate) > 0 else (good, mid)
+        good, bad = (mid, bad) if holds(scaled(a, key, mid)) else (good, mid)
     return good
 
 
 def a_size(a, months):
     """The order of the money that moves, so the tolerance fits a dollar and a billion alike."""
-    return a["launch_cost"] + months * (a["fixed_cost"] + a["contacts_month"] * (a["cost_contact"] + a["conversion"] * (a["cost_client"] + months * (a["price"] + a["variable_cost"])))) or 1.0
+    client = a["price_once"] + a["cost_once"] + months * (a["price"] + a["variable_cost"])
+    return a["launch_cost"] + months * (a["launch_monthly"] + a["fixed_cost"] + sum(ch["contacts_month"] * (ch["cost_contact"] + ch["conversion"] * (ch["cost_client"] + client)) for ch in a["channels"])) or 1.0
 
 
 def collapse(values, horizon):
-    """From the numbers of a plan, the steps of its funnel apart, to the inputs of the model."""
-    a = {k: v for k, v in values.items() if k in INPUTS}
-    a["conversion"] = 1.0
+    """From the flat numbers of a plan (`0:step:name` is a step of the first channel) to the inputs of the model."""
+    a, channels = {k: values[k] for k in OWN}, {}
     for k, v in values.items():
-        if k.startswith("step:"):
-            a["conversion"] *= v
-    if "flow" in values:  # so many people appear in the channel every month
-        a["contacts_month"], a["audience"] = min(a["contacts_month"], values["flow"]), values["flow"] * horizon
+        if ":" in k:
+            i, name = k.split(":", 1)
+            channels.setdefault(int(i), {})[name] = v
+    a["channels"] = []
+    for i in sorted(channels):
+        c = channels[i]
+        ch = {k: c[k] for k in CHANNEL if k != "conversion"}
+        ch["conversion"] = math.prod(v for k, v in c.items() if k.startswith("step:"))
+        if c.get("monthly"):  # so many people appear in the channel every month
+            ch["contacts_month"], ch["audience"] = min(ch["contacts_month"], ch["audience"]), ch["audience"] * horizon
+        a["channels"].append(ch)
     return a
 
 
-def build(spec, m, profit, customers):
-    """`spec`: every number of the plan with its value, worst and best. `customers`: how many of them can be reached."""
+def direction(name):
+    last = name.split(":", 1)[-1]
+    return -1 if last.startswith("step:") else INPUTS[last][1]
+
+
+def corrected(a, grades, m):
+    """Optimism bias: costs, times and hours grow by the grade of their own source, and the income shrinks by the worst
+    grade among everything it is made of. The income is one product, so the guidance corrects it once: the price by the
+    grade of the price, and what is left of the correction by the number of buyers.
+    """
+    share = lambda k: m["grade_correction"][grades[k] - 1] if grades.get(k) else 0
+    out = {k: v * (1 + share(k)) if INPUTS[k][1] > 0 and k != "churn" else v for k, v in a.items() if k != "channels"}
+    if share("launch_months"):
+        out["launch_months"] = math.ceil(out["launch_months"] - 1e-9)  # a month that has begun is paid
+    less = 1 - max([share(k) for k in ("price_once", "price")])
+    sure = min(1.0, (1 - max([share(k) for k in grades if gain(k)], default=0)) / less)
+    out["price_once"], out["price"] = out["price_once"] * less, out["price"] * less
+    out["channels"] = [{k: v * (1 + share(f"{i}:{k}")) if CHANNEL[k][1] > 0 else v for k, v in ch.items()} for i, ch in enumerate(a["channels"])]
+    for ch in out["channels"]:
+        ch["conversion"], ch["sure"] = ch["conversion"] * sure, sure
+    return out
+
+
+def gain(name):
+    """Is this one of the numbers the income is made of?"""
+    return name == "churn" or not name.endswith(":monthly") and direction(name) < 0
+
+
+def scenarios(spec, m, change=lambda a: a, raw=False):
+    """Monte Carlo: the plans that come out when every number moves inside the error of its source."""
+    ends = {}
+    for k, x in spec.items():
+        v, e = float(x["value"]), m["grade_error"][x["grade"] - 1] if x.get("grade") else 0
+        named = [float(x[n]) for n in ("worst", "best") if n in x]
+        lo, hi = edges(v, min([v * (1 - e), *named]), max([v * (1 + e), *named]), m["bounds_percentile"])
+        share = k in SHARES or ":step:" in k
+        ends[k] = max(0.0, lo), min(1.0, hi) if share else hi
+    grades, rnd = {} if raw else {k: x.get("grade") for k, x in spec.items()}, random.Random(1)
+    for _ in range(m["monte_carlo_runs"]):
+        one = {k: lo if lo == hi else rnd.triangular(lo, hi, float(spec[k]["value"])) for k, (lo, hi) in ends.items()}
+        yield change(corrected(collapse(one, m["horizon_months"]), grades, m))
+
+
+def ask(spec, m, change=lambda a: a, raw=False):
+    """The money that is enough in as many scenarios as the rules want."""
+    return quantile([money_needed(a, simulate(a, m["horizon_months"])) for a in scenarios(spec, m, change, raw)], m["funding_confidence"])
+
+
+def build(spec, m, customers=None, hours=None):
+    """`spec`: every number of the plan by its flat name: value, grade of its source, and bounds if they are wider."""
     months, rate = m["horizon_months"], m["discount_rate_year"]
-    base = collapse({k: float(x["value"]) for k, x in spec.items()}, months)
+    base = corrected(collapse({k: float(x["value"]) for k, x in spec.items()}, months), {k: x.get("grade") for k, x in spec.items()}, m)
     path = simulate(base, months)
     if abs(path[-1]["total"] - total_by_cohorts(base, months)) > 1e-9 * a_size(base, months):
         raise AssertionError("два независимых расчёта модели не сошлись")
-    ends = {}
-    for k, x in spec.items():
-        lo, hi = edges(float(x["value"]), *sorted((float(x["worst"]), float(x["best"]))))
-        ends[k] = (max(1e-6 if k == "churn" else 0.0, lo), min(1.0, hi) if k == "churn" or k.startswith("step:") else hi)
-    rnd, paths, needs, values = random.Random(1), [], [], []
-    for _ in range(m["monte_carlo_runs"]):
-        one = {}
-        for k, x in spec.items():
-            lo, hi = ends[k]
-            one[k] = lo if lo == hi else rnd.triangular(lo, hi, float(x["value"]))
-        a = collapse(one, months)
+    paths, needs, values = [], [], []
+    for a in scenarios(spec, m):
         run = simulate(a, months)
         paths.append([x["total"] for x in run])
         needs.append(money_needed(a, run))
         values.append(npv(a, months, rate, run))
-    margin, price_of_client = base["price"] - base["variable_cost"], cac(base)
     r = lambda x, n=6: None if x is None else float(f"{x:.{n}g}")
+    value, worth, money = ltv(base, months, rate), npv(base, months, rate, path), quantile(needs, m["funding_confidence"])
+    contacts, won = sum(ch["contacts_month"] for ch in base["channels"]), sum(ch["contacts_month"] * ch["conversion"] for ch in base["channels"])
+    price_of_client = sum(ch["contacts_month"] * (ch["cost_contact"] + ch["conversion"] * ch["cost_client"]) for ch in base["channels"]) / won if won else None
     return {
-        "margin": r(margin),
-        "conversion": r(base["conversion"]),
-        "contacts_month": r(base["contacts_month"]),
-        "new_clients": r(base["contacts_month"] * base["conversion"]),
+        "margin": r(base["price"] - base["variable_cost"]),
+        "margin_once": r(base["price_once"] - base["cost_once"]),
+        "conversion": r(won / contacts) if contacts else None,
+        "contacts_month": r(contacts),
+        "new_clients": r(won),
         "cac": r(price_of_client),
-        "ltv": r(margin / base["churn"]),
-        "ltv_cac": r(margin / base["churn"] / price_of_client) if price_of_client else None,
-        "payback_months": r(price_of_client / margin) if margin > 0 and price_of_client is not None else None,
+        "ltv": r(value),
+        "ltv_cac": r(value / price_of_client) if price_of_client else None,
         "break_even_month": break_even(path),
-        "ask": r(quantile(needs, m["funding_confidence"])),
-        "npv_base": r(npv(base, months, rate, path)),
+        "ask": r(money),
+        "npv_base": r(worth),
         "npv_p10": r(quantile(values, 0.1)),
         "npv_p50": r(quantile(values, 0.5)),
         "npv_p90": r(quantile(values, 0.9)),
+        "index": r(worth / money) if money else None,
         "loss_probability": r(sum(v < 0 for v in values) / len(values)),
         "profit_year": r(sum(x["flow"] for x in path[-12:])),
+        "clients_all": r(sum(x["new"] for x in path)),
         "clients_end": r(path[-1]["clients"]),
-        "clients_year": r(served_year(path)),
-        "safety": margin_of_safety(base, m, profit, customers),
+        "hours_most": r(max(x["hours"] for x in simulate(planned(base), months))),
         "path": {q: [r(quantile([p[t] for p in paths], x)) for t in range(months)] for q, x in (("p10", 0.1), ("p50", 0.5), ("p90", 0.9))},
-        "breaking": {k: r(breaking_value(base, k, months, rate)) for k in INPUTS},
+        "switching": {k: r(switching(base, k, lambda a: not fails(a, m, customers, hours))) for k in INPUTS},
     }
