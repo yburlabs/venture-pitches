@@ -40,6 +40,9 @@ def touched(root):
     (root / "pitch.svg").touch()
     return plan.Plan(root)
 
+# The budget of the tests is their own: the owner may change config/mandates/start.json at any time.
+plan.MANDATES["start"] = {**plan.MANDATES["start"], "max_ask": 1000, "min_profit_year": 12000}
+
 
 class PlanTest(unittest.TestCase):
     def broken(self, words, change=lambda d: None, **kw):
