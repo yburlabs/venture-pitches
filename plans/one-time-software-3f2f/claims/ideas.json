@@ -1,0 +1,677 @@
+[
+ {
+  "id": "rs-base",
+  "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 57172,
+  "grade": 2
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "hosting-price",
+  "text": "Малый сервер: от 4 долларов в месяц.",
+  "quote": "Droplets Starting at $4 /month",
+  "url": "https://www.digitalocean.com/pricing",
+  "publisher": "DigitalOcean",
+  "published": "2026-12",
+  "value": 4,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "rate-usd",
+  "text": "Курс на 23.12.2026: 1 доллар это 110,3209 динара.",
+  "quote": "USD 840 САД 1 110,3209",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 110.3209,
+  "grade": 1
+ },
+ {
+  "id": "paddle-fee",
+  "text": "Комиссия Paddle: 5% и 50 центов с платежа.",
+  "quote": "5% + 50¢ per Checkout transaction",
+  "url": "https://www.paddle.com/pricing",
+  "publisher": "Paddle",
+  "published": "2026-12",
+  "value": 0.05,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "paddle-countries",
+  "text": "Paddle работает с продавцами программ из любой страны, кроме перечисленных; Сербии в списке нет.",
+  "quote": "Paddle works with software businesses anywhere in the world with the exception of the unsupported countries listed below.",
+  "url": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+  "archive_url": "https://web.archive.org/web/20260610005908id_/https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+  "publisher": "Paddle",
+  "published": "2026-12"
+ },
+ {
+  "id": "seo-visit",
+  "text": "На сайте бухгалтерской фирмы заявку оставляют 2,6–2,7% посетителей из поиска.",
+  "quote": "Organic search visitors from SEO convert at about 2.6% to 2.7%",
+  "url": "https://www.progeektech.com/post/realistic-website-conversion-rate-accounting-firm-2026",
+  "publisher": "ProGeekTech",
+  "published": "2026-08",
+  "value": 0.026,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "seo-close",
+  "text": "Из заявок, пришедших из поиска, покупают 14,6%.",
+  "quote": "SEO and organic convert at about 14.6%",
+  "url": "https://www.webtonic.io/blog/tax-accounting-marketing-attribution-statistics",
+  "publisher": "Webtonic",
+  "published": "2026-10",
+  "value": 0.146,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "upwork-hire",
+  "text": "Из откликов на Upwork наймом кончаются 3–7%.",
+  "quote": "an Upwork proposal-to-hire rate of 3–7% is structurally normal",
+  "url": "https://wf.gigradar.io/blog/win-rate-calculator",
+  "publisher": "GigRadar",
+  "published": "2026-06",
+  "value": 0.03,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "upwork-bid",
+  "text": "Отклик на Upwork стоит 2,25 доллара: медиана 1040 откликов за месяц, большая часть у одного агентства.",
+  "quote": "Across 1,040 proposals the median asked 15 Connects, $2.25, and nothing asked more than 27.",
+  "url": "https://www.upsight.fyi/blog/upwork-connects-per-proposal",
+  "publisher": "Upsight",
+  "published": "2026-11",
+  "value": 2.25,
+  "grade": 4
+ },
+ {
+  "id": "upwork-fee",
+  "text": "Upwork берёт с исполнителя от 0 до 15% оплаты по договору.",
+  "quote": "The fee ranges from 0% to 15% per contract",
+  "url": "https://support.upwork.com/hc/en-us/articles/211062538",
+  "publisher": "Upwork",
+  "published": "2026-12",
+  "value": 0.15,
+  "grade": 2,
+  "scale": 0.01,
+  "archive_url": "https://web.archive.org/web/20261220015547/https://support.upwork.com/hc/en-us/articles/211062538"
+ },
+ {
+  "id": "upwork-rs",
+  "text": "Upwork выводит деньги на счёт в банке Сербии: от 5 до 10 000 долларов за раз.",
+  "quote": "Serbia Minimum: $5 USD Limit: $10,000 USD",
+  "url": "https://support.upwork.com/hc/en-us/articles/211060578-What-are-the-fees-limits-and-timing-of-Direct-to-Local-Bank-payments",
+  "publisher": "Upwork",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261223022119/https://support.upwork.com/hc/en-us/articles/211060578-What-are-the-fees-limits-and-timing-of-Direct-to-Local-Bank-payments"
+ },
+ {
+  "id": "mail-direct",
+  "text": "Из адресатов холодных писем купили 0,006%, один из 17 788.",
+  "quote": "Became a paying customer 7 0.006% 17,788",
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "value": 6e-05,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "payout-swift",
+  "text": "За банковский перевод посредники удерживают обычно 10–50 долларов.",
+  "quote": "These fees typically range from $10 to $50",
+  "url": "https://docs.apify.com/actors/monetize/monthly-payouts.md",
+  "publisher": "Apify",
+  "published": "2026-12",
+  "value": 50,
+  "grade": 2
+ },
+ {
+  "id": "hours-98",
+  "text": "Автор 98 инструментов тратит на них 15–20 часов в неделю.",
+  "quote": "98 Actors at 15 to 20 hours per week",
+  "url": "https://blog.apify.com/building-98-actors-on-apify-store/",
+  "publisher": "Apify Blog, рассказ автора",
+  "published": "2026-07",
+  "value": 20,
+  "grade": 3
+ },
+ {
+  "id": "steam-owners",
+  "text": "Платной программой Wallpaper Engine в Steam владеют от 20 до 50 млн человек. Взята нижняя граница.",
+  "quote": "Owners : 20,000,000 .. 50,000,000",
+  "url": "https://steamspy.com/app/431960",
+  "publisher": "SteamSpy",
+  "published": "2026-12",
+  "value": 20000000,
+  "grade": 4,
+  "critical": true,
+  "confirmed_by": "steam-copies"
+ },
+ {
+  "id": "steam-copies",
+  "text": "Другая оценка по той же программе: продано около 41,6 млн копий.",
+  "quote": "has sold about 41,625,840 copies",
+  "url": "https://steam-revenue-calculator.com/app/431960/wallpaper-engine",
+  "publisher": "Steam Revenue Calculator",
+  "published": "2026-12",
+  "value": 41625840,
+  "grade": 4
+ },
+ {
+  "id": "steam-price",
+  "text": "Wallpaper Engine стоит 4,99 доллара один раз.",
+  "quote": "Price $4.99 Reviews 867,205",
+  "url": "https://steam-revenue-calculator.com/app/431960/wallpaper-engine",
+  "publisher": "Steam Revenue Calculator",
+  "published": "2026-12",
+  "value": 4.99,
+  "grade": 4
+ },
+ {
+  "id": "steam-ratio",
+  "text": "На один отзыв в Steam приходится около 30 продаж, обычно от 20 до 55. Оценка сделана по играм.",
+  "quote": "put that ratio at about 30, with a typical range of 20–55",
+  "url": "https://gamacharts.com/tools/revenue-calculator",
+  "publisher": "GamaCharts",
+  "published": "2026-12",
+  "value": 30,
+  "grade": 5
+ },
+ {
+  "id": "steam-ratio-2",
+  "text": "Второй источник советует те же 30 и сам называет число рабочим, а не итогом исследования.",
+  "quote": "is a working figure from Steam Page Analyzer, not a research finding",
+  "url": "https://www.steampageanalyzer.com/blog/steam-review-to-sales-multiplier",
+  "publisher": "Steam Page Analyzer",
+  "published": "2026-06"
+ },
+ {
+  "id": "steam-ratio-old",
+  "text": "Измеренная медиана по 237 играм: 58 продаж на отзыв, для игр 2020 года 38.",
+  "quote": "for games launched in 2020 specifically, the median was just 38x",
+  "url": "https://www.steampageanalyzer.com/blog/steam-review-to-sales-multiplier",
+  "publisher": "Steam Page Analyzer",
+  "published": "2026-06",
+  "value": 38,
+  "grade": 5
+ },
+ {
+  "id": "steam-net",
+  "text": "Союз игровой индустрии Сербии: из цены 20 долларов автору до налогов Сербии остаётся около 7, это 35%.",
+  "quote": "$20 × 0.7 (Steam) × 0.7 (regional pricing) × 0.8 (launch discount) × 0.95 (refunds) × 0.94 (withholding tax) ≈ $7",
+  "url": "https://sga.rs/en/news/steam-101-from-first-account-to-first-year-of-sales-a-guide-for-indie-developers/",
+  "publisher": "Serbian Games Association",
+  "published": "2026-09",
+  "value": 7,
+  "grade": 4
+ },
+ {
+  "id": "steam-serbia",
+  "text": "Steam работает с авторами из Сербии и удерживает 30% с продаж покупателям в США: договора о двойном налоге нет.",
+  "quote": "Since Serbia and the US do not have a double taxation avoidance treaty, Valve is required to pay a 30% tax on our behalf for every copy sold to a US customer",
+  "url": "https://sga.rs/en/news/steam-101-from-first-account-to-first-year-of-sales-a-guide-for-indie-developers/",
+  "publisher": "Serbian Games Association",
+  "published": "2026-09",
+  "value": 0.3,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "steam-fee",
+  "text": "За каждую новую программу Steam берёт 100 долларов.",
+  "quote": "pay a $100 USD (or equivalent) fee for each new app",
+  "url": "https://partner.steamgames.com/doc/gettingstarted/appfee",
+  "publisher": "Valve",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "steam-fee-back",
+  "text": "Эти 100 долларов возвращают после 1000 долларов выручки программы.",
+  "quote": "recoupable in the payment made after your product has at least $1,000.00 Adjusted Gross Revenue",
+  "url": "https://partner.steamgames.com/doc/gettingstarted/appfee",
+  "publisher": "Valve",
+  "published": "2026-12",
+  "value": 1000,
+  "grade": 2
+ },
+ {
+  "id": "steam-wait",
+  "text": "Между оплатой сбора и выпуском проходит не меньше 21 дня.",
+  "quote": "A 21-day waiting period between when you paid the app fee and when you can release that game",
+  "url": "https://partner.steamgames.com/doc/gettingstarted/onboarding",
+  "publisher": "Valve",
+  "published": "2026-12",
+  "value": 21,
+  "grade": 2
+ },
+ {
+  "id": "steam-pay",
+  "text": "Steam платит до 30-го числа месяца, следующего за продажами.",
+  "quote": "We pay out by the 30th of the month following sales.",
+  "url": "https://partner.steamgames.com/doc/finance/payments_salesreporting/faq",
+  "publisher": "Valve",
+  "published": "2026-12",
+  "value": 30,
+  "grade": 2
+ },
+ {
+  "id": "steam-swift",
+  "text": "За пределы США Steam платит переводом SWIFT в долларах.",
+  "quote": "outside the US are via USD SWIFT wire",
+  "url": "https://partner.steamgames.com/doc/finance/payments_salesreporting/faq",
+  "publisher": "Valve",
+  "published": "2026-12"
+ },
+ {
+  "id": "steam-refund",
+  "text": "Steam возвращает деньги за покупку в течение 14 дней.",
+  "quote": "within fourteen days of purchase",
+  "url": "https://store.steampowered.com/steam_refunds/",
+  "publisher": "Valve",
+  "published": "2026-12"
+ },
+ {
+  "id": "as-share",
+  "text": "AppSumo оставляет автору 25% чистой выручки, пока она не дошла до 50 000 долларов, потом 30–50%.",
+  "quote": "$0 $50,000 25% $50,000.01 $100,000 30%",
+  "url": "https://appsumo.com/partner-terms/radar-agreement/",
+  "publisher": "AppSumo",
+  "published": "2026-12",
+  "value": 0.25,
+  "grade": 2,
+  "scale": 0.01
+ },
+ {
+  "id": "as-share-own",
+  "text": "С новых для AppSumo покупателей, которых автор привёл сам, ему остаётся 90%.",
+  "quote": "Ninety percent (90%) of Net Revenue from new AppSumo Customers",
+  "url": "https://appsumo.com/partner-terms/radar-agreement/",
+  "publisher": "AppSumo",
+  "published": "2026-12",
+  "value": 0.9,
+  "grade": 2,
+  "scale": 0.01
+ },
+ {
+  "id": "as-refund",
+  "text": "AppSumo обещает покупателю возврат денег в течение 60 дней.",
+  "quote": "AppSumo generally offers AppSumo Customers a 60-day money-back guarantee",
+  "url": "https://appsumo.com/partner-terms/radar-agreement/",
+  "publisher": "AppSumo",
+  "published": "2026-12",
+  "value": 60,
+  "grade": 2
+ },
+ {
+  "id": "as-pay",
+  "text": "Продажи месяца, без возвратов, AppSumo выплачивает в первую неделю месяца через 60 дней после его конца.",
+  "quote": "Sales from one month, minus refunds, are paid in the first week of the month 60 days after that month ends.",
+  "url": "https://help.appsumo.com/article/101-partner-payments",
+  "publisher": "AppSumo",
+  "published": "2026-12",
+  "value": 60,
+  "grade": 2
+ },
+ {
+  "id": "as-ramp",
+  "text": "AppSumo платит через Ramp, переводом в долларах, в том числе международным.",
+  "quote": "Through Ramp, by ACH, domestic wire or international wire.",
+  "url": "https://help.appsumo.com/article/101-partner-payments",
+  "publisher": "AppSumo",
+  "published": "2026-12"
+ },
+ {
+  "id": "ramp-serbia",
+  "text": "Сербия есть в списке стран, куда Ramp отправляет переводы.",
+  "quote": "Saudi Arabia, Senegal, Serbia, Seychelles",
+  "url": "https://support.ramp.com/hc/en-us/articles/10593954538259-International-transfers-on-Ramp-Bill-Pay",
+  "publisher": "Ramp",
+  "published": "2026-12"
+ },
+ {
+  "id": "as-accept",
+  "text": "AppSumo о своём отборе: проходят около 10%.",
+  "quote": "Many enter, few survive (about 10%).",
+  "url": "https://sell.appsumo.com/p/quality-standards",
+  "publisher": "AppSumo",
+  "published": "2026-12",
+  "value": 0.1,
+  "grade": 2,
+  "scale": 0.01
+ },
+ {
+  "id": "as-accept-2",
+  "text": "Сторонний каталог называет те же 10% заявок.",
+  "quote": "about 10% of applicants are accepted",
+  "url": "https://www.gappsy.com/directories/appsumo/",
+  "publisher": "Gappsy",
+  "published": "2026-12",
+  "value": 0.1,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "as-wait",
+  "text": "Срока ответа на заявку AppSumo не называет.",
+  "quote": "We'd rather give you a live status than a turnaround time we might miss.",
+  "url": "https://sell.appsumo.com/p/faq",
+  "publisher": "AppSumo",
+  "published": "2026-12"
+ },
+ {
+  "id": "as-wait-case",
+  "text": "Один автор ждал, пока AppSumo назначит запуск, больше трёх месяцев.",
+  "quote": "for us that was 3+ months",
+  "url": "https://blastra.io/blog/appsumo-launch-lessons/",
+  "publisher": "Blastra, рассказ автора 2pr.io",
+  "published": "2026-06",
+  "value": 3,
+  "grade": 3
+ },
+ {
+  "id": "as-tier",
+  "text": "Каждая новинка начинает со ступени Radar, выше её поднимает сам магазин.",
+  "quote": "Every new listing starts on Radar. Moving to Launchpad or Select is our call.",
+  "url": "https://sell.appsumo.com/p/faq",
+  "publisher": "AppSumo",
+  "published": "2026-12"
+ },
+ {
+  "id": "as-real",
+  "text": "Магазин берёт программу, у которой уже есть настоящие клиенты и посетители из поиска.",
+  "quote": "with real customers and organic traffic to your website",
+  "url": "https://appsumo.com/partner-terms/listing-policy",
+  "publisher": "AppSumo",
+  "published": "2026-12"
+ },
+ {
+  "id": "as-web",
+  "text": "Программе для компьютера нужна версия в браузере.",
+  "quote": "it needs a version that works in a web browser",
+  "url": "https://appsumo.com/partner-terms/listing-policy",
+  "publisher": "AppSumo",
+  "published": "2026-12"
+ },
+ {
+  "id": "as-refund-case",
+  "text": "У одной программы за 19 долларов вернули 145 кодов из 507.",
+  "quote": "sold 507 codes and 145 were refunded",
+  "url": "https://scout7.ai/academy/launch/should-you-do-an-appsumo-lifetime-deal",
+  "publisher": "Scout7",
+  "published": "2026-09",
+  "value": 145,
+  "grade": 4
+ },
+ {
+  "id": "as-server-case",
+  "text": "Автор другой программы: выручку распродажи за два года съели сервер и данные.",
+  "quote": "got consumed by server and data costs within two years",
+  "url": "https://scout7.ai/academy/launch/should-you-do-an-appsumo-lifetime-deal",
+  "publisher": "Scout7",
+  "published": "2026-09"
+ },
+ {
+  "id": "as-falls",
+  "text": "Выручка AppSumo за два года упала вдвое.",
+  "quote": "AppSumo's revenue has declined 50% over the past two years",
+  "url": "https://ppc.land/appsumos-revenue-crashes-50-as-lifetime-deal-model-faces-existential-crisis/",
+  "publisher": "PPC Land",
+  "published": "2026-02",
+  "value": 0.5,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "server-ai",
+  "text": "Расчётный пример: покупатель с функцией ИИ на сервере автора стоит 3,50 доллара в месяц.",
+  "quote": "$3.50 cost to serve per active month",
+  "url": "https://aajconsult.com/blog/lifetime-deals-appsumo-b2b-saas",
+  "publisher": "AAJ Consult",
+  "published": "2026-10",
+  "value": 3.5,
+  "grade": 5
+ },
+ {
+  "id": "server-plain",
+  "text": "Там же: без ИИ, но на сервере автора, 1,10 доллара в месяц.",
+  "quote": "50% share, no AI feature $39.50 $1.10",
+  "url": "https://aajconsult.com/blog/lifetime-deals-appsumo-b2b-saas",
+  "publisher": "AAJ Consult",
+  "published": "2026-10",
+  "value": 1.1,
+  "grade": 5
+ },
+ {
+  "id": "server-support",
+  "text": "Там же: из этих денег ответы покупателям 0,50 доллара, сервер, хранение и письма 0,60.",
+  "quote": "hosting, storage and email $0.60; support time $0.50",
+  "url": "https://aajconsult.com/blog/lifetime-deals-appsumo-b2b-saas",
+  "publisher": "AAJ Consult",
+  "published": "2026-10",
+  "value": 0.6,
+  "grade": 5
+ },
+ {
+  "id": "cc-fee",
+  "text": "Envato с 1 июля 2026 года оставляет себе 50% цены в CodeCanyon.",
+  "quote": "Since July 1, 2026, Envato keeps 50% of every CodeCanyon sale",
+  "url": "https://appdonia.com/blog/sell-php-scripts-on-codecanyon",
+  "publisher": "AppDonia, продавец скриптов",
+  "published": "2026-12",
+  "value": 0.5,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "cc-sales",
+  "text": "397 новых скриптов PHP за год дали в CodeCanyon 5505 продаж.",
+  "quote": "Combined sales across all 397 5,505",
+  "url": "https://appdonia.com/blog/sell-php-scripts-on-codecanyon",
+  "publisher": "AppDonia, продавец скриптов",
+  "published": "2026-12",
+  "value": 5505,
+  "grade": 4
+ },
+ {
+  "id": "cc-kept",
+  "text": "Авторам этих скриптов осталось около 113 000 долларов.",
+  "quote": "Kept by authors after the buyer fee and Envato's 50% About $113,000",
+  "url": "https://appdonia.com/blog/sell-php-scripts-on-codecanyon",
+  "publisher": "AppDonia, продавец скриптов",
+  "published": "2026-12",
+  "value": 113000,
+  "grade": 4
+ },
+ {
+  "id": "cc-median",
+  "text": "Половина новых скриптов продалась не больше пяти раз и дала автору около 89 долларов.",
+  "quote": "the median script sold 5 copies and kept its author about $89",
+  "url": "https://appdonia.com/blog/sell-php-scripts-on-codecanyon",
+  "publisher": "AppDonia, продавец скриптов",
+  "published": "2026-12",
+  "value": 5,
+  "grade": 4
+ },
+ {
+  "id": "cc-zero",
+  "text": "14% новых скриптов не продались ни разу.",
+  "quote": "Scripts with zero sales 55 of 397 (14%)",
+  "url": "https://appdonia.com/blog/sell-php-scripts-on-codecanyon",
+  "publisher": "AppDonia, продавец скриптов",
+  "published": "2026-12",
+  "value": 55,
+  "grade": 4
+ },
+ {
+  "id": "cc-authors",
+  "text": "Эти скрипты выпустили 122 автора, это 3,3 скрипта на автора в год.",
+  "quote": "Median kept per author (122 authors) About $280",
+  "url": "https://appdonia.com/blog/sell-php-scripts-on-codecanyon",
+  "publisher": "AppDonia, продавец скриптов",
+  "published": "2026-12",
+  "value": 122,
+  "grade": 4
+ },
+ {
+  "id": "gum-fee",
+  "text": "Gumroad берёт 10% и 50 центов, а с покупателей из своего каталога 30%.",
+  "quote": "10% + $0.50 Per transaction for all sales through your profile",
+  "url": "https://gumroad.com/pricing",
+  "publisher": "Gumroad",
+  "published": "2026-12",
+  "value": 0.1,
+  "grade": 2,
+  "scale": 0.01
+ },
+ {
+  "id": "gum-serbia",
+  "text": "Gumroad платит на счёт в банке Сербии от 3000 динаров.",
+  "quote": "Serbia RSD (min 3,000)",
+  "url": "https://gumroad.com/help/article/13-getting-paid",
+  "publisher": "Gumroad",
+  "published": "2026-12",
+  "value": 3000,
+  "grade": 2
+ },
+ {
+  "id": "gum-sales",
+  "text": "35% товаров Gumroad с открытым счётчиком продались не больше 10 раз.",
+  "quote": "35% of Gumroad products with a measured sales count sold 10 copies or fewer",
+  "url": "https://insightraider.com/en/answers/can-you-make-a-living-on-gumroad",
+  "publisher": "InsightRaider",
+  "published": "2026-05",
+  "value": 0.35,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "unity-fee",
+  "text": "Unity Asset Store оставляет автору 70%.",
+  "quote": "You retain 70% of all revenue earned.",
+  "url": "https://assetstore.unity.com/publishing/publish-and-sell-assets",
+  "publisher": "Unity",
+  "published": "2026-12",
+  "value": 0.7,
+  "grade": 2,
+  "scale": 0.01
+ },
+ {
+  "id": "blender-fee",
+  "text": "Магазин дополнений Blender (Superhive) оставляет автору 70%, с платным тарифом 80–90%.",
+  "quote": "70% (Free) / 80% (Pro) / 90% (Ultimate)",
+  "url": "https://digiliner.org/blender-market-review/",
+  "publisher": "Digiliner",
+  "published": "2026-12",
+  "value": 0.7,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "blender-flat",
+  "text": "Автор дополнений Blender: пользователей всё больше, а продажи стоят или падают.",
+  "quote": "the number of users keeps growing while the number of sales is either flat or declining",
+  "url": "https://autotroph.com/the-blender-creator-economy-is-breaking-lets-start-talking-about-it",
+  "publisher": "Autotroph",
+  "published": "2026-02"
+ },
+ {
+  "id": "other-ltd",
+  "text": "PitchGround и SaaS Mantra больше не продают пожизненный доступ.",
+  "quote": "When we checked, none of them was selling third-party deals any more.",
+  "url": "https://launchit.fast/alternatives/appsumo",
+  "publisher": "LaunchIt",
+  "published": "2026-11"
+ },
+ {
+  "id": "other-mirror",
+  "text": "DealMirror обещает автору до 70%.",
+  "quote": "DealMirror Up to 70% (terms apply)",
+  "url": "https://dev.to/tombakerbuilds/appsumo-alternatives-for-saas-founders-2026-401",
+  "publisher": "DEV Community, обзор магазинов",
+  "published": "2026-12",
+  "value": 0.7,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "once-free",
+  "text": "37signals продавала чат для своего сервера за 299 долларов один раз, а в 2026 году отдала его бесплатно.",
+  "quote": "and 37signals made Campfire and its sibling apps free and open source",
+  "url": "https://dev.to/joncphillips/pay-once-1e5c",
+  "publisher": "DEV Community",
+  "published": "2026-12"
+ },
+ {
+  "id": "kit-price",
+  "text": "Заготовка сервиса ShipFast стоит 199 долларов один раз.",
+  "quote": "( $199 or $249 or $299 )",
+  "url": "https://shipfa.st/",
+  "publisher": "ShipFast",
+  "published": "2026-12",
+  "value": 199,
+  "grade": 2
+ },
+ {
+  "id": "pace-90",
+  "text": "Один человек с агентами за год выпустил больше 90 небольших мобильных программ. Доход не назван.",
+  "quote": "What I Learned Shipping 90+ Mobile Apps with AI Coding Agents",
+  "url": "https://wpnews.pro/news/what-i-learned-shipping-90-mobile-apps-with-ai-coding-agents",
+  "publisher": "WPNews, рассказ автора",
+  "published": "2026-08",
+  "value": 90,
+  "grade": 5
+ }
+]
