@@ -27,21 +27,27 @@ jobs:
             echo "Изменение плана трогает файлы вне plans/ (они выше). Правила меняют отдельным PR."
             exit 1
           fi
-      - name: Every plan, by the rules of main
-        run: |
-          rules=.
-          if [ -n "$GITHUB_BASE_REF" ] && git cat-file -e "origin/$GITHUB_BASE_REF:tools/plan.py" 2>/dev/null; then
-            git worktree add -q "$RUNNER_TEMP/rules" "origin/$GITHUB_BASE_REF"
-            rules="$RUNNER_TEMP/rules"
-          fi
-          PLANS_ROOT="$PWD" python3 "$rules/tools/plan.py" check
-      - name: Quotes of the changed plans stand at their sources
+      - name: The changed plans, by the rules of main, with every new quote found at its source
         if: github.event_name == 'pull_request'
         run: |
-          rules="$RUNNER_TEMP/rules"; [ -d "$rules" ] || rules=.
+          rules="$RUNNER_TEMP/rules"
+          git worktree add -q "$rules" "origin/$GITHUB_BASE_REF"
           plans=$(git diff --name-only --diff-filter=ACMR "origin/$GITHUB_BASE_REF...HEAD" -- plans | cut -d/ -f1,2 | sort -u | grep -v gitkeep || true)
-          for p in $plans; do PLANS_ROOT="$PWD" python3 "$rules/tools/plan.py" check "$p" --online || bad=1; done
+          for p in $plans; do BASE_ROOT="$rules" PLANS_ROOT="$PWD" python3 "$rules/tools/plan.py" check "$p" --online || bad=1; done
           exit "${bad:-0}"
+  describe:
+    if: github.event_name == 'pull_request' && github.event.action == 'opened'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pull-requests: write
+    steps:
+      - name: A pull request says only what it changes in this repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: ${{ github.event.pull_request.title }}
+        run: |
+          gh pr edit "${{ github.event.number }}" --repo "$GITHUB_REPOSITORY" --body "${TITLE#Draft: }" || true
   gallery:
     if: github.event_name == 'push'
     needs: check
@@ -62,7 +68,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for attempt in 1 2 3 4 5; do
             git fetch -q origin main && git reset -q --hard origin/main
-            python3 tools/plan.py gallery
+            BASE_ROOT="$PWD" python3 tools/plan.py gallery
             git diff --quiet -- PITCHES.md && exit 0
             git commit -qm "docs: update the list of pitches" -- PITCHES.md
             git push -q origin HEAD:main && exit 0

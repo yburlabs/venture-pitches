@@ -7,7 +7,6 @@
   "funding_confidence": 0.8,
   "max_market_estimates_ratio": 2,
   "max_claim_age_months": 36,
-  "min_votes_for": 3,
   "monte_carlo_runs": 2000,
   "excluded": [
     "азартные игры",
@@ -17,5 +16,12 @@
     "медицинские изделия",
     "лицензируемые финансовые услуги"
   ],
-  "max_payback_months": 36
+  "max_payback_months": 36,
+  "max_loss_probability": 0.2,
+  "min_ideas": 30,
+  "min_angles": 5,
+  "min_channels": 3,
+  "min_price_anchors": 2,
+  "untested_spread": 2,
+  "measured_spread": 1.2
 }

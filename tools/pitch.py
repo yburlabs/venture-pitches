@@ -18,6 +18,11 @@ def num(v):
     return (s.rstrip("0").rstrip(".") or "0").replace(".", ",")
 
 
+def money(v):
+    """A plan is not exact to the cent."""
+    return num(round(v) if abs(v) >= 100 else v)
+
+
 def width(text, size):
     return sum(0.36 if c in NARROW else 0.92 if c in WIDE else 0.7 if c.isupper() else 0.585 for c in text) * size
 
@@ -49,13 +54,7 @@ class Canvas:
         return y + min(len(rows), lines) * size * 1.28
 
 
-def verdict(p, gates):
-    if gates.get("committee", {}).get("decision") != "go":
-        return "Отказ", gates.get("committee", {}).get("why", "")
-    return "Проверить спрос", gates["committee"]["why"]
-
-
-def draw(p, mandate, gates, sizes):
+def draw(p, mandate, verdict, sizes, channel, objections):
     c, m, a, t = Canvas(), p.get("model.json"), p.get("assumptions.json"), p.get("pitch.json")
     idea, comp, gtm, risks, com = (p.get(f) for f in ("idea.json", "competitors.json", "gtm.json", "risks.json", "committee.json"))
     cur = mandate["currency"]
@@ -66,9 +65,8 @@ def draw(p, mandate, gates, sizes):
     c.rect(0, 0, W, 88, MINT)
     c.text(28, 38, t["title"], 26, True, 480)
     c.text(28, 66, p.text(t["one_liner"]), 14, False, 500)
-    word, why = verdict(p, gates)
     be = m["break_even_month"]
-    for x, big, small in ((560, f"{num(m['ask'])} {cur}", "нужно денег"), (755, f"{be} мес." if be else "нет", "до выхода в плюс"), (935, num(m["ltv_cac"]) if m["ltv_cac"] else "даром", "доход к цене клиента"), (1140, word, why)):
+    for x, big, small in ((560, f"{money(m['ask'])} {cur}", "нужно денег"), (755, f"{be} мес." if be else "нет", "до выхода в плюс"), (935, num(m["ltv_cac"]) if m["ltv_cac"] else "даром", "доход к цене клиента"), (1140, verdict[0], f"запас прочности {num(m['safety'])}")):
         c.text(x, 38, big, 24, True, 280)
         c.text(x, 66, small, 14, False, 280)
     # row 1: problem, market, client economics
@@ -78,15 +76,17 @@ def draw(p, mandate, gates, sizes):
     yy = c.text(X[0], yy + 6, p.text(t["solution"]), 14, True, CW, lines=2)
     c.text(X[0], yy + 6, "Почему сейчас: " + p.text(t["why_now"]), 14, False, CW, lines=2)
     head(X[1], y, "Кто платит и сколько их")
-    need = m["clients_end"] if m["clients_end"] < 10 else round(m["clients_end"])
-    bars = [("Весь сегмент", sizes["customers"]), ("Можем достать", sizes["reachable"]), ("Будет у нас", need)]
+    need = m["clients_year"] if m["clients_year"] < 10 else round(m["clients_year"])
+    bars = [("Весь сегмент", sizes["customers"]), ("Можем достать", sizes["reachable"]), ("У нас за год", need)]
     top = max(v for _, v in bars)
     for i, (label, v) in enumerate(bars):
         yb = y + 16 + i * 27
         c.text(X[1], yb + 15, label, 14, False, 125)
         c.rect(X[1] + 130, yb + 2, 210 * v / top + 2, 17, GREEN if i == 2 else INK)
         c.text(X[1] + 352, yb + 15, num(v), 14, True, 90)
-    c.text(X[1], y + 118, f"Рынок снизу {num(sizes['bottom_up'])} {cur} в год, сверху {num(sizes['top_down'])} {cur}", 14, False, CW, lines=2)
+    cross = f"Другая оценка всех клиентов: {num(sizes['cross'])}" if sizes["cross"] else "Второй оценки рынка нет"
+    c.text(X[1], y + 118, cross, 14, False, CW)
+    c.text(X[1], y + 136, f"Прибыль в последний год плана: {num(m['profit_year'])} {cur}", 14, False, CW)
     head(X[2], y, f"Экономика клиента, {cur} в месяц")
     price, cost = a["price"]["value"], a["variable_cost"]["value"]
     for i, (label, v, fill) in enumerate((("Цена", price, INK), ("Затраты", cost, GREY), ("Остаётся", m["margin"], GREEN))):
@@ -94,9 +94,11 @@ def draw(p, mandate, gates, sizes):
         c.text(X[2], yb + 15, label, 14, False, 100)
         c.rect(X[2] + 105, yb + 2, 235 * max(0, v) / max(price, cost) + 2, 17, fill)
         c.text(X[2] + 352, yb + 15, num(v), 14, True, 90)
-    c.text(X[2], y + 118, f"Привлечь: {num(a['cac']['value'])} {cur}. Вернётся за {num(m['payback_months'] or 0)} мес. Уходит {num(a['churn']['value'] * 100)}% в месяц", 14, False, CW, lines=2)
+    c.text(X[2], y + 118, f"Канал: {channel['name']}", 14, True, CW)
+    c.text(X[2], y + 136, f"{num(m['contacts_month'])} контактов в месяц × {num(m['conversion'] * 100)}% = {num(m['new_clients'])} клиентов", 14, False, CW)
+    c.text(X[2], y + 154, f"Привлечь: {num(m['cac'])} {cur}. Уходит {num(a['churn']['value'] * 100)}% в месяц", 14, False, CW)
     # row 2: money, competitors, breaking points
-    y = 292
+    y = 302
     path = m["path"]
     allv = [v for q in path.values() for v in q] + [0]
     k, unit = next(((n, w) for n, w in ((1e9, "млрд "), (1e6, "млн "), (1e3, "тыс. ")) if max(map(abs, allv)) >= n * 10), (1, ""))
@@ -127,18 +129,21 @@ def draw(p, mandate, gates, sizes):
         for x, s in zip(cols, row):
             c.text(x, yr, p.text(str(s)), 14, i == 0, 88)
     head(X[2], y, "Когда план ломается")
-    names = {"price": "Цена", "variable_cost": "Затраты на клиента", "churn": "Уход в месяц", "cac": "Привлечь клиента", "fixed_cost": "Постоянные затраты", "new_clients": "Новых в месяц"}
+    names = {"price": "Цена", "variable_cost": "Затраты на клиента", "churn": "Уход в месяц", "conversion": "Покупают из канала", "fixed_cost": "Постоянные затраты", "contacts_month": "Контактов в месяц", "cost_contact": "Цена контакта", "audience": "Людей в канале"}
+    plan_value = {**{k: a[k]["value"] for k in ("price", "variable_cost", "churn", "fixed_cost")}, **{k: channel[k]["value"] for k in ("cost_contact", "audience")}, "conversion": m["conversion"], "contacts_month": m["contacts_month"]}
+    if channel["audience"].get("per") == "month":
+        plan_value["audience"] *= mandate["horizon_months"]
     rows = [(k, m["breaking"][k]) for k in names if m["breaking"][k] is not None]
-    rows = sorted(rows, key=lambda r: abs(r[1] - a[r[0]]["value"]) / max(1e-9, a[r[0]]["value"]))[:5]
-    show = lambda k, v: f"{num(v * 100)}%" if k == "churn" else num(v)
+    rows = sorted(rows, key=lambda r: abs(r[1] - plan_value[r[0]]) / max(1e-9, plan_value[r[0]]))[:5]
+    show = lambda k, v: f"{num(v * 100)}%" if k in ("churn", "conversion") else num(v)
     c.text(X[2] + 200, y + 26, "в плане", 13, False, 90, GREY)
     c.text(X[2] + 310, y + 26, "предел", 13, False, 90, GREY)
     for i, (k, v) in enumerate(rows):
         yr = y + 52 + i * 25
         c.line(X[2], yr - 17, X[2] + CW, yr - 17)
         c.text(X[2], yr, names[k], 14, True, 195)
-        c.text(X[2] + 200, yr, show(k, a[k]["value"]), 14)
-        c.text(X[2] + 310, yr, ("от " if k in ("price", "new_clients") else "до ") + show(k, v), 14, False, 130)
+        c.text(X[2] + 200, yr, show(k, plan_value[k]), 14)
+        c.text(X[2] + 310, yr, ("от " if k in ("price", "conversion", "contacts_month", "audience") else "до ") + show(k, v), 14, False, 130)
     # row 3: risks, stages, evidence
     y = 520
     head(X[0], y, "Риски и когда остановиться")
@@ -151,19 +156,20 @@ def draw(p, mandate, gates, sizes):
     for i, x in enumerate(gtm["milestones"][:4]):
         yr = y + 27 + i * 42
         c.line(X[1], yr - 16, X[1] + CW, yr - 16)
-        c.text(X[1], yr, f"{x['month']} мес., {num(x['share'] * m['ask'])} {cur}", 14, True, 165)
+        c.text(X[1], yr, f"{x['month']} мес., {money(x['share'] * m['ask'])} {cur}", 14, True, 165)
         c.text(X[1] + 172, yr, p.text(x["goal"]), 14, False, 268, lines=2)
     c.text(X[1], y + 204, "Кого нужно найти: " + p.text(", ".join(t["team"])), 14, False, CW, lines=2)
     head(X[2], y, "Чем это подтверждено")
     facts = len(p.claims)
-    guess = sum(1 for k in a.values() if k.get("untested"))
-    based = len(a) - guess
+    used = [*a.values(), *(channel[k] for k in ("audience", "contacts_month", "cost_contact", "cost_client")), *channel["steps"]]
+    guess = sum(1 for k in used if k.get("untested"))
+    based = len(used) - guess
     total, x = facts + based + guess, X[2]
     for n, fill, extra in ((facts, INK, ""), (based, GREEN, ""), (guess, "#fff", f'stroke="{INK}" stroke-dasharray="4 3"')):
         c.rect(x, y + 14, CW * n / total, 22, fill, extra)
         x += CW * n / total
-    yy = c.text(X[2], y + 58, f"Фактов с источником: {facts}. Допущений с фактом: {based}, без проверки: {guess}", 14, False, CW, lines=2)
-    yy = c.text(X[2], yy + 4, "Спрос не проверен на живых клиентах", 14, True, CW)
+    yy = c.text(X[2], y + 58, f"Фактов с источником: {facts}. Чисел с источником: {based}, без него: {guess}. Возражений с фактом: {objections}", 14, False, CW, lines=2)
+    yy = c.text(X[2], yy + 4, f"Держится, даже если всё сразу хуже в {num(m['safety'])} раза" if m["safety"] > 1 else "Запаса прочности нет", 14, True, CW)
     yes, no = com["for"], com["against"]
     yy = c.text(X[2], yy + 8, "За: " + p.text(t.get("best_for") or yes), 14, False, CW, lines=2)
     c.text(X[2], yy + 4, "Против: " + p.text(t.get("best_against") or no), 14, False, CW, lines=2)
