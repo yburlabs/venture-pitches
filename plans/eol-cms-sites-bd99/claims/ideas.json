@@ -151,11 +151,12 @@
  {
   "id": "d7-patches",
   "text": "Одни латки для Drupal 7 у Tag1: от 149,99 доллара в месяц за сайт, ставить их нужно самому.",
-  "quote": "pay for extended security support (Tag1 from $149.99 per site per month)",
-  "url": "https://steadyhandweb.com/guides/drupal-7-end-of-life-options/",
-  "publisher": "Steady Hand Web",
-  "published": "2026-10",
-  "value": 149.99
+  "quote": "managed by you. $149.99/month/site Month-to-month or annual, cancel at any time",
+  "url": "https://docs.tag1.com/plans/",
+  "publisher": "Tag1",
+  "published": "2026-12",
+  "value": 149.99,
+  "archive_url": "https://web.archive.org/web/20260523101748/https://docs.tag1.com/plans/"
  },
  {
   "id": "care-35",
