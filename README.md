@@ -11,7 +11,6 @@
 | Файл | Что в нём |
 |---|---|
 | [METHOD.md](METHOD.md) | этапы, методологии и пороги |
-| [setup/polymath.mjs](setup/polymath.mjs) | настройка восьми скоупов в self-hosted Polymath |
 | [LOOP.md](LOOP.md) | промпт агента, который гоняет идеи по кругу |
 | [roles/](roles/) | задание каждого скоупа |
 | [config/mandates/](config/mandates/) | бюджеты: по файлу на каждый, любая сумма и валюта |
