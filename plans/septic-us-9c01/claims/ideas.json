@@ -1,0 +1,390 @@
+[
+ {
+  "id": "us-firms-bls",
+  "text": "В США 4681 частное заведение с наёмными работниками по коду NAICS 562991 (септики и переносные туалеты), среднее за 2025 год. Без фирм без работников и без установщиков.",
+  "quote": "\"US000\",\"5\",\"562991\",\"18\",\"0\",\"2025\",\"A\",\"\",4681",
+  "url": "https://data.bls.gov/cew/data/api/2025/a/industry/562991.csv",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "published": "2026-12",
+  "value": 4681,
+  "critical": true,
+  "confirmed_by": "us-firms-cbp"
+ },
+ {
+  "id": "us-firms-cbp",
+  "text": "Перепись County Business Patterns насчитала 4054 таких заведения в 2023 году.",
+  "quote": "County Business Patterns counted 4,054 U.S. establishments with paid employees under NAICS 562991 in 2023",
+  "url": "https://naicscodes.org/code/562991-septic-tank-and-related-services/",
+  "publisher": "NAICS Codes (данные U.S. Census Bureau)",
+  "published": "2026-09",
+  "value": 4054
+ },
+ {
+  "id": "us-firms-map",
+  "text": "Продавец списков насчитал 4886 септик-фирм с живой карточкой в картах Google.",
+  "quote": "We count 4,886 septic companies with a live Google Business Profile, across 50 states",
+  "url": "https://localprospects.ai/lists/septic",
+  "publisher": "LocalProspects",
+  "published": "2026-11",
+  "value": 4886
+ },
+ {
+  "id": "us-firms-email",
+  "text": "По тому же списку почта есть у 64% фирм.",
+  "quote": "With an email (64%)",
+  "url": "https://localprospects.ai/lists/septic",
+  "publisher": "LocalProspects",
+  "published": "2026-11",
+  "value": 0.64,
+  "scale": 0.01
+ },
+ {
+  "id": "us-firms-wide",
+  "text": "Вместе с фирмами без работников и фирмами переносных туалетов их больше 9000 (2019 год, по отраслевому союзу PSAI).",
+  "quote": "the total number of companies in the U.S. that provide septic services and/or portable toilets has increased nearly 25% to more than 9,000",
+  "url": "https://www.pumper.com/online_exclusives/2022/02/the-unexpected-delights-of-a-portable-sanitation-career_sc_002j6",
+  "publisher": "COLE Publishing (Pumper)",
+  "published": "2022-02",
+  "value": 9000,
+  "why_old": "Более новой общей оценки с фирмами без работников не нашли. Расчёт на этом числе не стоит."
+ },
+ {
+  "id": "tx-firms-bls",
+  "text": "В Техасе 408 частных заведений с работниками по тому же коду (2025).",
+  "quote": "\"48000\",\"5\",\"562991\",\"58\",\"0\",\"2025\",\"A\",\"\",408",
+  "url": "https://data.bls.gov/cew/data/api/2025/a/industry/562991.csv",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "published": "2026-12",
+  "value": 408
+ },
+ {
+  "id": "tx-licenses",
+  "text": "В Техасе 8336 лицензий и регистраций по септикам (On-site Sewage Facilities) на 2024 финансовый год. Это все классы, один человек может держать несколько.",
+  "quote": "On-site Sewage Facilities: 8,336",
+  "url": "https://cdn.fs.pathlms.com/1wkzRlSyS42emRjSVrG5?cache=true&dl=true",
+  "publisher": "Texas Commission on Environmental Quality",
+  "published": "2025-05",
+  "value": 8336
+ },
+ {
+  "id": "tx-holders",
+  "text": "Из них действующих лицензий пяти основных классов 4235 (выгрузка из базы TCEQ, октябрь 2026); учеников и техников тут нет.",
+  "quote": "A free, independent list of 4,235 current TCEQ on-site sewage facility (OSSF) license holders",
+  "url": "https://texassepticinspectors.com/",
+  "publisher": "Texas Septic Inspectors",
+  "published": "2026-10",
+  "value": 4235
+ },
+ {
+  "id": "households",
+  "text": "Больше каждого пятого дома в США с септиком или малой общей системой.",
+  "quote": "More than one in five households in the U.S. depend on individual septic",
+  "url": "https://www.epa.gov/septic/about-septic-systems",
+  "publisher": "U.S. Environmental Protection Agency",
+  "published": "2026-12"
+ },
+ {
+  "id": "price-footbridge",
+  "text": "Сайт, местное SEO, отзывы и учёт клиентов для септик-фирмы продают за 249 долларов в месяц.",
+  "quote": "review management, CRM, and a dedicated consultant. $249/mo. No contracts.",
+  "url": "https://www.footbridgemedia.com/who-we-help/septic-marketing-seo/suffolk-county-ny",
+  "publisher": "Footbridge Media",
+  "published": "2026-12",
+  "value": 249
+ },
+ {
+  "id": "price-septicleads",
+  "text": "Сайт для септик-фирмы по подписке: 300 долларов в месяц.",
+  "quote": "Septic Website Plan $300 / month",
+  "url": "https://septicleads.com/",
+  "publisher": "SepticLeads",
+  "published": "2026-12",
+  "value": 300
+ },
+ {
+  "id": "price-augernaut",
+  "text": "SEO для септик-фирмы от 400 долларов в месяц.",
+  "quote": "Septic SEO starts at $400/mo. Management fee only.",
+  "url": "https://augernaut.com/septic-seo/",
+  "publisher": "Augernaut",
+  "published": "2026-12",
+  "value": 400
+ },
+ {
+  "id": "price-lifted",
+  "text": "Другое агентство берёт за местное SEO 800 долларов в месяц.",
+  "quote": "Published pricing: Local SEO $800/mo",
+  "url": "https://liftedwebsites.com/septic-seo/",
+  "publisher": "Lifted Websites",
+  "published": "2026-12",
+  "value": 800
+ },
+ {
+  "id": "price-skyfield",
+  "text": "SEO и видимость в ответах ИИ продают септик-фирмам одним пакетом, от 1500 долларов в месяц.",
+  "quote": "SEO and GEO plans start at $1,500 per month",
+  "url": "https://skyfielddigital.com/industries/septic-solutions/",
+  "publisher": "Skyfield Digital",
+  "published": "2026-12",
+  "value": 1500
+ },
+ {
+  "id": "churn-seo",
+  "text": "У услуг SEO в среднем уходит 6,84% клиентов в месяц (все отрасли, не только септики).",
+  "quote": "SEO Services 6.84% 57.3% 14.6 months",
+  "url": "https://focus-digital.co/average-marketing-agency-churn/",
+  "publisher": "Focus Digital",
+  "published": "2026-12",
+  "value": 0.0684,
+  "scale": 0.01
+ },
+ {
+  "id": "price-enlightened",
+  "text": "Ведение Google Ads для септик-фирмы: 695 долларов в месяц или 18% бюджета.",
+  "quote": "Management is $695 a month or 18% of ad spend, whichever is greater",
+  "url": "https://enlightened-media.com/google-ads-for-septic-services/",
+  "publisher": "Enlightened Media",
+  "published": "2026-12",
+  "value": 695
+ },
+ {
+  "id": "price-zonic-ads",
+  "text": "Дополнительная кампания Google Ads у агентства для септик-фирм: 150-300 долларов в месяц.",
+  "quote": "Additional Google Ads Campaign Management $150 – $300 Per month",
+  "url": "https://www.zonicllc.com/services/septic-marketing-agency",
+  "publisher": "Zonic Media",
+  "published": "2026-12",
+  "value": 300
+ },
+ {
+  "id": "churn-ppc",
+  "text": "У услуг платной рекламы в среднем уходит 8,22% клиентов в месяц.",
+  "quote": "Paid Advertising (PPC) 8.22%",
+  "url": "https://focus-digital.co/average-marketing-agency-churn/",
+  "publisher": "Focus Digital",
+  "published": "2026-12",
+  "value": 0.0822,
+  "scale": 0.01
+ },
+ {
+  "id": "price-assistant",
+  "text": "Удалённый помощник для сантехнической фирмы на полный день: от 1000 долларов в месяц.",
+  "quote": "Virtual Assistant From $1,000 per month, full-time",
+  "url": "https://hire-ua.com/industries/plumbing/",
+  "publisher": "HireUA",
+  "published": "2026-12",
+  "value": 1000
+ },
+ {
+  "id": "records-fee",
+  "text": "Копии разрешения и схемы септика округа Техаса выдают бесплатно или за 10-25 долларов.",
+  "quote": "Some counties charge a small fee ($10-$25) for copies.",
+  "url": "https://www.texassepticguide.com/learn/how-to-find-septic-tank-location",
+  "publisher": "Texas Septic Guide",
+  "published": "2026-12",
+  "value": 25
+ },
+ {
+  "id": "seo-new-pages",
+  "text": "Только 1,74% новых страниц за год попадают в первую десятку Google.",
+  "quote": "Only 1.74% of newly published pages rank in the top 10 within a year",
+  "url": "https://ahrefs.com/blog/how-long-does-it-take-to-rank/",
+  "publisher": "Ahrefs",
+  "published": "2025-05",
+  "value": 0.0174,
+  "scale": 0.01
+ },
+ {
+  "id": "price-septichub",
+  "text": "Программу для септик-фирм продают от 99 долларов в месяц.",
+  "quote": "$99/mo Standard (up to 1,000 properties), $149/mo Professional (2,500)",
+  "url": "https://getsepticsoftware.com/best-septic-software",
+  "publisher": "GetSepticSoftware",
+  "published": "2026-09",
+  "value": 99
+ },
+ {
+  "id": "price-septiccycle",
+  "text": "Другая программа для септик-фирм: 149 долларов в месяц за фирму.",
+  "quote": "$149 /mo Per company · Unlimited users",
+  "url": "https://septiccycle.com/pricing",
+  "publisher": "SepticCycle",
+  "published": "2026-12",
+  "value": 149
+ },
+ {
+  "id": "price-laycor",
+  "text": "Программа с напоминаниями об откачке есть и за 49 долларов в месяц.",
+  "quote": "Everything else in Laycor is included in the $49 plan",
+  "url": "https://www.laycor.com/solutions/septic-service-software",
+  "publisher": "Laycor",
+  "published": "2026-12",
+  "value": 49
+ },
+ {
+  "id": "price-exam",
+  "text": "Пробный тест к экзамену установщика в Техасе продают за 15,49 доллара.",
+  "quote": "PDF only $15.49",
+  "url": "https://www.stuvia.com/en-us/doc/10243257/septic-exam-practice-texas-ossf-installer-test-septic-licensing-study-guide-plumbing-certification-wastewater-test-questions-septic-system-installer-tceq-exam-prep-trade-school-materials-septic-installation-manual-exam-flashcards",
+  "publisher": "Stuvia",
+  "published": "2026-12",
+  "value": 15.49
+ },
+ {
+  "id": "churn-software",
+  "text": "У подписок с выручкой 25-100 долларов с клиента медианный отток 7,1% в месяц.",
+  "quote": "$25-$100 7.1% 7.0% 5.7%",
+  "url": "https://chartmogul.com/benchmarks/",
+  "publisher": "ChartMogul",
+  "published": "2026-11",
+  "value": 0.071,
+  "scale": 0.01
+ },
+ {
+  "id": "mail-meeting",
+  "text": "Холодные письма фирмам: встреча в среднем с 1,1% адресатов.",
+  "quote": "Meeting booked rate < 0.3% 1.1% 2% 3.5%+",
+  "url": "https://www.revenueboost.net/blog/cold-email-statistics-2026",
+  "publisher": "Revenue Boost",
+  "published": "2026-04",
+  "value": 0.011,
+  "scale": 0.01
+ },
+ {
+  "id": "mail-meeting-low",
+  "text": "Другое исследование 28 400 адресатов: медиана 0,34% встреч.",
+  "quote": "0.34% Median meeting-booked rate",
+  "url": "https://visionary-marketing.co.uk/blog/b2b-cold-email-statistics-2026",
+  "publisher": "Visionary Marketing",
+  "published": "2026-04",
+  "value": 0.0034,
+  "scale": 0.01
+ },
+ {
+  "id": "close-rate",
+  "text": "У программ для малого и среднего бизнеса после показа покупают 15-25% (не услуги: замера для услуг не нашли).",
+  "quote": "mid-market and SMB products range from 15–25%",
+  "url": "https://www.artisangrowthstrategies.com/blog/b2b-saas-demo-to-close-rate-benchmarks-2026",
+  "publisher": "Artisan Growth Strategies",
+  "published": "2026-12",
+  "value": 0.15,
+  "scale": 0.01
+ },
+ {
+  "id": "paypal-rs",
+  "text": "PayPal по своей документации работает в Сербии: получать и выводить деньги можно.",
+  "quote": "Serbia Send, receive, and withdraw RS",
+  "url": "https://developer.paypal.com/docs/payouts/standard/reference/country-feature/",
+  "publisher": "PayPal",
+  "published": "2026-12"
+ },
+ {
+  "id": "paypal-law",
+  "text": "Нацбанк Сербии: по закону о валютных операциях резидент может получать платежи из-за границы за товары и услуги через эмитента электронных денег.",
+  "quote": "rezidenti mogu obavljati platni promet sa inostranstvom i preko izdavaoca elektronskog novca radi plaćanja i naplate po osnovu elektronske kupoprodaje robe i usluga",
+  "url": "https://www.nbs.rs/sr/scripts/showcontent/index.html?id=9879&konverzija=no",
+  "publisher": "Народный банк Сербии",
+  "published": "2016-07",
+  "why_old": "Разъяснение действующей статьи 32 закона, более нового ответа банка не нашли."
+ },
+ {
+  "id": "paypal-fee",
+  "text": "Комиссия PayPal за платёж от покупателя вне Европы: 5,39% (плюс фиксированная часть).",
+  "quote": "PayPal charges 5.39 percent to receive payments from buyers outside Europe",
+  "url": "https://alidropship.com/ai-dropshipping-in-serbia/",
+  "publisher": "AliDropship",
+  "published": "2026-09",
+  "value": 0.0539,
+  "scale": 0.01
+ },
+ {
+  "id": "paddle-countries",
+  "text": "Paddle работает с продавцами программ из любой страны, кроме перечисленных; Сербии в списке нет.",
+  "quote": "Paddle works with software businesses anywhere in the world with the exception of the unsupported countries listed below.",
+  "url": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+  "publisher": "Paddle",
+  "published": "2026-12"
+ },
+ {
+  "id": "paddle-no-services",
+  "text": "Paddle не подходит тем, чьё главное предложение это услуги людей.",
+  "quote": "If your company’s primary offering is human services (such as consultation, support, or design services)",
+  "url": "https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle",
+  "publisher": "Paddle",
+  "published": "2026-12"
+ },
+ {
+  "id": "paddle-fee",
+  "text": "Комиссия Paddle: 5% и 50 центов с платежа.",
+  "quote": "5% + 50¢ per Checkout transaction",
+  "url": "https://www.paddle.com/pricing",
+  "publisher": "Paddle",
+  "published": "2026-12",
+  "value": 0.05,
+  "scale": 0.01
+ },
+ {
+  "id": "rs-base",
+  "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 57172
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100
+ },
+ {
+  "id": "hosting-price",
+  "text": "Малый сервер: от 4 долларов в месяц.",
+  "quote": "Droplets Starting at $4 /month",
+  "url": "https://www.digitalocean.com/pricing",
+  "publisher": "DigitalOcean",
+  "published": "2026-12",
+  "value": 4
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007
+ },
+ {
+  "id": "rate-usd",
+  "text": "Курс на 23.12.2026: 1 доллар это 110,3209 динара.",
+  "quote": "USD 840 САД 1 110,3209",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 110.3209
+ }
+]
