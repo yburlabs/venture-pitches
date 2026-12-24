@@ -11,7 +11,7 @@
 | Файл | Что в нём |
 |---|---|
 | [METHOD.md](METHOD.md) | этапы, методологии и пороги |
-| [LOOP.md](LOOP.md) | промпт агента, который гоняет идеи по кругу |
+| [/new-pitch](.claude/skills/new-pitch/SKILL.md) | команда Claude Code: одна новая идея от поиска до питча в чате |
 | [roles/](roles/) | задание каждого скоупа |
 | [config/mandates/](config/mandates/) | бюджеты: по файлу на каждый, любая сумма и валюта |
 | [config/rules.json](config/rules.json) | пороги, общие для всех бюджетов |

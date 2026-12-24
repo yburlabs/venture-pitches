@@ -23,7 +23,7 @@ jobs:
         if: github.event_name == 'pull_request'
         run: |
           changed=$(git diff --name-only "origin/$GITHUB_BASE_REF...HEAD")
-          if echo "$changed" | grep -q '^plans/' && echo "$changed" | grep -vE '^(plans/|PITCHES\.md$)'; then
+          if echo "$changed" | grep -q '^plans/' && echo "$changed" | grep -vE '^plans/'; then
             echo "Изменение плана трогает файлы вне plans/ (они выше). Правила меняют отдельным PR."
             exit 1
           fi
@@ -42,3 +42,30 @@ jobs:
           plans=$(git diff --name-only --diff-filter=ACMR "origin/$GITHUB_BASE_REF...HEAD" -- plans | cut -d/ -f1,2 | sort -u | grep -v gitkeep || true)
           for p in $plans; do PLANS_ROOT="$PWD" python3 "$rules/tools/plan.py" check "$p" --online || bad=1; done
           exit "${bad:-0}"
+  gallery:
+    if: github.event_name == 'push'
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    concurrency:
+      group: gallery
+      cancel-in-progress: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: The list of pitches, from the plans on main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 tools/plan.py gallery
+            git diff --quiet -- PITCHES.md && exit 0
+            git commit -qm "docs: update the list of pitches" -- PITCHES.md
+            git push -q origin HEAD:main && exit 0
+            sleep $((attempt * 3))
+          done
+          exit 1

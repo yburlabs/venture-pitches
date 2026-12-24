@@ -3,7 +3,8 @@
   python3 tools/plan.py check [plans/<slug> ...] [--online]   every rule; --online also finds each quote at its source
   python3 tools/plan.py status plans/<slug>                   the stage and the gate decisions, as JSON
   python3 tools/plan.py model plans/<slug>                    writes model.json
-  python3 tools/plan.py pitch plans/<slug>                    writes pitch.svg and PITCHES.md
+  python3 tools/plan.py pitch plans/<slug>                    writes pitch.svg
+  python3 tools/plan.py gallery                               writes PITCHES.md (CI does it on main, never a plan)
 A gate that says "kill" is a good result and passes the check. Only a broken rule fails it.
 """
 import datetime
@@ -415,7 +416,7 @@ def gallery():
             shown.append(f"## {title}\n\n{'Проверить спрос' if dead is None else 'Отказ'}: {g['committee']['why']}\n\n![{title}](plans/{d.name}/pitch.svg)\n")
         elif dead:
             rows.append(f"| {title} | {dead[0]} | {dead[1]['why']} |")
-    out = "# Питчи\n\nФайл собирает `tools/plan.py pitch`.\n\n" + "\n".join(shown)
+    out = "# Питчи\n\nФайл собирает CI после каждого слияния.\n\n" + "\n".join(shown)
     if rows:
         out += "\n## Остановлены раньше\n\n| Идея | Этап | Причина |\n|---|---|---|\n" + "\n".join(rows) + "\n"
     return out
@@ -448,9 +449,11 @@ def main(args):
         (p.dir / "pitch.svg").touch()
         svg, problems = pitch.draw(p, p.m, gates(p), market_sizes(p))
         (p.dir / "pitch.svg").write_text(svg)
-        (ROOT / "PITCHES.md").write_text(gallery())
         print("\n".join(problems + p.errors) or "экран собран")
         return 1 if problems or p.errors else 0
+    if cmd == "gallery":
+        (ROOT / "PITCHES.md").write_text(gallery())
+        return 0
     print(__doc__)
     return 2
 
