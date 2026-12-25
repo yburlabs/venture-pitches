@@ -468,11 +468,12 @@
  },
  {
   "id": "limit-60",
-  "text": "Правило Horizon Europe: обычно не больше 60 000 евро одному получателю в одном проекте. Предела на все проекты сразу в этой памятке нет.",
-  "quote": "This maximum amount is specified in the call conditions (normally not more than 60 000 EUR, unless a higher amount is necessary",
-  "url": "https://www.ffg.at/sites/default/files/allgemeine_downloads/europaeische_und_internationale_programme/HE%20RF/NCP-Meetings/03_FSTP.pdf",
-  "publisher": "FFG",
-  "published": "2025-06",
+  "text": "Правило грантов ЕС, в том числе Horizon Europe: обычно не больше 60 000 евро одному получателю в одном проекте, вызов может поднять предел. Предела на все проекты сразу в разделе о таких выплатах нет.",
+  "quote": "normally up to EUR 60 000 per recipient, but higher amounts are possible if necessary for the objectives of the action",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/aga_en.pdf",
+  "archive_url": "https://web.archive.org/web/20261222150911id_/https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/aga_en.pdf",
+  "publisher": "European Commission",
+  "published": "2026-11",
   "value": 60000,
   "grade": 2
  },
