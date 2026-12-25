@@ -220,17 +220,6 @@
   "grade": 3
  },
  {
-  "id": "hire-avg",
-  "text": "Другой издатель: средняя вероятность, что площадка примет человека, 6,8%.",
-  "quote": "the average of every platform we can measure: 6.8%",
-  "url": "https://aitraining.jobs/platforms/ranking",
-  "publisher": "AITraining.jobs",
-  "published": "2026-12",
-  "value": 0.068,
-  "scale": 0.01,
-  "grade": 3
- },
- {
   "id": "pass-afterquery",
   "text": "AfterQuery: отбор прошли 41 из 2859 человек из стран не с высоким доходом.",
   "quote": "it has passed 93 of 2,658 living in high-income economies at its screen, and 41 of 2,859 living elsewhere",
