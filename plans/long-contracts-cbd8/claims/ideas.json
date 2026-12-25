@@ -1,0 +1,701 @@
+[
+ {
+  "id": "long-jobs",
+  "text": "Upwork, май 2026: 690 объявлений «full stack developer» на срок больше шести месяцев. Это объявления за один месяц, а не разные фирмы.",
+  "quote": "More than 6 months 690",
+  "url": "https://www.upwatcher.io/market/full-stack-developer/",
+  "publisher": "Upwatcher",
+  "published": "2026-06",
+  "value": 690,
+  "grade": 3,
+  "critical": true,
+  "confirmed_by": "web-jobs"
+ },
+ {
+  "id": "web-jobs",
+  "text": "Upwork, август 2026: 6792 объявления о веб-разработке любой длины, в январе 2025 было 18 998. Второе число (44,3) это отклики на заказ с наймом. Дольше шести месяцев 17,7% (long-slice), это около 1200 в месяц.",
+  "quote": "Web Development 18,998 6,792 24.1 44.3",
+  "url": "https://uphunt.io/blog/upwork-software-development-jobs-2026-data",
+  "publisher": "UpHunt",
+  "published": "2026-12",
+  "value": 6792,
+  "grade": 3
+ },
+ {
+  "id": "web-proposals",
+  "text": "Upwork, веб-разработка, август 2026: 44,3 отклика на заказ, где кого-то наняли.",
+  "quote": "Web Development 18,998 6,792 24.1 44.3",
+  "url": "https://uphunt.io/blog/upwork-software-development-jobs-2026-data",
+  "publisher": "UpHunt",
+  "published": "2026-12",
+  "value": 44.3,
+  "grade": 3
+ },
+ {
+  "id": "data-proposals",
+  "text": "Upwork, данные и аналитика: 35,2 отклика на заказ с наймом.",
+  "quote": "Data Science & Analytics went from 19.1 to 35.2 proposals per hired job",
+  "url": "https://uphunt.io/blog/upwork-software-development-jobs-2026-data",
+  "publisher": "UpHunt",
+  "published": "2026-12",
+  "value": 35.2,
+  "grade": 3
+ },
+ {
+  "id": "ai-proposals",
+  "text": "Upwork, функции с ИИ: 476 заказов в августе 2026 и 53,3 отклика на заказ с наймом.",
+  "quote": "AI Apps & Integration 602 476 21.1 53.3",
+  "url": "https://uphunt.io/blog/upwork-software-development-jobs-2026-data",
+  "publisher": "UpHunt",
+  "published": "2026-12",
+  "value": 53.3,
+  "grade": 3
+ },
+ {
+  "id": "soft-fall",
+  "text": "Upwork, разработка: с января по сентябрь 2025 года 408 702 объявления, за те же месяцы 2026 года 250 920.",
+  "quote": "408,702 to 250,920",
+  "url": "https://uphunt.io/blog/upwork-software-development-jobs-2026-data",
+  "publisher": "UpHunt",
+  "published": "2026-12",
+  "value": 250920,
+  "grade": 3
+ },
+ {
+  "id": "long-share",
+  "text": "Upwork, все виды работ: объявлений на срок больше шести месяцев за год стало меньше на 2,3%: 168 954 за первое полугодие 2026 года, год назад 172 849.",
+  "quote": "More than 6 months 172,849 168,954 -2.3%",
+  "url": "https://uphunt.io/blog/upwork-long-term-clients-2026-data",
+  "publisher": "UpHunt",
+  "published": "2026-08",
+  "value": 2.3,
+  "grade": 3
+ },
+ {
+  "id": "long-slice",
+  "text": "Upwork, все виды работ: заказы дольше шести месяцев составляют 17,7% объявлений, год назад 14,6%.",
+  "quote": "long-term jobs went from 14.6% of the feed to 17.7%",
+  "url": "https://uphunt.io/blog/upwork-long-term-clients-2026-data",
+  "publisher": "UpHunt",
+  "published": "2026-08",
+  "value": 17.7,
+  "grade": 3
+ },
+ {
+  "id": "long-part",
+  "text": "Там же: 69,8% почасовых объявлений это неполная неделя.",
+  "quote": "among hourly postings, 69.8% are part-time in H1 2026",
+  "url": "https://uphunt.io/blog/upwork-long-term-clients-2026-data",
+  "publisher": "UpHunt",
+  "published": "2026-08",
+  "value": 0.698,
+  "grade": 3,
+  "scale": 0.01
+ },
+ {
+  "id": "long-advice",
+  "text": "Там же, мнение автора: на бирже реалистичны два-три долгих договора на часть недели, а не один на полную.",
+  "quote": "The realistic long-term win on Upwork is not one full-time contract. It is two or three part-time clients on 6+ month engagements",
+  "url": "https://uphunt.io/blog/upwork-long-term-clients-2026-data",
+  "publisher": "UpHunt",
+  "published": "2026-08"
+ },
+ {
+  "id": "year-junior",
+  "text": "Год назад, Upwork, все виды работ: 106 485 объявлений для начинающих, теперь 75 268.",
+  "quote": "Entry-Level 106,485 75,268 -29.3%",
+  "url": "https://uphunt.io/blog/is-upwork-getting-harder-for-beginners-2026",
+  "publisher": "UpHunt",
+  "published": "2026-07",
+  "value": 106485,
+  "grade": 3
+ },
+ {
+  "id": "year-middle",
+  "text": "Год назад, там же: 776 179 объявлений для обычного уровня, теперь 634 951, меньше на 18,2%.",
+  "quote": "Intermediate 776,179 634,951 -18.2%",
+  "url": "https://uphunt.io/blog/is-upwork-getting-harder-for-beginners-2026",
+  "publisher": "UpHunt",
+  "published": "2026-07",
+  "value": 18.2,
+  "grade": 3
+ },
+ {
+  "id": "us-only",
+  "text": "Upwork: только для исполнителей из США закрыты 5,7% заказов по разработке.",
+  "quote": "Web, Mobile & Software Dev: 5.7%",
+  "url": "https://uphunt.io/blog/upwork-us-only-jobs-2026-data",
+  "publisher": "UpHunt",
+  "published": "2026-10",
+  "value": 0.057,
+  "grade": 3,
+  "scale": 0.01
+ },
+ {
+  "id": "rate-full",
+  "text": "Upwork, «full stack developer», май 2026: медиана 25 долларов в час в объявлениях. Это не выплаты.",
+  "quote": "$25 /hr Median hourly rate (n=2,158)",
+  "url": "https://www.upwatcher.io/market/full-stack-developer/",
+  "publisher": "Upwatcher",
+  "published": "2026-06",
+  "value": 25,
+  "grade": 3
+ },
+ {
+  "id": "budget-full",
+  "text": "Там же: медиана твёрдой цены 300 долларов за проект.",
+  "quote": "$300 Median fixed budget (n=2,145)",
+  "url": "https://www.upwatcher.io/market/full-stack-developer/",
+  "publisher": "Upwatcher",
+  "published": "2026-06",
+  "value": 300,
+  "grade": 3
+ },
+ {
+  "id": "rate-ai",
+  "text": "Upwork, метка AI, май 2026: медиана 28 долларов в час в объявлениях.",
+  "quote": "$28 /hr Median hourly rate (n=2,254)",
+  "url": "https://www.upwatcher.io/market/ai/",
+  "publisher": "Upwatcher",
+  "published": "2026-06",
+  "value": 28,
+  "grade": 3
+ },
+ {
+  "id": "long-ai",
+  "text": "Там же: 758 объявлений на срок больше шести месяцев.",
+  "quote": "More than 6 months 758",
+  "url": "https://www.upwatcher.io/market/ai/",
+  "publisher": "Upwatcher",
+  "published": "2026-06",
+  "value": 758,
+  "grade": 3
+ },
+ {
+  "id": "rate-python",
+  "text": "Upwork, Python, май 2026: медиана 30 долларов в час в объявлениях.",
+  "quote": "$30 /hr Median hourly rate (n=1,496)",
+  "url": "https://www.upwatcher.io/market/python/",
+  "publisher": "Upwatcher",
+  "published": "2026-06",
+  "value": 30,
+  "grade": 3
+ },
+ {
+  "id": "long-python",
+  "text": "Там же: 483 объявления на срок больше шести месяцев.",
+  "quote": "More than 6 months 483",
+  "url": "https://www.upwatcher.io/market/python/",
+  "publisher": "Upwatcher",
+  "published": "2026-06",
+  "value": 483,
+  "grade": 3
+ },
+ {
+  "id": "hire-software",
+  "text": "Upwork, веб, мобильная и другая разработка: наймом кончаются 47,3% заказов с твёрдой ценой и 24,4% почасовых; медиана откликов 17 и 26.",
+  "quote": "Web, Mobile & Software Dev 47.3% 24.4% 17 26",
+  "url": "https://uphunt.io/blog/upwork-hourly-vs-fixed-price-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-09",
+  "value": 0.244,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "upwork-fee",
+  "text": "Upwork берёт с исполнителя от 0 до 15% оплаты по договору.",
+  "quote": "The fee ranges from 0% to 15% per contract",
+  "url": "https://support.upwork.com/hc/en-us/articles/211062538",
+  "archive_url": "https://web.archive.org/web/20261220015547/https://support.upwork.com/hc/en-us/articles/211062538",
+  "publisher": "Upwork",
+  "published": "2026-12",
+  "value": 0.15,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "upwork-rs",
+  "text": "Upwork выводит деньги на счёт в банке Сербии: от 5 до 10 000 долларов за раз.",
+  "quote": "Serbia Minimum: $5 USD Limit: $10,000 USD",
+  "url": "https://support.upwork.com/hc/en-us/articles/211060578-What-are-the-fees-limits-and-timing-of-Direct-to-Local-Bank-payments",
+  "archive_url": "https://web.archive.org/web/20261223022119/https://support.upwork.com/hc/en-us/articles/211060578-What-are-the-fees-limits-and-timing-of-Direct-to-Local-Bank-payments",
+  "publisher": "Upwork",
+  "published": "2026-12"
+ },
+ {
+  "id": "upwork-ai",
+  "text": "Правило Upwork в пересказе: всегда говорить клиенту, что в работе используется ИИ.",
+  "quote": "Always disclose to clients whether you use AI-generated content or tools during a project",
+  "url": "https://beingguru.com/fiverr-and-upwork-ai-disclosure-rules-which-platform-makes-you-tell-the-client/",
+  "publisher": "Being Guru",
+  "published": "2026-10"
+ },
+ {
+  "id": "upwork-bid",
+  "text": "Отклик на Upwork стоит 2,25 доллара: медиана 1040 откликов за месяц, большая часть у одного агентства.",
+  "quote": "Across 1,040 proposals the median asked 15 Connects, $2.25, and nothing asked more than 27.",
+  "url": "https://www.upsight.fyi/blog/upwork-connects-per-proposal",
+  "publisher": "Upsight",
+  "published": "2026-11",
+  "value": 2.25,
+  "grade": 4
+ },
+ {
+  "id": "upwork-pay",
+  "text": "Почасовая работа на Upwork: деньги можно вывести примерно через десять дней после конца недели.",
+  "quote": "become available for withdrawal roughly ten days after the work week closed",
+  "url": "https://upwork-scout.com/blog/how-to-get-paid-on-upwork",
+  "publisher": "Upwork Scout",
+  "published": "2026-12"
+ },
+ {
+  "id": "upwork-ban",
+  "text": "Upwork: 24 месяца с первой встречи все платежи с клиентом идут через биржу, иначе плата за выход.",
+  "quote": "keep all work and payments with a client on the platform for 24 months",
+  "url": "https://www.raoura.com/blog/move-upwork-clients-to-direct-contracts",
+  "publisher": "raoura.com",
+  "published": "2026-07",
+  "value": 24,
+  "grade": 4
+ },
+ {
+  "id": "ad-one",
+  "text": "Вакансия через агентство: полный день, исполнителя с другими договорами не берут.",
+  "quote": "Candidates splitting time across concurrent commitments will not be a fit",
+  "url": "https://himalayas.app/jobs/api/search?employment_type=Contractor&q=Lifted%20Snowflake",
+  "publisher": "Himalayas (вакансия Lifted)",
+  "published": "2026-12"
+ },
+ {
+  "id": "ad-two",
+  "text": "Другая вакансия: подрядчик сам решает, когда работать, и может вести других клиентов.",
+  "quote": "You remain fully autonomous and may work with other clients at the same time",
+  "url": "https://himalayas.app/jobs/api/search?employment_type=Contractor&q=Represent%20Frontend%20Tech%20Lead",
+  "publisher": "Himalayas (вакансия Represent)",
+  "published": "2026-12"
+ },
+ {
+  "id": "ad-no-ai",
+  "text": "Вакансия с запретом: помощник ИИ в работе не разрешён.",
+  "quote": "no AI coding assistants in the delivery and no client data in any AI tool",
+  "url": "https://himalayas.app/jobs/api/search?employment_type=Contractor&q=Drupal%20Accessibility%20QA",
+  "publisher": "Himalayas (вакансия B-works)",
+  "published": "2026-12"
+ },
+ {
+  "id": "ad-delay",
+  "text": "Посредник платит подрядчику, когда заплатит клиент: 30 дней.",
+  "quote": "monthly invoice, paid on the same schedule the client pays us (30 days)",
+  "url": "https://himalayas.app/jobs/api/search?employment_type=Contractor&q=Bonapolia%20PowerBI",
+  "publisher": "Himalayas (вакансия Bonapolia)",
+  "published": "2026-12",
+  "value": 30,
+  "grade": 3
+ },
+ {
+  "id": "ad-scam",
+  "text": "Фирма предупреждает: кандидата не просят ставить программы и присылать личные данные через чат.",
+  "quote": "We will never ask candidates to subscribe to services, download software or provide any sort of personal information via email or chat apps",
+  "url": "https://himalayas.app/jobs/api/search?employment_type=Contractor&q=Gnosis%20Security%20Engineer",
+  "publisher": "Himalayas (вакансия Gnosis)",
+  "published": "2026-12"
+ },
+ {
+  "id": "job-php",
+  "text": "Вакансия: разработчик на PHP, подрядчик, из любой страны кроме шести мест; 35–50 долларов в час.",
+  "quote": "Base Compensation: $35-$50/hour, depending on qualifications and experience",
+  "url": "https://motunovu.com/php-developer-flex-remote-global/",
+  "publisher": "Motu Novu",
+  "published": "2026-12",
+  "value": 35,
+  "grade": 3
+ },
+ {
+  "id": "job-php-hours",
+  "text": "Та же вакансия: 15–25 часов в неделю, подрядчик.",
+  "quote": "Type: Independent Contractor Schedule: Flex-Time (15-25 hours / week)",
+  "url": "https://motunovu.com/php-developer-flex-remote-global/",
+  "publisher": "Motu Novu",
+  "published": "2026-12",
+  "value": 15,
+  "grade": 3
+ },
+ {
+  "id": "job-php-countries",
+  "text": "Та же вакансия открыта всем странам, кроме Кубы, Ирана, Северной Кореи, Сирии и части Украины. Сербия подходит.",
+  "quote": "available to residents of all Countries, except: Cuba, Iran, North Korea, Syria, and certain areas of Ukraine",
+  "url": "https://motunovu.com/php-developer-flex-remote-global/",
+  "publisher": "Motu Novu",
+  "published": "2026-12"
+ },
+ {
+  "id": "hire-small",
+  "text": "У малых фирм на один найм приходится 474 отклика (обычный найм, больше всего США).",
+  "quote": "334 Mid-Market 1 474 SMB",
+  "url": "https://www.greenhouse.com/recruiting-benchmarks",
+  "publisher": "Greenhouse",
+  "published": "2026-08",
+  "value": 474,
+  "grade": 5
+ },
+ {
+  "id": "mail-direct",
+  "text": "Там же: купили 0,006% всех адресатов, один из 17 788.",
+  "quote": "Became a paying customer 7 0.006% 17,788",
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "value": 6e-05,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "fm-length",
+  "text": "Проект фрилансера длится шесть месяцев, это медиана по данным биржи за 2025 год.",
+  "quote": "6 Monate Im Median laufen Freelancer-Projekte sechs Monate.",
+  "url": "https://www.freelancermap.de/freelancer-kompass/marktsituation",
+  "publisher": "freelancermap",
+  "published": "2026-03",
+  "value": 6,
+  "grade": 3
+ },
+ {
+  "id": "length-remote",
+  "text": "Полностью удалённый проект разработчика длится шесть месяцев, это медиана по объявлениям биржи в Германии, Австрии и Швейцарии; у всех проектов разработки девять.",
+  "quote": "Reine Remote-Projekte laufen im Median sechs Monate, hybride Projekte zwölf.",
+  "url": "https://www.freelancermap.de/blog/stundensatz-softwareentwickler/",
+  "publisher": "freelancermap",
+  "published": "2026-09"
+ },
+ {
+  "id": "hire-emea",
+  "text": "Отклики на один найм технического специалиста: 610 в Америке и 254 в Европе, на Ближнем Востоке и в Африке. Любой найм, не только подряд.",
+  "quote": "Tech roles have 254 inbound applications per hire in EMEA vs 610 in AMER (more than double)",
+  "url": "https://www.ashbyhq.com/talent-trends-report/reports/emea-recruiter-productivity",
+  "publisher": "Ashby",
+  "published": "2026-09",
+  "value": 254,
+  "grade": 5
+ },
+ {
+  "id": "hire-abroad",
+  "text": "Опыт с одинаковыми резюме: работодатели из развитых стран реже берут исполнителя из развивающейся страны. Сколько это для подряда из Сербии, не сказано.",
+  "quote": "DC employers are less likely to hire LDC compared to DC workers even after controlling for a wide range of observables",
+  "url": "https://ideas.repec.org/a/eee/inecon/v103y2016icp1-12.html",
+  "publisher": "Journal of International Economics",
+  "published": "2016-11"
+ },
+ {
+  "id": "find-slow",
+  "text": "Опрос фрилансеров Германии: 26% ищут новый проект дольше трёх месяцев.",
+  "quote": "Inzwischen brauchen 26 % länger als drei Monate, um ein neues Projekt zu finden",
+  "url": "https://www.freelance.de/blog/freelancer-studie-2026-alle-ergebnisse-der-neuen-studie-auf-einen-blick/",
+  "publisher": "freelance.de",
+  "published": "2026-03",
+  "value": 0.26,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "agency-share",
+  "text": "Посредник Hays оставил себе 15,1% выручки за временную и проектную работу, 2025/26 год.",
+  "quote": "weltweit 15,1 Prozent des Umsatzes ein",
+  "url": "https://www.drweb.de/projektvermittler-marge-it-freelancer/",
+  "publisher": "Dr. Web",
+  "published": "2026-11",
+  "value": 0.151,
+  "grade": 3,
+  "scale": 0.01
+ },
+ {
+  "id": "agency-ban",
+  "text": "Там же: оговорка о защите клиента запрещает после проекта работать с конечным клиентом напрямую.",
+  "quote": "Eine Kundenschutzklausel verbietet dem Freelancer, nach dem Projekt direkt für den Endkunden zu arbeiten",
+  "url": "https://www.drweb.de/projektvermittler-marge-it-freelancer/",
+  "publisher": "Dr. Web",
+  "published": "2026-11"
+ },
+ {
+  "id": "late-pay",
+  "text": "Счета фрилансеров в сервисе Bonsai: 29% оплачены позже срока.",
+  "quote": "We found that 29% of invoices were paid after they were due",
+  "url": "https://www.hellobonsai.com/blog/late-freelance-payment",
+  "publisher": "Bonsai",
+  "published": "2026-01",
+  "value": 0.29,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "sepa-in",
+  "text": "С мая 2026 года переводы SEPA в Сербии: приём для предпринимателей и фирм бесплатный.",
+  "quote": "prijem novca za biznis klijente potpuno besplatan",
+  "url": "https://www.nedeljnik.rs/sepa-sistem-placanja-od-danas-radi-i-u-srbiji-ovo-je-detaljan-cenovnik-usluga-najvecih-domacih-banaka/",
+  "publisher": "Nedeljnik",
+  "published": "2026-05"
+ },
+ {
+  "id": "fraud-repo",
+  "text": "ФБР: кандидату дают проверочное задание, в котором лежит вредная программа.",
+  "quote": "The staged repository contained malware that enabled TraderTraitor actors to gain access to victim devices once the repository was cloned and run locally",
+  "url": "https://www.ic3.gov/PSA/2026/PSA261217",
+  "publisher": "FBI IC3",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-five",
+  "text": "Плату предпринимателю облагают как прочий доход, если с одним клиентом выполнены пять из девяти признаков.",
+  "quote": "dodatno ispunjava najmanje pet od navedenih devet kriterijuma",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html"
+ },
+ {
+  "id": "law-ad",
+  "text": "Четвёртый признак: клиент нашёл предпринимателя по объявлению о наборе людей или через посредника.",
+  "quote": "nakon oglašavanja u sredstvima informisanja potrebe za angažovanjem fizičkih lica",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html"
+ },
+ {
+  "id": "law-share",
+  "text": "Шестой признак: не меньше 70% дохода за 12 месяцев от одного клиента.",
+  "quote": "najmanje 70% od ukupno ostvarenih prihoda preduzetnika",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.7,
+  "scale": 0.01,
+  "grade": 2,
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html"
+ },
+ {
+  "id": "law-days",
+  "text": "Девятый признак: 130 и больше рабочих дней за 12 месяцев на одного клиента. День считается, даже если работали час.",
+  "quote": "130 ili više radnih dana u periodu od 12 meseci",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 130,
+  "grade": 2,
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html"
+ },
+ {
+  "id": "law-tax-other",
+  "text": "Налог на прочие доходы: 20%.",
+  "quote": "Stopa poreza na ostale prihode iznosi 20%",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.2,
+  "scale": 0.01,
+  "grade": 2,
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html"
+ },
+ {
+  "id": "law-gross",
+  "text": "Для дохода предпринимателя, который не прошёл проверку, база это вся выручка без вычета расходов.",
+  "quote": "koji ostvari preduzetnik ili preduzetnik paušalac, čini bruto prihod obveznika poreza",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html"
+ },
+ {
+  "id": "fail-cost",
+  "text": "Проверка не пройдена: со всей выручки 20% налога и 24% взносов, вместе 44%.",
+  "quote": "ukupno 44.000 dinara, odnosno 44% naknade",
+  "url": "https://solve.rs/vodici/test-samostalnosti",
+  "publisher": "solve.rs",
+  "published": "2026-12",
+  "value": 0.44,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "fail-self",
+  "text": "Там же: с иностранным клиентом предприниматель платит это сам за 30 дней.",
+  "quote": "a kod stranog klijenta plaćaš ih sam, u roku od 30 dana",
+  "url": "https://solve.rs/vodici/test-samostalnosti",
+  "publisher": "solve.rs",
+  "published": "2026-12"
+ },
+ {
+  "id": "doo-free",
+  "text": "Своё ООО под проверку самостоятельности не попадает.",
+  "quote": "Test samostalnosti se primenjuje samo na dve grupe preduzetnika",
+  "url": "https://ncrlawyers.com/sr/test-samostalnosti-za-preduzetnike/",
+  "publisher": "NCR Lawyers",
+  "published": "2026-12"
+ },
+ {
+  "id": "doo-tax",
+  "text": "ООО: налог на прибыль и на выплату владельцу, вместе 27,75%.",
+  "quote": "Efektivna stopa 27.75 %",
+  "url": "https://platica.rs/doo-kalkulator",
+  "publisher": "platica.rs",
+  "published": "2026-05",
+  "value": 0.2775,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "doo-dues",
+  "text": "ООО: наименьшие взносы за директора без зарплаты в 2026 году 17 980 динаров в месяц.",
+  "quote": "u 2026. to je 17.980 dinara",
+  "url": "https://knjigovodstvo24.com/sr/blog/direktor-bez-zasnivanja-radnog-odnosa/",
+  "publisher": "knjigovodstvo24",
+  "published": "2026-10",
+  "value": 17980,
+  "grade": 4
+ },
+ {
+  "id": "doo-books",
+  "text": "ООО: полный учёт у бухгалтера 12 000–30 000 динаров в месяц.",
+  "quote": "Pune knjige (12.000 do 30.000 RSD/m)",
+  "url": "https://feruvi.rs/blog/pausal-vs-doo-srbija",
+  "publisher": "Feruvi",
+  "published": "2026-12",
+  "value": 30000,
+  "grade": 4
+ },
+ {
+  "id": "reg-later",
+  "text": "Реестр Сербии: дату начала деятельности можно сообщить позже, чем открыто дело.",
+  "quote": "postoji mogućnost biranja opcije da će se datum početka obavljanja delatnosti prijaviti naknadno",
+  "url": "https://www.apr.gov.rs/registri/preduzetnici/uputstva.2063.html",
+  "publisher": "Агентство реестров Сербии",
+  "published": "2026-12"
+ },
+ {
+  "id": "reg-dues",
+  "text": "Закон Сербии: страхование предпринимателя, за которое платят взносы, начинается со дня начала деятельности.",
+  "quote": "Svojstvo osiguranika stiče se danom početka a prestaje danom prestanka zaposlenja, obavljanja samostalne ili poljoprivredne delatnosti",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_penzijskom_i_invalidskom_osiguranju.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "pause",
+  "text": "Перерыв в деятельности: взносы за это время, как правило, не идут.",
+  "quote": "Tokom prekida obaveza doprinosa po osnovu delatnosti po pravilu miruje",
+  "url": "https://genge.rs/vodici/mirovanje-preduzetnika-prekid-delatnosti",
+  "publisher": "genge.rs",
+  "published": "2026-12"
+ },
+ {
+  "id": "rs-base",
+  "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 57172,
+  "grade": 2
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "hosting-price",
+  "text": "Малый сервер: от 4 долларов в месяц.",
+  "quote": "Droplets Starting at $4 /month",
+  "url": "https://www.digitalocean.com/pricing",
+  "publisher": "DigitalOcean",
+  "published": "2026-12",
+  "value": 4,
+  "grade": 2
+ },
+ {
+  "id": "paypal-rs",
+  "text": "PayPal по своей документации работает в Сербии: получать и выводить деньги можно.",
+  "quote": "Serbia Send, receive, and withdraw RS",
+  "url": "https://developer.paypal.com/docs/payouts/standard/reference/country-feature/",
+  "publisher": "PayPal",
+  "published": "2026-12"
+ },
+ {
+  "id": "paypal-law",
+  "text": "Нацбанк Сербии: по закону о валютных операциях резидент может получать платежи из-за границы через эмитента электронных денег за электронную куплю-продажу товаров и услуг. Что сюда входит и разработка по договору с оплатой раз в месяц, это наше чтение.",
+  "quote": "rezidenti mogu obavljati platni promet sa inostranstvom i preko izdavaoca elektronskog novca radi plaćanja i naplate po osnovu elektronske kupoprodaje robe i usluga",
+  "url": "https://www.nbs.rs/sr/scripts/showcontent/index.html?id=9879&konverzija=no",
+  "publisher": "Народный банк Сербии",
+  "published": "2016-07",
+  "why_old": "Разъяснение действующей статьи 32 закона, более нового ответа банка не нашли."
+ },
+ {
+  "id": "paypal-fee",
+  "text": "Тариф PayPal для продавца из Сербии: 5,39% за платёж от покупателя вне Европы, 4,69% от покупателя из ЕЭЗ и Британии, плюс фиксированная часть.",
+  "quote": "EEA & UK 4.69% + fixed fee All other markets 5.39% + fixed fee",
+  "url": "https://www.paypalobjects.com/marketing/ua/pdf/row/row-en-merchant-fees-october-28-2026.pdf",
+  "publisher": "PayPal",
+  "published": "2026-10",
+  "value": 0.0539,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "paypal-convert",
+  "text": "Тариф PayPal: пересчёт полученных денег в другую валюту стоит 3% для счёта из Сербии.",
+  "quote": "Montenegro, Serbia, Ukraine 3.0%",
+  "url": "https://www.paypalobjects.com/marketing/ua/pdf/row/row-en-merchant-fees-october-28-2026.pdf",
+  "publisher": "PayPal",
+  "published": "2026-10",
+  "value": 0.03,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "rate-usd",
+  "text": "Курс на 23.12.2026: 1 доллар это 110,3209 динара.",
+  "quote": "USD 840 САД 1 110,3209",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 110.3209,
+  "grade": 1
+ }
+]
