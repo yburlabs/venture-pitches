@@ -115,14 +115,15 @@
  },
  {
   "id": "front-desk",
-  "text": "В 59% практик рекламу и поиск ведёт администратор. Опрос DentalPost в пересказе.",
-  "quote": "DentalPost found that 59% of practices rely on their front office team to handle marketing, including advertising and SEO",
+  "text": "В 59% практик рекламу и поиск ведёт администратор. Опрос DentalPost, осень 2023 года.",
+  "quote": "a full 59% of dental practices rely on their front office team to market the practice, including advertising and SEO",
   "value": 0.59,
   "scale": 0.01,
-  "url": "https://theorthodontistnearme.com/blog/dental-autopilot-ai-dental-marketing/",
-  "publisher": "The Orthodontist Near Me",
-  "published": "2026-11",
-  "grade": 4
+  "url": "https://www.dentalpost.net/blog/dental-practice-marketing-success-depends-on-team-contributions/",
+  "publisher": "DentalPost",
+  "published": "2024-01",
+  "grade": 4,
+  "archive_url": "https://web.archive.org/web/20260717203731id_/https://www.dentalpost.net/blog/dental-practice-marketing-success-depends-on-team-contributions/"
  },
  {
   "id": "hours-dental",
@@ -156,13 +157,13 @@
  },
  {
   "id": "churn-small",
-  "text": "Агентства сохраняют за месяц 87,9% клиентов с выручкой до 10 млн долларов: уходит 12,1%.",
-  "quote": "Small Business (Under $10M) 87.9% 21.3% 8.3 months",
+  "text": "Агентства сохраняют за месяц 87,9% малых клиентов, с выручкой клиента до 10 млн долларов: уходит 12,1%. Замер First Page Sage в пересказе.",
+  "quote": "Small business (under $10M) 87.9% 21.3% 8.3 months",
   "value": 0.879,
   "scale": 0.01,
-  "url": "https://firstpagesage.com/seo-blog/average-customer-retention-rate-for-marketing-agencies/",
-  "publisher": "First Page Sage",
-  "published": "2026-10",
+  "url": "https://www.hausadvisors.com/blog/agency-client-retention-statistics",
+  "publisher": "Haus Advisors",
+  "published": "2026-12",
   "grade": 4
  },
  {
@@ -292,13 +293,14 @@
  },
  {
   "id": "bill-price",
-  "text": "Биллинг для стоматологий при сборах до 40 000 долларов в месяц: 1225 у самого дешёвого, 1250–1400 у других. Сравнение составил один из продавцов.",
-  "quote": "Under $40,000 $1,225 $1,400 $1,400 $1,397 $1,350",
-  "value": 1225,
-  "url": "https://stafgo.com/compare/best-dental-billing-companies/",
-  "publisher": "StafGo Health",
-  "published": "2026-11",
-  "grade": 3
+  "text": "Биллинг для малой стоматологии, где страховые платят меньше 35 000 долларов в месяц: около 1250 в месяц. Продавец пишет о своей цене.",
+  "quote": "small practices (under $35,000/month in insurance payments) pay flat monthly fees around $1,250",
+  "value": 1250,
+  "url": "https://prospabilling.com/in-house-vs-outsourced-dental-billing-cost-control-and-risk/",
+  "publisher": "Prospa Billing",
+  "published": "2026-04",
+  "grade": 3,
+  "archive_url": "https://web.archive.org/web/20260816233547id_/https://prospabilling.com/in-house-vs-outsourced-dental-billing-cost-control-and-risk/"
  },
  {
   "id": "bill-hours",
@@ -359,7 +361,8 @@
   "quote": "Many payer and provider-network agreements include terms that restrict or flatly prohibit PHI from leaving US territory",
   "url": "https://thewyrickoutlook.com/offshore-dental-billing/",
   "publisher": "The Wyrick Outlook",
-  "published": "2026-07"
+  "published": "2026-07",
+  "archive_url": "https://web.archive.org/web/20260810081203id_/https://thewyrickoutlook.com/offshore-dental-billing/"
  },
  {
   "id": "payer-hold",
@@ -369,7 +372,8 @@
   "url": "https://thewyrickoutlook.com/offshore-dental-billing/",
   "publisher": "The Wyrick Outlook",
   "published": "2026-07",
-  "grade": 5
+  "grade": 5,
+  "archive_url": "https://web.archive.org/web/20260810081203id_/https://thewyrickoutlook.com/offshore-dental-billing/"
  },
  {
   "id": "offshore-attest",
@@ -436,14 +440,15 @@
   "published": "2026-12"
  },
  {
-  "id": "ppo-billco",
-  "text": "Переговоры со страховыми о ставках: 2500–5000 долларов.",
-  "quote": "PRICING $2,500-$5,000 NEGOTIATION TIME 60-120 days per contract",
-  "value": 2500,
-  "url": "https://billcoplus.com/services/ppo-negotiation",
-  "publisher": "BillCoPlus",
-  "published": "2026-12",
-  "grade": 2
+  "id": "ppo-dentalogic",
+  "text": "Переговоры со страховыми о ставках: 4500 долларов сразу, 3500 своим клиентам по биллингу, и 499 в месяц, пока идёт работа.",
+  "quote": "a $3,500 initial investment for existing Dentalogic billing clients, $4,500 for practices that are not, and $499 per month while the work runs",
+  "value": 4500,
+  "url": "https://www.dentalogic.com/post/inside-the-ppo-stack-a-technical-guide-to-dental-network-optimization",
+  "publisher": "Dentalogic",
+  "published": "2026-11",
+  "grade": 3,
+  "archive_url": "https://web.archive.org/web/20260814002645id_/https://www.dentalogic.com/post/inside-the-ppo-stack-a-technical-guide-to-dental-network-optimization"
  },
  {
   "id": "ppo-start",
@@ -477,11 +482,11 @@
  },
  {
   "id": "recall-price",
-  "text": "Обзвон пациентов, которые давно не были: от 400 долларов в месяц.",
-  "quote": "From $400 a month, set by the size of the practice rather than by call or booking volume",
-  "value": 400,
-  "url": "https://smartdentalbilling.com/dental-patient-retention-recare-calls/",
-  "publisher": "Smart Dental Billing",
+  "text": "Возврат пациента, который давно не был: 40 долларов за каждого, кто вернулся.",
+  "quote": "Per lapsed patient brought back into care $40",
+  "value": 40,
+  "url": "https://recupra.com/pricing",
+  "publisher": "Recupra",
   "published": "2026-12",
   "grade": 2
  },
