@@ -133,11 +133,12 @@
  },
  {
   "id": "de-fuel",
-  "text": "Германия не возвращает фирмам из стран вне ЕС НДС с топлива.",
-  "quote": "Von der Vergütung ausgeschlossen sind bei Unternehmern, die nicht im Gemeinschaftsgebiet ansässig sind, die Vorsteuerbeträge, die auf den Bezug von Kraftstoffen entfallen",
-  "url": "https://esth.bundesfinanzministerium.de/usth/2022/A-Umsatzsteuergesetz/V-Besteuerung/Paragraf-18/ae-18-11.html",
-  "publisher": "Bundesministerium der Finanzen",
-  "published": "2022-12"
+  "text": "Германия не возвращает фирмам из стран вне ЕС НДС с топлива, кроме перепроданного.",
+  "quote": "Von der Vergütung ausgeschlossen sind bei Unternehmern, die nicht im Gemeinschaftsgebiet ansässig sind, die Vorsteuerbeträge, die auf den Bezug von Kraftstoffen entfallen, soweit diese nicht weitergeliefert werden",
+  "url": "https://www.buzer.de/18_UStG.htm",
+  "archive_url": "https://web.archive.org/web/20260315023913id_/https://www.buzer.de/18_UStG.htm",
+  "publisher": "buzer.de, закон Германии об НДС, § 18",
+  "published": "2026-12"
  },
  {
   "id": "at-fuel",
@@ -224,6 +225,7 @@
   "text": "В Германии помогать с налогами как делом вправе только те, кому это разрешено законом.",
   "quote": "Die Hilfeleistung in Steuersachen darf geschäftsmäßig nur von Personen und Vereinigungen ausgeübt werden, die hierzu befugt sind.",
   "url": "https://www.gesetze-im-internet.de/stberg/__2.html",
+  "archive_url": "https://web.archive.org/web/20261115135348id_/https://www.gesetze-im-internet.de/stberg/__2.html",
   "publisher": "Bundesministerium der Justiz",
   "published": "2026-12"
  },
