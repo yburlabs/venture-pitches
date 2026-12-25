@@ -708,15 +708,13 @@
   "grade": 5
  },
  {
-  "id": "ro-win-other",
-  "text": "Второй прайс из Румынии: при прямой закупке 500 леев и 1% стоимости договора при победе. Дата объявления не указана.",
-  "quote": "achizitii directe: 500 lei + TVA la care se adauga 1% din valoarea contractului",
-  "url": "https://professionalteam.bizoo.ro/vanzare/345380/consultanta-achizitii-publice-expert-proiecte",
-  "publisher": "Professional Team",
-  "published": "2026-12",
-  "value": 0.01,
-  "grade": 6,
-  "scale": 0.01
+  "id": "ro-win-practice",
+  "text": "Румыния, другая фирма: консультанты обычно берут либо твёрдую цену за процедуру, либо процент от выигранного договора. Обычную ставку она не называет.",
+  "quote": "Firmele de consultanță în achiziții publice practică de regulă fie tarife fixe pe procedură, fie procent din valoarea contractului câștigat.",
+  "url": "https://infomedpro.ro/2026/01/10/cum-poti-castiga-contracte-cu-statul/",
+  "archive_url": "https://web.archive.org/web/20260611100417/https://infomedpro.ro/2026/01/10/cum-poti-castiga-contracte-cu-statul/",
+  "publisher": "InfomedPro",
+  "published": "2026-01"
  },
  {
   "id": "ron-rate",
