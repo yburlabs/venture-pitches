@@ -10,7 +10,7 @@
    "pays_now": "Приходящему бухгалтеру за месяц ведения",
    "income": "ежемесячная услуга",
    "numbers": {
-    "customers": 100000,
+    "customers": 268493,
     "hours_team": 160,
     "fixed_cost": 440,
     "launch_cost": 220,
@@ -19,7 +19,7 @@
     "ramp_months": 3,
     "audience": 45000,
     "contacts_month": 750,
-    "conversion": 0.00034,
+    "conversion": 1.9e-05,
     "cost_contact": 0.05,
     "cost_client": 0,
     "hours_contact": 0.01,
@@ -47,9 +47,9 @@
     "launch_monthly": 126,
     "launch_months": 3,
     "ramp_months": 12,
-    "audience": 18000,
-    "contacts_month": 300,
-    "conversion": 0.005,
+    "audience": 5820,
+    "contacts_month": 97,
+    "conversion": 0.0038,
     "cost_contact": 0,
     "cost_client": 0,
     "hours_contact": 0.02,
@@ -59,7 +59,8 @@
     "variable_cost": 3.9,
     "stay": 1,
     "churn": 0.05
-   }
+   },
+   "checked": "Клиенты: 50 000 это оценка, всего не меньше 268 493 подписок (desktop-active). Цена 25 евро в месяц, 300 в год: консультант продаёт 4 часа за 460 долларов (support-4h). Канал исправлен: 97 посетителей в месяц вместо 300 (site-pages), покупают 0,38% вместо 0,5% (seo-visit × seo-close)."
   },
   {
    "title": "Исправление неудачного переноса с оплатой, только если баланс сошёлся",
@@ -79,15 +80,16 @@
     "ramp_months": 6,
     "audience": 3600,
     "contacts_month": 60,
-    "conversion": 0.02,
-    "cost_contact": 1.5,
+    "conversion": 0.0165,
+    "cost_contact": 1.97,
     "cost_client": 0,
     "hours_contact": 0.2,
     "hours_once": 12,
     "hours_client": 0,
-    "price_once": 400,
-    "cost_once": 61.6
-   }
+    "price_once": 169,
+    "cost_once": 42.2
+   },
+   "checked": "Цена исправлена: 169 евро вместо 400, это 12 часов по медиане биржи 15 долларов (price-hour). Отклик 1,97 евро (upwork-bid), 1,65% откликов вместо 2% (win-fixed, win-hourly, posts-qb-72). Клиенты: 20 000 это оценка."
   },
   {
    "title": "Подряд у продавцов Enterprise: чистка списков перед переходом с Pro и Premier",
@@ -107,7 +109,7 @@
     "ramp_months": 3,
     "audience": 2000,
     "contacts_month": 35,
-    "conversion": 0.0022,
+    "conversion": 5.7e-05,
     "cost_contact": 0.5,
     "cost_client": 0,
     "hours_contact": 0.1,
@@ -133,9 +135,9 @@
     "launch_monthly": 126,
     "launch_months": 3,
     "ramp_months": 12,
-    "audience": 18000,
-    "contacts_month": 300,
-    "conversion": 0.005,
+    "audience": 5820,
+    "contacts_month": 97,
+    "conversion": 0.0038,
     "cost_contact": 0,
     "cost_client": 0,
     "hours_contact": 0.02,
@@ -163,7 +165,7 @@
     "ramp_months": 3,
     "audience": 6000,
     "contacts_month": 100,
-    "conversion": 0.0022,
+    "conversion": 5.7e-05,
     "cost_contact": 0.5,
     "cost_client": 0,
     "hours_contact": 0.1,
@@ -192,7 +194,7 @@
     "ramp_months": 3,
     "audience": 6000,
     "contacts_month": 100,
-    "conversion": 0.0022,
+    "conversion": 5.7e-05,
     "cost_contact": 0.5,
     "cost_client": 0,
     "hours_contact": 0.1,
@@ -220,7 +222,7 @@
     "ramp_months": 3,
     "audience": 45000,
     "contacts_month": 750,
-    "conversion": 0.0014,
+    "conversion": 5.7e-05,
     "cost_contact": 0.05,
     "cost_client": 0,
     "hours_contact": 0.01,
@@ -239,16 +241,16 @@
    "pays_now": "399 долларов за файл у конвертера, от 897 у фирмы ведения",
    "income": "фиксированная цена",
    "numbers": {
-    "customers": 100000,
+    "customers": 268493,
     "hours_team": 160,
     "fixed_cost": 440,
     "launch_cost": 220,
     "launch_monthly": 126,
     "launch_months": 3,
     "ramp_months": 12,
-    "audience": 18000,
-    "contacts_month": 300,
-    "conversion": 0.005,
+    "audience": 5820,
+    "contacts_month": 97,
+    "conversion": 0.0038,
     "cost_contact": 0,
     "cost_client": 0,
     "hours_contact": 0.02,
@@ -256,7 +258,8 @@
     "hours_client": 0,
     "price_once": 370,
     "cost_once": 57.0
-   }
+   },
+   "checked": "Клиенты: подписки Desktop Enterprise (desktop-active), нижняя граница. Цена 370 евро это 395 долларов, рядом с 399 у конвертера с проверкой CPA (conv-price); встроенный перенос бесплатен (free-tool). Канал исправлен: 97 посетителей в месяц вместо 300 (site-pages), покупают 0,38% вместо 0,5% (seo-visit × seo-close). Доля взята у сайтов бухгалтерских фирм, для переноса замера не нашли."
   },
   {
    "title": "Отчёты по работам из выгрузки Desktop для тех, кому в Online их не хватает",
@@ -286,7 +289,8 @@
     "variable_cost": 6.2,
     "stay": 1,
     "churn": 0.05
-   }
+   },
+   "checked": "Клиенты: 30 000 это оценка. Цена 40 евро это 43 доллара, ниже 59 долларов у программы отчётов, которая читает и Desktop (fathom-price). Канал: сообщества, 0,3% и 100 человек в месяц без источника."
   },
   {
    "title": "Бесплатная проверка готовности файла к переносу, платный перенос",
@@ -297,16 +301,16 @@
    "pays_now": "399–897 долларов за перенос",
    "income": "фиксированная цена",
    "numbers": {
-    "customers": 100000,
+    "customers": 268493,
     "hours_team": 160,
     "fixed_cost": 440,
     "launch_cost": 220,
     "launch_monthly": 126,
     "launch_months": 3,
     "ramp_months": 12,
-    "audience": 12000,
-    "contacts_month": 200,
-    "conversion": 0.005,
+    "audience": 5820,
+    "contacts_month": 97,
+    "conversion": 0.0038,
     "cost_contact": 0,
     "cost_client": 0,
     "hours_contact": 0.02,
@@ -314,7 +318,8 @@
     "hours_client": 0,
     "price_once": 500,
     "cost_once": 77.0
-   }
+   },
+   "checked": "Клиенты: подписки Desktop Enterprise (desktop-active), нижняя граница. Цена 500 евро это 534 доллара, внутри 399–897 (conv-price, conv-modledger). Канал исправлен: 97 посетителей в месяц вместо 200 (site-pages), покупают 0,38% вместо 0,5% (seo-visit × seo-close). Доля взята у сайтов бухгалтерских фирм, для бесплатной проверки замера не нашли."
   },
   {
    "title": "Чистка файла по заказу с биржи и дальше ежемесячное ведение",
@@ -325,7 +330,7 @@
    "pays_now": "Около 997 долларов за чистку, потом приходящему бухгалтеру",
    "income": "разовая чистка, потом подписка",
    "numbers": {
-    "customers": 100000,
+    "customers": 268493,
     "hours_team": 160,
     "fixed_cost": 440,
     "launch_cost": 220,
@@ -334,20 +339,20 @@
     "ramp_months": 6,
     "audience": 3600,
     "contacts_month": 60,
-    "conversion": 0.02,
-    "cost_contact": 1.5,
+    "conversion": 0.0165,
+    "cost_contact": 1.97,
     "cost_client": 0,
     "hours_contact": 0.2,
     "hours_once": 20,
     "hours_client": 5,
-    "price_once": 500,
-    "cost_once": 77.0,
-    "price": 200,
-    "variable_cost": 30.8,
+    "price_once": 281,
+    "cost_once": 70.2,
+    "price": 70,
+    "variable_cost": 17.5,
     "stay": 0.5,
     "churn": 0.04
    },
-   "checked": "Клиенты: числа бизнесов на Desktop не нашли, 100 000 это оценка. Цена: чистка 500 евро ниже 997 долларов у фирмы ведения (cleanup-997), ведение 200 евро ниже 247 долларов в месяц (retail-247). Канал: отклики на бирже, 2% внутри «меньше одного из двадцати» у новичка (exchange-win). Долю тех, кто остаётся на ведение, не нашли."
+   "checked": "Клиенты: 268 493 действующие подписки Desktop Enterprise (desktop-active), нижняя граница без Pro и Premier; сколько из них нанимают на бирже, не нашли. Цена исправлена: чистка 281 евро вместо 500, ведение 70 вместо 200. Это 20 и 5 часов по медиане биржи 15 долларов (price-hour, cleanup-hours, client-hours). Расход 25% цены: комиссия биржи до 15% (upwork-fee, upwork-fee-fixed), налог 10%. Канал: отклик 1,97 евро (upwork-bid), 1,65% откликов вместо 2%: 3,03% у твёрдой цены и 1,18% у почасовых, взвешены по видам заказов с QuickBooks (win-fixed, win-hourly, posts-qb-72, posts-qb-fixed). 60 подходящих заказов и 50% остающихся на ведение не подтверждены, где искали, сказано в why."
   },
   {
    "title": "Месячное ведение клиентов фирмы на Desktop под её маркой в её же системе",
@@ -367,7 +372,7 @@
     "ramp_months": 3,
     "audience": 45000,
     "contacts_month": 750,
-    "conversion": 0.0014,
+    "conversion": 5.7e-05,
     "cost_contact": 0.05,
     "cost_client": 0,
     "hours_contact": 0.01,
@@ -378,7 +383,7 @@
     "stay": 1,
     "churn": 0.04
    },
-   "checked": "Клиенты: заведения CPA по BLS (cpa-bls), фирм по Census 50 885 (cpa-susb). Цена 150 евро это низ диапазона 150–500 долларов (offshore-client). Часы на файл подняты с 4 до 5: 4–6 у одиночки (client-hours). Чистку берут отдельно (cleanup-separate), но долю клиентов с чисткой не нашли и в цену не добавили. Канал: замера нет."
+   "checked": "Клиенты: заведения CPA по BLS (cpa-bls), фирм по Census 50 885 (cpa-susb). Цена 150 евро, низ диапазона 150–500 долларов (offshore-client). Часы на файл: 4–6 у одиночки (client-hours). Канал исправлен: 0,0057% вместо 0,14% (mail-accounting, mail-booked, mail-paid)."
   },
   {
    "title": "Пакетные переносы клиентов фирмы до сезона под её маркой",
@@ -398,7 +403,7 @@
     "ramp_months": 3,
     "audience": 6000,
     "contacts_month": 100,
-    "conversion": 0.0022,
+    "conversion": 5.7e-05,
     "cost_contact": 0.5,
     "cost_client": 0,
     "hours_contact": 0.1,
@@ -417,7 +422,7 @@
    "pays_now": "Около 997 долларов за чистку до трёх месяцев",
    "income": "фиксированная цена",
    "numbers": {
-    "customers": 100000,
+    "customers": 268493,
     "hours_team": 160,
     "fixed_cost": 440,
     "launch_cost": 220,
@@ -426,15 +431,16 @@
     "ramp_months": 6,
     "audience": 3600,
     "contacts_month": 60,
-    "conversion": 0.02,
-    "cost_contact": 1.5,
+    "conversion": 0.0165,
+    "cost_contact": 1.97,
     "cost_client": 0,
     "hours_contact": 0.2,
     "hours_once": 20,
     "hours_client": 0,
-    "price_once": 600,
-    "cost_once": 92.4
-   }
+    "price_once": 281,
+    "cost_once": 70.2
+   },
+   "checked": "Цена исправлена: 281 евро вместо 600, это 20 часов по медиане биржи (price-hour, cleanup-hours). Отклик 1,97 евро (upwork-bid), 1,65% откликов вместо 2% (win-fixed, win-hourly, posts-qb-72). Клиенты: desktop-active, нижняя граница."
   },
   {
    "title": "Программа сверки выгрузок Desktop и новой системы",
@@ -452,9 +458,9 @@
     "launch_monthly": 126,
     "launch_months": 3,
     "ramp_months": 12,
-    "audience": 18000,
-    "contacts_month": 300,
-    "conversion": 0.005,
+    "audience": 5820,
+    "contacts_month": 97,
+    "conversion": 0.0016,
     "cost_contact": 0,
     "cost_client": 0,
     "hours_contact": 0.02,
@@ -482,7 +488,7 @@
     "ramp_months": 3,
     "audience": 5000,
     "contacts_month": 85,
-    "conversion": 0.0022,
+    "conversion": 5.7e-05,
     "cost_contact": 0.5,
     "cost_client": 0,
     "hours_contact": 0.1,
@@ -508,9 +514,9 @@
     "launch_monthly": 126,
     "launch_months": 3,
     "ramp_months": 12,
-    "audience": 18000,
-    "contacts_month": 300,
-    "conversion": 0.005,
+    "audience": 5820,
+    "contacts_month": 97,
+    "conversion": 0.0016,
     "cost_contact": 0,
     "cost_client": 0,
     "hours_contact": 0.02,
@@ -529,7 +535,7 @@
    "pays_now": "399 долларов у конвертера, от 897 у фирмы ведения, бесплатный инструмент Intuit",
    "income": "фиксированная цена",
    "numbers": {
-    "customers": 100000,
+    "customers": 268493,
     "hours_team": 160,
     "fixed_cost": 440,
     "launch_cost": 220,
@@ -538,7 +544,7 @@
     "ramp_months": 3,
     "audience": 45000,
     "contacts_month": 750,
-    "conversion": 0.00034,
+    "conversion": 1.9e-05,
     "cost_contact": 0.05,
     "cost_client": 0,
     "hours_contact": 0.01,
@@ -564,9 +570,9 @@
     "launch_monthly": 126,
     "launch_months": 3,
     "ramp_months": 12,
-    "audience": 18000,
-    "contacts_month": 300,
-    "conversion": 0.003,
+    "audience": 5820,
+    "contacts_month": 97,
+    "conversion": 0.0038,
     "cost_contact": 0,
     "cost_client": 0,
     "hours_contact": 0.02,
@@ -574,7 +580,8 @@
     "hours_client": 0,
     "price_once": 350,
     "cost_once": 53.9
-   }
+   },
+   "checked": "Клиенты: 30 000 это оценка. Всего на Desktop не меньше 268 493 подписок (desktop-active), сколько из них уходит в Xero, не нашли. Цена 350 евро это 374 доллара, внутри 200–500 за файл (xero-conv); партнёрам Xero обещает перенос бесплатно (xero-free). Канал исправлен: 97 посетителей в месяц вместо 300 (site-pages), покупают 0,38% вместо 0,3% (seo-visit × seo-close). Размер комиссии Xero в США не нашли, в расчёт она не входит."
   },
   {
    "title": "Аренда сервера с доступом к своей лицензии Desktop и помощь",
@@ -592,9 +599,9 @@
     "launch_monthly": 126,
     "launch_months": 3,
     "ramp_months": 12,
-    "audience": 18000,
-    "contacts_month": 300,
-    "conversion": 0.005,
+    "audience": 5820,
+    "contacts_month": 97,
+    "conversion": 0.0038,
     "cost_contact": 0,
     "cost_client": 0,
     "hours_contact": 0.02,
@@ -604,7 +611,8 @@
     "variable_cost": 39.2,
     "stay": 1,
     "churn": 0.03
-   }
+   },
+   "out": "Опровергнута фактом: условия Intuit запрещают размещать программу на сервисе удалённых рабочих столов или хостинге (eula-hosting). Нужен отдельный договор с Intuit, у основателя его нет."
   },
   {
    "title": "Переезд с Enterprise на открытую учётную систему",
@@ -624,7 +632,7 @@
     "ramp_months": 3,
     "audience": 6000,
     "contacts_month": 100,
-    "conversion": 0.001,
+    "conversion": 5.7e-05,
     "cost_contact": 0.5,
     "cost_client": 0,
     "hours_contact": 0.1,
@@ -656,7 +664,7 @@
     "ramp_months": 3,
     "audience": 45000,
     "contacts_month": 750,
-    "conversion": 0.0014,
+    "conversion": 5.7e-05,
     "cost_contact": 0.05,
     "cost_client": 0,
     "hours_contact": 0.01,
@@ -675,7 +683,7 @@
    "pays_now": "Intuit Payroll и провайдерам зарплаты",
    "income": "подписка",
    "numbers": {
-    "customers": 100000,
+    "customers": 268493,
     "hours_team": 160,
     "fixed_cost": 440,
     "launch_cost": 220,
@@ -684,7 +692,7 @@
     "ramp_months": 3,
     "audience": 45000,
     "contacts_month": 750,
-    "conversion": 0.00034,
+    "conversion": 1.9e-05,
     "cost_contact": 0.05,
     "cost_client": 0,
     "hours_contact": 0.01,
@@ -715,7 +723,7 @@
     "ramp_months": 3,
     "audience": 45000,
     "contacts_month": 750,
-    "conversion": 0.0014,
+    "conversion": 5.7e-05,
     "cost_contact": 0.05,
     "cost_client": 0,
     "hours_contact": 0.01,
@@ -728,7 +736,7 @@
     "stay": 0.5,
     "churn": 0.04
    },
-   "checked": "Клиенты: заведения CPA по BLS (cpa-bls), фирм по Census 50 885 (cpa-susb). Перенос 300 евро ниже 399 долларов конвертера (conv-price), ведение 150 евро (offshore-client). Долю тех, кто после переноса берёт ведение, не нашли: половина это оценка. Канал: замера нет."
+   "checked": "Клиенты: заведения CPA по BLS (cpa-bls). Перенос 300 евро ниже 399 долларов конвертера (conv-price), ведение 150 евро (offshore-client). Доля остающихся на ведение не найдена. Канал исправлен: 0,0057% вместо 0,14% (mail-accounting, mail-booked, mail-paid)."
   },
   {
    "title": "Бизнесам: переезд с Desktop в Online и дальше ведение",
@@ -739,7 +747,7 @@
    "pays_now": "От 897 долларов за перенос и от 247 в месяц за ведение у фирмы",
    "income": "перенос за плату, потом подписка",
    "numbers": {
-    "customers": 100000,
+    "customers": 268493,
     "hours_team": 160,
     "fixed_cost": 440,
     "launch_cost": 220,
@@ -748,7 +756,7 @@
     "ramp_months": 3,
     "audience": 45000,
     "contacts_month": 750,
-    "conversion": 0.00034,
+    "conversion": 1.9e-05,
     "cost_contact": 0.05,
     "cost_client": 0,
     "hours_contact": 0.01,
@@ -780,7 +788,7 @@
     "ramp_months": 3,
     "audience": 45000,
     "contacts_month": 750,
-    "conversion": 0.0014,
+    "conversion": 5.7e-05,
     "cost_contact": 0.05,
     "cost_client": 0,
     "hours_contact": 0.01,
@@ -791,7 +799,7 @@
     "stay": 1,
     "churn": 0.08
    },
-   "checked": "Клиенты: заведения CPA по BLS (cpa-bls), фирм по Census 50 885 (cpa-susb). Цена исправлена: 10 часов по 17,5 доллара, середина офшорных 10–25 (offshore-hour), это 164 евро, а не 250. Канал: письма 0,14%, для этой области замера нет."
+   "checked": "Клиенты: заведения CPA по BLS (cpa-bls). Цена: 10 часов по 17,5 доллара, середина офшорных 10–25 (offshore-hour). Канал исправлен: 0,0057% вместо 0,14% (mail-accounting, mail-booked, mail-paid)."
   },
   {
    "title": "Приведение книг из Desktop в порядок перед продажей бизнеса",
@@ -811,7 +819,7 @@
     "ramp_months": 3,
     "audience": 6000,
     "contacts_month": 100,
-    "conversion": 0.0022,
+    "conversion": 5.7e-05,
     "cost_contact": 0.5,
     "cost_client": 0,
     "hours_contact": 0.1,
@@ -841,7 +849,7 @@
     "contacts_month": 40,
     "conversion": 0.003,
     "cost_contact": 0,
-    "cost_client": 0,
+    "cost_client": 2203,
     "hours_contact": 0.15,
     "hours_once": 8,
     "hours_client": 4,
@@ -849,7 +857,8 @@
     "variable_cost": 27.7,
     "stay": 1,
     "churn": 0.04
-   }
+   },
+   "checked": "Клиенты: 20 000 это оценка, числа одиночек, которые закрывают практику, не нашли. Цена 180 евро это 192 доллара, ниже 247 у фирмы ведения (retail-247). Добавлена плата за самих клиентов: практики продают за 1,02 годовой выручки (practice-price), это 2203 евро за клиента. Канал: сообщества, 0,3% и 40 человек в месяц без источника."
   },
   {
    "title": "Помощь по часам новым владельцам, не знающим Desktop",
@@ -897,7 +906,7 @@
     "ramp_months": 3,
     "audience": 45000,
     "contacts_month": 750,
-    "conversion": 0.00034,
+    "conversion": 1.9e-05,
     "cost_contact": 0.05,
     "cost_client": 0,
     "hours_contact": 0.01,
@@ -908,7 +917,7 @@
     "stay": 1,
     "churn": 0.04
    },
-   "checked": "Цена 300 евро ниже 647 долларов в месяц у фирмы ведения за 100 операций (retail-647). Числа строителей на Desktop не нашли. Канал: письма без списка пользователей Desktop, 0,14% × 24% (qbd-primary)."
+   "checked": "Числа строителей на Desktop не нашли. Цена 300 евро выше входной цены фирмы ведения 247 долларов (retail-247). Канал исправлен: 0,0019% вместо 0,034% (mail-small, mail-booked, mail-paid, qbd-primary)."
   },
   {
    "title": "Удалённый помощник фирмы на Desktop вместо найма",
@@ -928,7 +937,7 @@
     "ramp_months": 3,
     "audience": 6000,
     "contacts_month": 100,
-    "conversion": 0.0022,
+    "conversion": 5.7e-05,
     "cost_contact": 0.5,
     "cost_client": 0,
     "hours_contact": 0.1,
@@ -939,8 +948,7 @@
     "stay": 1,
     "churn": 0.05
    },
-   "checked": "Клиенты те же. Цена 60 часов по 15 евро внутри офшорных 10–25 долларов в час (offshore-hour). Канал: партнёрские письма, замера нет. Часы: 60 в месяц на фирму, одному основателю хватает на двух клиентов.",
-   "out": "Нарушает условие профиля: основатель один, а расчёту нужно около 265 часов в месяц при 160."
+   "checked": "Клиенты те же. Цена 60 часов по 15 евро внутри офшорных 10–25 долларов в час (offshore-hour). Канал исправлен: партнёрские письма 0,0057% вместо 0,22% (mail-accounting, mail-booked, mail-paid). Причина прошлого отказа, 265 часов в месяц, с этой долей отпала: идею останавливает расчёт. Часы: 60 в месяц на фирму."
   },
   {
    "title": "Уход с Desktop на бесплатную программу без подписки",
@@ -986,9 +994,9 @@
     "launch_monthly": 126,
     "launch_months": 3,
     "ramp_months": 12,
-    "audience": 18000,
-    "contacts_month": 300,
-    "conversion": 0.005,
+    "audience": 5820,
+    "contacts_month": 97,
+    "conversion": 0.0016,
     "cost_contact": 0,
     "cost_client": 0,
     "hours_contact": 0.02,
@@ -1016,7 +1024,7 @@
     "ramp_months": 3,
     "audience": 1000,
     "contacts_month": 20,
-    "conversion": 0.0022,
+    "conversion": 5.7e-05,
     "cost_contact": 0.5,
     "cost_client": 0,
     "hours_contact": 0.1,
@@ -1035,16 +1043,16 @@
    "pays_now": "Отчётным надстройкам по подписке",
    "income": "подписка",
    "numbers": {
-    "customers": 100000,
+    "customers": 268493,
     "hours_team": 160,
     "fixed_cost": 440,
     "launch_cost": 220,
     "launch_monthly": 126,
     "launch_months": 3,
     "ramp_months": 12,
-    "audience": 18000,
-    "contacts_month": 300,
-    "conversion": 0.005,
+    "audience": 5820,
+    "contacts_month": 97,
+    "conversion": 0.0016,
     "cost_contact": 0,
     "cost_client": 0,
     "hours_contact": 0.02,
@@ -1054,7 +1062,8 @@
     "variable_cost": 4.6,
     "stay": 1,
     "churn": 0.07
-   }
+   },
+   "checked": "Клиенты: подписки Desktop Enterprise (desktop-active), нижняя граница. Цена 30 евро это 32 доллара, ниже 59 долларов у программы отчётов, которая читает и Desktop (fathom-price). Канал исправлен: 97 посетителей в месяц вместо 300 (site-pages), покупают 0,16% вместо 0,5% (visit-software × seo-close)."
   },
   {
    "title": "Шаблоны и пошаговый набор для самостоятельного переезда",
@@ -1065,16 +1074,16 @@
    "pays_now": "Ничего: статьи бесплатны",
    "income": "разовая покупка",
    "numbers": {
-    "customers": 100000,
+    "customers": 268493,
     "hours_team": 160,
     "fixed_cost": 440,
     "launch_cost": 220,
     "launch_monthly": 126,
     "launch_months": 3,
     "ramp_months": 12,
-    "audience": 18000,
-    "contacts_month": 300,
-    "conversion": 0.005,
+    "audience": 5820,
+    "contacts_month": 97,
+    "conversion": 0.0016,
     "cost_contact": 0,
     "cost_client": 0,
     "hours_contact": 0.02,
@@ -1122,7 +1131,7 @@
    "pays_now": "Около 997 долларов за чистку до трёх месяцев",
    "income": "фиксированная цена",
    "numbers": {
-    "customers": 100000,
+    "customers": 268493,
     "hours_team": 160,
     "fixed_cost": 440,
     "launch_cost": 220,
@@ -1131,15 +1140,16 @@
     "ramp_months": 6,
     "audience": 3600,
     "contacts_month": 60,
-    "conversion": 0.02,
-    "cost_contact": 1.5,
+    "conversion": 0.0165,
+    "cost_contact": 1.97,
     "cost_client": 0,
     "hours_contact": 0.2,
     "hours_once": 10,
     "hours_client": 0,
-    "price_once": 500,
-    "cost_once": 77.0
-   }
+    "price_once": 281,
+    "cost_once": 70.2
+   },
+   "checked": "Цена исправлена: 281 евро вместо 500, как за ту же чистку у человека (price-hour, cleanup-hours). Отклик 1,97 евро (upwork-bid), 1,65% откликов вместо 2% (win-fixed, win-hourly, posts-qb-72). Клиенты: desktop-active, нижняя граница."
   },
   {
    "title": "Поиск ошибок в выгрузке с помощью ИИ: бесплатно сводка, платно разбор по подписке",
@@ -1157,9 +1167,9 @@
     "launch_monthly": 126,
     "launch_months": 3,
     "ramp_months": 12,
-    "audience": 18000,
-    "contacts_month": 300,
-    "conversion": 0.002,
+    "audience": 5820,
+    "contacts_month": 97,
+    "conversion": 0.0016,
     "cost_contact": 0,
     "cost_client": 0,
     "hours_contact": 0.02,
@@ -1187,9 +1197,9 @@
     "launch_monthly": 126,
     "launch_months": 3,
     "ramp_months": 12,
-    "audience": 18000,
-    "contacts_month": 300,
-    "conversion": 0.005,
+    "audience": 5820,
+    "contacts_month": 97,
+    "conversion": 0.0016,
     "cost_contact": 0,
     "cost_client": 0,
     "hours_contact": 0.02,
@@ -1219,7 +1229,7 @@
     "ramp_months": 3,
     "audience": 1000,
     "contacts_month": 20,
-    "conversion": 0.0022,
+    "conversion": 5.7e-05,
     "cost_contact": 0.5,
     "cost_client": 0,
     "hours_contact": 0.1,
@@ -1249,7 +1259,7 @@
     "ramp_months": 3,
     "audience": 45000,
     "contacts_month": 750,
-    "conversion": 0.0014,
+    "conversion": 5.7e-05,
     "cost_contact": 0.05,
     "cost_client": 0,
     "hours_contact": 0.01,
@@ -1260,7 +1270,7 @@
     "stay": 1,
     "churn": 0.04
    },
-   "checked": "Клиенты: заведения CPA по BLS (cpa-bls), фирм по Census 50 885 (cpa-susb). Цена 140 евро это 150 долларов, низ диапазона (offshore-client). Часы подняты с 4 до 5 (client-hours). Канал: замера нет."
+   "checked": "Клиенты: заведения CPA по BLS (cpa-bls). Цена 140 евро это 150 долларов, низ диапазона (offshore-client). Часы 5 (client-hours). Канал исправлен: 0,0057% вместо 0,14% (mail-accounting, mail-booked, mail-paid)."
   }
  ]
 }
