@@ -1,0 +1,565 @@
+[
+  {
+    "id": "firms-5520",
+    "text": "В Сербии 715 фирм с кодом 5520 «базы отдыха и похожие объекты для короткого проживания». Счёт CompanyWall в пересказе издания.",
+    "quote": "U Srbiji je u delatnosti odmarališta i sličnih objekata za kraći boravak prijavljeno 715 preduzeća",
+    "value": 715,
+    "url": "https://biznis.rs/biznis/turizam/domaci-ugostitelji-ocekuju-za-12-odsto-vise-turista-u-ovogodisnjoj-letnjoj-sezoni/",
+    "publisher": "Biznis.rs, по CompanyWall",
+    "published": "2024-06",
+    "grade": 3,
+    "critical": true,
+    "confirmed_by": "firms-apr"
+  },
+  {
+    "id": "firms-apr",
+    "text": "Регистр на декабрь 2024 года, код 5520: 216 обществ и 544 предпринимателя, вместе 760 (сложили мы). Напечатано в стратегии 2026 года.",
+    "quote": "5520 Odmarališta i slični objekti za kraći boravak 216 2,88 544 1,89",
+    "value": 544,
+    "url": "http://demo.paragraf.rs/demo/combined/Old/t/t2026_09/SG_088_2026_002.htm",
+    "publisher": "Službeni glasnik 88/2026, по данным APR",
+    "published": "2024-12",
+    "grade": 2
+  },
+  {
+    "id": "objects-region",
+    "text": "Объекты для ночлега по регионам, август 2025 года: в Белграде 3575, это 12% страны.",
+    "quote": "Beogradski region 3575 12 15021 18 32862 17",
+    "value": 0.12,
+    "scale": 0.01,
+    "url": "http://demo.paragraf.rs/demo/combined/Old/t/t2026_09/SG_088_2026_002.htm",
+    "publisher": "Službeni glasnik 88/2026, по данным RZS",
+    "published": "2025-08",
+    "grade": 2
+  },
+  {
+    "id": "owners-taxed",
+    "text": "За 2025 год налог с посуточной сдачи начислили 14 182 физическим лицам. Люди, а не квартиры; квартиры и сельские дома вместе.",
+    "quote": "za 2025. godinu za 14.182 poreska obveznika",
+    "value": 14182,
+    "url": "https://biznis.rs/novac/nekretnine/vise-od-14-000-ljudi-izdaje-stan-na-dan-ukupan-obracunat-porez-315-miliona-dinara/",
+    "publisher": "Biznis.rs, по налоговой",
+    "published": "2025-07",
+    "grade": 2
+  },
+  {
+    "id": "owners-taxed-2",
+    "text": "Весной 2025 года налоговая разослала 12 867 решений тем, кто сдаёт посуточно.",
+    "quote": "poslala je ukupno 12.867 rešenja za 2025. godinu",
+    "value": 12867,
+    "url": "https://rs.bloombergadria.com/ekonomija/srbija/79130/poreznici-ocekuju-26-miliona-evra-od-izdavanja-stanova-na-dan/news",
+    "publisher": "Bloomberg Adria, по налоговой",
+    "published": "2025-05",
+    "grade": 2
+  },
+  {
+    "id": "flats-belgrade",
+    "text": "В Белграде посуточно сдают от 5000 до 8000 квартир, оценка из прессы.",
+    "quote": "Samo u Beogradu, na dan se izdaje između 5.000 i 8.000 stanova",
+    "value": 5000,
+    "url": "https://www.danas.rs/vesti/ekonomija/nova-pravila-za-izdavanje-stanova-na-dan-stizu-poreska-resenja/",
+    "publisher": "Danas",
+    "published": "2026-06",
+    "grade": 4
+  },
+  {
+    "id": "no-list",
+    "text": "Открытого списка хозяев и объектов нет: стратегия только предлагает его создать.",
+    "quote": "potrebno je kreirati javnu baza ugostitelja",
+    "url": "http://demo.paragraf.rs/demo/combined/Old/t/t2026_09/SG_088_2026_002.htm",
+    "publisher": "Službeni glasnik 88/2026",
+    "published": "2026-09"
+  },
+  {
+    "id": "managers-14",
+    "text": "В Белграде 14 компаний ведут по пять и больше объявлений.",
+    "quote": "14 management companies run five or more active Airbnb listings in Belgrade",
+    "value": 14,
+    "url": "https://www.airroi.com/airbnb-data/serbia/central-serbia/belgrade",
+    "publisher": "AirROI",
+    "published": "2026-12",
+    "grade": 3
+  },
+  {
+    "id": "law-owner",
+    "text": "Физическое лицо может сдавать посуточно только своё жильё.",
+    "quote": "mora biti vlasnik, odnosno suvlasnik tog smeštajnog objekta",
+    "url": "https://www.paragraf.rs/propisi/zakon-o-ugostiteljstvu.html",
+    "publisher": "Paragraf",
+    "published": "2026-12"
+  },
+  {
+    "id": "law-agent",
+    "text": "Физическое лицо может продавать своё жильё через посредника.",
+    "quote": "Izuzetno fizičko lice može da vrši prodaju smeštajnih kapaciteta u ugostiteljskom objektu domaće radinosti i seoskog turističkog domaćinstva preko posrednika.",
+    "url": "https://www.paragraf.rs/propisi/zakon-o-ugostiteljstvu.html",
+    "publisher": "Paragraf",
+    "published": "2026-12"
+  },
+  {
+    "id": "law-firm",
+    "text": "Фирма и предприниматель принимают гостей в объектах с категорией.",
+    "quote": "Privredno društvo, preduzetnik i drugo pravno lice može da pruža ugostiteljske usluge u kategorisanim objektima",
+    "url": "https://www.eturista.gov.rs/tekst/sr/331384/",
+    "publisher": "eTurista",
+    "published": "2026-12"
+  },
+  {
+    "id": "law-register",
+    "text": "Посредник обязан записаться в Регистр туризма до начала работы.",
+    "quote": "Pre otpočinjanja obavljanja delatnosti posrednik je dužan da se registruje u Registru turizma.",
+    "url": "https://www.paragraf.rs/propisi/zakon_o_turizmu.html",
+    "publisher": "Paragraf",
+    "published": "2026-12"
+  },
+  {
+    "id": "law-fine",
+    "text": "Штраф физическому лицу от 150 000 до 350 000 динаров.",
+    "quote": "Novčanom kaznom od 150.000 do 350.000 dinara",
+    "url": "https://www.paragraf.rs/propisi/zakon-o-ugostiteljstvu.html",
+    "publisher": "Paragraf",
+    "published": "2026-12"
+  },
+  {
+    "id": "owner-tax",
+    "text": "Доход физического лица от посуточной сдачи облагают по ставке 20% с твёрдой базы.",
+    "quote": "oporezuje se po stopi od 20%",
+    "value": 0.2,
+    "scale": 0.01,
+    "url": "https://www.eturista.gov.rs/tekst/sr/331384/",
+    "publisher": "eTurista",
+    "published": "2026-12",
+    "grade": 2
+  },
+  {
+    "id": "law-person",
+    "text": "Реклама, обращённая прямо к физическому лицу, требует его согласия заранее.",
+    "quote": "Za direktno oglašavanje prema fizičkim licima potrebna je njihova prethodna saglasnost.",
+    "url": "https://www.paragraf.rs/propisi/zakon_o_oglasavanju.html",
+    "publisher": "Paragraf",
+    "published": "2026-12"
+  },
+  {
+    "id": "law-visit",
+    "text": "Закон о рекламе: согласие заранее не нужно, если предложение делают тому, кто ведёт дело, и по этому делу.",
+    "quote": "ne odnosi se na oglašavanje prema licima koja obavljaju profesionalnu ili poslovnu delatnost, u vezi sa tom delatnošću",
+    "url": "https://www.paragraf.rs/propisi/zakon_o_oglasavanju.html",
+    "publisher": "Paragraf",
+    "published": "2026-12"
+  },
+  {
+    "id": "mail-consent",
+    "text": "Звонки и электронные письма ради прямой рекламы только с предварительного согласия.",
+    "quote": "elektronske pošte ili drugih vrsta elektronskih poruka, radi neposrednog oglašavanja, dopušteno je samo uz prethodni pristanak krajnjeg korisnika",
+    "url": "https://www.paragraf.rs/propisi/zakon-o-elektronskim-komunikacijama.html",
+    "publisher": "Paragraf",
+    "published": "2026-12"
+  },
+  {
+    "id": "airbnb-ads",
+    "text": "Airbnb запрещает рекламные сообщения через площадку без прямого согласия.",
+    "quote": "to send commercial messages without their express consent",
+    "url": "https://www.airbnb.com/help/article/2908",
+    "publisher": "Airbnb",
+    "published": "2026-12"
+  },
+  {
+    "id": "booking-use",
+    "text": "Booking.com: площадкой пользуются только по назначению.",
+    "quote": "by using our Platform you agree to do so for its intended purpose only",
+    "url": "https://www.booking.com/content/terms.en-gb.html",
+    "publisher": "Booking.com",
+    "published": "2026-12"
+  },
+  {
+    "id": "address-hidden",
+    "text": "Airbnb показывает точный адрес только после подтверждения брони.",
+    "quote": "numerical street address will not be shared until the guest's reservation is confirmed",
+    "url": "https://www.airbnb.com/help/article/2141",
+    "publisher": "Airbnb",
+    "published": "2026-12"
+  },
+  {
+    "id": "cohost",
+    "text": "Хозяин может пригласить помощника в своё объявление Airbnb.",
+    "quote": "you can invite other people to join your listing for some extra help",
+    "url": "https://www.airbnb.com/help/article/1243",
+    "publisher": "Airbnb",
+    "published": "2026-12"
+  },
+  {
+    "id": "cohost-list",
+    "text": "Площадка Airbnb, где хозяева ищут помощников, работает в списке стран, Сербии в нём нет.",
+    "quote": "The Co-Host Network is currently available in Australia, France, Germany, Italy, Japan, Mexico, Puerto Rico, South Korea, Spain, and the United Kingdom",
+    "url": "https://www.airbnb.com.sg/help/article/3378",
+    "publisher": "Airbnb",
+    "published": "2026-12"
+  },
+  {
+    "id": "income-median",
+    "text": "Однокомнатная с отдельной спальней квартира в Белграде: медиана 700 000 динаров в год, 2113 объявлений.",
+    "quote": "1 bedroom 2,113 RSD 700,000",
+    "value": 700000,
+    "url": "https://www.airroi.com/airbnb-data/serbia/central-serbia/belgrade",
+    "publisher": "AirROI",
+    "published": "2026-12",
+    "grade": 3
+  },
+  {
+    "id": "income-active",
+    "text": "Медиана за месяц, в котором объявление работало: 100 000 динаров.",
+    "quote": "Typical properties (median) earn about RSD 100,000 a month.",
+    "value": 100000,
+    "url": "https://www.airroi.com/airbnb-data/serbia/central-serbia/belgrade",
+    "publisher": "AirROI",
+    "published": "2026-12",
+    "grade": 3
+  },
+  {
+    "id": "occupancy-41",
+    "text": "Занято 41% ночей, открытых для брони, за год.",
+    "quote": "Belgrade listings were booked on 41% of the nights they were open over the past year",
+    "value": 0.41,
+    "scale": 0.01,
+    "url": "https://www.airroi.com/airbnb-data/serbia/central-serbia/belgrade",
+    "publisher": "AirROI",
+    "published": "2026-12",
+    "grade": 3
+  },
+  {
+    "id": "occupancy-64",
+    "text": "Другой счётчик: медиана дохода 16 000 долларов в год, занятость 64%.",
+    "quote": "4,759 active listings and an occupancy rate of 64%",
+    "value": 0.64,
+    "scale": 0.01,
+    "url": "https://airbtics.com/annual-airbnb-revenue-in-belgrade-serbia/",
+    "publisher": "Airbtics",
+    "published": "2026-11",
+    "grade": 3
+  },
+  {
+    "id": "bookings-22",
+    "text": "В среднем 22 брони на объявление в год.",
+    "quote": "Listings took about 22 bookings each over the year",
+    "value": 22,
+    "url": "https://www.airroi.com/airbnb-data/serbia/central-serbia/belgrade",
+    "publisher": "AirROI",
+    "published": "2026-12",
+    "grade": 3
+  },
+  {
+    "id": "weak-flats",
+    "text": "При 15–20 днях в месяце хозяин около нуля, меньше 15 дней убыток.",
+    "quote": "Između 15 i 20 dana ste uglavnom na nuli, a ispod 15 dana ulazite u minus",
+    "value": 15,
+    "url": "https://www.danas.rs/vesti/ekonomija/nova-pravila-za-izdavanje-stanova-na-dan-stizu-poreska-resenja/",
+    "publisher": "Danas",
+    "published": "2026-06",
+    "grade": 6
+  },
+  {
+    "id": "expo-dates",
+    "text": "EXPO идёт с 15 мая по 15 августа 2027 года.",
+    "quote": "održana od 15. maja do 15. avgusta 2027. godine",
+    "url": "https://srpskiugao.rs/stanovi-u-novom-delu-beograda-u-surcinu-posle-expo-a-2027-na-prodaju-po-povoljnijim-cenama/",
+    "publisher": "Srpski ugao",
+    "published": "2026-05"
+  },
+  {
+    "id": "expo-flats",
+    "text": "К EXPO добавится около 2000 единиц от государства и ещё 3000–4000 для сдачи.",
+    "quote": "pored tih oko 2.000 jedinica koliko država pravi, biti još oko 3.000 ili 4.000 jedinica koje će biti spremne za izdavanje",
+    "value": 3000,
+    "url": "https://www.danas.rs/vesti/ekonomija/ekspo-posetioci-turisti-smestaj/",
+    "publisher": "Danas",
+    "published": "2025-04",
+    "grade": 6
+  },
+  {
+    "id": "expo-after",
+    "text": "После EXPO спрос снизится.",
+    "quote": "Nakon toga će doći do određenog smanjivanja tražnje",
+    "url": "https://www.ekapija.com/real-estate/4921942/KZIN-AI/dodatna-zarada-od-izdavanja-stana-na-dan-popularnost-takvog-smestaja-ce-rasti",
+    "publisher": "eKapija",
+    "published": "2024-10"
+  },
+  {
+    "id": "price-10",
+    "text": "Объявление, цены и ведение площадок в Белграде: комиссия от 10%.",
+    "quote": "Naša provizija počinje od 10%.",
+    "value": 0.1,
+    "scale": 0.01,
+    "url": "https://filinhome.com/airbnb-menadzement-apartmana-oglasavanje-i-upravljanje-cenama/",
+    "publisher": "Filin Home",
+    "published": "2026-12",
+    "grade": 2
+  },
+  {
+    "id": "price-25",
+    "text": "Полное ведение квартиры в Белграде: 25% вместе с уборкой и стиркой.",
+    "quote": "25% provizija za kompletno upravljanje",
+    "value": 0.25,
+    "scale": 0.01,
+    "url": "https://www.innkeep.rs/",
+    "publisher": "Innkeep",
+    "published": "2026-12",
+    "grade": 2
+  },
+  {
+    "id": "price-25-base",
+    "text": "25% считают от дохода после комиссии площадки, без сбора за проживание.",
+    "quote": "Od prihoda nakon provizije platforme, bez boravišne takse i eventualnog PDV-a.",
+    "url": "https://www.innkeep.rs/",
+    "publisher": "Innkeep",
+    "published": "2026-12"
+  },
+  {
+    "id": "platform-15",
+    "text": "Комиссия площадок в примере управляющего 15%.",
+    "quote": "Platforme (15%)",
+    "value": 0.15,
+    "scale": 0.01,
+    "url": "https://www.innkeep.rs/",
+    "publisher": "Innkeep",
+    "published": "2026-12",
+    "grade": 4
+  },
+  {
+    "id": "hostlyft",
+    "text": "Управление доходом на расстоянии: 195 евро за первую квартиру, дальше 65 за каждую. Продавец не из Сербии.",
+    "quote": "€195 a month for your first unit, then €65 per unit for units 2–10",
+    "value": 195,
+    "url": "https://hostlyft.com/pricing",
+    "publisher": "Hostlyft",
+    "published": "2026-12",
+    "grade": 5
+  },
+  {
+    "id": "pricelabs",
+    "text": "Программа цен: 1% дохода с брони вместо платы за квартиру.",
+    "quote": "pay just 1% of your booking revenue",
+    "value": 0.01,
+    "scale": 0.01,
+    "url": "https://hello.pricelabs.co/pricing",
+    "publisher": "PriceLabs",
+    "published": "2026-12",
+    "grade": 2
+  },
+  {
+    "id": "reply-price",
+    "text": "Ответы гостям круглые сутки: 68 долларов за квартиру в месяц, продавец из Японии.",
+    "quote": "The standard plan is US$68 per property per month",
+    "value": 68,
+    "url": "https://nambakuromonhouse.com/guest-messaging-en/",
+    "publisher": "CIM",
+    "published": "2026-12",
+    "grade": 5
+  },
+  {
+    "id": "gost365",
+    "text": "Программа броней: 15 евро за квартиру в месяц при 2–5 квартирах.",
+    "quote": "15 € mesečno po jedinici",
+    "value": 15,
+    "url": "https://gost365.app/",
+    "publisher": "Gost365",
+    "published": "2026-12",
+    "grade": 2
+  },
+  {
+    "id": "smartscan",
+    "text": "Учёт гостей в eTurista программой: 599 динаров в месяц за объект.",
+    "quote": "599 RSD mesečno po objektu",
+    "value": 599,
+    "url": "https://smartscan.rs/cenovnik",
+    "publisher": "Smart Scan",
+    "published": "2026-12",
+    "grade": 2
+  },
+  {
+    "id": "book-pausal",
+    "text": "Бухгалтерия предпринимателя на твёрдом налоге: от 6000 динаров в месяц.",
+    "quote": "Preduzetnici paušal 6.000 / mesečno",
+    "value": 6000,
+    "url": "https://knjigovodja.in.rs/sh/cenovnik",
+    "publisher": "Knjigovodja.in.rs",
+    "published": "2026-12",
+    "grade": 2
+  },
+  {
+    "id": "clean-price",
+    "text": "Уборка после гостей в Белграде: от 25 евро.",
+    "quote": "Čišćenje posle gostiju (Airbnb) – od 25€",
+    "value": 25,
+    "url": "https://ciscenje-stanova-beograd.re.rs/ciscenje-apartmana-beograd/",
+    "publisher": "Čišćenje stanova Beograd",
+    "published": "2026-12",
+    "grade": 2
+  },
+  {
+    "id": "insurance",
+    "text": "Страхование ответственности малой фирмы: от 2000 динаров в месяц.",
+    "quote": "osiguranje odgovornosti od 2.000 RSD mesečno",
+    "value": 2000,
+    "url": "https://konektaplus.rs/osiguranje-za-mala-i-srednja-preduzeca-u-srbiji-2-deo/",
+    "publisher": "Konekta Plus",
+    "published": "2025-07",
+    "grade": 4
+  },
+  {
+    "id": "owner-loss",
+    "text": "У управляющих в США за год уходит 15,8% владельцев (медиана опроса).",
+    "quote": "median annual owner churn reached 15.8%",
+    "value": 0.158,
+    "scale": 0.01,
+    "url": "https://www.keydata.co/blog/keydatas-2027-u-s-short-term-rental-outlook-key-market-trends",
+    "publisher": "KeyData",
+    "published": "2026-12",
+    "grade": 5
+  },
+  {
+    "id": "hours-flats",
+    "text": "С программами один человек ведёт 15–20 квартир. Пишет продавец программы.",
+    "quote": "one person can manage 15–20 properties before hitting capacity",
+    "value": 15,
+    "url": "https://chekin.com/en/blog/airbnb-management-business/",
+    "publisher": "Chekin",
+    "published": "2026-04",
+    "grade": 6
+  },
+  {
+    "id": "hours-flats-2",
+    "text": "Без программ предел одного человека 5–8 квартир.",
+    "quote": "the realistic limit is closer to 5–8 properties for a solo operator",
+    "value": 5,
+    "url": "https://chekin.com/en/blog/airbnb-management-business/",
+    "publisher": "Chekin",
+    "published": "2026-04",
+    "grade": 6
+  },
+  {
+    "id": "ai-hours",
+    "text": "Опрос 1400 хозяев: 8,3 часа в неделю на объявления, с ИИ и без него одинаково.",
+    "quote": "Hosts spend 8.3 hours/week managing listings regardless of AI use",
+    "value": 8.3,
+    "url": "https://shorttermrentalz.com/news/ai-global-host-report-pricelabs/",
+    "publisher": "ShortTermRentalz, по PriceLabs",
+    "published": "2025-11",
+    "grade": 5
+  },
+  {
+    "id": "visit-sale",
+    "text": "Одна продажа на 80–125 визитов без приглашения. Оценка одного практика для договоров об уходе за территорией, США, 2000 год. Как считали, не сказано.",
+    "quote": "It takes 80 to 125 cold property visits to result in one",
+    "value": 80,
+    "url": "https://archive.lib.msu.edu/tic/wetrt/page/2000nov31-40.pdf",
+    "publisher": "Landscape Management, архив MSU",
+    "published": "2000-11",
+    "grade": 6
+  },
+  {
+    "id": "visits-day",
+    "text": "Выездной продавец в среднем делает 5,1 визита в день.",
+    "quote": "The average outside sales rep makes 5.1 visits per day",
+    "value": 5.1,
+    "url": "https://repmove.app/what-is-outside-sales/",
+    "publisher": "RepMove",
+    "published": "2025-08",
+    "grade": 4
+  },
+  {
+    "id": "visit-realty",
+    "text": "Недвижимость: из посетителей сайта заявку оставляют 2,7%. США.",
+    "quote": "Real estate 2.7% 2.8%",
+    "value": 0.027,
+    "scale": 0.01,
+    "url": "https://www.octoagency.io/blog/b2b-website-conversion-rate/",
+    "publisher": "Octo Agency, по First Page Sage",
+    "published": "2026-11",
+    "grade": 5
+  },
+  {
+    "id": "lead-realty",
+    "text": "Недвижимость: доли этапов от заявки до договора, вместе 1,89% (перемножили мы). США.",
+    "quote": "Real Estate 27% 33% 40% 53%",
+    "value": 0.27,
+    "scale": 0.01,
+    "url": "https://firstpagesage.com/seo-blog/sales-funnel-conversion-rate-benchmarks-report/",
+    "publisher": "First Page Sage",
+    "published": "2026-08",
+    "grade": 5
+  },
+  {
+    "id": "visit-legal",
+    "text": "Из 10 000 посетителей сайта юридических услуг клиентами становятся 18,3. Клиентская база американская.",
+    "quote": "Legal services 32% 35% 48% 46% 18.3",
+    "value": 0.00183,
+    "scale": 0.0001,
+    "url": "https://www.octoagency.io/blog/b2b-website-conversion-rate/",
+    "publisher": "Octo Agency, по First Page Sage",
+    "published": "2026-11",
+    "grade": 5
+  },
+  {
+    "id": "site-pages",
+    "text": "У сайта, где в поиске 10–50 страниц, 97 переходов из Google в месяц (медиана всех отраслей).",
+    "quote": "10-50 97 1,161 87,037",
+    "value": 97,
+    "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+    "archive_url": "https://web.archive.org/web/20260811140852/https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+    "publisher": "Ahrefs",
+    "published": "2026-07",
+    "grade": 4
+  },
+  {
+    "id": "letters-owners",
+    "text": "Письма владельцам в США: 11 762 письма, 5 ответов, 3 договора. Рассказ типографии без даты, месяц в published это месяц, когда открыли.",
+    "quote": "this company received 5 responses, converted 3 of them",
+    "value": 3,
+    "url": "https://www.rocketprint.com/case-studies/other/property-management-virginia-beach-va/",
+    "publisher": "Rocket Print",
+    "published": "2026-12",
+    "grade": 6
+  },
+  {
+    "id": "rs-base",
+    "text": "Наименьшая база взносов предпринимателя на 2027 год: 57 172 динара в месяц.",
+    "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+    "value": 57172,
+    "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+    "publisher": "Biznis.rs",
+    "published": "2026-12",
+    "grade": 2
+  },
+  {
+    "id": "bookkeeping",
+    "text": "Бухгалтерия предпринимателя, услуги: от 15 000 динаров в месяц.",
+    "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+    "value": 15000,
+    "url": "https://knjigovodja.in.rs/sh/cenovnik",
+    "publisher": "Knjigovodja.in.rs",
+    "published": "2026-12",
+    "grade": 2
+  },
+  {
+    "id": "rs-profit-tax",
+    "text": "Налог на доход от самостоятельной деятельности: 10%.",
+    "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+    "value": 0.1,
+    "scale": 0.01,
+    "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+    "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+    "publisher": "Paragraf",
+    "published": "2026-12",
+    "grade": 2
+  },
+  {
+    "id": "rate-eur",
+    "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+    "quote": "EUR 978 ЕМУ 1 117,8007",
+    "value": 117.8007,
+    "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+    "publisher": "Народный банк Сербии",
+    "published": "2026-12",
+    "grade": 1
+  }
+]
