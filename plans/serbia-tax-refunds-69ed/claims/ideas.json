@@ -739,5 +739,74 @@
   "value": 0.3,
   "grade": 4,
   "scale": 0.01
+ },
+ {
+  "id": "visit-proposal",
+  "text": "Та же страница: на одно предложение нужно 20–25 визитов без приглашения. Считают визиты, а не фирмы.",
+  "quote": "It takes 20 to 25 cold property visits to find one highly qualified proposal",
+  "url": "https://archive.lib.msu.edu/tic/wetrt/page/2000nov31-40.pdf",
+  "publisher": "Landscape Management, архив MSU",
+  "published": "2000-11",
+  "value": 20,
+  "grade": 6
+ },
+ {
+  "id": "visit-follow",
+  "text": "Та же статья советует после визита продолжать контакт.",
+  "quote": "There are several methods for following up",
+  "url": "https://archive.lib.msu.edu/tic/wetrt/page/2000nov31-40.pdf",
+  "publisher": "Landscape Management, архив MSU",
+  "published": "2000-11"
+ },
+ {
+  "id": "repeat-talks",
+  "text": "У одной торговой компании конверсия в продажу: 2,2% с одним разговором на сделку, 6,2% с двумя, 10,5% с тремя. Это разговоры, а не визиты.",
+  "quote": "один 2,2% два 6,2% три 10,5%",
+  "url": "https://renairo.ru/blog/voronka-prodazh-etapy/",
+  "publisher": "Renairo",
+  "published": "2026-10",
+  "value": 0.062,
+  "scale": 0.01,
+  "grade": 6
+ },
+ {
+  "id": "repeat-talks-why",
+  "text": "Автор таблицы предупреждает: с заинтересованными говорят чаще, так что это не эффект повторного разговора.",
+  "quote": "С заинтересованными клиентами говорят чаще, потому что они заинтересованы.",
+  "url": "https://renairo.ru/blog/voronka-prodazh-etapy/",
+  "publisher": "Renairo",
+  "published": "2026-10"
+ },
+ {
+  "id": "follow-replies",
+  "text": "В рассылках писем на повторные письма приходится 58,6% всех ответов. Это доля ответов, а не продаж.",
+  "quote": "follow-up emails collectively account for 58.6% of all replies",
+  "url": "https://belkins.io/blog/sales-follow-up-statistics",
+  "publisher": "Belkins",
+  "published": "2026-06",
+  "value": 0.586,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "cas-turnover",
+  "text": "В консультационно-учётных услугах бухгалтерских фирм США за год уходит 10% клиентов (медиана опроса).",
+  "quote": "Client turnover rate 10% 10%",
+  "url": "https://www.cpa.com/sites/cpa/files/2024-12/2024-CAS-Benchmark-Survey.pdf",
+  "publisher": "CPA.com, AICPA",
+  "published": "2024-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "eurowag-tenure",
+  "text": "У Eurowag, услуги грузовым перевозчикам с возвратом налогов, клиент в среднем остаётся около 7,4 года.",
+  "quote": "the length of the Group’s average customer relationship was approximately 7.4 years as at 30 June 2021",
+  "url": "https://investors.eurowag.com/application/files/7817/3737/9673/Prospectus.pdf",
+  "publisher": "Eurowag, проспект акций",
+  "published": "2021-10",
+  "value": 7.4,
+  "grade": 6
  }
 ]
