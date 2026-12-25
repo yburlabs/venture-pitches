@@ -1,0 +1,200 @@
+[
+ {
+  "id": "google-visit",
+  "text": "Из посетителей из поиска Google заявку оставляют 1,9% (сайты 221 клиента агентства, 12 отраслей). Заявка здесь это контакт, который маркетинг признал подходящим.",
+  "quote": "Google organic 1.9% 13.6% 2.6 1.0x 3m 20s",
+  "url": "https://firstpagesage.com/seo-blog/conversion-rate-benchmarks/",
+  "publisher": "First Page Sage",
+  "published": "2026-11",
+  "value": 0.019,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "google-close",
+  "text": "Там же, те же сайты: из этих заявок клиентами становятся 13,6%. Вместе это 2,6 клиента на 1000 посетителей.",
+  "quote": "Google organic 1.9% 13.6% 2.6 1.0x 3m 20s",
+  "url": "https://firstpagesage.com/seo-blog/conversion-rate-benchmarks/",
+  "publisher": "First Page Sage",
+  "published": "2026-11",
+  "value": 0.136,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "close-it",
+  "text": "У фирм, которые обслуживают ИТ, покупают 8,65% заявок из поиска: ниже, чем у профессиональных услуг. Сделки там намного крупнее нашей.",
+  "quote": "IT and managed services 18.89% 8.65% 4.76% 1.36% 1.26%",
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.0865,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "mail-software",
+  "text": "Холодные письма фирмам, которые делают программы: положительно ответили 0,31% адресатов (198 из 63 544). Одна рассылка дала 72% адресатов.",
+  "quote": "Software & SaaS 63,544 2.49% 545 (0.86%) 198 0.31%",
+  "url": "https://sales.co/research/cold-email-reply-rates-by-industry",
+  "publisher": "Sales.co",
+  "published": "2026-11",
+  "value": 0.0031,
+  "scale": 0.01,
+  "grade": 3
+ },
+ {
+  "id": "booked-paid",
+  "text": "Из фирм, которые назначили разговор после холодного письма, заплатили 4,9% (7 из 143). Sales.co продавала свою услугу рассылок.",
+  "quote": "4.9% of booked calls had become paying customers by October 6, 2026 (7 of 143)",
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "value": 0.049,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "partner-fee",
+  "text": "Accessible.org платит партнёру 10% с первой продажи отчёта или проверки.",
+  "quote": "As a referral partner, you’ll receive 10% commission on initial sales.",
+  "url": "https://accessible.org/partnerships/",
+  "publisher": "Accessible.org",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "upwork-vpat",
+  "text": "Заказ на Upwork, декабрь 2024 года: веб-студия просит настроить сайт и заполнить отчёт о доступности, 30–65 долларов в час. На той же странице за месяц до этого есть ещё два заказа с таким отчётом: разовая проверка одной страницы и проверка программ SaaS.",
+  "quote": "Wordpress Accessibility Plugin Setup + VPAT Report",
+  "url": "https://www.upwork.com/freelance-jobs/accessibility/",
+  "archive_url": "https://web.archive.org/web/20241203145036/https://www.upwork.com/freelance-jobs/accessibility/",
+  "publisher": "Upwork",
+  "published": "2024-12"
+ },
+ {
+  "id": "meeting-show",
+  "text": "На назначенную встречу приходят в среднем 70–80%.",
+  "quote": "Meeting attendance rate 70–80% 85–90% 90%+",
+  "url": "https://updately.ai/blog/cost-per-meeting-benchmarks-2026",
+  "publisher": "Updately, по отчёту ORRJO",
+  "published": "2026-11",
+  "value": 0.7,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "meeting-need",
+  "text": "Покупку всерьёз обсуждают в среднем после 30–40% встреч.",
+  "quote": "Meeting → qualified opportunity 30–40% 45–55% 60%+",
+  "url": "https://updately.ai/blog/cost-per-meeting-benchmarks-2026",
+  "publisher": "Updately, по отчёту ORRJO",
+  "published": "2026-11",
+  "value": 0.3,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "meeting-win",
+  "text": "Из тех, кто обсуждает покупку, в среднем платят 15–22%.",
+  "quote": "Opportunity → closed-won 15–22% 25–30% 35%+",
+  "url": "https://updately.ai/blog/cost-per-meeting-benchmarks-2026",
+  "publisher": "Updately, по отчёту ORRJO",
+  "published": "2026-11",
+  "value": 0.15,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "call-speed",
+  "text": "Вручную набирают 15–25 номеров в час. Это слова продавцов программ: независимого замера нет, об этом говорит сама страница.",
+  "quote": "Manual click-to-call 15 to 25 Kixie, JustCall, CallingAgency",
+  "url": "https://justcall.io/blog/auto-dialer-benchmarks-2026.html",
+  "publisher": "JustCall",
+  "published": "2026-12",
+  "value": 15,
+  "grade": 4
+ },
+ {
+  "id": "call-price",
+  "text": "Звонок на номер в США: 0,014 доллара за минуту.",
+  "quote": "Make Calls United States & Canada $0.0140 / min",
+  "url": "https://www.twilio.com/en-us/voice/pricing/us",
+  "publisher": "Twilio",
+  "published": "2026-12",
+  "value": 0.014,
+  "grade": 2
+ },
+ {
+  "id": "call-law",
+  "text": "Правила телемаркетинга США звонков от фирмы к фирме почти не касаются; запрет обмана остаётся.",
+  "quote": "Telephone calls between a telemarketer and any business to induce the purchase of goods or services",
+  "url": "https://www.law.cornell.edu/cfr/text/16/310.6",
+  "publisher": "Cornell Law School, 16 CFR 310.6",
+  "published": "2026-12"
+ },
+ {
+  "id": "upwork-bid",
+  "text": "Отклик на Upwork стоит в среднем 2,10 доллара (один исполнитель, три месяца).",
+  "quote": "14 × $0.15 = $2.10",
+  "url": "https://rabiem.com/insights/how-much-do-upwork-connects-cost/",
+  "publisher": "rabiem.com",
+  "published": "2026-12",
+  "value": 2.1,
+  "grade": 4
+ },
+ {
+  "id": "upwork-fee",
+  "text": "Upwork берёт с исполнителя от 0 до 15% оплаты по договору.",
+  "quote": "The fee ranges from 0% to 15% per contract",
+  "url": "https://support.upwork.com/hc/en-us/articles/211062538",
+  "publisher": "Upwork",
+  "published": "2026-12",
+  "value": 0.15,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "upwork-budget",
+  "text": "Из заказов Upwork с твёрдой ценой 1000 долларов и больше обещают 12,5% (все отрасли, 37 331 заказ).",
+  "quote": "12.5% post $1,000 or more 4,681 of 37,331",
+  "url": "https://www.upsight.fyi/blog/upwork-fixed-price-budgets-2026",
+  "publisher": "Upsight",
+  "published": "2026-12",
+  "value": 0.125,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "upwork-rs",
+  "text": "Upwork выводит деньги на счёт в банке Сербии: от 5 до 10 000 долларов за раз.",
+  "quote": "Serbia Minimum: $5 USD Limit: $10,000 USD",
+  "url": "https://support.upwork.com/hc/en-us/articles/211060578-What-are-the-fees-limits-and-timing-of-Direct-to-Local-Bank-payments",
+  "publisher": "Upwork",
+  "published": "2026-12"
+ },
+ {
+  "id": "mail-to-meeting",
+  "text": "Из ответивших на письмо с интересом на встречу записываются в среднем 10–15%, у хороших команд больше 20%.",
+  "quote": "positive reply to booked meeting averages 10 to 15 percent with good teams above 20",
+  "url": "https://theoutboundgame.com/cold-email-benchmarks/",
+  "publisher": "The Outbound Game",
+  "published": "2026-07",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "paid-close",
+  "text": "Там же: из платного поиска у фирм профессиональных услуг покупают 5,56% заявок.",
+  "quote": "B2B professional services 22.28% 10.15% 5.56% 1.59% 1.55%",
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.0556,
+  "grade": 4,
+  "scale": 0.01
+ }
+]
