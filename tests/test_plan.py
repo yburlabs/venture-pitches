@@ -530,6 +530,15 @@ class PlanTest(unittest.TestCase):
         g = self.decides("unproven", "finance", lambda d: d["assumptions.json"]["launch_cost"].update(value=640), "80%")
         self.assertTrue(any("launch_cost" in x for x in g["missing"]), g)
 
+    def test_an_old_plan_keeps_its_decision_in_the_list(self):
+        old = make(lambda d: d["idea.json"].update(title="Старая"), stages=UPTO["idea"], after=lambda r: (r / "longlist.json").write_text("{}")).dir
+        row = "| Старая | idea | Не сходится | мало денег |"
+        with unittest.mock.patch.object(plan, "all_plans", lambda: [old]):
+            once = plan.gallery(row)
+            self.assertIn("| Старая | idea | Не сходится по прежним правилам | мало денег |", once)
+            self.assertEqual(plan.gallery(once), once)
+            self.assertIn("проверить заново", plan.gallery())
+
     def test_an_old_plan_does_not_stop_a_new_one(self):
         import subprocess
         import tempfile

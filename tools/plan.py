@@ -936,12 +936,23 @@ def settled(d):
     return False
 
 
-def gallery():
+OLD = " по прежним правилам"
+
+
+def gallery(before=""):
+    """The list of pitches. A plan the rules have moved away from keeps the decision and the reason it has in `before`."""
     good, bad, rows = [], [], []
+    was = {x.split(" | ")[0].removeprefix("| "): x for x in before.splitlines() if x.startswith("| ")}
     for d in all_plans():
         p = check(d)
         if p.errors:
-            rows.append(f"| {p.data.get('idea.json', {}).get('title', d.name) if isinstance(p.data.get('idea.json', {}), dict) else d.name} | | Проверен по прежним правилам | методика с тех пор изменилась, идею можно проверить заново |")
+            idea = p.data.get("idea.json")
+            title = idea.get("title", d.name) if isinstance(idea, dict) else d.name
+            cells = was[title].strip("| ").split(" | ") if title in was else []
+            if len(cells) == 4 and cells[2].removesuffix(OLD) in VERDICTS.values():
+                rows.append(f"| {title} | {cells[1]} | {cells[2].removesuffix(OLD)}{OLD} | {cells[3]} |")
+            else:
+                rows.append(f"| {title} | | Проверен{OLD} | методика с тех пор изменилась, идею можно проверить заново |")
             continue
         title, g = p.get("idea.json")["title"], gates(p)
         stop = next(((s, x) for s, x in g.items() if x["decision"] != "go"), None)
@@ -1078,7 +1089,8 @@ def main(args):
         rank(Plan(paths[0]))
         return 0
     if cmd == "gallery":
-        (ROOT / "PITCHES.md").write_text(gallery())
+        out = ROOT / "PITCHES.md"
+        out.write_text(gallery(out.read_text() if out.exists() else ""))
         return 0
     print(__doc__)
     return 2
