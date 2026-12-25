@@ -1,0 +1,524 @@
+[
+ {
+  "id": "rs-base",
+  "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 57172,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "insurance",
+  "text": "Страхование ответственности малой фирмы: от 2000 динаров в месяц.",
+  "quote": "osiguranje odgovornosti od 2.000 RSD mesečno",
+  "value": 2000,
+  "url": "https://konektaplus.rs/osiguranje-za-mala-i-srednja-preduzeca-u-srbiji-2-deo/",
+  "archive_url": "https://web.archive.org/web/20260613030431id_/https://konektaplus.rs/osiguranje-za-mala-i-srednja-preduzeca-u-srbiji-2-deo/",
+  "publisher": "Konekta Plus",
+  "published": "2025-07",
+  "grade": 4
+ },
+ {
+  "id": "hosting-price",
+  "text": "Малый сервер: от 4 долларов в месяц.",
+  "quote": "Droplets Starting at $4 /month",
+  "url": "https://www.digitalocean.com/pricing",
+  "publisher": "DigitalOcean",
+  "published": "2026-12",
+  "value": 4,
+  "grade": 2
+ },
+ {
+  "id": "esir-price",
+  "text": "Программа для фискальных чеков: от 990 динаров в месяц без оборудования.",
+  "quote": "Od 990 RSD mesečno, bez opreme i bez ugovora",
+  "url": "https://www.gosimple.agency/fiskalna-kasa",
+  "publisher": "GoSimple",
+  "published": "2026-12",
+  "value": 990,
+  "grade": 2
+ },
+ {
+  "id": "pay-ips",
+  "text": "Мгновенные платежи Народного банка Сербии: оплата в динарах по счёту и на месте у продавца.",
+  "quote": "инфраструктура IPS НБС система омогућава реализацију инстант плаћања на продајном месту трговца, као и услугу преузимања података о рачуну односно фактури",
+  "url": "https://www.nbs.rs/sr_RS/ciljevi-i-funkcije/platni-sistem/nbs-operator/ips-nbs/",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12"
+ },
+ {
+  "id": "new-site-visits",
+  "text": "У сайта с весом ссылок 0–10, как у нового, медиана 9 переходов из Google в месяц.",
+  "quote": "Domain Rating Median traffic Mean traffic Websites in sample 0-10 9 225 165,663",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 9,
+  "grade": 4
+ },
+ {
+  "id": "site-pages",
+  "text": "У сайта, где в поиске 10–50 страниц, 97 переходов из Google в месяц (медиана, 87 037 сайтов всех отраслей, данные Search Console). Среднее 1161: его тянут вверх немногие большие.",
+  "quote": "10-50 97 1,161 87,037",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "archive_url": "https://web.archive.org/web/20260811140852/https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 97,
+  "grade": 4
+ },
+ {
+  "id": "ads-cpc-rs",
+  "text": "Цена клика в поиске Google в Сербии: от 19 до 180 динаров.",
+  "quote": "U Srbiji, prosečan CPC se kreće od 19 do 180 dinara po kliku",
+  "url": "https://monetiseads.com/blog/sta-je-google-ads-vodic",
+  "publisher": "Monetise Ads",
+  "published": "2026-05",
+  "value": 180,
+  "grade": 4
+ },
+ {
+  "id": "ads-cvr",
+  "text": "Поисковая реклама, США: из кликов по услугам для бизнеса заявкой кончаются 4,85%.",
+  "quote": "Beauty & Personal Care 10.35% Business Services 4.85%",
+  "url": "https://localiq.com/blog/search-advertising-benchmarks/",
+  "publisher": "LocaliQ",
+  "published": "2026-06",
+  "value": 0.0485,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "ads-close",
+  "text": "США, услуги для дома: из заявок с Google в заказ переходят 25–45%.",
+  "quote": "Close rate 10 % - 25 % 25 % - 45 %",
+  "url": "https://watsonco.marketing/blog/2026/07/facebook-ads-cost-home-services/",
+  "publisher": "Watson & Co",
+  "published": "2026-07",
+  "value": 0.25,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "few-reviews",
+  "text": "Опрос потребителей в США: 47% не пойдут к фирме, у которой меньше 20 отзывов.",
+  "quote": "47% of consumers won’t use a business with fewer than 20 reviews",
+  "url": "https://www.brightlocal.com/research/local-consumer-review-survey/",
+  "publisher": "BrightLocal",
+  "published": "2026-02",
+  "value": 0.47,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "visit-sale",
+  "text": "Одна продажа на 80–125 визитов без приглашения. Оценка одного практика для договоров об уходе за территорией, США, 2000 год. Как считали, не сказано.",
+  "quote": "It takes 80 to 125 cold property visits to result in one",
+  "url": "https://archive.lib.msu.edu/tic/wetrt/page/2000nov31-40.pdf",
+  "publisher": "Landscape Management, архив MSU",
+  "published": "2000-11",
+  "value": 80,
+  "grade": 6
+ },
+ {
+  "id": "consent-person",
+  "text": "Закон о рекламе, статья 63: прямая реклама частным лицам только с их согласия заранее.",
+  "quote": "Za direktno oglašavanje prema fizičkim licima potrebna je njihova prethodna saglasnost",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_oglasavanju.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "eighth-graders",
+  "text": "Восьмой класс в Сербии закончили 61 863 ученика (итог 2024/2025 учебного года).",
+  "quote": "kompletnu osnovnu školu (8. razred) završilo 61 863 učenika",
+  "url": "https://publikacije.stat.gov.rs/G2026/HtmlL/G20261017.html",
+  "publisher": "Республиканское статистическое бюро Сербии",
+  "published": "2026-01",
+  "value": 61863,
+  "grade": 2,
+  "critical": true,
+  "confirmed_by": "eighth-graders-press"
+ },
+ {
+  "id": "eighth-graders-press",
+  "text": "Июнь 2026: восьмой класс заканчивают немного больше 64 400 учеников.",
+  "quote": "osmi razred završava nešto više od 64.400 učenika",
+  "url": "https://vreme.com/drustvo/zavrsni-ispit-mala-matura-osmaci-osnovne-skole/",
+  "publisher": "Vreme",
+  "published": "2026-06",
+  "value": 64400,
+  "grade": 3
+ },
+ {
+  "id": "school-places",
+  "text": "В средних школах на 2026/2027 год 71 614 мест.",
+  "quote": "predviđeno je 71.614 mesta",
+  "url": "https://vreme.com/drustvo/zavrsni-ispit-mala-matura-osmaci-osnovne-skole/",
+  "publisher": "Vreme",
+  "published": "2026-06",
+  "value": 71614,
+  "grade": 3
+ },
+ {
+  "id": "primary-schools",
+  "text": "Обычных основных школ в Сербии 1134.",
+  "quote": "498 581 redovan učenik u 1 134 redovne osnovne škole",
+  "url": "https://publikacije.stat.gov.rs/G2026/HtmlL/G20261017.html",
+  "publisher": "Республиканское статистическое бюро Сербии",
+  "published": "2026-01",
+  "value": 1134,
+  "grade": 2
+ },
+ {
+  "id": "school-price-press",
+  "text": "Частные школы, 2026: подготовка по одному предмету немного больше 30 000 динаров.",
+  "quote": "dok se cena za jedan kreće nešto iznad 30 hiljada dinara",
+  "url": "https://biznis.kurir.rs/novcanik/9931245/koliko-kostaju-pripreme-za-malu-maturu-2026-privatni-casovi-i-besplatne-opcije",
+  "publisher": "Kurir Biznis",
+  "published": "2026-03",
+  "value": 30000,
+  "grade": 3,
+  "scale": 1000
+ },
+ {
+  "id": "free-municipal",
+  "text": "Общины Белграда много лет организуют бесплатную подготовку.",
+  "quote": "tu su besplatne pripreme koje godinama organizuju brojne beogradske opštine",
+  "url": "https://biznis.kurir.rs/novcanik/9931245/koliko-kostaju-pripreme-za-malu-maturu-2026-privatni-casovi-i-besplatne-opcije",
+  "publisher": "Kurir Biznis",
+  "published": "2026-03"
+ },
+ {
+  "id": "lesson-price-press",
+  "text": "Урок у частного учителя по объявлениям: от 1200 до 2000 динаров.",
+  "quote": "kreću se od oko 1.200 do 2.000 dinara, kako pokazuju podaci iz oglasa na platformama za privatne časove",
+  "url": "https://www.021.rs/info/srbija/437084/pocinju-pripreme-za-malu-i-veliku-maturu-za-privatne-casove-se-izdvaja-i-do-80000-dinara",
+  "publisher": "021.rs",
+  "published": "2026-03",
+  "value": 1200,
+  "grade": 3
+ },
+ {
+  "id": "extra-lessons",
+  "text": "Больше трети школьников Сербии берут дополнительные занятия. Статья 2013 года по отчёту ОЭСР.",
+  "quote": "Više od trećine srpskih đaka pohađa dodatne časove",
+  "url": "https://www.danas.rs/drustvo/za-privatne-casove-60-odsto-porodicnog-budzeta/",
+  "publisher": "Danas",
+  "published": "2013-02"
+ },
+ {
+  "id": "extra-math",
+  "text": "Чаще всего дополнительные занятия берут по математике. Та же статья 2013 года.",
+  "quote": "najveći broj učenika u Srbiji pohađa vanškolske časove iz matematike",
+  "url": "https://www.danas.rs/drustvo/za-privatne-casove-60-odsto-porodicnog-budzeta/",
+  "publisher": "Danas",
+  "published": "2013-02"
+ },
+ {
+  "id": "old-course-price",
+  "text": "2021 год: все предметы за 40 000 динаров при ранней записи.",
+  "quote": "ukupna cena pripreme male mature u predupisnom roku za sve predmete je 40.000 dinara",
+  "url": "https://biznis.rs/vesti/koliko-kostaju-privatni-casovi-za-pripremu-male-mature-i-prijemnih-ispita/",
+  "publisher": "Biznis.rs",
+  "published": "2021-05",
+  "value": 40000,
+  "grade": 6
+ },
+ {
+  "id": "mars-price",
+  "text": "Группа до шести учеников у известной школы: от 6600 динаров в месяц.",
+  "quote": "Poluindividualan program do 6 učenika - Od 6600rsd mesečno",
+  "url": "https://pripremazamalumaturu.com/cenovnik/",
+  "publisher": "MaRS",
+  "published": "2026-12",
+  "value": 6600,
+  "grade": 2
+ },
+ {
+  "id": "mars-online",
+  "text": "Та же школа ведёт живые онлайн-занятия в группах до шести учеников.",
+  "quote": "u malim grupama do 6 učenika",
+  "url": "https://pripremazamalumaturu.com/",
+  "publisher": "MaRS",
+  "published": "2026-12",
+  "value": 6,
+  "grade": 2
+ },
+ {
+  "id": "cas-lessons",
+  "text": "Учитель сербского: онлайн-группа до пяти учеников, 38 уроков по 45 минут.",
+  "quote": "Trajanje 38 časova Grupa do 5 učenika",
+  "url": "https://www.cassrpskog.com/",
+  "publisher": "Čas srpskog",
+  "published": "2026-12",
+  "value": 38,
+  "grade": 2
+ },
+ {
+  "id": "eks-price",
+  "text": "Известная школа: один предмет с марта за 21 000 динаров.",
+  "quote": "MART jedan predmet 21.000",
+  "url": "https://eksperimenta.com/cenovnik-pripreme-male-mature/",
+  "publisher": "Eksperimenta",
+  "published": "2026-12",
+  "value": 21000,
+  "grade": 2
+ },
+ {
+  "id": "tutor-low",
+  "text": "Площадка для учителей: онлайн-подготовка к малой матуре от 1200 динаров за час.",
+  "quote": "Cene časova kreću se od 1.200 RSD po satu",
+  "url": "https://clasora.com/sr/predavanje/matematika/priprema-za-malu-maturu/online",
+  "publisher": "Clasora",
+  "published": "2026-12",
+  "value": 1200,
+  "grade": 2
+ },
+ {
+  "id": "tutor-usual",
+  "text": "Там же: большинство учителей берёт от 1450 до 2200 динаров за час.",
+  "quote": "većina nastavnika naplaćuje od 1.450 do 2.200 RSD po satu",
+  "url": "https://clasora.com/sr/predavanje/matematika/priprema-za-malu-maturu/online",
+  "publisher": "Clasora",
+  "published": "2026-12",
+  "value": 1450,
+  "grade": 2
+ },
+ {
+  "id": "tutor-board-free",
+  "text": "Площадка не берёт с учителя ни подписки, ни комиссии.",
+  "quote": "Bez pretplate i bez provizije platforme.",
+  "url": "https://clasora.com/sr",
+  "publisher": "Clasora",
+  "published": "2026-12"
+ },
+ {
+  "id": "recorded-price",
+  "text": "Записанный курс математики с доступом до экзамена: 5999 динаров.",
+  "quote": "Pristup do dana održavanja prijemnog ispita 5999.00 RSD",
+  "url": "https://berzacasova.com/ponuda-kurseva",
+  "publisher": "Berza časova",
+  "published": "2026-12",
+  "value": 5999,
+  "grade": 2
+ },
+ {
+  "id": "free-test",
+  "text": "Есть бесплатный пробный тест без регистрации.",
+  "quote": "uradi besplatan probni test za malu maturu",
+  "url": "https://www.spremko.com/probni-test-mala-matura",
+  "publisher": "Spremko",
+  "published": "2026-12"
+ },
+ {
+  "id": "teacher-pay",
+  "text": "Община Обреновац платит учителю 9000 динаров за класс, это десять уроков.",
+  "quote": "Naknada za realizaciju pripremne nastave iznosi 9.000 dinara po odeljenju",
+  "url": "https://mladi.obrenovac.rs/2026/05/25/poziv-za-predavace-koji-zele-da-ucestvuju-u-realizaciji-programa-pomoc-za-malu-maturu/",
+  "publisher": "Канцелярия молодёжи Обреноваца",
+  "published": "2026-05",
+  "value": 9000,
+  "grade": 2
+ },
+ {
+  "id": "season-april",
+  "text": "Слова одной учительницы: 10% начинают с сентября, 40% в январе, 50% в апреле.",
+  "quote": "10% učenika krene sa pripremama od septembra, 40% u januaru, a čak 50 % u apilu mesecu",
+  "url": "https://www.espreso.co.rs/vesti/drustvo/1166527/priprema-za-malu-maturu",
+  "publisher": "Espreso",
+  "published": "2022-10",
+  "value": 0.5,
+  "grade": 6,
+  "scale": 0.01
+ },
+ {
+  "id": "lead-cold",
+  "text": "Обучение, США, блог продавца программы: из заявок без рекомендации платят 5–10%.",
+  "quote": "report 20–40% conversion on referred leads versus 5–10% for non-referral leads",
+  "url": "https://tutorbase.com/blog/tutoring-referral-program-ideas",
+  "publisher": "Tutorbase",
+  "published": "2025-10",
+  "value": 0.05,
+  "grade": 6,
+  "scale": 0.01
+ },
+ {
+  "id": "lead-referred",
+  "text": "Тот же блог: из заявок по рекомендации платят 20–40%.",
+  "quote": "report 20–40% conversion on referred leads versus 5–10% for non-referral leads",
+  "url": "https://tutorbase.com/blog/tutoring-referral-program-ideas",
+  "publisher": "Tutorbase",
+  "published": "2025-10",
+  "value": 0.2,
+  "grade": 6,
+  "scale": 0.01
+ },
+ {
+  "id": "tutor-churn",
+  "text": "Площадки с учителями: в месяц уходит 7,8% учеников. Обзор продавца программы, как считали, не сказано.",
+  "quote": "Tutoring Platforms churn averages 7.8% monthly",
+  "url": "https://retentioncheck.com/churn-benchmarks/tutoring-platforms",
+  "publisher": "RetentionCheck",
+  "published": "2026-05",
+  "value": 0.078,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "matura-delay",
+  "text": "Государственную матуру отложили на 2028/2029 учебный год.",
+  "quote": "Uvođenje državne mature odloženo je za školsku 2028/2029. godinu",
+  "url": "https://vreme.com/vesti/drzavna-matura-odlozena-do-2028-godine/",
+  "publisher": "Vreme",
+  "published": "2025-01"
+ },
+ {
+  "id": "it-candidates",
+  "text": "ИТ-классы, 2024: на 1080 мест 1898 желающих.",
+  "quote": "za 1.080 mesta prijavljeno 1.898 kandidata",
+  "url": "https://www.novosti.rs/drustvo/vesti/1386545/ucionicama-deset-djaka-promenjen-trend-odeljenja-gimnazijama-prepolovljena",
+  "publisher": "Večernje novosti",
+  "published": "2024-07",
+  "value": 1898,
+  "grade": 3
+ },
+ {
+  "id": "apply-etf",
+  "text": "Электротехнический факультет в Белграде, 2026: 1045 абитуриентов.",
+  "quote": "a na Elektrotehničkom za 720 mesta 1.045 kandidata",
+  "url": "https://newsmaxbalkans.com/vesti/drustvo/54834/najvece-interesovanje-za-upis-na-fakultete-u-beogradu/vest",
+  "publisher": "Newsmax Balkans",
+  "published": "2026-06",
+  "value": 1045,
+  "grade": 3
+ },
+ {
+  "id": "apply-fon",
+  "text": "Факультет организационных наук: 1767 абитуриентов.",
+  "quote": "za 1.100 mesta nadmeće 1.767 kandidata",
+  "url": "https://newsmaxbalkans.com/vesti/drustvo/54834/najvece-interesovanje-za-upis-na-fakultete-u-beogradu/vest",
+  "publisher": "Newsmax Balkans",
+  "published": "2026-06",
+  "value": 1767,
+  "grade": 3
+ },
+ {
+  "id": "apply-ekof",
+  "text": "Экономический факультет: 1924 абитуриента.",
+  "quote": "za 1.320 mesta prijavilo 1.924 kandidata",
+  "url": "https://newsmaxbalkans.com/vesti/drustvo/54834/najvece-interesovanje-za-upis-na-fakultete-u-beogradu/vest",
+  "publisher": "Newsmax Balkans",
+  "published": "2026-06",
+  "value": 1924,
+  "grade": 3
+ },
+ {
+  "id": "tutor-firms",
+  "text": "Предпринимателей с кодом 8559 около 3000.",
+  "quote": "ukupan broj registrovanih preduzetničkih agencija u Srbiji pod šifrom delatnosti 8559 je ~3000",
+  "url": "https://startech.org.rs/htdocs/Files/01785/Predlog-korekcije-obrauna-pausalnog-optereenja-sa-naglaskom-na-lica-koja-posluju-preko-interneta.pdf",
+  "publisher": "StarTech",
+  "published": "2022-11",
+  "value": 3000,
+  "grade": 4
+ },
+ {
+  "id": "no-licence",
+  "text": "Справочник для предпринимателей: код 8559 подходит для частных уроков и подготовки, разрешение не нужно.",
+  "quote": "Može paušalno i ne traži se nikakva dozvola",
+  "url": "https://epreduzetnik.rs/sifra-delatnosti-za-kurseve-i-obuke/",
+  "publisher": "ePreduzetnik",
+  "published": "2026-08"
+ },
+ {
+  "id": "must-register",
+  "text": "Там же: постоянная работа ради дохода требует регистрации.",
+  "quote": "Registracija je obavezna čim se to radi kao trajna delatnost radi sticanja prihoda",
+  "url": "https://epreduzetnik.rs/sifra-delatnosti-za-kurseve-i-obuke/",
+  "publisher": "ePreduzetnik",
+  "published": "2026-08"
+ },
+ {
+  "id": "law-institution",
+  "text": "Закон об основах образования: деятельность образования и воспитания ведёт учреждение.",
+  "quote": "Delatnost obrazovanja i vaspitanja obavlja ustanova",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_osnovama_sistema_obrazovanja_i_vaspitanja.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-own-pupils",
+  "text": "Тот же закон: учителю запрещено брать деньги за подготовку учеников своей школы к экзамену.",
+  "quote": "naplaćivanje pripreme učenika škole u kojoj je nastavnik u radnom odnosu, a radi ocenjivanja, odnosno polaganja ispita",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_osnovama_sistema_obrazovanja_i_vaspitanja.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "data-15",
+  "text": "Закон о защите данных, статья 16: с 15 лет ребёнок сам даёт согласие в услугах информационного общества.",
+  "quote": "Maloletno lice koje je navršilo 15 godina može samostalno da daje pristanak za obradu podataka o svojoj ličnosti u korišćenju usluga informacionog društva",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_zastiti_podataka_o_licnosti.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "data-parent",
+  "text": "Та же статья: до 15 лет согласие даёт родитель.",
+  "quote": "pristanak mora dati roditelj koji vrši roditeljsko pravo, odnosno drugi zakonski zastupnik maloletnog lica",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_zastiti_podataka_o_licnosti.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "data-verify",
+  "text": "Та же статья: нужно разумно проверить, что согласие дал родитель.",
+  "quote": "Rukovalac mora preduzeti razumne mere u cilju utvrđivanja da li je pristanak dao roditelj",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_zastiti_podataka_o_licnosti.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "data-impact",
+  "text": "Оценка воздействия обязательна, если данные детей идут на профилирование, автоматические решения или рекламу.",
+  "quote": "obrade podataka o ličnosti dece i maloletnika u svrhu profilisanja, automatizovanog odlučivanja ili u marketinške svrhe",
+  "url": "https://propisi.net/kada-je-obavezno-sprovesti-procenu-uticaja-na-zastitu-podataka-o-licnosti/",
+  "publisher": "Propisi.net",
+  "published": "2020-01"
+ }
+]
