@@ -1,0 +1,560 @@
+[
+ {
+  "id": "rzs-total",
+  "text": "Предпринимателей в Сербии в 2025 году: 267 560. В Белграде 76 778.",
+  "quote": "обухваћено 267 560 предузетника који су пословали у току 2025. године у Републици Србији",
+  "url": "https://publikacije.stat.gov.rs/G2026/pdf/G202610138.pdf",
+  "publisher": "Статистический офис Сербии (РЗС)",
+  "published": "2026-10",
+  "value": 267560,
+  "grade": 1
+ },
+ {
+  "id": "rzs-active",
+  "text": "Статистический офис считает только работающих: кто сдал отчёт или платит твёрдый налог.",
+  "quote": "обухваћени само они предузетници који су поднели завршне рачуне Агенцији за привредне регистре и тзв. паушалци",
+  "url": "https://publikacije.stat.gov.rs/G2026/pdf/G202610138.pdf",
+  "publisher": "Статистический офис Сербии (РЗС)",
+  "published": "2026-10"
+ },
+ {
+  "id": "rzs-food",
+  "text": "Предпринимателей в размещении и питании в 2025 году: 18 339. Это столбец «Србија укупно», строка «Услуге смештаја и исхране»; перед ним перевозки (22 297).",
+  "quote": "22 297 18 339 20 983 3 404",
+  "url": "https://publikacije.stat.gov.rs/G2026/pdf/G202610138.pdf",
+  "publisher": "Статистический офис Сербии (РЗС)",
+  "published": "2026-10",
+  "value": 18339,
+  "grade": 1,
+  "critical": true,
+  "confirmed_by": "register-food"
+ },
+ {
+  "id": "register-food",
+  "text": "Зарегистрированных предпринимателей с главным делом «рестораны и передвижные точки» в декабре 2024 года: 16 956. Здесь есть и спящие, но нет баров и гостиниц.",
+  "quote": "5610 Delatnosti restorana i pokretnih ugostiteljskih objekata 3626 48.38 16.956 59.00",
+  "url": "http://demo.paragraf.rs/demo/combined/Old/t/t2026_09/SG_088_2026_002.htm",
+  "publisher": "Službeni glasnik 88/2026, копия Paragraf",
+  "published": "2026-09",
+  "value": 16956,
+  "grade": 2
+ },
+ {
+  "id": "rzs-services",
+  "text": "Предпринимателей в прочих услугах (парикмахерские, косметика, химчистки, ремонт вещей) в 2025 году: 19 469. Тот же столбец, строка «Остале услужне делатности».",
+  "quote": "5 927 5 840 87 5 159 19 469",
+  "url": "https://publikacije.stat.gov.rs/G2026/pdf/G202610138.pdf",
+  "publisher": "Статистический офис Сербии (РЗС)",
+  "published": "2026-10",
+  "value": 19469,
+  "grade": 1
+ },
+ {
+  "id": "city-kragujevac-food",
+  "text": "Крагуевац: 519 предпринимателей-рестораторов.",
+  "quote": "U Kragujevcu prednjače restorani i pokretni ugostiteljski objekti, sa 519 preduzetnika",
+  "url": "https://biznis.rs/vesti/srbija/beograd-ima-najvise-preduzetnika-sumadija-i-zapadna-srbija-najveci-promet/",
+  "publisher": "Biznis.rs, данные CompanyWall",
+  "published": "2026-10",
+  "value": 519,
+  "grade": 2
+ },
+ {
+  "id": "city-kragujevac-salons",
+  "text": "Крагуевац: 480 парикмахерских и косметических салонов.",
+  "quote": "a na trećem frizerski i kozmetički saloni sa 480",
+  "url": "https://biznis.rs/vesti/srbija/beograd-ima-najvise-preduzetnika-sumadija-i-zapadna-srbija-najveci-promet/",
+  "publisher": "Biznis.rs, данные CompanyWall",
+  "published": "2026-10",
+  "value": 480,
+  "grade": 2
+ },
+ {
+  "id": "city-cacak-food",
+  "text": "Чачак: 354 предпринимателя-ресторатора.",
+  "quote": "dok se 354 bavi restoranima i pokretnim ugostiteljskim objektima",
+  "url": "https://biznis.rs/vesti/srbija/beograd-ima-najvise-preduzetnika-sumadija-i-zapadna-srbija-najveci-promet/",
+  "publisher": "Biznis.rs, данные CompanyWall",
+  "published": "2026-10",
+  "value": 354,
+  "grade": 2
+ },
+ {
+  "id": "city-cacak-salons",
+  "text": "Чачак: 218 салонов.",
+  "quote": "kao i delatnost frizerskih i kozmetički salona sa 218 preduzetnika",
+  "url": "https://biznis.rs/vesti/srbija/beograd-ima-najvise-preduzetnika-sumadija-i-zapadna-srbija-najveci-promet/",
+  "publisher": "Biznis.rs, данные CompanyWall",
+  "published": "2026-10",
+  "value": 218,
+  "grade": 2
+ },
+ {
+  "id": "city-kraljevo-salons",
+  "text": "Кралево: 354 салона.",
+  "quote": "U Kraljevu je najviše preduzetnika registrovano za frizerske i kozmetičke usluge, ukupno 354",
+  "url": "https://biznis.rs/vesti/srbija/beograd-ima-najvise-preduzetnika-sumadija-i-zapadna-srbija-najveci-promet/",
+  "publisher": "Biznis.rs, данные CompanyWall",
+  "published": "2026-10",
+  "value": 354,
+  "grade": 2
+ },
+ {
+  "id": "city-kraljevo-food",
+  "text": "Кралево: 283 ресторана.",
+  "quote": "restorani sa 283",
+  "url": "https://biznis.rs/vesti/srbija/beograd-ima-najvise-preduzetnika-sumadija-i-zapadna-srbija-najveci-promet/",
+  "publisher": "Biznis.rs, данные CompanyWall",
+  "published": "2026-10",
+  "value": 283,
+  "grade": 2
+ },
+ {
+  "id": "rzs-food-income",
+  "text": "Оборот всех предпринимателей в размещении и питании за 2025 год: 154 091 млн динаров, около 5900 евро в месяц на одного. Столбец оборота, строка «Услуге смештаја и исхране»; после него идёт валовая прибавленная стоимость.",
+  "quote": "200 311 273 904 185 053 172 383 154 091 100 689",
+  "url": "https://publikacije.stat.gov.rs/G2026/pdf/G202610138.pdf",
+  "publisher": "Статистический офис Сербии (РЗС)",
+  "published": "2026-10"
+ },
+ {
+  "id": "visit-sale",
+  "text": "Одна продажа на 80–125 визитов без приглашения. Оценка одного практика для договоров об уходе за территорией, США, 2000 год. Как считали, не сказано.",
+  "quote": "It takes 80 to 125 cold property visits to result in one",
+  "url": "https://archive.lib.msu.edu/tic/wetrt/page/2000nov31-40.pdf",
+  "publisher": "Landscape Management, архив MSU",
+  "published": "2000-11",
+  "value": 80,
+  "grade": 6
+ },
+ {
+  "id": "visit-proposals",
+  "text": "На одну продажу у него же уходит четыре–пять предложений.",
+  "quote": "It takes four to five proposals to close one sale",
+  "url": "https://archive.lib.msu.edu/tic/wetrt/page/2000nov31-40.pdf",
+  "publisher": "Landscape Management, архив MSU",
+  "published": "2000-11"
+ },
+ {
+  "id": "sumup-visits",
+  "text": "План продавца терминалов SumUp: не меньше 30 местных фирм в день, визиты вместе с другими обращениями.",
+  "quote": "Prospecting a minimum of 30 local SMEs every day through face-to-face visits and outbound outreach - retailers, restaurants, cafes, beauty salons, and beyond",
+  "url": "https://jobs.b2venture.vc/companies/sumup-2/jobs/77819554-field-sales-representative",
+  "publisher": "SumUp, вакансия",
+  "published": "2026-05",
+  "value": 30,
+  "grade": 5
+ },
+ {
+  "id": "sumup-sales",
+  "text": "План того же продавца: 3–5 новых клиентов в неделю. На 150 фирм это 2–3,3%. Это задание, а не замер.",
+  "quote": "converting them into 3-5 new merchant partnerships every week",
+  "url": "https://jobs.b2venture.vc/companies/sumup-2/jobs/77819554-field-sales-representative",
+  "publisher": "SumUp, вакансия",
+  "published": "2026-05",
+  "value": 3,
+  "grade": 5
+ },
+ {
+  "id": "visits-day",
+  "text": "Выездной продавец в среднем делает 5,1 визита в день; данные программы за январь–июль 2025 года.",
+  "quote": "The average outside sales rep makes 5.1 visits per day",
+  "url": "https://repmove.app/what-is-outside-sales/",
+  "publisher": "RepMove",
+  "published": "2025-08",
+  "value": 5.1,
+  "grade": 4
+ },
+ {
+  "id": "dropins-day",
+  "text": "Продавцы SumUp заходили в 30–40 заведений в день в плотной застройке.",
+  "quote": "Their reps were conducting 30-40 daily drop-ins to local businesses across dense urban territories",
+  "url": "https://www.leadbeam.ai/blog/what-does-a-field-sales-rep-actually-do",
+  "publisher": "Leadbeam",
+  "published": "2026-04",
+  "value": 30,
+  "grade": 5
+ },
+ {
+  "id": "churn-sample",
+  "text": "Как мерили уход клиентов: 418 агентств США, около 19 700 клиентов, счета за март 2025 – сентябрь 2026.",
+  "quote": "our research team tracked client retention across 418 U.S. marketing agencies, covering roughly 19,700 client relationships",
+  "url": "https://firstpagesage.com/seo-blog/average-customer-retention-rate-for-marketing-agencies/",
+  "publisher": "First Page Sage",
+  "published": "2026-10"
+ },
+ {
+  "id": "churn-social",
+  "text": "Ведение соцсетей: за месяц остаётся 87,6% клиентов, уходит 12,4%. Средняя жизнь клиента 8,1 месяца.",
+  "quote": "Social Media Marketing 87.6% 20.4% 8.1 months",
+  "url": "https://firstpagesage.com/seo-blog/average-customer-retention-rate-for-marketing-agencies/",
+  "publisher": "First Page Sage",
+  "published": "2026-10",
+  "value": 0.876,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "churn-small",
+  "text": "Малые клиенты агентств: за месяц остаётся 87,9%, уходит 12,1%.",
+  "quote": "Small Business (Under $10M) 87.9% 21.3% 8.3 months",
+  "url": "https://firstpagesage.com/seo-blog/average-customer-retention-rate-for-marketing-agencies/",
+  "publisher": "First Page Sage",
+  "published": "2026-10",
+  "value": 0.879,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "churn-lower",
+  "text": "Другая оценка для соцсетей: уходит 7,57% в месяц. Выборка не описана.",
+  "quote": "Social Media Marketing 7.57% 61.1% 13.2 months",
+  "url": "https://focus-digital.co/average-marketing-agency-churn/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.0757,
+  "grade": 6,
+  "scale": 0.01
+ },
+ {
+  "id": "price-page",
+  "text": "Восемь публикаций в месяц в одной сети, ответы на комментарии и сообщения: 150 евро в месяц.",
+  "quote": "Starter, jedna mreža 8 objava mesečno, bez Reels-a, osnovna grafika, odgovaranje na komentare i poruke 150€ mesečno",
+  "url": "https://webkraft.rs/vodjenje-drustvenih-mreza/",
+  "publisher": "WebKraft",
+  "published": "2026-12",
+  "value": 150,
+  "grade": 2
+ },
+ {
+  "id": "price-map",
+  "text": "Карточка на карте Google: 120 евро за настройку и 60 евро в месяц за ведение.",
+  "quote": "Radimo optimizaciju profila za 120€ jednokratno i vođenje za 60€ mesečno",
+  "url": "https://webkraft.rs/google-business-profile/",
+  "publisher": "WebKraft",
+  "published": "2026-12",
+  "value": 60,
+  "grade": 2
+ },
+ {
+  "id": "price-map-high",
+  "text": "Ведение карточки на карте Google у другой студии: 150 евро в месяц.",
+  "quote": "Rastem ga podešava i vodi za 150 € mesečno",
+  "url": "https://rastem.rs/google-business-profil",
+  "publisher": "Rastem",
+  "published": "2026-12",
+  "value": 150,
+  "grade": 2
+ },
+ {
+  "id": "price-instagram-low",
+  "text": "Самое дешёвое ведение Instagram: 60 евро.",
+  "quote": "Vodjenje Instagram profila cena 60€",
+  "url": "https://euproweb.com/index.php/usluge/vodjenje-instagram-profila-cena.html",
+  "publisher": "EuProWeb",
+  "published": "2026-12",
+  "value": 60,
+  "grade": 2
+ },
+ {
+  "id": "price-towns",
+  "text": "Ведение соцсетей ресторана в малом городе: 200–500 евро в месяц, по словам агентства.",
+  "quote": "Lokalni restorani (mali gradovi): 200-500€ mesečno",
+  "url": "https://www.beeglantee.rs/blog/koliko-kosta-vodjenje-drustvenih-mreza-za-restoran",
+  "publisher": "Beeglantee",
+  "published": "2026-05",
+  "value": 200,
+  "grade": 2
+ },
+ {
+  "id": "price-ads",
+  "text": "Ведение объявлений: 120–350 евро в месяц. Деньги на показы клиент платит сверх того, от 150 евро.",
+  "quote": "Mesečni budžet za reklame: minimum 150€, preporučeno 300 do 1.500€ Upravljanje kampanjom: 120 do 350€/mesečno",
+  "url": "https://webkraft.rs/blog/koliko-kosta-digitalni-marketing-2026/",
+  "publisher": "WebKraft",
+  "published": "2026-12",
+  "value": 120,
+  "grade": 2
+ },
+ {
+  "id": "photo-price",
+  "text": "Съёмка помещения: 40 евро в час.",
+  "quote": "Foto enterijera i eksterijera 40€/sat",
+  "url": "https://dusanpranj.com/cenovnik-fotografisanja/",
+  "publisher": "Прайс фотографа",
+  "published": "2026-12",
+  "value": 40,
+  "grade": 2
+ },
+ {
+  "id": "hours-light",
+  "text": "Лёгкий клиент (8 публикаций, одна сеть): около 13 часов в месяц, оценка автора.",
+  "quote": "8 posts, 1 network, a quiet inbox About 13: 8 for posts, 3 for planning and reporting, 2 for messages",
+  "url": "https://socialyzer.net/en/blogs/run-social-media-for-multiple-clients",
+  "publisher": "Socialyzer",
+  "published": "2026-12",
+  "value": 13,
+  "grade": 6
+ },
+ {
+  "id": "hours-mid",
+  "text": "Средний клиент: 9–15 часов в месяц, оценка автора.",
+  "quote": "That is 9–15 hours a month for a mid-size client",
+  "url": "https://selfsm.com/blog/how-many-clients-can-one-social-media-manager-handle",
+  "publisher": "SelfSM",
+  "published": "2026-08",
+  "value": 9,
+  "grade": 6
+ },
+ {
+  "id": "no-marketer",
+  "text": "У 57,5% малых и средних фирм нет работника только для маркетинга; опрос 87 фирм Сербии, осень 2020.",
+  "quote": "57,5% anketiranih MSP nema zaposlenog koji se bavi samo marketingom",
+  "url": "https://scindeks-clanci.ceon.rs/data/pdf/1820-3159/2022/1820-31592202001R.pdf",
+  "publisher": "Megatrend revija",
+  "published": "2022-03",
+  "value": 0.575,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "no-hands",
+  "text": "Предпринимателям и микрофирмам на это не хватает людей.",
+  "quote": "Preduzetnici i mikro preduzeća nemaju dovoljno ljudstva",
+  "url": "https://scindeks-clanci.ceon.rs/data/pdf/1820-3159/2022/1820-31592202001R.pdf",
+  "publisher": "Megatrend revija",
+  "published": "2022-03"
+ },
+ {
+  "id": "no-site",
+  "text": "Сайта нет у 43% опрошенных микрофирм (2021).",
+  "quote": "Čak 43% anketiranih mikro preduzeća nema sajt",
+  "url": "https://www.nedeljnik.rs/da-li-je-internet-sansa-malih-i-mikro-preduzeca/",
+  "publisher": "Nedeljnik",
+  "published": "2021-04",
+  "value": 0.43,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "salons-income",
+  "text": "Салоны Сербии: 15 499 записей в реестре, вся выручка за 2025 год 9,9 млрд динаров, общий итог в минусе.",
+  "quote": "frizerski i kozmetički saloni imaju 15.499 registrovanih subjekata, ali su ukupni prihodi u 2025. iznosili svega 9,9 milijardi dinara",
+  "url": "https://www.novosti.rs/ekonomija/vesti/1651795/ovo-biznisi-kojih-ima-najvise-srbiji-jedna-delatnost-iznenadjujuce-izbila-prvo-mesto",
+  "publisher": "Večernje novosti",
+  "published": "2026-09",
+  "value": 15499,
+  "grade": 2
+ },
+ {
+  "id": "salons-big",
+  "text": "Из 4344 салонов с выручкой в отчётах только у 438 она больше 5 млн динаров в год.",
+  "quote": "Od 4.344 firmi koje imaju pozitivan prihod za 2025. godinu, samo 438 imaju prihod veći od pet miliona dinara",
+  "url": "https://biznis.rs/vesti/srbija/trziste-frizerskih-i-kozmetickih-usluga-snazno-raste-ali-zarada-ne-prati-promet/",
+  "publisher": "Biznis.rs",
+  "published": "2026-09",
+  "value": 438,
+  "grade": 2
+ },
+ {
+  "id": "ai-small",
+  "text": "ИИ пользуются 15,1% малых фирм Сербии; фирм до 10 человек в этом числе нет.",
+  "quote": "Veštačku inteligenciju koristi 36,6 odsto velikih preduzeća, 20,2 odsto srednjih i 15,1 odsto malih firmi",
+  "url": "https://eupravozato.mondo.rs/nauka-i-tehnologija/informaticke-tehnologije/a21778/koliko-preduzeca-u-srbiji-koristi-vestacku-inteligenciju.html",
+  "publisher": "Mondo, данные РЗС",
+  "published": "2026-10",
+  "value": 0.151,
+  "grade": 3,
+  "scale": 0.01
+ },
+ {
+  "id": "law-visit",
+  "text": "Статья 63 закона о рекламе: согласие заранее не нужно, если предложение делают предпринимателю по его делу.",
+  "quote": "ne odnosi se na oglašavanje prema licima koja obavljaju profesionalnu ili poslovnu delatnost, u vezi sa tom delatnošću",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_oglasavanju.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-data",
+  "text": "Кто обрабатывает личные данные для другого, обязан иметь письменный договор.",
+  "quote": "Obrada od strane obrađivača mora biti uređena ugovorom ili drugim pravno obavezujućim aktom, koji je zaključen, odnosno usvojen u pismenom obliku",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_zastiti_podataka_o_licnosti.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "access-editor",
+  "text": "Страница остаётся у клиента, исполнителя добавляют редактором.",
+  "quote": "Nalozi ostaju na vašem mejlu i telefonu, mi smo dodati kao urednik",
+  "url": "https://webkraft.rs/vodjenje-drustvenih-mreza/",
+  "publisher": "WebKraft",
+  "published": "2026-12"
+ },
+ {
+  "id": "access-map",
+  "text": "В карточке Google владелец даёт доступ без своего пароля: помощник отвечает на отзывы и ведёт публикации.",
+  "quote": "you can invite users to become owners or managers. Additional owners and managers can help you handle daily operations. They can edit info, respond to reviews, and manage posts",
+  "url": "https://support.google.com/business/answer/3403100",
+  "publisher": "Google",
+  "published": "2026-12"
+ },
+ {
+  "id": "reviews-rule",
+  "text": "Google запрещает платить или давать скидку за отзыв.",
+  "quote": "Offering incentives, like free or discounted goods or services, in exchange for customers to post reviews, change reviews, or remove negative reviews is considered fake & misleading content and is strictly prohibited",
+  "url": "https://support.google.com/business/answer/3474122",
+  "publisher": "Google",
+  "published": "2026-12"
+ },
+ {
+  "id": "pay-terms",
+  "text": "Срок оплаты между фирмами по договору не больше 60 дней.",
+  "quote": "Ugovorom između privrednih subjekata ne može se predvideti rok za izmirenje novčanih obaveza duži od 60 dana",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_rokovima_izmirenja_novcanih_obaveza_u_komercijalnim_transakcijama.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 60,
+  "grade": 2
+ },
+ {
+  "id": "pay-late",
+  "text": "На деле фирмы Сербии ждут оплату в среднем 139 дней (2024).",
+  "quote": "Firme u Srbiji u proseku na naplatu potraživanja čekaju 139 dana",
+  "url": "https://paragraflex.rs/dnevne-vesti/241117/241117-vest7.html",
+  "publisher": "ParagrafLex",
+  "published": "2024-11",
+  "value": 139,
+  "grade": 3
+ },
+ {
+  "id": "pay-ips",
+  "text": "Мгновенные платежи Народного банка Сербии: оплата в динарах по счёту и на месте у продавца.",
+  "quote": "инфраструктура IPS НБС система омогућава реализацију инстант плаћања на продајном месту трговца, као и услугу преузимања података о рачуну односно фактури",
+  "url": "https://www.nbs.rs/sr_RS/ciljevi-i-funkcije/platni-sistem/nbs-operator/ips-nbs/",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12"
+ },
+ {
+  "id": "no-lump-tax",
+  "text": "Кто занят рекламой, не может платить твёрдый налог: нужны учёт и бухгалтер.",
+  "quote": "koji obavlja delatnost iz oblasti reklamiranja i istraživanja tržišta",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "rs-base",
+  "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 57172,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "hosting-price",
+  "text": "Малый сервер: от 4 долларов в месяц.",
+  "quote": "Droplets Starting at $4 /month",
+  "url": "https://www.digitalocean.com/pricing",
+  "publisher": "DigitalOcean",
+  "published": "2026-12",
+  "value": 4,
+  "grade": 2
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "law-five",
+  "text": "Плату предпринимателю облагают как прочий доход, если с одним клиентом выполнены пять из девяти признаков.",
+  "quote": "dodatno ispunjava najmanje pet od navedenih devet kriterijuma",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html"
+ },
+ {
+  "id": "law-share",
+  "text": "Шестой признак: не меньше 70% дохода за 12 месяцев от одного клиента.",
+  "quote": "najmanje 70% od ukupno ostvarenih prihoda preduzetnika",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.7,
+  "scale": 0.01,
+  "grade": 2,
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html"
+ },
+ {
+  "id": "law-days",
+  "text": "Девятый признак: 130 и больше рабочих дней за 12 месяцев на одного клиента. День считается, даже если работали час.",
+  "quote": "130 ili više radnih dana u periodu od 12 meseci",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 130,
+  "grade": 2,
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html"
+ },
+ {
+  "id": "law-tax-other",
+  "text": "Налог на прочие доходы: 20%.",
+  "quote": "Stopa poreza na ostale prihode iznosi 20%",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.2,
+  "scale": 0.01,
+  "grade": 2,
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html"
+ },
+ {
+  "id": "rs-call-consent",
+  "text": "Сербия, статья 148 закона об электронных связях: звонить ради прямой рекламы можно только с предварительного согласия.",
+  "quote": "radi neposrednog oglašavanja, dopušteno je samo uz prethodni pristanak krajnjeg korisnika",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-elektronskim-komunikacijama.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ }
+]
