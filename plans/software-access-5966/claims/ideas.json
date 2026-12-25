@@ -432,23 +432,23 @@
   "grade": 2
  },
  {
-  "id": "price-fiverr",
-  "text": "Fiverr: отчёт у исполнителя с высшим знаком от 295 евро, у других от 25.",
-  "quote": "I will create wcag vpat report ada section 508 compliance 4.8 ( 23 ) From €295",
-  "url": "https://www.fiverr.com/gigs/vpat",
-  "publisher": "Fiverr",
+  "id": "price-results",
+  "text": "DeveloperLook: отчёт по готовым результатам тестов клиента от 600 долларов, выборочно проверяют пять экранов.",
+  "quote": "DeveloperLook's reports start at $600 for one ACR written from your recent test results, with spot checks on 5 key screens.",
+  "url": "https://developerlook.com/services/vpat-acr-creation",
+  "publisher": "DeveloperLook",
   "published": "2026-12",
-  "value": 295,
+  "value": 600,
   "grade": 2
  },
  {
   "id": "price-review",
-  "text": "Fiverr: разбор чужого отчёта от 123 евро.",
-  "quote": "I will review section 508 vpats and accessibility conformance reports From €123",
-  "url": "https://www.fiverr.com/gigs/vpat",
-  "publisher": "Fiverr",
+  "text": "Half Accessible: час разговора со специалистом, на котором можно разобрать готовый отчёт, стоит 100 долларов. Письменного заключения в описании нет.",
+  "quote": "1-Hour Technical Consultation $ 100 Best for: teams that need technical answers now Walk through an existing ACR or audit findings",
+  "url": "https://halfaccessible.com/service/vpat-acr-documentation/",
+  "publisher": "Half Accessible",
   "published": "2026-12",
-  "value": 123,
+  "value": 100,
   "grade": 2
  },
  {
