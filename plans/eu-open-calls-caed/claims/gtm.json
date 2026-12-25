@@ -1,0 +1,323 @@
+[
+ {
+  "id": "aid-passed",
+  "text": "AID4SME: прошли формальную проверку",
+  "quote": "169 proposals moved forward to the evaluation phase",
+  "url": "https://aid4sme.eu/driving-industrial-innovation-results-from-the-aid4sme-open-call-1/",
+  "publisher": "AID4SME",
+  "published": "2026-05",
+  "archive_url": "https://web.archive.org/web/20260722222526/https://aid4sme.eu/driving-industrial-innovation-results-from-the-aid4sme-open-call-1/",
+  "value": 169,
+  "grade": 2
+ },
+ {
+  "id": "aid-single",
+  "text": "AID4SME: заявок от одной фирмы",
+  "quote": "Single entity applications: 215 (approx. 80%)",
+  "url": "https://aid4sme.eu/driving-industrial-innovation-results-from-the-aid4sme-open-call-1/",
+  "publisher": "AID4SME",
+  "published": "2026-05",
+  "archive_url": "https://web.archive.org/web/20260722222526/https://aid4sme.eu/driving-industrial-innovation-results-from-the-aid4sme-open-call-1/",
+  "value": 215,
+  "grade": 2
+ },
+ {
+  "id": "aid-groups",
+  "text": "AID4SME: заявок от группы",
+  "quote": "Consortium applications: 54 (approx. 20%)",
+  "url": "https://aid4sme.eu/driving-industrial-innovation-results-from-the-aid4sme-open-call-1/",
+  "publisher": "AID4SME",
+  "published": "2026-05",
+  "archive_url": "https://web.archive.org/web/20260722222526/https://aid4sme.eu/driving-industrial-innovation-results-from-the-aid4sme-open-call-1/",
+  "value": 54,
+  "grade": 2
+ },
+ {
+  "id": "aid-repeat",
+  "text": "AID4SME: фирма PLEGMA LABS среди победителей",
+  "quote": "PLEGMA LABS TECHNOLOGIKES LYSEIS ANONYMOS ETAIRIA Greece SME",
+  "url": "https://aid4sme.eu/driving-industrial-innovation-results-from-the-aid4sme-open-call-1/",
+  "publisher": "AID4SME",
+  "published": "2026-05",
+  "archive_url": "https://web.archive.org/web/20260722222526/https://aid4sme.eu/driving-industrial-innovation-results-from-the-aid4sme-open-call-1/"
+ },
+ {
+  "id": "ocei-passed",
+  "text": "O-CEI: допущено к оценке",
+  "quote": "242 eligible proposals",
+  "url": "https://o-cei.eu/download/o-cei_1st-open-call_evaluation-public-summary-report/?wpdmdl=5091",
+  "publisher": "O-CEI",
+  "published": "2026-03",
+  "value": 242,
+  "grade": 2
+ },
+ {
+  "id": "ocei-picked",
+  "text": "O-CEI: отобрано",
+  "quote": "24 proposals included on the List of Pre-selected for financial support",
+  "url": "https://o-cei.eu/download/o-cei_1st-open-call_evaluation-public-summary-report/?wpdmdl=5091",
+  "publisher": "O-CEI",
+  "published": "2026-03",
+  "value": 24,
+  "grade": 2
+ },
+ {
+  "id": "ocei-repeat",
+  "text": "O-CEI: та же фирма PLEGMA LABS среди победителей",
+  "quote": "PLEGMA LABS TECHNOLOGIKES LYSEIS ANONYMOS ETAIRIA",
+  "url": "https://o-cei.eu/download/o-cei_1st-open-call_evaluation-public-summary-report/?wpdmdl=5091",
+  "publisher": "O-CEI",
+  "published": "2026-03"
+ },
+ {
+  "id": "enf-passed",
+  "text": "ENFIELD: допущено к оценке",
+  "quote": "Out of the 186 eligible proposals",
+  "url": "https://enfield-project.eu/wp-content/uploads/2026/08/oc1-2025-TIS-01_SummaryReport_v02.pdf",
+  "publisher": "ENFIELD",
+  "published": "2026-08",
+  "value": 186,
+  "grade": 2
+ },
+ {
+  "id": "enf-alone",
+  "text": "ENFIELD: побед у подавших в одиночку",
+  "quote": "Of the 10 selected projects, seven (7)",
+  "url": "https://enfield-project.eu/wp-content/uploads/2026/08/oc1-2025-TIS-01_SummaryReport_v02.pdf",
+  "publisher": "ENFIELD",
+  "published": "2026-08",
+  "value": 7,
+  "grade": 2
+ },
+ {
+  "id": "enf-group",
+  "text": "ENFIELD: побед у групп",
+  "quote": "three (3) from Consortium Applications",
+  "url": "https://enfield-project.eu/wp-content/uploads/2026/08/oc1-2025-TIS-01_SummaryReport_v02.pdf",
+  "publisher": "ENFIELD",
+  "published": "2026-08",
+  "value": 3,
+  "grade": 2
+ },
+ {
+  "id": "enf-signed",
+  "text": "ENFIELD: договор подписали все отобранные",
+  "quote": "All the selected applications signed a sub-grant agreement",
+  "url": "https://enfield-project.eu/wp-content/uploads/2026/08/oc1-2025-TIS-01_SummaryReport_v02.pdf",
+  "publisher": "ENFIELD",
+  "published": "2026-08"
+ },
+ {
+  "id": "enf-answer",
+  "text": "ENFIELD: когда разослали ответы",
+  "quote": "sent to the applicants on the 23rd and 24th of July 2025",
+  "url": "https://enfield-project.eu/wp-content/uploads/2026/08/oc1-2025-TIS-01_SummaryReport_v02.pdf",
+  "publisher": "ENFIELD",
+  "published": "2026-08"
+ },
+ {
+  "id": "circ-passed",
+  "text": "CIRCULOOS OC3.1: допущено к оценке",
+  "quote": "29 applications were found eligible, while 4 were declared ineligible",
+  "url": "https://circuloos.eu/wp-content/uploads/Open-call-report-24.pdf",
+  "publisher": "CIRCULOOS",
+  "published": "2025-08",
+  "value": 29,
+  "grade": 2
+ },
+ {
+  "id": "circ-final",
+  "text": "CIRCULOOS OC3.1: дошли до договора",
+  "quote": "filed for bankruptcy prior to contracting and was disqualified, resulting in 3 final projects",
+  "url": "https://circuloos.eu/wp-content/uploads/Open-call-report-24.pdf",
+  "publisher": "CIRCULOOS",
+  "published": "2025-08",
+  "value": 3,
+  "grade": 2
+ },
+ {
+  "id": "circ-pairs",
+  "text": "CIRCULOOS OC2, группы из двух–четырёх: допущено",
+  "quote": "It received 84 applications, of which 80 were deemed eligible",
+  "url": "https://circuloos.eu/wp-content/uploads/Open-call-report-24.pdf",
+  "publisher": "CIRCULOOS",
+  "published": "2025-08",
+  "value": 80,
+  "grade": 2
+ },
+ {
+  "id": "circ-pairs-won",
+  "text": "CIRCULOOS OC2: отобрано групп",
+  "quote": "15 consortia were selected for funding under Open Call 2",
+  "url": "https://circuloos.eu/wp-content/uploads/Open-call-report-24.pdf",
+  "publisher": "CIRCULOOS",
+  "published": "2025-08",
+  "value": 15,
+  "grade": 2
+ },
+ {
+  "id": "circ-meeting",
+  "text": "Участников на одной встрече для поиска партнёров",
+  "quote": "The events attracted approximately 15 active participants per session",
+  "url": "https://circuloos.eu/wp-content/uploads/Open-call-report-24.pdf",
+  "publisher": "CIRCULOOS",
+  "published": "2025-08",
+  "value": 15,
+  "grade": 2
+ },
+ {
+  "id": "fin-sent",
+  "text": "FINODEX, второй вызов: доля начатых заявок, которые подали",
+  "quote": "489 applications were opened and 297 finally submitted which makes a rate of 60.74%",
+  "url": "https://cordis.europa.eu/docs/projects/cnect/8/632838/080/deliverables/001-FINODEXD17v2GlobalResultsOfTheCall.pdf",
+  "publisher": "FINODEX",
+  "published": "2016-09",
+  "value": 0.6074,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "fin-dropped",
+  "text": "FINODEX: ушли до договора",
+  "quote": "During the negotiation 3 pre-selected proposals dropped-off",
+  "url": "https://cordis.europa.eu/docs/projects/cnect/8/632838/080/deliverables/001-FINODEXD17v2GlobalResultsOfTheCall.pdf",
+  "publisher": "FINODEX",
+  "published": "2016-09",
+  "value": 3,
+  "grade": 5
+ },
+ {
+  "id": "fin-paid",
+  "text": "FINODEX: фирм получили деньги за этап",
+  "quote": "50 companies did receive 10.000€ as amount awarded for the work completion",
+  "url": "https://cordis.europa.eu/docs/projects/cnect/8/632838/080/deliverables/001-FINODEXD17v2GlobalResultsOfTheCall.pdf",
+  "publisher": "FINODEX",
+  "published": "2016-09",
+  "value": 50,
+  "grade": 5
+ },
+ {
+  "id": "new-rate",
+  "text": "Доля удач у новичков в прямых проектах Horizon Europe",
+  "quote": "their proposal success rate is 18.9% versus 15.6% for newcomers",
+  "url": "https://ncpflanders.be/news/two-horizon-europe-reports-key-participation-figures-2021-2026-newcomer-participation-analysis",
+  "publisher": "NCP Flanders",
+  "published": "2026-10",
+  "value": 0.156,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "hours-partner",
+  "text": "Дней на заявку у фирмы-участника, опрос в Австрии",
+  "quote": "20 days for “Research-Lead”, 12 days for “Research-Partner”, and 6 days for “Industry-Partner”",
+  "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0282320",
+  "publisher": "PLOS ONE",
+  "published": "2023-04",
+  "value": 6,
+  "grade": 5
+ },
+ {
+  "id": "hours-day",
+  "text": "В опросе день равен восьми часам",
+  "quote": "How many days (1 day = 8 hours) did your organization spend",
+  "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0282320",
+  "publisher": "PLOS ONE",
+  "published": "2023-04",
+  "value": 8,
+  "grade": 5
+ },
+ {
+  "id": "hours-full",
+  "text": "Дней на полную заявку Horizon Europe у заявителя-одиночки",
+  "quote": "is comparable to that of coordinators, at 36 to 45 person-days",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A52025SC0110",
+  "publisher": "Европейская комиссия",
+  "published": "2025-04",
+  "value": 36,
+  "grade": 5
+ },
+ {
+  "id": "again-yes",
+  "text": "FLUIDOS: отказ в первом вызове не мешает подать во второй",
+  "quote": "applicants can apply during the second Open Call, but it is essential to indicate that the submission is a resubmission",
+  "url": "https://fluidos.eu/faqs/",
+  "publisher": "FLUIDOS",
+  "published": "2023-12"
+ },
+ {
+  "id": "again-cop",
+  "text": "COP-PILOT: победитель первого вызова во второй не допущен",
+  "quote": "Entities funded under COP-PILOT Open Call 1 (OC1) are ineligible to apply to OC2",
+  "url": "https://cop-pilot.eu/wp-content/uploads/2026/11/COP-PILOT-OC2-Information-Document-2.pdf",
+  "publisher": "COP-PILOT",
+  "published": "2026-11"
+ },
+ {
+  "id": "again-amaltea",
+  "text": "AMALTEA: до трёх заявок от фирмы",
+  "quote": "Applicants are permitted to submit a maximum of 3 proposals irrespective of the Funding Instrument",
+  "url": "https://ats-public-files-production.s3.eu-central-1.amazonaws.com/round/6a87c9b98d7e7a2066f811ff/dfdee9e9-e1f0-42bf-b0b9-2b608ae582b9-AMALTEA_2OC_Guide_for_Applicants_V2.pdf",
+  "publisher": "AMALTEA",
+  "published": "2026-11"
+ },
+ {
+  "id": "again-agro",
+  "text": "AGROBOOST: несколько заявок, один проект",
+  "quote": "You may submit multiple proposals but only one project per applicant can be funded",
+  "url": "https://agro-boost.eu/docs/oc1-faq/",
+  "publisher": "AGROBOOST",
+  "published": "2026-11"
+ },
+ {
+  "id": "agro-dates",
+  "text": "AGROBOOST: договоры в марте–апреле 2027 года",
+  "quote": "Contracting and start of the TPPs March – April 2027",
+  "url": "https://agro-boost.eu/docs/oc1-faq/",
+  "publisher": "AGROBOOST",
+  "published": "2026-11"
+ },
+ {
+  "id": "amaltea-first",
+  "text": "AMALTEA: первый этап 15% гранта",
+  "quote": "1 month up to 15.000 Euros 15%",
+  "url": "https://ats-public-files-production.s3.eu-central-1.amazonaws.com/round/6a87c9b98d7e7a2066f811ff/dfdee9e9-e1f0-42bf-b0b9-2b608ae582b9-AMALTEA_2OC_Guide_for_Applicants_V2.pdf",
+  "publisher": "AMALTEA",
+  "published": "2026-11",
+  "value": 0.15,
+  "grade": 2,
+  "scale": 0.01
+ },
+ {
+  "id": "ocei2-advance",
+  "text": "O-CEI, второй вызов: аванс в документах не назван",
+  "quote": "Not published in the call documents: whether any advance is paid before the Stage 1 milestone",
+  "url": "https://www.eunita.eu/analyses/o-cei-oc2.pdf",
+  "publisher": "EUnita",
+  "published": "2026-12"
+ },
+ {
+  "id": "sample-cop",
+  "text": "COP-PILOT: нужен образец уровня TRL 6",
+  "quote": "The general minimum entry requirement of TRL 6 still applies to Cluster 1 applicants",
+  "url": "https://cop-pilot.eu/wp-content/uploads/2026/11/COP-PILOT-OC2-Information-Document-2.pdf",
+  "publisher": "COP-PILOT",
+  "published": "2026-11"
+ },
+ {
+  "id": "open-source",
+  "text": "O-CEI, второй вызов: опыт или связь со зрелым открытым проектом",
+  "quote": "Technical capacity and track record in the chosen challenge, or an active link to a mature open-source project in its field",
+  "url": "https://www.eunita.eu/analyses/o-cei-oc2.pdf",
+  "publisher": "EUnita",
+  "published": "2026-12"
+ },
+ {
+  "id": "no-fake",
+  "text": "AMALTEA: непроверяемые сведения ведут к отказу",
+  "quote": "Providing unverifiable or non-authentic information is grounds for immediate rejection",
+  "url": "https://ats-public-files-production.s3.eu-central-1.amazonaws.com/round/6a87c9b98d7e7a2066f811ff/dfdee9e9-e1f0-42bf-b0b9-2b608ae582b9-AMALTEA_2OC_Guide_for_Applicants_V2.pdf",
+  "publisher": "AMALTEA",
+  "published": "2026-11"
+ }
+]
