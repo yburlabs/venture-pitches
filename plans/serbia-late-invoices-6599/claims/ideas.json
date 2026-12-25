@@ -685,10 +685,11 @@
  },
  {
   "id": "register-no-lump",
-  "text": "С кодом 82.91 предприниматель не может платить паушальный налог, нужен учёт по доходу.",
-  "quote": "Delatnost agencija za naplatu potraživanja i kreditnih biroa Ne može paušalno",
-  "url": "https://epreduzetnik.rs/sifra_delatnosti/administrativne-i-pomocne-usluzne-delatnosti/kancelarijsko-administrativne-i-druge-pomocne-poslovne-delatnosti/poslovne-pomocne-usluzne-i-ostale-delatnosti/delatnost-agencija-za-naplatu-potrazivanja-i-kreditnih-biroa/",
-  "publisher": "ePreduzetnik",
+  "text": "По таблице кодов бухгалтерской фирмы с кодом 82.91 паушальный налог платить нельзя: IZB значит, что код исключён постановлением. Тогда нужен учёт по доходу.",
+  "quote": "8291 Delatnost agencija za naplatu potraživanja i kreditnih biroa IZB",
+  "url": "https://knjigovodja.in.rs/sh/sifrarnik-delatnosti",
+  "archive_url": "https://web.archive.org/web/20260611110509/https://knjigovodja.in.rs/sh/sifrarnik-delatnosti",
+  "publisher": "Knjigovodja.in.rs",
   "published": "2026-12"
  },
  {
