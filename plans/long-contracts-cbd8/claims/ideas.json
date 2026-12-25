@@ -361,21 +361,19 @@
   "grade": 3
  },
  {
-  "id": "length-real",
-  "text": "Кадровое агентство, США: договор разработчика длится 169 дней, медиана 89 законченных.",
-  "quote": "Software developer / engineer 169 89",
-  "url": "https://www.kore1.com/contract-assignment-length/",
-  "publisher": "KORE1",
-  "published": "2026-10",
-  "value": 169,
-  "grade": 5
+  "id": "length-remote",
+  "text": "Полностью удалённый проект разработчика длится шесть месяцев, это медиана по объявлениям биржи в Германии, Австрии и Швейцарии; у всех проектов разработки девять.",
+  "quote": "Reine Remote-Projekte laufen im Median sechs Monate, hybride Projekte zwölf.",
+  "url": "https://www.freelancermap.de/blog/stundensatz-softwareentwickler/",
+  "publisher": "freelancermap",
+  "published": "2026-09"
  },
  {
   "id": "hire-emea",
   "text": "Отклики на один найм технического специалиста: 610 в Америке и 254 в Европе, на Ближнем Востоке и в Африке. Любой найм, не только подряд.",
-  "quote": "with AMER technical roles receiving more than double the applications per hire seen in EMEA (610 versus 254)",
-  "url": "https://www.prnewswire.com/news-releases/new-data-from-ashby-reveals-emea-recruiters-are-absorbing-rising-application-volume-without-slowing-hiring-302871548.html",
-  "publisher": "Ashby (пресс-релиз)",
+  "quote": "Tech roles have 254 inbound applications per hire in EMEA vs 610 in AMER (more than double)",
+  "url": "https://www.ashbyhq.com/talent-trends-report/reports/emea-recruiter-productivity",
+  "publisher": "Ashby",
   "published": "2026-09",
   "value": 254,
   "grade": 5
@@ -576,9 +574,9 @@
  {
   "id": "reg-dues",
   "text": "Обязательные платежи идут с даты начала деятельности.",
-  "quote": "javne obaveze počinju da teku od datuma početka obavljanja delatnosti",
-  "url": "https://ceneizakon.rs/otvaranje-preduzetnika-apr/",
-  "publisher": "ceneizakon.rs",
+  "quote": "Од датума почетка обављања делатности, предузетнику почињу да теку све обавезе јавних прихода",
+  "url": "https://www.apr.gov.rs/media/v1qdpquu/jrpps_pr___osnivanje_2025_t.pdf",
+  "publisher": "Агентство реестров Сербии",
   "published": "2026-12"
  },
  {
