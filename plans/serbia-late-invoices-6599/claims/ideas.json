@@ -1,0 +1,703 @@
+[
+ {
+  "id": "small-firms",
+  "text": "Малых фирм (10–49 работников) в Сербии в 2025 году: 12 678. Газета пересказывает статистическое управление (RZS). Сколько из них продают фирмам с отсрочкой, источник не говорит.",
+  "quote": "12.678 malih (11,3%), 3.008 srednjih (2,7%)",
+  "url": "https://direktno.rs/vesti/drustvo-i-ekonomija/724246/velikih-firmi-najmanje-a-zaposljavaju-najvise-radnika.html",
+  "publisher": "Direktno.rs, по данным RZS",
+  "published": "2026-08",
+  "value": 12678,
+  "grade": 2,
+  "critical": true,
+  "confirmed_by": "small-firms-2024"
+ },
+ {
+  "id": "small-firms-2024",
+  "text": "Малых фирм в Сербии в 2024 году: 12 814. Другое издание, данные того же RZS за год раньше.",
+  "quote": "mala preduzeća sa 10 do 49 zaposlenih, kojih je 12.814",
+  "url": "https://novaekonomija.rs/vesti-iz-zemlje/u-srbiji-posluje-vise-od-113-000-preduzeca-firmi-sa-manje-od-10-zaposlenih-cak-85-odsto",
+  "publisher": "Nova ekonomija, по данным RZS",
+  "published": "2025-08",
+  "value": 12814,
+  "grade": 2
+ },
+ {
+  "id": "small-turnover",
+  "text": "Оборот всех малых фирм в 2024 году: 3,8 тысячи миллиардов динаров. На странице ошибка в единице: написано «миллиардов», но тогда на фирму пришлось бы 300 тысяч динаров в год.",
+  "quote": "Mala preduzeća ostvarila su oko 3,8 milijardi, a srednja oko 4,5 milijardi dinara prometa",
+  "url": "https://novaekonomija.rs/vesti-iz-zemlje/u-srbiji-posluje-vise-od-113-000-preduzeca-firmi-sa-manje-od-10-zaposlenih-cak-85-odsto",
+  "publisher": "Nova ekonomija, по данным RZS",
+  "published": "2025-08"
+ },
+ {
+  "id": "exporters",
+  "text": "Предприятий, которые вывозили товар в 2025 году: 17 490, любого размера.",
+  "quote": "na strani izvoza učestvovalo je 17.490 preduzeća",
+  "url": "https://www.parametar.rs/posts/deset-najvecih-izvoznika-srbije-ostvarilo-758-milijardi-evra-izvoza-u-2025",
+  "publisher": "Parametar",
+  "published": "2026-11",
+  "value": 17490,
+  "grade": 2
+ },
+ {
+  "id": "accountants",
+  "text": "Поставщиков бухгалтерских услуг в реестре: 5 775, октябрь 2025 года.",
+  "quote": "Evidentirano je i 5.775 pružalaca računovodstvenih usluga",
+  "url": "https://rkp.rs/apr-u-brojkama-privredna-slika-srbije-u-2025-godini/",
+  "publisher": "Pravni kutak, по данным APR",
+  "published": "2025-10",
+  "value": 5775,
+  "grade": 2
+ },
+ {
+  "id": "loss-76",
+  "text": "Откуда 7,6%: это доля требований (не выручки), которую фирмы за год не получают никогда, потому что покупатель заблокирован или обанкротился. Опрос Intrum Justitia, 2017 год.",
+  "quote": "na godišnjem nivou nikada ne naplati ukupno 7,6 odsto potraživanja, jer firme kojima je isporučen proizvod ili pružena usluga budu blokirane ili odu u stečaj",
+  "url": "https://www.paragraf.rs/dnevne-vesti/241117/241117-vest7.html",
+  "publisher": "Paragraf, по опросу Intrum Justitia",
+  "published": "2017-11",
+  "value": 0.076,
+  "scale": 0.01,
+  "grade": 6
+ },
+ {
+  "id": "loss-76-sample",
+  "text": "Выборка того же опроса: 88 предпринимателей, 234 малых, 57 средних и 45 крупных фирм, в сумме 424.",
+  "quote": "učestvovalo je 88 preduzetnika, 234 mala, 57 srednjih i 45 velikih preduzeća",
+  "url": "https://www.paragraf.rs/dnevne-vesti/241117/241117-vest7.html",
+  "publisher": "Paragraf, по опросу Intrum Justitia",
+  "published": "2017-11",
+  "value": 234,
+  "grade": 6
+ },
+ {
+  "id": "late-share",
+  "text": "Сербия: 12,3% выручки фирм обычно приходит с опозданием. Это оценка самих руководителей, опрос компании по взысканию, конец 2024 года.",
+  "quote": "Slovenia 12,4 % Serbia 12,3 % United Kingdom 11,8 %",
+  "url": "https://www.intrum.com/media/caqod3qr/intrum-epr-2025.pdf",
+  "publisher": "Intrum, European Payment Report 2025",
+  "published": "2025-04",
+  "value": 0.123,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "late-never",
+  "text": "Из всех счетов 19% оплачены поздно и 5% не оплачены совсем. Опрос компании по взысканию: 2 200 менеджеров, 11 стран, Сербия среди них не названа; доля по числу счетов, не по сумме.",
+  "quote": "Otprilike svaka četvrta faktura je plaćena kasno (19 odsto) ili nikako (5 odsto)",
+  "url": "https://rs.eos-solutions.com/press.html~~2025~854-payment-behavior-is-declining",
+  "publisher": "EOS, исследование 2025",
+  "published": "2026-04",
+  "value": 0.05,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "outside-help",
+  "text": "Внешнему партнёру отдают в среднем 28% просроченных платежей. Европа, не Сербия, опрос компании по взысканию.",
+  "quote": "businesses report outsourcing an average of 28 per cent of their late payments",
+  "url": "https://www.intrum.com/media/caqod3qr/intrum-epr-2025.pdf",
+  "publisher": "Intrum, European Payment Report 2025",
+  "published": "2025-04",
+  "value": 0.28,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "hours-chasing",
+  "text": "На просрочки фирма тратит 9,85 часа в неделю. Европа, средние и крупные фирмы тоже.",
+  "quote": "companies now spend 9.85 hours per week following up on late payments",
+  "url": "https://www.intrum.com/media/caqod3qr/intrum-epr-2025.pdf",
+  "publisher": "Intrum, European Payment Report 2025",
+  "published": "2025-04",
+  "value": 9.85,
+  "grade": 5
+ },
+ {
+  "id": "pay-days",
+  "text": "Сербия, 2023 год: фирмы платят в среднем за 56 дней.",
+  "quote": "Lithuania 56 Serbia 56 Romania 55",
+  "url": "https://www.cc.lu/fileadmin/user_upload/tx_ccnews/INTRUM_STUDY_LATE-PAYMENTS.pdf",
+  "publisher": "Intrum, European Payment Report 2023",
+  "published": "2023-05",
+  "value": 56,
+  "grade": 4
+ },
+ {
+  "id": "fear-relations",
+  "text": "53% фирм Сербии приняли более долгий срок оплаты, чем хотели, чтобы не портить отношения. Это не доля тех, кто прячет долг от посредника.",
+  "quote": "Poland 53 % Serbia 53 % Croatia",
+  "url": "https://www.intrum.com/media/caqod3qr/intrum-epr-2025.pdf",
+  "publisher": "Intrum, European Payment Report 2025",
+  "published": "2025-04",
+  "value": 0.53,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "interest-used",
+  "text": "Правом на проценты и возмещение за просрочку в Сербии пользуются 44% фирм, 2023 год.",
+  "quote": "Germany 44% Serbia 44% Slovenia 44%",
+  "url": "https://www.cc.lu/fileadmin/user_upload/tx_ccnews/INTRUM_STUDY_LATE-PAYMENTS.pdf",
+  "publisher": "Intrum, European Payment Report 2023",
+  "published": "2023-05",
+  "value": 0.44,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "fear-court",
+  "text": "Почему не требуют через суд: долго, дорого и так теряют клиента. Слова газеты, без замера.",
+  "quote": "što zbog dugih i skupih sudskih procesa, što zbog toga što na taj način gube klijenta",
+  "url": "https://021.rs/story/Info/Biznis-i-ekonomija/195475/Kako-preduzeca-unapred-naplate-usluge.html",
+  "publisher": "021.rs",
+  "published": "2018-08"
+ },
+ {
+  "id": "outside-third",
+  "text": "Внешним поставщикам взыскания доверяет «хорошая треть» фирм. 11 стран, Сербия не названа.",
+  "quote": "Samo dobra trećina kompanija se oslanja na eksterne pružaoce usluga za upravljanje potraživanjima",
+  "url": "https://rs.eos-solutions.com/press.html~~2025~854-payment-behavior-is-declining",
+  "publisher": "EOS, исследование 2025",
+  "published": "2026-04"
+ },
+ {
+  "id": "back-lawyer",
+  "text": "Белградский адвокат: после предупреждения платят «почти в трети случаев». Это его слова, доля случаев, а не денег, и в ней те, кто заплатил бы и сам.",
+  "quote": "može pokrenuti dobrovoljno izvršenje obaveze i naplata u gotovo trećini svih slučajeva",
+  "url": "https://advokatiubeogradu.rs/naplata-potrazivanja-i-dugovanja-u-srbiji/",
+  "publisher": "Advokati u Beogradu",
+  "published": "2022-04"
+ },
+ {
+  "id": "back-us",
+  "text": "США, не Сербия: агентства возвращают в среднем 20–30% суммы долга. Слова самого агентства, без замера того, что пришло бы и без него. В расчёт не взято.",
+  "quote": "The blended industry average for collection agencies is 20 to 30 percent of face value",
+  "url": "https://www.swrecovery.com/resources/blog/collection-agency-average-collection-rate-success-stats-industry-benchmarks/",
+  "publisher": "Southwest Recovery",
+  "published": "2026-11",
+  "value": 0.2,
+  "scale": 0.01,
+  "grade": 6
+ },
+ {
+  "id": "back-us-old",
+  "text": "США, не Сербия: из долгов старше 12 месяцев возвращают 10–25%. Слова агентства. В расчёт не взято.",
+  "quote": "balances over 12 months old fall to 10 to 25 percent",
+  "url": "https://www.swrecovery.com/resources/blog/collection-agency-average-collection-rate-success-stats-industry-benchmarks/",
+  "publisher": "Southwest Recovery",
+  "published": "2026-11",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 6
+ },
+ {
+  "id": "rate-alter",
+  "text": "Сербская фирма берёт 10% от возвращённого и 150 евро за оценку, только международные долги между фирмами.",
+  "quote": "150 € za početnu procenu naplativosti, plus 10% od stvarno naplaćenog iznosa",
+  "url": "https://www.alterclaim.rs/",
+  "publisher": "Alterclaim",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "rate-oddcoll",
+  "text": "Шведская площадка берёт за долг в Сербии 9,5% и только при успехе. Кредитор иностранный.",
+  "quote": "Pay only upon success 9,5 % in commission",
+  "url": "https://oddcoll.com/debt-collection/serbia/",
+  "publisher": "Oddcoll",
+  "published": "2026-12",
+  "value": 0.095,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "rate-sterling",
+  "text": "Британская фирма берёт за долг в Сербии 20% от возвращённого.",
+  "quote": "Our standard commission rate for collecting debts in Serbia is 20% of the gross value recovered",
+  "url": "https://sterlingdebtrecovery.com/debt-collection-in-serbia/",
+  "publisher": "Sterling Debt Recovery",
+  "published": "2026-12",
+  "value": 0.2,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "rate-debitura",
+  "text": "Международная площадка: Сербия не в ЕС, для неё тариф «остальные страны», 18% с долга 1 000–7 999 долларов.",
+  "quote": "$1,000 to $7,999 18% $8,000 to $74,999 15%",
+  "url": "https://www.debitura.com/pricing",
+  "publisher": "Debitura",
+  "published": "2026-12",
+  "value": 0.18,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "price-clerk",
+  "text": "Работник по взысканию в Сербии получает на руки 90 121 динар в месяц, медиана.",
+  "quote": "Medijana za poziciju referent naplate potraživanja iznosi 90.121 RSD",
+  "url": "https://poslovi.infostud.com/plate/referent-naplate-potrazivanja",
+  "publisher": "Infostud",
+  "published": "2026-12",
+  "value": 90121,
+  "grade": 3
+ },
+ {
+  "id": "price-book-case",
+  "text": "Бухгалтерская фирма берёт за участие во взыскании 24 000–50 000 динаров за случай.",
+  "quote": "Učešće u naplati potraživanja 24.000 50.000 po slučaju",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 24000,
+  "grade": 2
+ },
+ {
+  "id": "price-book-hour",
+  "text": "Бухгалтерская фирма берёт за прямой разговор с покупателем клиента 6 000–12 000 динаров в час.",
+  "quote": "Direktna komunikacija sa konkurentnim licima (kupac, dobavljač, radnik...) 6.000 12.000 po satu",
+  "url": "https://javolimknjigovodstvo.rs/cenovnik-racunovodstvo/",
+  "publisher": "Ja volim knjigovodstvo",
+  "published": "2026-12",
+  "value": 6000,
+  "grade": 2,
+  "archive_url": "https://web.archive.org/web/20260606203329/https://javolimknjigovodstvo.rs/cenovnik-racunovodstvo/"
+ },
+ {
+  "id": "price-ios",
+  "text": "За сверку, посланную покупателям клиента, берут 1 000–2 500 динаров.",
+  "quote": "Slanje IOS obrazaca u ime klijenata na email adrese kupaca klijenata 1.000 2.500",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 1000,
+  "grade": 2
+ },
+ {
+  "id": "price-uk-run",
+  "text": "Великобритания, не Сербия: ведение дебиторки до 50 покупателей стоит 500 фунтов в месяц.",
+  "quote": "How many live accounts do you have? Under 50 £500",
+  "url": "https://stainternational.com/outsourced-credit-control/",
+  "publisher": "STA International",
+  "published": "2026-12",
+  "value": 500,
+  "grade": 5
+ },
+ {
+  "id": "price-base-firms",
+  "text": "День доступа к базе фирм CompanyWall: 1 640 динаров.",
+  "quote": "(do 5000) Basic 1.640 RSD Kupi",
+  "url": "https://www.companywall.rs/cenovnik",
+  "publisher": "CompanyWall",
+  "published": "2026-12",
+  "value": 1640,
+  "grade": 2
+ },
+ {
+  "id": "price-lawyer-letter",
+  "text": "Предупреждение от адвоката при долге 50 000–850 000 динаров по тарифу: 7 500 динаров.",
+  "quote": "preko 50.000 do 850.000 RSD 150 7.500 RSD",
+  "url": "https://edvokat.rs/blog/advokatski-troskovnik-primer",
+  "publisher": "eDvokat, по адвокатскому тарифу",
+  "published": "2026-11",
+  "value": 7500,
+  "grade": 2
+ },
+ {
+  "id": "law-letter-lawyer",
+  "text": "Адвокатский тариф: предупреждение или письмо другой стороне с требованием действия это работа адвоката, за неё 50% награды.",
+  "quote": "dopis protivnoj strani kojim se traži činidba, nečinjenje ili trpljenje vrednuje se sa 50% nagrade",
+  "url": "https://edvokat.rs/blog/advokatski-troskovnik-primer",
+  "publisher": "eDvokat, по адвокатскому тарифу",
+  "published": "2026-11"
+ },
+ {
+  "id": "price-enforcer",
+  "text": "Пример исполнителя для долга 500 000 динаров: 41 550 динаров без НДС, это 8,3%; в конце платит должник.",
+  "quote": "Vođenje predmeta 10.550 dinara, uspešnost 31.000, ukupno 41.550 dinara bez PDV-a",
+  "url": "https://zastupanje.rs/cene/javni-izvrsitelj/",
+  "publisher": "Zastupanje.rs",
+  "published": "2026-10",
+  "value": 41550,
+  "grade": 2
+ },
+ {
+  "id": "court-days",
+  "text": "Суд по договору в Сербии вместе с исполнением: 622 дня. Doing Business 2020, старые данные.",
+  "quote": "Time (days) 622 496.4 589.6",
+  "url": "https://www.doingbusiness.org/content/dam/doingBusiness/country/s/serbia/SRB.pdf",
+  "publisher": "World Bank, Doing Business 2020",
+  "published": "2019-10",
+  "value": 622,
+  "grade": 6
+ },
+ {
+  "id": "court-cost",
+  "text": "Там же: суд и исполнение стоят 39,6% суммы иска.",
+  "quote": "Cost (% of claim value) 39.6 26.6 21.5",
+  "url": "https://www.doingbusiness.org/content/dam/doingBusiness/country/s/serbia/SRB.pdf",
+  "publisher": "World Bank, Doing Business 2020",
+  "published": "2019-10",
+  "value": 0.396,
+  "scale": 0.01,
+  "grade": 6
+ },
+ {
+  "id": "court-wait",
+  "text": "Сербские фирмы идут в суд через 264 дня. Слова вице-президента NALED, 2020 год.",
+  "quote": "tek nakon devet meseci čekanja (264 dana)",
+  "url": "https://www.naled.rs/vest-korona-virus-koci-naplatu-potrazivanja-privrede-3239",
+  "publisher": "NALED",
+  "published": "2020-03",
+  "value": 264,
+  "grade": 6
+ },
+ {
+  "id": "pay-terms",
+  "text": "Срок оплаты между фирмами по договору не больше 60 дней.",
+  "quote": "Ugovorom između privrednih subjekata ne može se predvideti rok za izmirenje novčanih obaveza duži od 60 dana",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_rokovima_izmirenja_novcanih_obaveza_u_komercijalnim_transakcijama.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 60,
+  "grade": 2
+ },
+ {
+  "id": "law-fee-20000",
+  "text": "Закон о сроках оплаты: за просрочку кредитору положено возмещение 20 000 динаров без особого предупреждения.",
+  "quote": "naknadu za kašnjenje u ispunjavanju novčane obaveze u iznosu od 20.000 dinara",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_rokovima_izmirenja_novcanih_obaveza_u_komercijalnim_transakcijama.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 20000,
+  "grade": 2
+ },
+ {
+  "id": "law-no-permit-nbs",
+  "text": "Народный банк Сербии не выдаёт разрешений агентствам по взысканию и не проверяет их. Ответ банка, 2016 год.",
+  "quote": "Narodna banka Srbije ne izdaje dozvole za rad pravnim licima, agencijama za naplatu potraživanja",
+  "url": "https://www.nbs.rs/sr/scripts/showcontent/index.html?id=10734&konverzija=no",
+  "publisher": "Народный банк Сербии",
+  "published": "2016-12"
+ },
+ {
+  "id": "law-no-permit-efektiva",
+  "text": "Объединение защиты потребителей: нет правила, кто и при каких условиях может этим заниматься. Речь о долгах граждан, 2023 год.",
+  "quote": "Ne postoji, nažalost, nikakav propis koji određuje ko i pod kojim uslovima sme da se bavi ovim poslom",
+  "url": "https://efektiva.rs/aktuelnosti-efektiva/potrosaci-aktuelnosti/ustupanje-potrazivanja-za-usluge-od-opsteg-ekonomskog-interesa/",
+  "publisher": "Efektiva",
+  "published": "2023-07"
+ },
+ {
+  "id": "law-permit-rule",
+  "text": "Закон о компаниях, статья 4: разрешение нужно только там, где его требует особый закон.",
+  "quote": "Posebnim zakonom može se usloviti registracija ili obavljanje određene delatnosti izdavanjem prethodnog odobrenja",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_privrednim_drustvima.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-advokat",
+  "text": "Закон об адвокатуре, статья 3: составление требований, жалоб и других обращений входит в юридическую помощь.",
+  "quote": "sastavljanje tužbi, zahteva, predloga, molbi, pravnih lekova, predstavki i drugih podnesaka",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_advokaturi.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-nadri",
+  "text": "Уголовный кодекс, статья 342: юридическая помощь за плату без права на неё наказывается штрафом или тюрьмой до двух лет.",
+  "quote": "Ko se neovlašćeno i uz naknadu bavi pružanjem pravne pomoći, kazniće se novčanom kaznom ili zatvorom do dve godine",
+  "url": "https://www.paragraf.rs/propisi/krivicni-zakonik-2019.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-data-interest",
+  "text": "Закон о личных данных: обрабатывать можно ради законного интереса кредитора.",
+  "quote": "obrada je neophodna u cilju ostvarivanja legitimnih interesa rukovaoca ili treće strane",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_zastiti_podataka_o_licnosti.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-data",
+  "text": "Кто обрабатывает личные данные для другого, обязан иметь письменный договор.",
+  "quote": "Obrada od strane obrađivača mora biti uređena ugovorom ili drugim pravno obavezujućim aktom, koji je zaključen, odnosno usvojen u pismenom obliku",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_zastiti_podataka_o_licnosti.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "rs-call-consent",
+  "text": "Сербия, статья 148 закона об электронных связях: согласие нужно для звонков ради рекламы. О звонках должнику о его счёте там речи нет.",
+  "quote": "radi neposrednog oglašavanja, dopušteno je samo uz prethodni pristanak krajnjeg korisnika",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-elektronskim-komunikacijama.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-3-years",
+  "text": "Долги между фирмами по торговым договорам истекают за 3 года, простое напоминание срок не прерывает, нужна подписанная сверка или суд.",
+  "quote": "Puko slanje opomena ne prekida ovaj rok; potreban je potpisani IOS (priznanje duga) ili utuženje",
+  "url": "https://stecaj.rs/likvidnost-pre-likvidacije-koeficijent-obrta-kupaca/",
+  "publisher": "Stecaj.rs",
+  "published": "2026-07"
+ },
+ {
+  "id": "agencies-40",
+  "text": "Агентств взыскания в Сербии: 40 фирм, декабрь 2022 года.",
+  "quote": "posluje ukupno 40 privrednih subjekata",
+  "url": "https://biznis.rs/novac/banke/od-koga-agencije-za-naplatu-potrazivanja-mogu-da-zahtevaju-vracanje-duga/",
+  "publisher": "Biznis.rs",
+  "published": "2022-12",
+  "value": 40,
+  "grade": 3
+ },
+ {
+  "id": "agency-small",
+  "text": "Небольшое агентство Pro Kolekt, 3 работника: выручка 12,2 млн динаров, прибыль 1,1 млн за 2021 год.",
+  "quote": "PRO KOLEKT DOO BEOGRAD 12.222.000 1.089.000 3",
+  "url": "https://biznis.rs/novac/banke/od-koga-agencije-za-naplatu-potrazivanja-mogu-da-zahtevaju-vracanje-duga/",
+  "publisher": "Biznis.rs, по отчётам фирм",
+  "published": "2022-12",
+  "value": 12222000,
+  "grade": 3
+ },
+ {
+  "id": "agency-loss",
+  "text": "Агентство B4B Collections, 2 работника: выручка 1,3 млн динаров и убыток за 2021 год.",
+  "quote": "B4B Collections d.o.o. Beograd 1.327.000 -39.000 2",
+  "url": "https://biznis.rs/novac/banke/od-koga-agencije-za-naplatu-potrazivanja-mogu-da-zahtevaju-vracanje-duga/",
+  "publisher": "Biznis.rs, по отчётам фирм",
+  "published": "2022-12",
+  "value": 1327000,
+  "grade": 3
+ },
+ {
+  "id": "program-reminder",
+  "text": "Бухгалтерская программа уже печатает и рассылает напоминания о просрочке, но запускает их человек. Хорватская версия Minimax.",
+  "quote": "U programu je moguće formirati i ispisati opomenu za neplaćene dospjele račune",
+  "url": "https://help.minimax.hr/help/ispis-opomene",
+  "publisher": "Minimax",
+  "published": "2026-12"
+ },
+ {
+  "id": "files-per-man",
+  "text": "В агентстве один работник ведёт 100–180 долгов фирм сразу. Продавец программ, не Сербия.",
+  "quote": "Commercial B2B runs 100-180 active files per handler",
+  "url": "https://www.cosmodca.com/help-article/collections-agency",
+  "publisher": "Cosmo DCA",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 6
+ },
+ {
+  "id": "visit-sale",
+  "text": "Одна продажа на 80–125 визитов без приглашения. Оценка одного практика для договоров об уходе за территорией, США, 2000 год. Как считали, не сказано.",
+  "quote": "It takes 80 to 125 cold property visits to result in one",
+  "url": "https://archive.lib.msu.edu/tic/wetrt/page/2000nov31-40.pdf",
+  "publisher": "Landscape Management, архив MSU",
+  "published": "2000-11",
+  "value": 80,
+  "grade": 6
+ },
+ {
+  "id": "visits-day",
+  "text": "Выездной продавец в среднем делает 5,1 визита в день; данные программы за январь–июль 2025 года.",
+  "quote": "The average outside sales rep makes 5.1 visits per day",
+  "url": "https://repmove.app/what-is-outside-sales/",
+  "publisher": "RepMove",
+  "published": "2025-08",
+  "value": 5.1,
+  "grade": 4
+ },
+ {
+  "id": "site-pages",
+  "text": "У сайта, где в поиске 10–50 страниц, 97 переходов из Google в месяц (медиана, 87 037 сайтов всех отраслей, данные Search Console). Среднее 1161: его тянут вверх немногие большие.",
+  "quote": "10-50 97 1,161 87,037",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "archive_url": "https://web.archive.org/web/20260811140852/https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 97,
+  "grade": 4
+ },
+ {
+  "id": "new-site-visits",
+  "text": "У сайта с весом ссылок 0–10, как у нового, медиана 9 переходов из Google в месяц.",
+  "quote": "Domain Rating Median traffic Mean traffic Websites in sample 0-10 9 225 165,663",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 9,
+  "grade": 4
+ },
+ {
+  "id": "google-visit",
+  "text": "Из посетителей из поиска Google заявку оставляют 1,9% (сайты 221 клиента агентства, 12 отраслей). Заявка здесь это контакт, который маркетинг признал подходящим.",
+  "quote": "Google organic 1.9% 13.6% 2.6 1.0x 3m 20s",
+  "url": "https://firstpagesage.com/seo-blog/conversion-rate-benchmarks/",
+  "publisher": "First Page Sage",
+  "published": "2026-11",
+  "value": 0.019,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "google-close",
+  "text": "Там же, те же сайты: из этих заявок клиентами становятся 13,6%. Вместе это 2,6 клиента на 1000 посетителей.",
+  "quote": "Google organic 1.9% 13.6% 2.6 1.0x 3m 20s",
+  "url": "https://firstpagesage.com/seo-blog/conversion-rate-benchmarks/",
+  "publisher": "First Page Sage",
+  "published": "2026-11",
+  "value": 0.136,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "referrals",
+  "text": "У 57% консультантов не меньше 60% новых заказов приходит по рекомендациям. Опрос не про Сербию и не про новичков.",
+  "quote": "57% get at least 60% of new business from referrals",
+  "url": "https://defrostmail.com/blog/how-service-firms-get-clients",
+  "publisher": "Defrost, по опросу Consulting Success",
+  "published": "2026-11",
+  "value": 0.57,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "churn-small",
+  "text": "Малые клиенты агентств: за месяц остаётся 87,9%, уходит 12,1%.",
+  "quote": "Small Business (Under $10M) 87.9% 21.3% 8.3 months",
+  "url": "https://firstpagesage.com/seo-blog/average-customer-retention-rate-for-marketing-agencies/",
+  "publisher": "First Page Sage",
+  "published": "2026-10",
+  "value": 0.879,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "churn-care",
+  "text": "У подписок с выручкой 100–250 долларов с клиента медианный отток 5,0% в месяц.",
+  "quote": "$100-$250 5.0% 4.6% 3.0%",
+  "url": "https://chartmogul.com/benchmarks/",
+  "publisher": "ChartMogul",
+  "published": "2026-11",
+  "value": 0.05,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "msp-churn",
+  "text": "ИТ-услуги, медиана по отчёту CustomerGauge: за год остаются 88% клиентов, уходят 12%.",
+  "quote": "IT Services 88% 12% Managed service stickiness + disruption fear",
+  "url": "https://customergauge.com/blog/average-customer-retention-rate-by-industry",
+  "publisher": "CustomerGauge",
+  "published": "2026-06",
+  "value": 0.12,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "rs-base",
+  "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 57172,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "hosting-price",
+  "text": "Малый сервер: от 4 долларов в месяц.",
+  "quote": "Droplets Starting at $4 /month",
+  "url": "https://www.digitalocean.com/pricing",
+  "publisher": "DigitalOcean",
+  "published": "2026-12",
+  "value": 4,
+  "grade": 2
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "rate-debitura-eu",
+  "text": "Та же площадка для стран ЕС, среди них соседи Сербии: 9,5% с долга 1 000–149 999 долларов.",
+  "quote": "$1,000 to $149,999 9.5%",
+  "url": "https://www.debitura.com/pricing",
+  "publisher": "Debitura",
+  "published": "2026-12",
+  "value": 0.095,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "register-code",
+  "text": "Взыскание долгов для других без выкупа это отдельный вид деятельности, код 82.91.",
+  "quote": "poslove naplate potraživanja za račun drugih lica bez otkupa dugova",
+  "url": "https://www.paragraf.rs/propisi/uredba_o_klasifikaciji_delatnosti-7.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "register-no-lump",
+  "text": "По таблице кодов бухгалтерской фирмы с кодом 82.91 паушальный налог платить нельзя: IZB значит, что код исключён постановлением. Тогда нужен учёт по доходу.",
+  "quote": "8291 Delatnost agencija za naplatu potraživanja i kreditnih biroa IZB",
+  "url": "https://knjigovodja.in.rs/sh/sifrarnik-delatnosti",
+  "archive_url": "https://web.archive.org/web/20260611110509/https://knjigovodja.in.rs/sh/sifrarnik-delatnosti",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-consumer-only",
+  "text": "Запрет поручать другому обращаться к должнику без его согласия есть для долгов граждан, закон о защите потребителей, по пересказу объединения потребителей 2023 года.",
+  "quote": "da trgovac ovlasti drugo pravno ili fizičko lice da se obraća potrošaču, bez prethodno dobijene izričite saglasnosti potrošača",
+  "url": "https://efektiva.rs/aktuelnosti-efektiva/potrosaci-aktuelnosti/ustupanje-potrazivanja-za-usluge-od-opsteg-ekonomskog-interesa/",
+  "publisher": "Efektiva",
+  "published": "2023-07"
+ }
+]
