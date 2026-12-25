@@ -275,6 +275,14 @@
   "published": "2026-12"
  },
  {
+  "id": "ecocomply-submits",
+  "text": "EcoComply может и подать декларацию: по доверенности декларанта.",
+  "quote": "We can submit it under delegation from your authorised CBAM declarant.",
+  "url": "https://ecocomply.ai/cbam-reporting",
+  "publisher": "EcoComply",
+  "published": "2026-12"
+ },
+ {
   "id": "ecocomply-not-declarant",
   "text": "EcoComply не выступает декларантом и непрямым таможенным представителем.",
   "quote": "EcoComply does not act as authorised CBAM declarant or as indirect customs representative.",
@@ -293,6 +301,34 @@
   "grade": 4
  },
  {
+  "id": "price-dubrink",
+  "text": "Программа Dubrink для импортёра, до 10 поставщиков и 1000 тонн: 1990 евро в год.",
+  "quote": "Up to 10 Suppliers Analytics & Forecasting * PDF & XML Reports € 1,990",
+  "url": "https://www.dubrink.com/pricing",
+  "publisher": "Dubrink",
+  "published": "2026-12",
+  "value": 1990,
+  "grade": 2
+ },
+ {
+  "id": "software-selffile",
+  "text": "С Dubrink и тремя другими программами декларацию подают сотрудники самого импортёра.",
+  "quote": "With all four, the importer's own staff submit the declaration.",
+  "url": "https://cbamguide.com/compliance/cbam-declarant-services/",
+  "publisher": "CBAM Guide",
+  "published": "2026-11"
+ },
+ {
+  "id": "price-carbonops",
+  "text": "CarbonOps готовит декларацию за 99 евро: клиент сам вводит ввоз и данные поставщиков и сам подаёт.",
+  "quote": "No procurement cycle, no discovery call. €99 per declaration, no subscription.",
+  "url": "https://climastry.com/",
+  "publisher": "CarbonOps",
+  "published": "2026-12",
+  "value": 99,
+  "grade": 2
+ },
+ {
   "id": "software-count",
   "text": "Программы для CBAM на 23 октября 2026 года открыто предлагают 39 поставщиков.",
   "quote": "39 vendors publicly offer CBAM software on their own websites as of October 23, 2026",
@@ -304,11 +340,11 @@
  },
  {
   "id": "price-supplier",
-  "text": "MAYGREEN берёт 250 евро за поставщика: это единственная цена за штуку в обзоре консультантов.",
-  "quote": "MAYGREEN Consulting publishes the only unit price in the table: €250 per supplier",
-  "url": "https://cbamguide.com/compliance/cbam-consultants/",
-  "publisher": "CBAM Guide",
-  "published": "2026-10",
+  "text": "MAYGREEN берёт 250 евро за поставщика за проверку данных в каждом поступившем отчёте, по значениям по умолчанию. Сбор данных у поставщика в эту цену не входит.",
+  "quote": "Professional monitoring of the recorded data for each incoming report based on 100% default values for only €250 per supplier.",
+  "url": "https://www.maygreen.com/en/cbam-facilitator/maygreen-cbam-facilitator/",
+  "publisher": "MAYGREEN",
+  "published": "2026-12",
   "value": 250,
   "grade": 2
  },
@@ -557,12 +593,12 @@
  {
   "id": "markup-2026",
   "text": "Надбавка к значениям по умолчанию: 10% за 2026 год, 20% за 2027, 30% с 2028; удобрения 1%.",
-  "quote": "a mark-up of 10% for 2026, 20% for 2027, and 30% from 2028 onward; fertilizers carry 1% in every year",
-  "url": "https://cbamguide.com/compliance/calculation/",
-  "publisher": "CBAM Guide",
-  "published": "2026-10",
+  "quote": "These mark-ups are 10% in 2026, 20% in 2027, and 30% from 2028 onwards. A lower mark-up of 1% applies to the fertiliser sector from 2026 onwards.",
+  "url": "https://taxation-customs.ec.europa.eu/document/download/013fa763-5dce-4726-a204-69fec04d5ce2_en?filename=CBAM_Questions%20and%20Answers.pdf",
+  "publisher": "Европейская комиссия, вопросы и ответы",
+  "published": "2026-12",
   "value": 0.1,
-  "grade": 3,
+  "grade": 2,
   "scale": 0.01
  },
  {
@@ -638,21 +674,37 @@
  },
  {
   "id": "credi-inhouse",
-  "text": "Там же: за три года завод научился выполнять требования без внешних консультантов.",
-  "quote": "without engaging external consultants",
+  "text": "Там же, другая фирма, производитель металлических панелей: за три года научилась выполнять требования сама и внешних консультантов не нанимала.",
+  "quote": "the company succeeded in developing a relatively high level of internal capacity for compliance with CBAM requirements without engaging external consultants",
   "url": "https://credi.ba/en/wp-content/uploads/2026/07/Energy-Transition-in-Bosnia-and-Herzegovina.pdf",
   "publisher": "CREDI",
   "published": "2026-07"
  },
  {
-  "id": "mina-417",
-  "text": "С 2028 года правила хотят расширить на 417 товаров из стали и алюминия; это предварительное соглашение от 1 декабря.",
-  "quote": "od 1. januara 2028. godine pravila prošire na 417 proizvoda od čelika i aluminijuma",
-  "url": "https://new.mina.news/article/eu-dogovorila-prosirenje-cbam-na-417-proizvoda",
-  "publisher": "МИНА",
+  "id": "ec-417",
+  "text": "По предварительному соглашению правила расширят на 417 товаров, сделанных из стали и алюминия.",
+  "quote": "The extension covers a targeted selection of 417 downstream products",
+  "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2634/IP_26_2634_EN.pdf",
+  "publisher": "Европейская комиссия",
   "published": "2026-12",
   "value": 417,
-  "grade": 3
+  "grade": 2
+ },
+ {
+  "id": "ec-417-date",
+  "text": "Расширение начнёт действовать с 1 января 2028 года.",
+  "quote": "steel and aluminum intensive downstream products with high carbon leakage risk, starting from 1 January 2028",
+  "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2634/IP_26_2634_EN.pdf",
+  "publisher": "Европейская комиссия",
+  "published": "2026-12"
+ },
+ {
+  "id": "ec-417-status",
+  "text": "Соглашение ещё не принято: Парламент и Совет должны его утвердить.",
+  "quote": "The European Parliament and the Council must now formally adopt the package before it can enter into force.",
+  "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2634/IP_26_2634_EN.pdf",
+  "publisher": "Европейская комиссия",
+  "published": "2026-12"
  },
  {
   "id": "cpd-evidence",
