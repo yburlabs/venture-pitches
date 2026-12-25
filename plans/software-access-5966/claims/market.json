@@ -1,0 +1,86 @@
+[
+ {
+  "id": "heu-vendors",
+  "text": "Обзор Eduventures за 2023 год: 372 поставщика программ для вузов США. Поставщиков называют сами вузы и их конкуренты, учтены только те, кто продаёт отдельный продукт. Месяца на странице нет, поставлен январь 2023: так возраст не занижен.",
+  "quote": "Higher Education Technology Landscape (Landscape) visualizes 372 vendors and their products",
+  "value": 372,
+  "url": "https://www.encoura.org/eduventures-research/evolve-your-online-strategy/tech-landscape/2023/",
+  "archive_url": "https://web.archive.org/web/20240524143154/https://www.encoura.org/eduventures-research/evolve-your-online-strategy/tech-landscape/2023/",
+  "publisher": "Encoura (Eduventures)",
+  "published": "2023-01",
+  "grade": 4,
+  "critical": true,
+  "confirmed_by": "heu-vendors-2"
+ },
+ {
+  "id": "heu-vendors-2",
+  "text": "Список RevenueBase: 295 фирм США с программами для вузов, ноябрь 2026 года. Отбирала программа по смыслу описаний, поэтому в списке есть и поставщики школам.",
+  "quote": "RevenueBase identified 295 company matches for higher education software companies associated with the United States as of November 2026",
+  "value": 295,
+  "url": "https://revenuebase.ai/companies/higher-education-software-companies/united-states",
+  "publisher": "RevenueBase",
+  "published": "2026-11",
+  "grade": 3
+ },
+ {
+  "id": "heu-vendors-wide",
+  "text": "Тот же издатель под более широким названием «технологии для вузов» находит 667 фирм США.",
+  "quote": "RevenueBase identified 667 company matches for higher education technology companies associated with the United States as of November 2026",
+  "value": 667,
+  "url": "https://revenuebase.ai/companies/higher-education-technology-companies/united-states",
+  "publisher": "RevenueBase",
+  "published": "2026-11",
+  "grade": 3
+ },
+ {
+  "id": "tracxn-heu",
+  "text": "Tracxn относит к технологиям для высшего образования 5043 фирмы США. В счёте есть и сервисы для студентов.",
+  "quote": "followed by United States which has 5,043 startups",
+  "value": 5043,
+  "url": "https://tracxn.com/d/sectors/higher-education-tech/__YzBF_2vapMkMsphk6bNGpok1NO983r4a5dREMxiEybM",
+  "publisher": "Tracxn",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "tracxn-edtech",
+  "text": "Всего фирм с программами для обучения в США у Tracxn 28 272.",
+  "quote": "There are 28,272 EdTech startups in United States",
+  "value": 28272,
+  "url": "https://tracxn.com/d/explore/edtech-startups-in-united-states/__bt2VTwWFMgKHNK7zMjaTZcrypwR2ZVaMiVtJClGmfqY",
+  "publisher": "Tracxn",
+  "published": "2026-11",
+  "grade": 4
+ },
+ {
+  "id": "saas-no-report",
+  "text": "Из 107 известных поставщиков программ у 50 отчёта о доступности на открытых страницах не нашли. У части он может быть внутри фирмы.",
+  "quote": "50 Nothing Reachable We found no conformance document on the vendor’s public pages.",
+  "value": 50,
+  "url": "https://harboraccessibility.com/research/acr-availability/",
+  "publisher": "Harbor Accessibility",
+  "published": "2026-08",
+  "grade": 5
+ },
+ {
+  "id": "saas-sample",
+  "text": "Всего в этой проверке 107 известных поставщиков программ, открытый отчёт есть у 28%.",
+  "quote": "28% of 107 recognizable SaaS vendors publish a conformance report that a buyer can read without asking anyone for it",
+  "value": 107,
+  "url": "https://harboraccessibility.com/research/acr-availability/",
+  "publisher": "Harbor Accessibility",
+  "published": "2026-08",
+  "grade": 5
+ },
+ {
+  "id": "saas-edu-row",
+  "text": "В той же проверке в строке «медицина и образование» открытый отчёт есть у 7 из 12, это 58%: чаще, чем у остальных.",
+  "quote": "Healthcare IT and Education 7 of 12 58%",
+  "value": 0.58,
+  "scale": 0.01,
+  "url": "https://harboraccessibility.com/research/acr-availability/",
+  "publisher": "Harbor Accessibility",
+  "published": "2026-08",
+  "grade": 5
+ }
+]
