@@ -1,0 +1,1109 @@
+[
+ {
+  "id": "platforms-code",
+  "text": "Площадок, у которых в ноябре 2026 года были открыты роли по коду и проверке программ: 25, ролей 319.",
+  "quote": "25 platforms listed the 319 open roles in Coding & Software Evaluation",
+  "url": "https://aitraining.jobs/research/coding-ai-training-market/2026-11",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "value": 25,
+  "grade": 3,
+  "critical": true,
+  "confirmed_by": "platforms-all"
+ },
+ {
+  "id": "platforms-all",
+  "text": "Площадок обучения моделей, у которых на 1 октября 2026 года были ставки в час: 26. Считали по всем работам, а не только по коду.",
+  "quote": "740 distinct advertised rates from 26 platforms",
+  "url": "https://www.humansourcer.com/research/state-of-ai-training-pay-q3-2026/",
+  "publisher": "HumanSourcer",
+  "published": "2026-10",
+  "value": 26,
+  "grade": 3,
+  "archive_url": "https://web.archive.org/web/20261014032114/https://www.humansourcer.com/research/state-of-ai-training-pay-q3-2026/"
+ },
+ {
+  "id": "roles-any",
+  "text": "Ролей по коду, открытых жителям любой страны, в ноябре 2026 года: 77 из 319, 24,1%.",
+  "quote": "77 of the 319 open roles in Coding & Software Evaluation (24.1%) accepted applicants from any country",
+  "url": "https://aitraining.jobs/research/coding-ai-training-market/2026-11",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "value": 77,
+  "grade": 3
+ },
+ {
+  "id": "roles-except",
+  "text": "Ещё 41 роль по коду (12,9%) открыта всем странам, кроме названных.",
+  "quote": "Worldwide except listed countries 41 12.9%",
+  "url": "https://aitraining.jobs/research/coding-ai-training-market/2026-11",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "value": 41,
+  "grade": 3
+ },
+ {
+  "id": "roles-new",
+  "text": "За ноябрь 2026 года площадки открыли 96 ролей по коду и сняли 130; снятая роль висела 30 дней, это медиана.",
+  "quote": "platforms listed 96 new roles in Coding & Software Evaluation and removed 130, and a removed role had been listed for a median of 30 days",
+  "url": "https://aitraining.jobs/research/coding-ai-training-market/2026-11",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "value": 96,
+  "grade": 3
+ },
+ {
+  "id": "roles-degree",
+  "text": "Магистра или доктора наук просят в 25,8% ролей по коду.",
+  "quote": "82 (25.8%) mention a PhD or master's degree",
+  "url": "https://aitraining.jobs/research/coding-ai-training-market/2026-11",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "value": 0.258,
+  "scale": 0.01,
+  "grade": 3
+ },
+ {
+  "id": "rate-nov",
+  "text": "Ставка ролей по коду, открытых любой стране, в ноябре 2026 года: 70 долларов в час, медиана.",
+  "quote": "Any country (worldwide roles only) 77 24.1% $70",
+  "url": "https://aitraining.jobs/research/coding-ai-training-market/2026-11",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "value": 70,
+  "grade": 3
+ },
+ {
+  "id": "rate-oct",
+  "text": "Та же ставка в октябре 2026 года: 70 долларов в час.",
+  "quote": "Any country (worldwide roles only) 88 28.8% $70",
+  "url": "https://aitraining.jobs/research/coding-ai-training-market/2026-10",
+  "publisher": "AITraining.jobs",
+  "published": "2026-11",
+  "value": 70,
+  "grade": 3
+ },
+ {
+  "id": "rate-dec",
+  "text": "Та же ставка в декабре 2026 года: 35 долларов в час.",
+  "quote": "Any country (worldwide roles only) 44 12.9% $35",
+  "url": "https://aitraining.jobs/research/coding-ai-training-market",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "value": 35,
+  "grade": 3,
+  "archive_url": "https://web.archive.org/web/20261220131034/https://aitraining.jobs/research/coding-ai-training-market"
+ },
+ {
+  "id": "rate-other",
+  "text": "Второй издатель: ставка в разработке 70 долларов в час, медиана 470 ставок, все страны.",
+  "quote": "Software Engineering $70 $51.40 to $90 470",
+  "url": "https://aitrainer.work/pay-index/2026-11",
+  "publisher": "aitrainer.work",
+  "published": "2026-12",
+  "value": 70,
+  "grade": 3
+ },
+ {
+  "id": "rate-2025",
+  "text": "Mercor в октябре 2025 года: платит больше 1,5 млн долларов в день, специалисты получают в среднем больше 85 долларов в час.",
+  "quote": "it currently pays more than $1.5 million per day to its contractors. It has more than 30,000 experts on its roster, who earn over $85 per hour on average",
+  "url": "https://techcrunch.com/2025/10/27/mercor-quintuples-valuation-to-10b-with-350m-series-c/",
+  "publisher": "TechCrunch",
+  "published": "2025-10",
+  "value": 85,
+  "grade": 3
+ },
+ {
+  "id": "rate-2026",
+  "text": "Mercor в декабре 2026 года: средняя медиана открытых ролей 85 долларов в час.",
+  "quote": "It pays $65–$150/hr typically (median $85/hr)",
+  "url": "https://aitraining.jobs/platforms/mercor",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "value": 85,
+  "grade": 3
+ },
+ {
+  "id": "sme-real-pay",
+  "text": "Один исполнитель SuperAnnotate показал восемь выплат на 2362,05 доллара при 15 долларах в час.",
+  "quote": "eight completed Deel payouts from SME Solutions, Inc. totalling $2,362.05 , on a project that paid $15 an hour",
+  "url": "https://aitraining.jobs/platforms/superannotate",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "value": 2362.05,
+  "grade": 6,
+  "archive_url": "https://web.archive.org/web/20261016025346/https://aitraining.jobs/platforms/superannotate"
+ },
+ {
+  "id": "payout-day",
+  "text": "Mercor в мае 2026 года платил больше 2 млн долларов в день, работали за неделю больше 30 000 человек.",
+  "quote": "we pay out over $2 million every day to more than 30,000 weekly active contractors",
+  "url": "https://www.mercor.com/blog/when-you-go-from-2-million-a-month-to-2-million-a-day/",
+  "publisher": "Mercor",
+  "published": "2026-05",
+  "value": 2000000,
+  "scale": 1000000,
+  "grade": 3,
+  "archive_url": "https://web.archive.org/web/20261113204900/https://www.mercor.com/blog/when-you-go-from-2-million-a-month-to-2-million-a-day/"
+ },
+ {
+  "id": "payout-now",
+  "text": "Mercor, сентябрь 2026 года: выплаты больше 4 млн долларов в день. Сколько людей работало, не сказано.",
+  "quote": "payouts of more than $4 million a day",
+  "url": "https://parailabs.com/reviews/mercor",
+  "publisher": "PARA AI Labs",
+  "published": "2026-09",
+  "value": 4000000,
+  "scale": 1000000,
+  "grade": 4
+ },
+ {
+  "id": "rate-109",
+  "text": "Mercor, сентябрь 2026 года: средняя ставка договора 109 долларов в час.",
+  "quote": "Average contracted rate $109/hr",
+  "url": "https://parailabs.com/reviews/mercor",
+  "publisher": "PARA AI Labs",
+  "published": "2026-09",
+  "value": 109,
+  "grade": 4
+ },
+ {
+  "id": "alignerr-week",
+  "text": "Alignerr пишет о выплатах 1 млн долларов в неделю на 100 000 с лишним специалистов: около 10 долларов на человека.",
+  "quote": "Alignerr says it pays $80/hr and $1M a week to 100,000+ experts",
+  "url": "https://parailabs.com/reviews/alignerr",
+  "publisher": "PARA AI Labs",
+  "published": "2026-09"
+ },
+ {
+  "id": "idle-roles",
+  "text": "У SuperAnnotate 26 ноября 2026 года у 128 из 271 открытой роли не было проекта, который можно начать сразу.",
+  "quote": "128 of its 271 open roles said they had no immediate project",
+  "url": "https://aitraining.jobs/platforms/superannotate",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "value": 128,
+  "grade": 3
+ },
+ {
+  "id": "payout-handshake",
+  "text": "Handshake AI пишет о выплатах около 60 млн долларов в месяц на 30 000 с лишним человек, это 2000 долларов на человека.",
+  "quote": "it pays about $60M a month to more than 30,000 people",
+  "url": "https://aitraining.jobs/platforms/handshake-ai",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "value": 60000000,
+  "scale": 1000000,
+  "grade": 3
+ },
+ {
+  "id": "unpaid-outlier",
+  "text": "У Outlier около 34% времени на площадке не оплачено.",
+  "quote": "$12.5M wage settlement; ~34% of platform time unpaid",
+  "url": "https://parailabs.com/compare/ai-training-platforms",
+  "publisher": "PARA AI Labs",
+  "published": "2026-09",
+  "value": 0.34,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "hire-rate",
+  "text": "Берут около 6% людей, которых сайт направил на площадки; 7000 с лишним человек, 7 площадок, с марта 2026 года, все профессии.",
+  "quote": "about 6% of referrals end in a hire",
+  "url": "https://aitrainer.work/pay-index/2026-11",
+  "publisher": "aitrainer.work",
+  "published": "2026-12",
+  "value": 0.06,
+  "scale": 0.01,
+  "grade": 3
+ },
+ {
+  "id": "pass-afterquery",
+  "text": "AfterQuery: отбор прошли 41 из 2859 человек из стран не с высоким доходом.",
+  "quote": "it has passed 93 of 2,658 living in high-income economies at its screen, and 41 of 2,859 living elsewhere",
+  "url": "https://aitraining.jobs/platforms/afterquery",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "value": 41,
+  "grade": 3
+ },
+ {
+  "id": "pass-turing",
+  "text": "Turing: отбор прошли 3 из 1446 человек из стран не с высоким доходом.",
+  "quote": "it has passed 2 of 995 living in high-income economies at its screen, and 3 of 1,446 living elsewhere",
+  "url": "https://aitraining.jobs/platforms/turing",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "value": 3,
+  "grade": 3
+ },
+ {
+  "id": "pass-sme",
+  "text": "SuperAnnotate: отбор прошли 693 из 3135 человек из стран не с высоким доходом.",
+  "quote": "it has passed 371 of 1,260 living in high-income economies at its screen, and 693 of 3,135 living elsewhere",
+  "url": "https://aitraining.jobs/platforms/superannotate",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "value": 693,
+  "grade": 3
+ },
+ {
+  "id": "pass-micro1",
+  "text": "micro1: отбор прошли 251 из 2566 человек из стран не с высоким доходом.",
+  "quote": "it has passed 404 of 1,980 living in high-income economies at its screen, and 251 of 2,566 living elsewhere",
+  "url": "https://aitraining.jobs/platforms/micro1",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "value": 251,
+  "grade": 3
+ },
+ {
+  "id": "pass-mercor",
+  "text": "Mercor: отбор прошёл 1 из 23 человек из стран не с высоким доходом.",
+  "quote": "it has passed 5 of 23 living in high-income economies at its screen, and 1 of 23 living elsewhere",
+  "url": "https://aitraining.jobs/platforms/mercor",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "value": 1,
+  "grade": 4
+ },
+ {
+  "id": "pass-dataannotation",
+  "text": "DataAnnotation сама называет долю принятых 2,6%, как считали, не говорит.",
+  "quote": "states a \"2.6% acceptance rate\". The post does not say how that figure was calculated",
+  "url": "https://labelingjobs.net/guides/is-dataannotation-tech-legit-what-it-publishes-and-what-workers-report",
+  "publisher": "LabelingJobs",
+  "published": "2026-11",
+  "value": 0.026,
+  "scale": 0.01,
+  "grade": 4,
+  "archive_url": "https://web.archive.org/web/20260925190816/https://labelingjobs.net/guides/is-dataannotation-tech-legit-what-it-publishes-and-what-workers-report"
+ },
+ {
+  "id": "test-unpaid",
+  "text": "Проверка при входе на DataAnnotation не оплачивается и сдаётся один раз.",
+  "quote": "You apply, take one unpaid entry assessment",
+  "url": "https://parailabs.com/compare/dataannotation-vs-mercor-vs-outlier",
+  "publisher": "PARA AI Labs",
+  "published": "2026-09",
+  "archive_url": "https://web.archive.org/web/20261215014847/https://parailabs.com/compare/dataannotation-vs-mercor-vs-outlier"
+ },
+ {
+  "id": "test-askable",
+  "text": "Проверка у Askable занимает около часа.",
+  "quote": "complete a short technical task in our platform. It takes about an hour",
+  "url": "https://www.askable.com/experts/roles/senior-software-engineer",
+  "publisher": "Askable",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261120015151/https://www.askable.com/experts/roles/senior-software-engineer"
+ },
+ {
+  "id": "claude-terms",
+  "text": "Условия Anthropic запрещают использовать его службы для обучения других моделей без согласия.",
+  "quote": "including to train competing AI models or resell the Services except as expressly approved by Anthropic",
+  "url": "https://www.anthropic.com/legal/commercial-terms",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261223152921/https://www.anthropic.com/legal/commercial-terms"
+ },
+ {
+  "id": "claude-aup",
+  "text": "Правила Anthropic запрещают учить модели на ответах его моделей без разрешения.",
+  "quote": "Use outputs to train an AI model (e.g., “model scraping” or “model distillation”) without prior authorization from Anthropic",
+  "url": "https://www.anthropic.com/legal/aup",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261223152947/https://www.anthropic.com/legal/aup"
+ },
+ {
+  "id": "claude-help",
+  "text": "Справка Anthropic: учить модели с помощью его служб нельзя без письменного разрешения.",
+  "quote": "We prohibit customers from using our services to train or develop AI models without our written permission",
+  "url": "https://support.claude.com/en/articles/12326764-can-i-use-my-outputs-to-train-an-ai-model",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261223152945/https://support.claude.com/en/articles/12326764-can-i-use-my-outputs-to-train-an-ai-model"
+ },
+ {
+  "id": "ai-mercor",
+  "text": "Mercor: языковой моделью можно править грамматику и тон, делать ей работу нельзя.",
+  "quote": "You are prohibited from utilizing LLMs for the following purposes",
+  "url": "https://talent.docs.mercor.com/policies/llm-usage",
+  "publisher": "Mercor",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261207145321/https://talent.docs.mercor.com/policies/llm-usage"
+ },
+ {
+  "id": "ai-outlier",
+  "text": "Outlier: все задачи человек делает сам, без ботов и чужих инструментов.",
+  "quote": "Complete all tasks by yourself to the best of your ability without seeking the assistance of other persons, technological automation such as bots or scripts",
+  "url": "https://outlier.ai/legal/community-guidelines",
+  "publisher": "Outlier",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261204164141/https://outlier.ai/legal/community-guidelines"
+ },
+ {
+  "id": "ai-askable",
+  "text": "Askable: в работе для исследований ИИ запрещён.",
+  "quote": "not use any artificial intelligence in responding or participating in Studies",
+  "url": "https://www.askable.com/legal/terms",
+  "publisher": "Askable",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20260712160042/https://www.askable.com/legal/terms"
+ },
+ {
+  "id": "ai-turing",
+  "text": "Turing: за решение или проверку задач с помощью ИИ прекращают договор и не платят.",
+  "quote": "using AI to solve, explain or evaluate tasks, can mean “immediate contract termination and loss of payments”",
+  "url": "https://parailabs.com/reviews/turing",
+  "publisher": "PARA AI Labs",
+  "published": "2026-09"
+ },
+ {
+  "id": "ai-mindrift",
+  "text": "Mindrift: текст от ИИ сдавать нельзя, если проект этого прямо не разрешил.",
+  "quote": "Do not submit AI-generated content unless the project guidelines explicitly allow it.",
+  "url": "https://mindrift.ai/faq",
+  "publisher": "Mindrift",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261129150903/https://mindrift.ai/faq"
+ },
+ {
+  "id": "ai-handshake",
+  "text": "Handshake AI запрещает любые средства ИИ, если нет письменного разрешения.",
+  "quote": "Handshake prohibits LLMs and other AI tools, including AI grammar tools, for work product unless it authorizes them in writing",
+  "url": "https://aitraining.jobs/platforms/handshake-ai",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261210204340/https://aitraining.jobs/platforms/handshake-ai"
+ },
+ {
+  "id": "ai-silent",
+  "text": "У DataAnnotation, micro1, Alignerr общего открытого правила об ИИ нет, решает инструкция проекта.",
+  "quote": "micro1, Alignerr, Turing No public rule; follow the project’s instructions",
+  "url": "https://www.aitrainingjobs.it/best-tools-for-ai-trainers-data-annotators/",
+  "publisher": "AI Training Jobs",
+  "published": "2026-12"
+ },
+ {
+  "id": "ai-sme",
+  "text": "SuperAnnotate: на собеседовании ChatGPT и поиск ведут к отказу. Правила для самой работы не нашли.",
+  "quote": "using Google, ChatGPT or notes leads to disqualification",
+  "url": "https://aitraining.jobs/platforms/superannotate",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261016025346/https://aitraining.jobs/platforms/superannotate"
+ },
+ {
+  "id": "rs-mercor",
+  "text": "Mercor платит людям в Сербии через Stripe Connect; Сербия в списке стран.",
+  "quote": "Portugal Romania San Marino Serbia Slovakia Slovenia",
+  "url": "https://talent.docs.mercor.com/policies/supported-countries",
+  "publisher": "Mercor",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261205171606/https://talent.docs.mercor.com/policies/supported-countries"
+ },
+ {
+  "id": "rs-outlier",
+  "text": "Outlier: Сербия в списке стран.",
+  "quote": "Ecuador Serbia Egypt Singapore",
+  "url": "https://outlier.ai/legal/flexible-working-guidelines",
+  "publisher": "Outlier",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261207105343/https://outlier.ai/legal/flexible-working-guidelines"
+ },
+ {
+  "id": "rs-outlier-pay",
+  "text": "Outlier: потолок в объявлениях от 8 до 50 долларов в час, зависит от роли и от места жительства. Ставка для Сербии не названа.",
+  "quote": "Outlier pays anywhere from $8 to $50 an hour in advertised ceilings, depending on the role and, explicitly, on where you live",
+  "url": "https://parailabs.com/reviews/outlier-ai",
+  "publisher": "PARA AI Labs",
+  "published": "2026-09",
+  "value": 50,
+  "grade": 3
+ },
+ {
+  "id": "pay-outlier",
+  "text": "Outlier платит раз в неделю через PayPal, Airtm или банк США.",
+  "quote": "through PayPal, Airtm or ACH bank transfer",
+  "url": "https://parailabs.com/reviews/outlier-ai",
+  "publisher": "PARA AI Labs",
+  "published": "2026-09"
+ },
+ {
+  "id": "rs-afterquery",
+  "text": "AfterQuery: Сербия в списке стран.",
+  "quote": "Rwanda Senegal Serbia Singapore Slovakia",
+  "url": "https://aitraining.jobs/platforms/afterquery/countries",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12"
+ },
+ {
+  "id": "pay-afterquery",
+  "text": "AfterQuery платит по пятницам через Stripe и только за принятую работу.",
+  "quote": "pays approved work every Friday through Stripe",
+  "url": "https://aitraining.jobs/platforms/afterquery",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261114000936/https://aitraining.jobs/platforms/afterquery"
+ },
+ {
+  "id": "rs-micro1",
+  "text": "micro1 не берёт из 21 страны, Сербии в этом списке нет.",
+  "quote": "Countries micro1 does not take ( 21 ) Afghanistan Belarus China Cuba DR Congo Ethiopia Hong Kong Iran Iraq Libya Macau Myanmar North Korea Russia Somalia South Sudan Sudan Syria Ukraine Venezuela Yemen",
+  "url": "https://aitraining.jobs/platforms/micro1/countries",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12"
+ },
+ {
+  "id": "pay-micro1",
+  "text": "micro1 платит через Deel два раза в месяц.",
+  "quote": "pays its contractors in US dollars through Deel, twice a month",
+  "url": "https://aitraining.jobs/platforms/micro1",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12"
+ },
+ {
+  "id": "rs-turing",
+  "text": "Turing не берёт из 30 стран, Сербии в этом списке нет.",
+  "quote": "Belarus Burundi Central African Republic China Congo (Republic) Cuba DR Congo Eritrea Guinea Guinea-Bissau Iran Iraq Lebanon Liberia Libya Mali Myanmar Nicaragua North Korea Papua New Guinea Russia Somalia South Sudan Sudan Syria Ukraine Vanuatu Venezuela Yemen",
+  "url": "https://aitraining.jobs/platforms/turing/countries",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12"
+ },
+ {
+  "id": "pay-turing",
+  "text": "Turing платит раз в месяц через свой портал или Deel.",
+  "quote": "pays their hours once a month, through its own portal or through Deel",
+  "url": "https://aitraining.jobs/platforms/turing",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12"
+ },
+ {
+  "id": "rs-sme",
+  "text": "SuperAnnotate берёт из стран, которые поддерживает Deel, но списка стран не публикует.",
+  "quote": "A country that Deel supports. The application form greys out countries Deel does not support, and you cannot select them. SME publishes no list of supported countries",
+  "url": "https://aitraining.jobs/platforms/superannotate",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12"
+ },
+ {
+  "id": "pay-sme",
+  "text": "SuperAnnotate платит раз в неделю через Deel.",
+  "quote": "SME pays weekly through Deel",
+  "url": "https://aitraining.jobs/platforms/superannotate",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261016025346/https://aitraining.jobs/platforms/superannotate"
+ },
+ {
+  "id": "rs-invisible",
+  "text": "Invisible (Meridial): 200 из 827 работ в ноябре 2026 года открыты всем странам. Сербия отдельно не названа.",
+  "quote": "Meridial's projects board listed 827 project postings: 200 open worldwide",
+  "url": "https://aitraining.jobs/platforms/invisible",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "value": 200,
+  "grade": 3
+ },
+ {
+  "id": "rs-mindrift",
+  "text": "Mindrift не берёт из 53 стран, Сербии в этом списке нет: после России сразу Синт-Мартен. Цитата даёт конец списка по алфавиту.",
+  "quote": "Pakistan Palestine Pitcairn Islands Réunion Russia Sint Maarten Somalia South Sudan St. Barthélemy St. Helena St. Pierre and Miquelon Sudan Switzerland Syria Taiwan Tokelau Vatican City Wallis and Futuna Western Sahara Yemen From Mindrift's own page",
+  "url": "https://aitraining.jobs/platforms/mindrift/countries",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12"
+ },
+ {
+  "id": "pay-mindrift",
+  "text": "Mindrift платит за принятые задачи два раза в месяц через Payoneer или PayPal.",
+  "quote": "it pays accepted tasks twice a month through Payoneer or Tipalti (PayPal)",
+  "url": "https://aitraining.jobs/platforms/mindrift",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12"
+ },
+ {
+  "id": "rs-alignerr",
+  "text": "Alignerr: в справке для тех, кто живёт по визе, названы только документы США.",
+  "quote": "its answer there accepts only US driver's licenses, US state IDs, US work permits or US permanent residence cards",
+  "url": "https://aitraining.jobs/platforms/alignerr",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12"
+ },
+ {
+  "id": "rs-handshake",
+  "text": "Handshake AI не для тех, кто живёт вне США: туда берут по приглашению.",
+  "quote": "Anyone outside the US (international work is invite-only)",
+  "url": "https://aitraining.jobs/platforms/handshake-ai",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261210204340/https://aitraining.jobs/platforms/handshake-ai"
+ },
+ {
+  "id": "rs-snorkel",
+  "text": "Snorkel берёт людей только из выбранных стран.",
+  "quote": "contributors are only engaged in select eligible countries and states for legal, tax, and compliance reasons",
+  "url": "https://aitraining.jobs/platforms/snorkel-ai",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261211021104/https://aitraining.jobs/platforms/snorkel-ai"
+ },
+ {
+  "id": "pay-snorkel",
+  "text": "Snorkel платит раз в неделю через HireArt и только за принятое.",
+  "quote": "Accepted work is paid weekly for roughly the week before",
+  "url": "https://aitraining.jobs/platforms/snorkel-ai",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12"
+ },
+ {
+  "id": "rs-dataannotation",
+  "text": "DataAnnotation: открытого запрета по странам нет.",
+  "quote": "No country restriction is published anywhere on DataAnnotation's site",
+  "url": "https://parailabs.com/compare/dataannotation-vs-mercor-vs-outlier",
+  "publisher": "PARA AI Labs",
+  "published": "2026-09"
+ },
+ {
+  "id": "rs-askable",
+  "text": "Askable: удалённо, из любого места; 200–1000 долларов за принятую задачу.",
+  "quote": "Fully remote, from any location. You earn US$200 to US$1,000 for each task that passes our quality review.",
+  "url": "https://www.askable.com/experts/roles/senior-software-engineer",
+  "publisher": "Askable",
+  "published": "2026-12",
+  "value": 200,
+  "grade": 2,
+  "archive_url": "https://web.archive.org/web/20261120015151/https://www.askable.com/experts/roles/senior-software-engineer"
+ },
+ {
+  "id": "pay-askable",
+  "text": "Askable платит на PayPal или подарочной картой.",
+  "quote": "linking a PayPal account or exchanging payment for a Gift Card",
+  "url": "https://www.askable.com/legal/terms",
+  "publisher": "Askable",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20260712160042/https://www.askable.com/legal/terms"
+ },
+ {
+  "id": "rs-shipd",
+  "text": "Shipd пишет об инженерах из 40 с лишним стран, самих стран не называет.",
+  "quote": "Worldwide: its homepage says engineers from 40+ countries",
+  "url": "https://aitraining.jobs/platforms/datacurve",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12"
+ },
+ {
+  "id": "pay-shipd",
+  "text": "Страница выплат Shipd в ноябре 2026 года показывала выплату раз в неделю через Stripe или Wise, где они есть.",
+  "quote": "showed a weekly Wednesday run through Stripe or Wise where offered",
+  "url": "https://aitraining.jobs/platforms/datacurve",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12"
+ },
+ {
+  "id": "stripe-rs",
+  "text": "Stripe переводит деньги получателям в Сербии в динарах.",
+  "quote": "Serbia RS RSD Singapore",
+  "url": "https://docs.stripe.com/global-payouts/recipient-countries",
+  "publisher": "Stripe",
+  "published": "2026-12"
+ },
+ {
+  "id": "late-mercor",
+  "text": "О поздней, пропавшей или удержанной плате у Mercor пишет 1 из 100 свежих отзывов.",
+  "quote": "Late, missing or withheld pay 1 of 100",
+  "url": "https://www.aitrainingpay.com/platforms/mercor/reviews",
+  "publisher": "AI Training Pay",
+  "published": "2026-12",
+  "value": 1,
+  "grade": 4
+ },
+ {
+  "id": "late-outlier",
+  "text": "У Outlier таких отзывов 15 из 100.",
+  "quote": "Late, missing or withheld pay 15 of 100",
+  "url": "https://www.aitrainingpay.com/platforms/outlier/reviews",
+  "publisher": "AI Training Pay",
+  "published": "2026-12",
+  "value": 15,
+  "grade": 4
+ },
+ {
+  "id": "late-turing",
+  "text": "У Turing часть исполнителей пишет о деньгах, которые застряли на два месяца и дольше.",
+  "quote": "Some report earnings withdrawals stuck for two months or more",
+  "url": "https://aitraining.jobs/platforms/turing",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261114000935/https://aitraining.jobs/platforms/turing"
+ },
+ {
+  "id": "hold-mercor",
+  "text": "Mercor: первая выплата через Stripe может задержаться на семь дней.",
+  "quote": "your payout may be subject to a mandatory seven-day hold",
+  "url": "https://talent.docs.mercor.com/working/project-offboarding",
+  "publisher": "Mercor",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261119113416/https://talent.docs.mercor.com/working/project-offboarding"
+ },
+ {
+  "id": "end-mercor",
+  "text": "Mercor: проект кончается по разным причинам, среди них смена задачи и бюджет.",
+  "quote": "Project terminations occur due to various reasons, including completion, scope alterations, or budget constraints.",
+  "url": "https://talent.docs.mercor.com/working/project-offboarding",
+  "publisher": "Mercor",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261119113416/https://talent.docs.mercor.com/working/project-offboarding"
+ },
+ {
+  "id": "end-google",
+  "text": "В декабре 2026 года Google приостановил работу с Mercor, об этом написал Forbes.",
+  "quote": "a few hours after Forbes ran a story titled \"Google Pauses Work With AI Data Labeler Mercor.\"",
+  "url": "https://breakingeven.online/blog/mercor-google-pause-december-2026",
+  "publisher": "Breaking Even",
+  "published": "2026-12"
+ },
+ {
+  "id": "end-afterquery",
+  "text": "AfterQuery остановил проект без предупреждения в июле 2026 года, 4–10 часов работы не оплатили.",
+  "quote": "submissions were paused without warning in July 2026, after some had spent 4 to 10 hours on tasks that then went unpaid",
+  "url": "https://aitraining.jobs/platforms/afterquery",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261114000936/https://aitraining.jobs/platforms/afterquery"
+ },
+ {
+  "id": "end-turing",
+  "text": "Договоры Turing длятся от месяца до 16 недель, продление не обещают.",
+  "quote": "Contracts on the board run 1 month, 5 weeks, 3 months or 16 weeks",
+  "url": "https://parailabs.com/reviews/turing",
+  "publisher": "PARA AI Labs",
+  "published": "2026-09"
+ },
+ {
+  "id": "end-mindrift",
+  "text": "Mindrift: после проекта бывает время почти без работы.",
+  "quote": "Once the project concludes, there’ll likely be a period of downtime with limited or no opportunities.",
+  "url": "https://mindrift.ai/faq",
+  "publisher": "Mindrift",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261129150903/https://mindrift.ai/faq"
+ },
+ {
+  "id": "own-outlier",
+  "text": "Outlier: все права на работу переходят площадке.",
+  "quote": "you irrevocably assign all right title and interest throughout the world, including Intellectual Property Rights, in and to the Work Product to the Company",
+  "url": "https://outlier.ai/legal/terms-of-use",
+  "publisher": "Outlier",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261222215951/https://outlier.ai/legal/terms-of-use"
+ },
+ {
+  "id": "person-outlier",
+  "text": "Outlier: учётную запись нельзя передать другому лицу или фирме.",
+  "quote": "you may not assign or otherwise transfer your Services accounts to any other person or entity",
+  "url": "https://outlier.ai/legal/terms-of-use",
+  "publisher": "Outlier",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261222215951/https://outlier.ai/legal/terms-of-use"
+ },
+ {
+  "id": "secret-outlier",
+  "text": "Outlier: рабочие материалы надо держать в тайне.",
+  "quote": "hold Confidential Information in the strictest confidence",
+  "url": "https://outlier.ai/legal/terms-of-use",
+  "publisher": "Outlier",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261222215951/https://outlier.ai/legal/terms-of-use"
+ },
+ {
+  "id": "own-micro1",
+  "text": "micro1: всё сделанное принадлежит компании.",
+  "quote": "are considered “Contractor Work Product” and are the sole property of the Company",
+  "url": "https://library.micro1.ai/policies/understanding-your-expert-agreement",
+  "publisher": "micro1",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261207144325/https://library.micro1.ai/policies/understanding-your-expert-agreement"
+ },
+ {
+  "id": "own-shipd",
+  "text": "Shipd: права на задачу переходят площадке.",
+  "quote": "you hereby irrevocably assign to Shipd all right, title, and interest in and to such Work Product worldwide",
+  "url": "https://shipd.ai/terms",
+  "publisher": "Shipd",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261022162155/https://shipd.ai/terms"
+ },
+ {
+  "id": "own-askable",
+  "text": "Askable: задача и решение свои, автор даёт на них лицензию.",
+  "quote": "The change and your solution must be your own, and you must be free to license them to us.",
+  "url": "https://www.askable.com/experts/roles/senior-software-engineer",
+  "publisher": "Askable",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261120015151/https://www.askable.com/experts/roles/senior-software-engineer"
+ },
+ {
+  "id": "firm-shipd",
+  "text": "Shipd: зарегистрироваться можно от имени фирмы.",
+  "quote": "If you are registering on behalf of a company or other legal entity, you represent that you have authority to bind that entity to these Terms.",
+  "url": "https://shipd.ai/terms",
+  "publisher": "Shipd",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261022162155/https://shipd.ai/terms"
+ },
+ {
+  "id": "firm-datavendor",
+  "text": "DataVendor: продавец и покупатель это организации, площадка берёт лицензию.",
+  "quote": "Every sale happens between organizations. DataVendor licenses the data from the vendor and licenses it to the buyer.",
+  "url": "https://docs.datavendor.ai",
+  "publisher": "DataVendor",
+  "published": "2026-12"
+ },
+ {
+  "id": "fee-datavendor",
+  "text": "DataVendor берёт 20% выручки продавца.",
+  "quote": "DataVendor’s 20% share of vendor earnings",
+  "url": "https://docs.datavendor.ai/overview/glossary",
+  "publisher": "DataVendor",
+  "published": "2026-12",
+  "value": 0.2,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "task-hours",
+  "text": "Outlier: на трудную задачу уходит 6–7 часов, платят до 1350 долларов.",
+  "quote": "Up to $1,350 per task; tasks typically take 6 to 7 hours",
+  "url": "https://aitraining.jobs/research/what-ai-labs-pay-for-human-data",
+  "publisher": "AITraining.jobs",
+  "published": "2026-10",
+  "value": 6,
+  "grade": 4
+ },
+ {
+  "id": "task-price",
+  "text": "Автору задачи платят 255 долларов, медиана 19 цен; средняя половина 110–300. Это задачи и среды для обучения вообще: сколько из этих цен за задачи по коду, источник не говорит.",
+  "quote": "$255 per task , median of 19 figures ; middle half $110 to $300",
+  "url": "https://aidata.broker/data/datasets-environments",
+  "publisher": "AIData.Broker",
+  "published": "2026-12",
+  "value": 255,
+  "grade": 3,
+  "archive_url": "https://web.archive.org/web/20261023004240/https://aidata.broker/data/datasets-environments"
+ },
+ {
+  "id": "task-price-code",
+  "text": "Авторам данных по исходному коду платят 130 долларов за задачу, медиана семи цен; средняя половина 99–730.",
+  "quote": "$130 per task , median of 7 figures ; middle half $99 to $730",
+  "url": "https://aidata.broker/data/source-code",
+  "publisher": "AIData.Broker",
+  "published": "2026-12",
+  "value": 130,
+  "grade": 3,
+  "archive_url": "https://web.archive.org/web/20261023180003/https://aidata.broker/data/source-code"
+ },
+ {
+  "id": "task-week",
+  "text": "Mechanize ждёт от своих инженеров с зарплатой больше 400 тысяч долларов в год одну хорошую задачу в неделю. Это ожидание одной фирмы, а не замер на площадках.",
+  "quote": "Mechanize, for example, only expects the software engineers they pay $400k+ per year to make 1 good task per week",
+  "url": "https://newsletter.semianalysis.com/p/the-future-of-meta-superintelligence",
+  "publisher": "SemiAnalysis",
+  "published": "2026-07",
+  "value": 1,
+  "grade": 5,
+  "archive_url": "https://web.archive.org/web/20261113204855/https://newsletter.semianalysis.com/p/the-future-of-meta-superintelligence"
+ },
+ {
+  "id": "task-caps",
+  "text": "AfterQuery: часть исполнителей пишет, что число задач ограничено, а новые проекты редки и коротки. Размер предела не назван.",
+  "quote": "Some reviewers say task caps and pay tied to accepted work left their real hourly earnings far below the advertised rate. New projects are scarce and short, with long gaps between them.",
+  "url": "https://aitraining.jobs/platforms/afterquery",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261114000936/https://aitraining.jobs/platforms/afterquery"
+ },
+ {
+  "id": "task-earned",
+  "text": "AfterQuery: один разработчик пишет, что заработал больше 3500 долларов примерно за три месяца. За задачи или за часы, не сказано.",
+  "quote": "one says he earned over $3,500 in about three months",
+  "url": "https://aitraining.jobs/platforms/afterquery",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "value": 3500,
+  "grade": 6,
+  "archive_url": "https://web.archive.org/web/20261114000936/https://aitraining.jobs/platforms/afterquery"
+ },
+ {
+  "id": "turing-task",
+  "text": "Turing на 29 сентября 2026 года: 14 ролей с оплатой за принятую задачу, одна роль по коду за 100 долларов, девять по коду, инженерных и командных за 300.",
+  "quote": "Fourteen roles paid per approved task on Sep 29: two web research roles at about $30 per task, one coding role at $100, nine coding, engineering and team roles at $300",
+  "url": "https://parailabs.com/reviews/turing",
+  "publisher": "PARA AI Labs",
+  "published": "2026-09",
+  "value": 300,
+  "grade": 4
+ },
+ {
+  "id": "shipd-task",
+  "text": "Shipd платит за принятую задачу; в его примерах 80–220 долларов.",
+  "quote": "Per accepted bounty; Shipd's examples run $80–$220 a bounty",
+  "url": "https://aitraining.jobs/platforms/datacurve",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "value": 80,
+  "grade": 3
+ },
+ {
+  "id": "shipd-invite",
+  "text": "Shipd: оплаченная работа только по приглашению в проект.",
+  "quote": "paid work comes only by invitation to a project",
+  "url": "https://aitraining.jobs/platforms/datacurve",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12"
+ },
+ {
+  "id": "grant-inkind",
+  "text": "Snorkel Open Benchmarks Grants: помощь дают данными, вычислениями и временем инженеров, а не деньгами.",
+  "quote": "delivered as expert data services, compute credits, and engineering time rather than cash",
+  "url": "https://www.rlresearch.ai/blog/who-funds-open-agent-benchmarks/",
+  "publisher": "RL Research",
+  "published": "2026-10",
+  "archive_url": "https://web.archive.org/web/20261006003239/https://www.rlresearch.ai/blog/who-funds-open-agent-benchmarks/"
+ },
+ {
+  "id": "task-range",
+  "text": "Лаборатории платят поставщикам 200–2000 долларов за задачу.",
+  "quote": "multiple interviewees agreed on a ballpark of $200-$2,000 per task",
+  "url": "https://epoch.ai/gradient-updates/state-of-rl-envs",
+  "publisher": "Epoch AI",
+  "published": "2026-01",
+  "value": 200,
+  "grade": 4
+ },
+ {
+  "id": "task-accept",
+  "text": "Terminal-Bench 2.0: 93 автора сделали 229 задач.",
+  "quote": "with 93 contributors creating 229 tasks",
+  "url": "https://arxiv.org/html/2601.11868v1",
+  "publisher": "arXiv",
+  "published": "2026-01",
+  "value": 229,
+  "grade": 5
+ },
+ {
+  "id": "task-taken",
+  "text": "Из 229 задач в набор взяли 89, это 38,9%.",
+  "quote": "Of those 229, we selected 89 for the Terminal-Bench 2.0 dataset",
+  "url": "https://arxiv.org/html/2601.11868v1",
+  "publisher": "arXiv",
+  "published": "2026-01",
+  "value": 89,
+  "grade": 5
+ },
+ {
+  "id": "task-review",
+  "text": "На проверку одной задачи ушло около трёх часов рецензентов.",
+  "quote": "the average task received approximately three hours of combined reviewer attention",
+  "url": "https://arxiv.org/html/2601.11868v1",
+  "publisher": "arXiv",
+  "published": "2026-01"
+ },
+ {
+  "id": "agent-check",
+  "text": "Проверка одного агента фирмы: 299 или 799 долларов у фирмы с открытым прайсом.",
+  "quote": "Starter $299 One workflow",
+  "url": "https://agentsecurityaudit.com/pricing/",
+  "publisher": "Agent Security Audit",
+  "published": "2026-12",
+  "value": 299,
+  "grade": 2
+ },
+ {
+  "id": "agent-tests",
+  "text": "Тесты на своём наборе гоняют 52,4% организаций.",
+  "quote": "Just over half of organization (52.4%) report running offline evaluations on test sets",
+  "url": "https://www.langchain.com/resources/state-of-agent-engineering",
+  "publisher": "LangChain",
+  "published": "2026-12",
+  "value": 0.524,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "rs-base",
+  "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 57172,
+  "grade": 2
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "hosting-price",
+  "text": "Малый сервер: от 4 долларов в месяц.",
+  "quote": "Droplets Starting at $4 /month",
+  "url": "https://www.digitalocean.com/pricing",
+  "publisher": "DigitalOcean",
+  "published": "2026-12",
+  "value": 4,
+  "grade": 2
+ },
+ {
+  "id": "paypal-rs",
+  "text": "PayPal по своей документации работает в Сербии: получать и выводить деньги можно.",
+  "quote": "Serbia Send, receive, and withdraw RS",
+  "url": "https://developer.paypal.com/docs/payouts/standard/reference/country-feature/",
+  "publisher": "PayPal",
+  "published": "2026-12"
+ },
+ {
+  "id": "paypal-law",
+  "text": "Нацбанк Сербии: по закону о валютных операциях резидент может получать платежи из-за границы через эмитента электронных денег за электронную куплю-продажу товаров и услуг. Что сюда входит и разработка по договору с оплатой раз в месяц, это наше чтение.",
+  "quote": "rezidenti mogu obavljati platni promet sa inostranstvom i preko izdavaoca elektronskog novca radi plaćanja i naplate po osnovu elektronske kupoprodaje robe i usluga",
+  "url": "https://www.nbs.rs/sr/scripts/showcontent/index.html?id=9879&konverzija=no",
+  "publisher": "Народный банк Сербии",
+  "published": "2016-07",
+  "why_old": "Разъяснение действующей статьи 32 закона, более нового ответа банка не нашли."
+ },
+ {
+  "id": "paypal-fee",
+  "text": "Тариф PayPal для продавца из Сербии: 5,39% за платёж от покупателя вне Европы, 4,69% от покупателя из ЕЭЗ и Британии, плюс фиксированная часть.",
+  "quote": "EEA & UK 4.69% + fixed fee All other markets 5.39% + fixed fee",
+  "url": "https://www.paypalobjects.com/marketing/ua/pdf/row/row-en-merchant-fees-october-28-2026.pdf",
+  "publisher": "PayPal",
+  "published": "2026-10",
+  "value": 0.0539,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "paypal-convert",
+  "text": "Тариф PayPal: пересчёт полученных денег в другую валюту стоит 3% для счёта из Сербии.",
+  "quote": "Montenegro, Serbia, Ukraine 3.0%",
+  "url": "https://www.paypalobjects.com/marketing/ua/pdf/row/row-en-merchant-fees-october-28-2026.pdf",
+  "publisher": "PayPal",
+  "published": "2026-10",
+  "value": 0.03,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "rate-usd",
+  "text": "Курс на 23.12.2026: 1 доллар это 110,3209 динара.",
+  "quote": "USD 840 САД 1 110,3209",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 110.3209,
+  "grade": 1
+ },
+ {
+  "id": "law-five",
+  "text": "Плату предпринимателю облагают как прочий доход, если с одним клиентом выполнены пять из девяти признаков.",
+  "quote": "dodatno ispunjava najmanje pet od navedenih devet kriterijuma",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html"
+ },
+ {
+  "id": "law-share",
+  "text": "Шестой признак: не меньше 70% дохода за 12 месяцев от одного клиента.",
+  "quote": "najmanje 70% od ukupno ostvarenih prihoda preduzetnika",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.7,
+  "scale": 0.01,
+  "grade": 2,
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html"
+ },
+ {
+  "id": "law-days",
+  "text": "Девятый признак: 130 и больше рабочих дней за 12 месяцев на одного клиента. День считается, даже если работали час.",
+  "quote": "130 ili više radnih dana u periodu od 12 meseci",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 130,
+  "grade": 2,
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html"
+ },
+ {
+  "id": "law-tax-other",
+  "text": "Налог на прочие доходы: 20%.",
+  "quote": "Stopa poreza na ostale prihode iznosi 20%",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.2,
+  "scale": 0.01,
+  "grade": 2,
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html"
+ },
+ {
+  "id": "law-gross",
+  "text": "Для дохода предпринимателя, который не прошёл проверку, база это вся выручка без вычета расходов.",
+  "quote": "koji ostvari preduzetnik ili preduzetnik paušalac, čini bruto prihod obveznika poreza",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html"
+ },
+ {
+  "id": "fm-length",
+  "text": "Проект фрилансера длится шесть месяцев, это медиана по данным биржи за 2025 год.",
+  "quote": "6 Monate Im Median laufen Freelancer-Projekte sechs Monate.",
+  "url": "https://www.freelancermap.de/freelancer-kompass/marktsituation",
+  "publisher": "freelancermap",
+  "published": "2026-03",
+  "value": 6,
+  "grade": 3
+ }
+]
