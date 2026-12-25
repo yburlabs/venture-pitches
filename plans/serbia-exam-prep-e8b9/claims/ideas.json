@@ -458,20 +458,20 @@
   "grade": 4
  },
  {
-  "id": "no-licence",
-  "text": "Справочник для предпринимателей: код 8559 подходит для частных уроков и подготовки, разрешение не нужно.",
-  "quote": "Može paušalno i ne traži se nikakva dozvola",
-  "url": "https://epreduzetnik.rs/sifra-delatnosti-za-kurseve-i-obuke/",
-  "publisher": "ePreduzetnik",
-  "published": "2026-08"
+  "id": "law-permit-rule",
+  "text": "Закон о компаниях, статья 4 (для предпринимателей действует по статье 88): разрешение нужно только там, где его требует особый закон.",
+  "quote": "Posebnim zakonom može se usloviti registracija ili obavljanje određene delatnosti izdavanjem prethodnog odobrenja",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_privrednim_drustvima.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
  },
  {
   "id": "must-register",
-  "text": "Там же: постоянная работа ради дохода требует регистрации.",
-  "quote": "Registracija je obavezna čim se to radi kao trajna delatnost radi sticanja prihoda",
-  "url": "https://epreduzetnik.rs/sifra-delatnosti-za-kurseve-i-obuke/",
-  "publisher": "ePreduzetnik",
-  "published": "2026-08"
+  "text": "Тот же закон, статья 83: предприниматель это человек, который ведёт дело ради дохода и зарегистрирован.",
+  "quote": "Preduzetnik je poslovno sposobno fizičko lice koje obavlja delatnost u cilju ostvarivanja prihoda i koje je kao takvo registrovano u skladu sa zakonom o registraciji",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_privrednim_drustvima.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
  },
  {
   "id": "law-institution",
