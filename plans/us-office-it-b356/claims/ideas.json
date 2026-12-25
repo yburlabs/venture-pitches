@@ -1,0 +1,558 @@
+[
+ {
+  "id": "law-firms",
+  "text": "Адвокатских фирм США с 5–9 работниками: 22 243. Census SUSB за 2023 год, строка «United States». Это нижняя граница: адвокатов с 10–19 работниками ещё 10 079, страховых агентств с 5–19 работниками 26 333, в том же файле.",
+  "quote": "541110,03,22243",
+  "url": "https://www2.census.gov/programs-surveys/susb/tables/2023/us_state_naics_detailedsizes_2023.txt",
+  "publisher": "U.S. Census Bureau",
+  "published": "2026-12",
+  "value": 22243,
+  "grade": 1,
+  "critical": true,
+  "confirmed_by": "law-offices-bls"
+ },
+ {
+  "id": "law-offices-bls",
+  "text": "Частных заведений адвокатов с 5–9 работниками в США в первом квартале 2026 года: 24 167. Это заведения, а не фирмы, поэтому их чуть больше.",
+  "quote": "\"US000\",\"5\",\"541110\",\"28\",\"2\",\"2026\",\"1\",\"\",24167",
+  "url": "https://data.bls.gov/cew/data/api/2026/1/size/2.csv",
+  "publisher": "Bureau of Labor Statistics",
+  "published": "2026-09",
+  "value": 24167,
+  "grade": 1
+ },
+ {
+  "id": "insurance-agencies",
+  "text": "Страховых агентств и брокеров США с 5–9 работниками: 20 401.",
+  "quote": "524210,03,20401",
+  "url": "https://www2.census.gov/programs-surveys/susb/tables/2023/us_state_naics_detailedsizes_2023.txt",
+  "publisher": "U.S. Census Bureau",
+  "published": "2026-12",
+  "value": 20401,
+  "grade": 1
+ },
+ {
+  "id": "engineers",
+  "text": "Инженерных бюро США с 5–9 работниками: 6320 (второй канал, письма).",
+  "quote": "541330,03,6320,",
+  "url": "https://www2.census.gov/programs-surveys/susb/tables/2023/us_state_naics_detailedsizes_2023.txt",
+  "publisher": "U.S. Census Bureau",
+  "published": "2026-12",
+  "value": 6320,
+  "grade": 1
+ },
+ {
+  "id": "uptime-price",
+  "text": "Удалённое IT для адвокатских контор по всей стране: 99, 150 или 175 долларов с работника в месяц. Обслуживание платят с первого месяца.",
+  "quote": "Uptime Manage runs $99 per user on Starter, $150 on Core and $175 on Advanced",
+  "url": "https://www.uptimelegal.com/how-much-managed-it-cost-law-firm/",
+  "publisher": "Uptime Legal",
+  "published": "2026-12",
+  "value": 99,
+  "grade": 2
+ },
+ {
+  "id": "uptime-min",
+  "text": "Там же наименьший счёт в месяц: 495, 695 или 995 долларов.",
+  "quote": "$495 on Starter, $695 on Core and $995 on Advanced",
+  "url": "https://www.uptimelegal.com/how-much-managed-it-cost-law-firm/",
+  "publisher": "Uptime Legal",
+  "published": "2026-12",
+  "value": 495,
+  "grade": 2
+ },
+ {
+  "id": "uptime-starter",
+  "text": "Там же: тариф за 99 долларов не для контор, которым нужно соответствие правилам.",
+  "quote": "is built for small firms with simple IT needs that don’t require complex systems or compliance",
+  "url": "https://www.uptimelegal.com/how-much-managed-it-cost-law-firm/",
+  "publisher": "Uptime Legal",
+  "published": "2026-12"
+ },
+ {
+  "id": "microit-price",
+  "text": "Удалённое IT для малого бизнеса по всей стране: 79 долларов за компьютер и 20 за почтовый ящик в месяц.",
+  "quote": "$79 per device $20 per mailbox",
+  "url": "https://www.micro-it.net/remote-it-support",
+  "publisher": "Micro-IT",
+  "published": "2026-12",
+  "value": 79,
+  "grade": 2
+ },
+ {
+  "id": "crashcart-price",
+  "text": "Программа, которая сама ведёт компьютеры малой конторы: 35 долларов за компьютер в месяц, с круглосуточной защитой и копиями.",
+  "quote": "Crashcart $35 per computer, per month",
+  "url": "https://www.crashcarthq.com/",
+  "publisher": "Crashcart",
+  "published": "2026-12",
+  "value": 35,
+  "grade": 2
+ },
+ {
+  "id": "crashcart-hands",
+  "text": "Там же: помощь человека только удалённая, работа руками остаётся местному мастеру.",
+  "quote": "Crashcart support plans are remote only. Hands-on work stays with your IT person.",
+  "url": "https://www.crashcarthq.com/",
+  "publisher": "Crashcart",
+  "published": "2026-12"
+ },
+ {
+  "id": "crashcart-hours",
+  "text": "Там же: люди отвечают в рабочие часы, ночью и в выходные нет.",
+  "quote": "Support hours are Monday to Friday, 8 AM to 5 PM Central.",
+  "url": "https://www.crashcarthq.com/",
+  "publisher": "Crashcart",
+  "published": "2026-12"
+ },
+ {
+  "id": "remote-share",
+  "text": "Больше девяти обращений из десяти решают удалённо. Слова самого поставщика, не замер.",
+  "quote": "well over nine in ten tickets a small business raises are resolved remotely",
+  "url": "https://www.micro-it.net/remote-it-support",
+  "publisher": "Micro-IT",
+  "published": "2026-12"
+ },
+ {
+  "id": "remote-hands",
+  "text": "Там же: готовое оборудование присылают настроенным, на выезд берут местного партнёра.",
+  "quote": "we ship pre-configured hardware for plug-in replacement, coordinate scheduled onsite visits through vetted local partners",
+  "url": "https://www.micro-it.net/remote-it-support",
+  "publisher": "Micro-IT",
+  "published": "2026-12"
+ },
+ {
+  "id": "tickets-day",
+  "text": "76% обращений приходят по будням с 9 до 18. Замер Fixify по более чем 30 организациям, пересказ IT-фирмы.",
+  "quote": "Fixify found 76% of tickets arrive between 9am and 6pm, Monday through Friday.",
+  "url": "https://uprite.com/msp-sla-benchmarks-2026/",
+  "publisher": "Uprite",
+  "published": "2026-08",
+  "value": 0.76,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "tech-hour",
+  "text": "Мастер на выезд через Field Nation: в среднем 60,30 доллара в час по США.",
+  "quote": "the national average for field service technicians using Field Nation is $60.30 per hour",
+  "url": "https://fieldnation.com/skills/field-nation-technician",
+  "publisher": "Field Nation",
+  "published": "2026-12",
+  "value": 60.3,
+  "grade": 2
+ },
+ {
+  "id": "tech-foreign",
+  "text": "Field Nation принимает и иностранцев: вместо номера налогоплательщика США подают форму W8-BEN. О заказчиках ли это речь, прямо не сказано.",
+  "quote": "you qualify to file a Form W8-BEN (certificate of foreign status) as a non-U.S. taxpayer",
+  "url": "https://fieldnation.com/find-talent/plans-pricing",
+  "publisher": "Field Nation",
+  "published": "2026-12"
+ },
+ {
+  "id": "msp-win",
+  "text": "IT-фирмы, которым клиентов ищут звонками: выиграно 20,5% предложений. 594 121 звонок одного подрядчика из США.",
+  "quote": "594,121 calls and 3,657 appointments set. 20.5% of proposals were won.",
+  "url": "https://www.abstraktmg.com/sales-benchmarks/",
+  "publisher": "Abstrakt Marketing Group",
+  "published": "2026-10",
+  "value": 0.205,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "msp-dials-small",
+  "text": "Там же: у контор с 1–19 работниками на месте 152 звонка на одну встречу, всего 748 возможных сделок.",
+  "quote": "Employees on site 1-19 (748) 152",
+  "url": "https://www.abstraktmg.com/sales-benchmarks/",
+  "publisher": "Abstrakt Marketing Group",
+  "published": "2026-10",
+  "value": 152,
+  "grade": 4
+ },
+ {
+  "id": "proposal-share",
+  "text": "Там же: до предложения доходит 30,8% возможных сделок. Это укладка полов, для IT число не напечатано.",
+  "quote": "30.8% of opportunities reached a proposal.",
+  "url": "https://www.abstraktmg.com/sales-benchmarks/",
+  "publisher": "Abstrakt Marketing Group",
+  "published": "2026-10",
+  "value": 0.308,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "ticket-hours",
+  "text": "У обычной IT-фирмы 0,375 часа обращений на компьютер в месяц: 45 минут на обращение, одно на два компьютера. Норма консультанта.",
+  "quote": "Typical45 minutes1 per 2 Endpoints1000.375375 hours",
+  "url": "https://www.agmspcoaching.com/post/rhem-and-the-importance-of-endpoint-efficiency-1125",
+  "publisher": "AGMSP Coaching",
+  "published": "2023-07",
+  "value": 45,
+  "grade": 4
+ },
+ {
+  "id": "endpoints",
+  "text": "Пример: у клиента на 60 работников около 90 компьютеров и других устройств, полтора на работника.",
+  "quote": "Say you sign a 60-seat client with about 90 endpoints",
+  "url": "https://vight.ai/blog/it-staffing-ratios/",
+  "publisher": "Vight",
+  "published": "2026-12",
+  "value": 90,
+  "grade": 4
+ },
+ {
+  "id": "no-ratio",
+  "text": "Там же: надёжной отраслевой нормы людей на клиентов у IT-фирм нет.",
+  "quote": "There is no reliable industry IT staffing ratio for MSPs",
+  "url": "https://vight.ai/blog/it-staffing-ratios/",
+  "publisher": "Vight",
+  "published": "2026-12"
+ },
+ {
+  "id": "legacy-hours",
+  "text": "Пример двух клиентов по 40 работников: 20 и 38 часов мастера в месяц. Пример для расчёта, не замер.",
+  "quote": "Technician time $1,200 (20 hours) $2,280 (38 hours)",
+  "url": "https://saltcreekadvisory.com/articles/msp-kpis-buyers-check-2026",
+  "publisher": "Salt Creek Advisory",
+  "published": "2026-12",
+  "value": 38,
+  "grade": 4
+ },
+ {
+  "id": "tool-stack",
+  "text": "Там же: программы для обслуживания 25 долларов на работника в месяц и ещё четыре часа на ведение клиента.",
+  "quote": "each with a $25 per user tool stack and four hours of account management at $90 an hour",
+  "url": "https://saltcreekadvisory.com/articles/msp-kpis-buyers-check-2026",
+  "publisher": "Salt Creek Advisory",
+  "published": "2026-12",
+  "value": 25,
+  "grade": 4
+ },
+ {
+  "id": "msp-churn",
+  "text": "Сколько клиентов IT-фирмы теряют за год: 45% фирм теряют 1–5%, 12% фирм теряют 11–20%.",
+  "quote": "1-5% 45 % 6-10% 27 % 11-20% 12 % 21%+ 3 %",
+  "url": "https://www.scalepad.com/2026-msp-trends-report/customer-success-services",
+  "publisher": "ScalePad",
+  "published": "2026-01",
+  "value": 0.11,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "msp-referral",
+  "text": "Рекомендации дают IT-фирмам 32% новых малых клиентов, опрос 1019 человек в США, Великобритании и Канаде. Доля это клиентов или ответов, не сказано.",
+  "quote": "Referrals are the leading source of new SMB customers (32%)",
+  "url": "https://finviz.com/news/174507/opentext-cybersecurity-finds-92-of-managed-service-providers-see-ai-driven-growth-but-readiness-gap-widens",
+  "publisher": "OpenText Cybersecurity",
+  "published": "2025-09",
+  "value": 0.32,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "back-two-years",
+  "text": "За два года 42% клиентов малых фирм получили один счёт, остальные больше. 24 месяца взяты отсюда.",
+  "quote": "About 42% of clients are billed exactly once in two years",
+  "url": "https://www.billbooks.com/blog/good-at-the-work-no-clients/",
+  "publisher": "Billbooks",
+  "published": "2026-12",
+  "value": 0.42,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "eo-price",
+  "text": "Страховка ответственности IT-консультанта в США: в середине 75 долларов в месяц, отдельная киберстраховка 128.",
+  "quote": "pay a median $75 a month ($899 a year) for technology errors and omissions (tech E&O), $128 a month for standalone cyber",
+  "url": "https://quotesweep.com/blog/it-consultant-insurance-cost",
+  "publisher": "QuoteSweep",
+  "published": "2026-07",
+  "value": 128,
+  "grade": 4
+ },
+ {
+  "id": "lawyer-abroad",
+  "text": "Адвокат может отдать подсобную работу чужой фирме, но отвечает сам, а на передачу тайны клиента нужно согласие клиента (ABA 08-451).",
+  "quote": "client consent should be obtained if those lawyers or nonlawyers will be receiving information protected by Rule 1.6",
+  "url": "https://www.technethics.com/aba-formal-opinion-08-451/",
+  "publisher": "Technethics",
+  "published": "2008-08",
+  "why_old": "Мнение 2008 года действует, на него ссылаются и сейчас. Сам текст ABA проверка не открывает, это его краткое изложение комитетом."
+ },
+ {
+  "id": "insurer-abroad",
+  "text": "Citizens, государственный страховщик Флориды, не пускает в свои системы помощников агентства за пределами США.",
+  "quote": "Virtual assistants operating outside of the continental United States and/or requiring the use of a shared credential are prohibited from accessing Citizens’ systems",
+  "url": "https://www.citizensfla.com/-/20251023-guidance-for-agents-on-the-use-of-virtual-assistants",
+  "publisher": "Citizens Property Insurance",
+  "published": "2025-10"
+ },
+ {
+  "id": "cyber-form",
+  "text": "Анкеты киберстрахования спрашивают, как ограничен доступ внешней IT-фирмы. Вопроса о её стране в обзоре восьми анкет нет.",
+  "quote": "supplement asks how access by an outside IT company is controlled",
+  "url": "https://www.crashcarthq.com/blog/cyber-insurance-application-questions",
+  "publisher": "Crashcart",
+  "published": "2026-12"
+ },
+ {
+  "id": "msp-deals",
+  "text": "В 2025 году купили 466 IT-фирм, на 20% больше, чем годом раньше.",
+  "quote": "466 managed IT deals closed in 2025, up 20 percent",
+  "url": "https://www.bestitmsps.com/reports/2026-msp-consolidation-report/",
+  "publisher": "Best IT MSPs",
+  "published": "2026-11",
+  "value": 466,
+  "grade": 4
+ },
+ {
+  "id": "night-price",
+  "text": "Ночи и выходные за местную IT-фирму: от 1500 долларов в месяц за блок.",
+  "quote": "After-hours block (nights and weekends) From $1,500 per month",
+  "url": "https://itsecops.cloud/white-label-helpdesk-pricing/",
+  "publisher": "ITSecOps",
+  "published": "2026-11",
+  "value": 1500,
+  "grade": 2
+ },
+ {
+  "id": "ai-desk",
+  "text": "Помощник для заявок в Teams: 11,50 евро с работника в месяц при 10–50 работниках.",
+  "quote": "AI Desk Pro costs €11.50 per user per month on Starter",
+  "url": "https://www.witivio.com/en/blog/internal-help-desk-software/",
+  "publisher": "Witivio",
+  "published": "2026-12",
+  "value": 11.5,
+  "grade": 2
+ },
+ {
+  "id": "basic-help",
+  "text": "Одна удалённая помощь без присмотра за компьютерами: 80–120 долларов с работника.",
+  "quote": "basic remote helpdesk at $80–$120 per user",
+  "url": "https://itadon.com/blog/managed-it-service-pricing/",
+  "publisher": "ITAdOn",
+  "published": "2026-12",
+  "value": 80,
+  "grade": 4
+ },
+ {
+  "id": "restore-price",
+  "text": "Проверка копий раз в квартал: 200–500 долларов за раз или входит в обслуживание.",
+  "quote": "typically cost $200 - $500 per test or are included in managed backup services",
+  "url": "https://www.911it.com/blog/small-business-backup-disaster-recovery-costs",
+  "publisher": "911 IT",
+  "published": "2026-12",
+  "value": 200,
+  "grade": 4
+ },
+ {
+  "id": "rs-contributions",
+  "text": "Взносы и налог предпринимателя с наименьшей личной зарплаты в 2027 году: 22 019 динаров в месяц. Источник зовёт всю сумму взносами, но в неё входят 1980 динаров налога.",
+  "quote": "Ukupan iznos doprinosa obračunatih na bruto zaradu iznosi 22.019,09 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 22019.09,
+  "grade": 2
+ },
+ {
+  "id": "call-price",
+  "text": "Звонок на номер в США: 0,014 доллара за минуту.",
+  "quote": "Make Calls United States & Canada $0.0140 / min",
+  "url": "https://www.twilio.com/en-us/voice/pricing/us",
+  "publisher": "Twilio",
+  "published": "2026-12",
+  "value": 0.014,
+  "grade": 2
+ },
+ {
+  "id": "call-law",
+  "text": "Правила телемаркетинга США звонков от фирмы к фирме почти не касаются; запрет обмана остаётся.",
+  "quote": "Telephone calls between a telemarketer and any business to induce the purchase of goods or services",
+  "url": "https://www.law.cornell.edu/cfr/text/16/310.6",
+  "publisher": "Cornell Law School, 16 CFR 310.6",
+  "published": "2026-12"
+ },
+ {
+  "id": "call-speed",
+  "text": "Вручную набирают 15–25 номеров в час. Это слова продавцов программ: независимого замера нет, об этом говорит сама страница.",
+  "quote": "Manual click-to-call 15 to 25 Kixie, JustCall, CallingAgency",
+  "url": "https://justcall.io/blog/auto-dialer-benchmarks-2026.html",
+  "publisher": "JustCall",
+  "published": "2026-12",
+  "value": 15,
+  "grade": 4
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "rate-usd",
+  "text": "Курс на 23.12.2026: 1 доллар это 110,3209 динара.",
+  "quote": "USD 840 САД 1 110,3209",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 110.3209,
+  "grade": 1
+ },
+ {
+  "id": "paypal-rs",
+  "text": "PayPal по своей документации работает в Сербии: получать и выводить деньги можно.",
+  "quote": "Serbia Send, receive, and withdraw RS",
+  "url": "https://developer.paypal.com/docs/payouts/standard/reference/country-feature/",
+  "publisher": "PayPal",
+  "published": "2026-12"
+ },
+ {
+  "id": "paypal-fee",
+  "text": "Комиссия PayPal за платёж от покупателя вне Европы: 5,39% (плюс фиксированная часть).",
+  "quote": "PayPal charges 5.39 percent to receive payments from buyers outside Europe",
+  "url": "https://alidropship.com/ai-dropshipping-in-serbia/",
+  "publisher": "AliDropship",
+  "published": "2026-09",
+  "value": 0.0539,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "insurance-rs",
+  "text": "Сербский посредник: пример полиса профессиональной ответственности с покрытием только в Сербии и Европе, без США.",
+  "quote": "Teritorijalno pokriće: Srbija i Evropa",
+  "url": "https://vib.rs/osiguranje-od-profesionalne-odgovornosti-vodic/",
+  "publisher": "VIB",
+  "published": "2026-12"
+ },
+ {
+  "id": "site-new",
+  "text": "У сайта с весом ссылок 0–10 из 100 медиана 9 переходов в месяц (165 663 сайта).",
+  "quote": "0-10 9 225 165,663",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "archive_url": "https://web.archive.org/web/20260811140852/https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 9,
+  "grade": 4
+ },
+ {
+  "id": "upwork-bid",
+  "text": "Отклик на Upwork стоит в среднем 2,10 доллара (один исполнитель, три месяца).",
+  "quote": "14 × $0.15 = $2.10",
+  "url": "https://rabiem.com/insights/how-much-do-upwork-connects-cost/",
+  "publisher": "rabiem.com",
+  "published": "2026-12",
+  "value": 2.1,
+  "grade": 4
+ },
+ {
+  "id": "paypal-law",
+  "text": "Нацбанк Сербии: по закону о валютных операциях резидент может получать платежи из-за границы через эмитента электронных денег за электронную куплю-продажу товаров и услуг. Что сюда входит и разработка по договору с оплатой раз в месяц, это наше чтение.",
+  "quote": "rezidenti mogu obavljati platni promet sa inostranstvom i preko izdavaoca elektronskog novca radi plaćanja i naplate po osnovu elektronske kupoprodaje robe i usluga",
+  "url": "https://www.nbs.rs/sr/scripts/showcontent/index.html?id=9879&konverzija=no",
+  "publisher": "Народный банк Сербии",
+  "published": "2016-07",
+  "why_old": "Разъяснение действующей статьи 32 закона, более нового ответа банка не нашли."
+ },
+ {
+  "id": "win-hourly",
+  "text": "Найм на один отклик на Upwork: 3,03% у заказов с твёрдой ценой, 1,18% у почасовых (все отрасли, исполнители с любым стажем).",
+  "quote": "Wins per proposal 3.03% 1.18%",
+  "url": "https://uphunt.io/blog/upwork-hourly-vs-fixed-price-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-09",
+  "value": 0.0118,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "mail-paid",
+  "text": "Холодные письма фирмам: купили 4,9% записавшихся на звонок, 7 из 143.",
+  "quote": "4.9% of booked calls had become paying customers by October 6, 2026 (7 of 143), one customer per 17,788 contacts emailed",
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "value": 0.049,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "tax-consent",
+  "text": "Чтобы передать сведения налоговой декларации сотруднику за пределами США, налоговому составителю нужно предварительное согласие клиента (26 CFR 301.7216-2).",
+  "quote": "is located outside of the United States or any territory or possession of the United States, the taxpayer 's consent",
+  "url": "https://www.law.cornell.edu/cfr/text/26/301.7216-2",
+  "publisher": "Legal Information Institute, Cornell",
+  "published": "2026-12"
+ },
+ {
+  "id": "data-countries",
+  "text": "Правило США о передаче массовых личных данных называет шесть стран: Китай, Кубу, Иран, Северную Корею, Россию и Венесуэлу. Сербии среди них нет.",
+  "quote": "(1) China ; (2) Cuba ; (3) Iran ; (4) North Korea ; (5) Russia ; and (6) Venezuela",
+  "url": "https://www.law.cornell.edu/cfr/text/28/202.601",
+  "publisher": "Legal Information Institute, Cornell",
+  "published": "2026-12"
+ },
+ {
+  "id": "seo-close-services",
+  "text": "У фирм профессиональных услуг для бизнеса покупают 10,15% заявок из поиска (от заявки до оплаты, 2026 год).",
+  "quote": "B2B professional services 22.28% 10.15% 5.56% 1.59% 1.55%",
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.1015,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "seo-visit",
+  "text": "На сайте бухгалтерской фирмы заявку оставляют 2,6–2,7% посетителей из поиска.",
+  "quote": "Organic search visitors from SEO convert at about 2.6% to 2.7%",
+  "url": "https://www.progeektech.com/post/realistic-website-conversion-rate-accounting-firm-2026",
+  "publisher": "ProGeekTech",
+  "published": "2026-08",
+  "value": 0.026,
+  "scale": 0.01,
+  "grade": 4
+ }
+]
