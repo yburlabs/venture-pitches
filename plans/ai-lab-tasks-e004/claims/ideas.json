@@ -416,13 +416,21 @@
  },
  {
   "id": "rs-outlier-pay",
-  "text": "Outlier для Сербии: до 35 долларов в час, выплата через PayPal, Airtm или банк США.",
-  "quote": "Country Serbia is on its list of accepted countries. Published pay Up to $35/hr Payout PayPal, Airtm, ACH",
-  "url": "https://jobsinaitraining.com/countries/serbia/",
-  "publisher": "Jobs in AI Training",
-  "published": "2026-12",
-  "value": 35,
+  "text": "Outlier: потолок в объявлениях от 8 до 50 долларов в час, зависит от роли и от места жительства. Ставка для Сербии не названа.",
+  "quote": "Outlier pays anywhere from $8 to $50 an hour in advertised ceilings, depending on the role and, explicitly, on where you live",
+  "url": "https://parailabs.com/reviews/outlier-ai",
+  "publisher": "PARA AI Labs",
+  "published": "2026-09",
+  "value": 50,
   "grade": 3
+ },
+ {
+  "id": "pay-outlier",
+  "text": "Outlier платит раз в неделю через PayPal, Airtm или банк США.",
+  "quote": "through PayPal, Airtm or ACH bank transfer",
+  "url": "https://parailabs.com/reviews/outlier-ai",
+  "publisher": "PARA AI Labs",
+  "published": "2026-09"
  },
  {
   "id": "rs-afterquery",
@@ -443,29 +451,27 @@
  },
  {
   "id": "rs-micro1",
-  "text": "micro1: Сербии нет среди исключённых стран.",
-  "quote": "micro1's own list of excluded countries doesn't include Serbia",
-  "url": "https://jobsinaitraining.com/countries/serbia/",
-  "publisher": "Jobs in AI Training",
+  "text": "micro1 не берёт из 21 страны, Сербии в этом списке нет.",
+  "quote": "Countries micro1 does not take ( 21 ) Afghanistan Belarus China Cuba DR Congo Ethiopia Hong Kong Iran Iraq Libya Macau Myanmar North Korea Russia Somalia South Sudan Sudan Syria Ukraine Venezuela Yemen",
+  "url": "https://aitraining.jobs/platforms/micro1/countries",
+  "publisher": "AITraining.jobs",
   "published": "2026-12"
  },
  {
   "id": "pay-micro1",
   "text": "micro1 платит через Deel два раза в месяц.",
-  "quote": "Published pay Per listing Payout Deel, twice a month",
-  "url": "https://jobsinaitraining.com/countries/serbia/",
-  "publisher": "Jobs in AI Training",
+  "quote": "pays its contractors in US dollars through Deel, twice a month",
+  "url": "https://aitraining.jobs/platforms/micro1",
+  "publisher": "AITraining.jobs",
   "published": "2026-12"
  },
  {
   "id": "rs-turing",
-  "text": "Turing: 16 открытых работ доступны Сербии или её региону.",
-  "quote": "16 current jobs on its own list are open to Serbia or its region",
-  "url": "https://jobsinaitraining.com/countries/serbia/",
-  "publisher": "Jobs in AI Training",
-  "published": "2026-12",
-  "value": 16,
-  "grade": 3
+  "text": "Turing не берёт из 30 стран, Сербии в этом списке нет.",
+  "quote": "Belarus Burundi Central African Republic China Congo (Republic) Cuba DR Congo Eritrea Guinea Guinea-Bissau Iran Iraq Lebanon Liberia Libya Mali Myanmar Nicaragua North Korea Papua New Guinea Russia Somalia South Sudan Sudan Syria Ukraine Vanuatu Venezuela Yemen",
+  "url": "https://aitraining.jobs/platforms/turing/countries",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12"
  },
  {
   "id": "pay-turing",
@@ -477,13 +483,11 @@
  },
  {
   "id": "rs-sme",
-  "text": "SuperAnnotate: в 8 открытых работах названа Сербия.",
-  "quote": "8 current jobs on its own list name Serbia",
-  "url": "https://jobsinaitraining.com/countries/serbia/",
-  "publisher": "Jobs in AI Training",
-  "published": "2026-12",
-  "value": 8,
-  "grade": 3
+  "text": "SuperAnnotate берёт из стран, которые поддерживает Deel, но списка стран не публикует.",
+  "quote": "A country that Deel supports. The application form greys out countries Deel does not support, and you cannot select them. SME publishes no list of supported countries",
+  "url": "https://aitraining.jobs/platforms/superannotate",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12"
  },
  {
   "id": "pay-sme",
@@ -496,28 +500,36 @@
  },
  {
   "id": "rs-invisible",
-  "text": "Invisible (Meridial): Сербию называет одна работа, ещё 89 открыты всем странам.",
-  "quote": "1 current job on its own list names Serbia, and 89 more are open worldwide",
-  "url": "https://jobsinaitraining.com/countries/serbia/",
-  "publisher": "Jobs in AI Training",
+  "text": "Invisible (Meridial): 200 из 827 работ в ноябре 2026 года открыты всем странам. Сербия отдельно не названа.",
+  "quote": "Meridial's projects board listed 827 project postings: 200 open worldwide",
+  "url": "https://aitraining.jobs/platforms/invisible",
+  "publisher": "AITraining.jobs",
   "published": "2026-12",
-  "value": 89,
+  "value": 200,
   "grade": 3
  },
  {
   "id": "rs-mindrift",
-  "text": "Mindrift: Сербии нет среди исключённых стран, выплата через Payoneer или PayPal.",
-  "quote": "Country Serbia is not on its list of excluded countries. Check each listing. Published pay $15 to $100+/hr Payout Payoneer, PayPal",
-  "url": "https://jobsinaitraining.com/countries/serbia/",
-  "publisher": "Jobs in AI Training",
+  "text": "Mindrift не берёт из 53 стран, Сербии в этом списке нет: после России сразу Синт-Мартен. Цитата даёт конец списка по алфавиту.",
+  "quote": "Pakistan Palestine Pitcairn Islands Réunion Russia Sint Maarten Somalia South Sudan St. Barthélemy St. Helena St. Pierre and Miquelon Sudan Switzerland Syria Taiwan Tokelau Vatican City Wallis and Futuna Western Sahara Yemen From Mindrift's own page",
+  "url": "https://aitraining.jobs/platforms/mindrift/countries",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12"
+ },
+ {
+  "id": "pay-mindrift",
+  "text": "Mindrift платит за принятые задачи два раза в месяц через Payoneer или PayPal.",
+  "quote": "it pays accepted tasks twice a month through Payoneer or Tipalti (PayPal)",
+  "url": "https://aitraining.jobs/platforms/mindrift",
+  "publisher": "AITraining.jobs",
   "published": "2026-12"
  },
  {
   "id": "rs-alignerr",
-  "text": "Alignerr: принимает всех, но в той же справке требует документы США.",
-  "quote": "also that it only accepts US ID documents",
-  "url": "https://jobsinaitraining.com/countries/serbia/",
-  "publisher": "Jobs in AI Training",
+  "text": "Alignerr: в справке для тех, кто живёт по визе, названы только документы США.",
+  "quote": "its answer there accepts only US driver's licenses, US state IDs, US work permits or US permanent residence cards",
+  "url": "https://aitraining.jobs/platforms/alignerr",
+  "publisher": "AITraining.jobs",
   "published": "2026-12"
  },
  {
@@ -576,13 +588,19 @@
  },
  {
   "id": "rs-shipd",
-  "text": "Shipd: списка стран нет, 80–220 долларов за задачу, как платит, не сказано.",
-  "quote": "Countries No list published Published pay $80 to $220 per bounty Payout Not published",
-  "url": "https://jobsinaitraining.com/shipd/",
-  "publisher": "Jobs in AI Training",
-  "published": "2026-12",
-  "value": 220,
-  "grade": 3
+  "text": "Shipd пишет об инженерах из 40 с лишним стран, самих стран не называет.",
+  "quote": "Worldwide: its homepage says engineers from 40+ countries",
+  "url": "https://aitraining.jobs/platforms/datacurve",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12"
+ },
+ {
+  "id": "pay-shipd",
+  "text": "Страница выплат Shipd в ноябре 2026 года показывала выплату раз в неделю через Stripe или Wise, где они есть.",
+  "quote": "showed a weekly Wednesday run through Stripe or Wise where offered",
+  "url": "https://aitraining.jobs/platforms/datacurve",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12"
  },
  {
   "id": "stripe-rs",
@@ -594,22 +612,22 @@
  },
  {
   "id": "late-mercor",
-  "text": "О пропавшей или задержанной плате у Mercor пишут 3 из 60 свежих отзывов.",
-  "quote": "Getting in Selective 3 of 60 recent reviews report missing or withheld pay",
-  "url": "https://jobsinaitraining.com/countries/serbia/",
-  "publisher": "Jobs in AI Training",
+  "text": "О поздней, пропавшей или удержанной плате у Mercor пишет 1 из 100 свежих отзывов.",
+  "quote": "Late, missing or withheld pay 1 of 100",
+  "url": "https://www.aitrainingpay.com/platforms/mercor/reviews",
+  "publisher": "AI Training Pay",
   "published": "2026-12",
-  "value": 3,
+  "value": 1,
   "grade": 4
  },
  {
   "id": "late-outlier",
-  "text": "У Outlier таких отзывов 9 из 60.",
-  "quote": "9 of 60 recent reviews report missing or withheld pay",
-  "url": "https://jobsinaitraining.com/countries/serbia/",
-  "publisher": "Jobs in AI Training",
+  "text": "У Outlier таких отзывов 15 из 100.",
+  "quote": "Late, missing or withheld pay 15 of 100",
+  "url": "https://www.aitrainingpay.com/platforms/outlier/reviews",
+  "publisher": "AI Training Pay",
   "published": "2026-12",
-  "value": 9,
+  "value": 15,
   "grade": 4
  },
  {
