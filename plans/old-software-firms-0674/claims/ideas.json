@@ -478,13 +478,13 @@
  },
  {
   "id": "price-access-3",
-  "text": "Малая база: 5000–10 000 долларов за 2–4 недели.",
+  "text": "Code District пересказывает опубликованные в США чужие оценки и не называет, чьи: малая база 5000–10 000 долларов за 2–4 недели. Это не прейскурант самой фирмы. Срок и границы те же, что у RPDI (price-access).",
   "quote": "Small 5 to 15 tables, a few forms, little VBA $5,000 to $10,000 2 to 4 weeks",
   "url": "https://codedistrict.com/blog/migrate-ms-access-to-web-app",
   "publisher": "Code District",
   "published": "2026-12",
   "value": 5000,
-  "grade": 2
+  "grade": 6
  },
  {
   "id": "price-low",
@@ -816,5 +816,27 @@
   "url": "https://learn.microsoft.com/en-us/lifecycle/end-of-support/end-of-support-2026",
   "publisher": "Microsoft",
   "published": "2026-12"
+ },
+ {
+  "id": "site-pages",
+  "text": "У сайта, где в поиске 10–50 страниц, 97 переходов из Google в месяц (медиана, 87 037 сайтов всех отраслей, данные Search Console). Среднее 1161: его тянут вверх немногие большие.",
+  "quote": "10-50 97 1,161 87,037",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "archive_url": "https://web.archive.org/web/20260811140852/https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 97,
+  "grade": 4
+ },
+ {
+  "id": "site-new",
+  "text": "Там же: у сайта с весом ссылок 0–10 из 100 медиана 9 переходов в месяц (165 663 сайта).",
+  "quote": "0-10 9 225 165,663",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "archive_url": "https://web.archive.org/web/20260811140852/https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 9,
+  "grade": 4
  }
 ]
