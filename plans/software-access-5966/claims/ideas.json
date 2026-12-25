@@ -196,6 +196,39 @@
   "scale": 0.01
  },
  {
+  "id": "churn-care",
+  "text": "У подписок с выручкой 100–250 долларов с клиента медианный отток 5,0% в месяц.",
+  "quote": "$100-$250 5.0% 4.6% 3.0%",
+  "url": "https://chartmogul.com/benchmarks/",
+  "publisher": "ChartMogul",
+  "published": "2026-11",
+  "value": 0.05,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "churn-shop",
+  "text": "У подписок с выручкой 250–500 долларов с клиента медианный отток 4,0% в месяц.",
+  "quote": "$250-$500 4.0% 3.2% 1.8%",
+  "url": "https://chartmogul.com/benchmarks/",
+  "publisher": "ChartMogul",
+  "published": "2026-11",
+  "value": 0.04,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "churn-small",
+  "text": "Тот же отчёт, другая разбивка: у фирм с выручкой меньше 300 тысяч долларов в год, при любой цене, медианный отток 6,5% в месяц.",
+  "quote": "Under $300k 6.5% 6.8% 6.0%",
+  "url": "https://chartmogul.com/benchmarks/",
+  "publisher": "ChartMogul",
+  "published": "2026-11",
+  "value": 0.065,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
   "id": "edtech-us",
   "text": "Поставщиков программ для обучения в США в списке RevenueBase 2273. Это фирмы всех размеров, не только те, кто продаёт вузам.",
   "quote": "The United States edtech companies directory lists 2,273 companies",
@@ -243,7 +276,7 @@
  },
  {
   "id": "rfp-vpat",
-  "text": "В тендерах вузов из выборки в 50 документов отчёт о доступности просили 64%.",
+  "text": "Среди вузов-покупателей в выборке отчёт о доступности просили 64%. Всего в выборке 50 документов, среди них закупки школ и обучения работников; сколько из них от вузов, не сказано. Автор сам называет выборку непредставительной.",
   "quote": "Among Higher Ed buyers, 73% required WCAG 2.1 or higher, and 64% requested a VPAT.",
   "url": "https://neocoast.com/post/before-the-features-what-50-edtech-rfps-reveal-about-compliance",
   "publisher": "NeoCoast",
@@ -254,13 +287,13 @@
  },
  {
   "id": "no-report",
-  "text": "У 186 поставщиков одного вуза упоминание отчёта нашли только у 35, это 19%.",
-  "quote": "a reference to VPAT information was only detected for 35—about 1 in 5 (19%)",
+  "text": "У 186 поставщиков программ для школ (K-12) упоминание отчёта нашли только у 35, это 19%. Страницы разбирала программа Google Gemini, полной оценкой автор это не считает. Поставщиков вузам не проверяли.",
+  "quote": "Of the 186 unique vendors across the 231 products, a reference to VPAT information was only detected for 35—about 1 in 5 (19%)",
   "url": "https://webaim.org/blog/if-you-have-to-ask-is-it-accessible/",
   "publisher": "WebAIM",
   "published": "2026-08",
   "value": 0.19,
-  "grade": 3,
+  "grade": 5,
   "scale": 0.01
  },
  {
