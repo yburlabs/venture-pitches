@@ -1,0 +1,527 @@
+[
+ {
+  "id": "rs-base",
+  "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 57172,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "hosting-price",
+  "text": "Малый сервер: от 4 долларов в месяц.",
+  "quote": "Droplets Starting at $4 /month",
+  "url": "https://www.digitalocean.com/pricing",
+  "publisher": "DigitalOcean",
+  "published": "2026-12",
+  "value": 4,
+  "grade": 2
+ },
+ {
+  "id": "insurance",
+  "text": "Страхование ответственности малой фирмы: от 2000 динаров в месяц.",
+  "quote": "osiguranje odgovornosti od 2.000 RSD mesečno",
+  "value": 2000,
+  "url": "https://konektaplus.rs/osiguranje-za-mala-i-srednja-preduzeca-u-srbiji-2-deo/",
+  "publisher": "Konekta Plus",
+  "published": "2025-07",
+  "grade": 4
+ },
+ {
+  "id": "site-pages",
+  "text": "У сайта, где в поиске 10–50 страниц, 97 переходов из Google в месяц (медиана, 87 037 сайтов всех отраслей, данные Search Console). Среднее 1161: его тянут вверх немногие большие.",
+  "quote": "10-50 97 1,161 87,037",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "archive_url": "https://web.archive.org/web/20260811140852/https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 97,
+  "grade": 4
+ },
+ {
+  "id": "visit-sale",
+  "text": "Одна продажа на 80–125 визитов без приглашения. Оценка одного практика для договоров об уходе за территорией, США, 2000 год. Как считали, не сказано.",
+  "quote": "It takes 80 to 125 cold property visits to result in one",
+  "url": "https://archive.lib.msu.edu/tic/wetrt/page/2000nov31-40.pdf",
+  "publisher": "Landscape Management, архив MSU",
+  "published": "2000-11",
+  "value": 80,
+  "grade": 6
+ },
+ {
+  "id": "visits-day",
+  "text": "Выездной продавец в среднем делает 5,1 визита в день; данные программы за январь–июль 2025 года.",
+  "quote": "The average outside sales rep makes 5.1 visits per day",
+  "url": "https://repmove.app/what-is-outside-sales/",
+  "publisher": "RepMove",
+  "published": "2025-08",
+  "value": 5.1,
+  "grade": 4
+ },
+ {
+  "id": "pay-ips",
+  "text": "Мгновенные платежи Народного банка Сербии: оплата в динарах по счёту и на месте у продавца.",
+  "quote": "инфраструктура IPS НБС система омогућава реализацију инстант плаћања на продајном месту трговца, као и услугу преузимања података о рачуну односно фактури",
+  "url": "https://www.nbs.rs/sr_RS/ciljevi-i-funkcije/platni-sistem/nbs-operator/ips-nbs/",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-visit",
+  "text": "Статья 63 закона о рекламе: согласие заранее не нужно, если предложение делают предпринимателю по его делу.",
+  "quote": "ne odnosi se na oglašavanje prema licima koja obavljaju profesionalnu ili poslovnu delatnost, u vezi sa tom delatnošću",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_oglasavanju.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "mail-consent",
+  "text": "Сербия: звонки и электронные письма ради прямой рекламы только с предварительного согласия.",
+  "quote": "elektronske pošte ili drugih vrsta elektronskih poruka, radi neposrednog oglašavanja, dopušteno je samo uz prethodni pristanak krajnjeg korisnika",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-elektronskim-komunikacijama.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "nis-firms",
+  "text": "Ниш, 2024 год: 12 211 предпринимателей и 3 790 хозяйственных обществ, по данным агентства регистров.",
+  "quote": "u Nišu je 2024. godine poslovalo ukupno 12.211 preduzetnika i 3.790 privrednih društava",
+  "url": "https://www.juznevesti.com/ekonomija/posle-talasa-otpustanja-broj-nezaposlenih-u-nisu-manji-nelogicnosti-zvanicnih-baza-podataka/",
+  "publisher": "Južne vesti",
+  "published": "2025-08",
+  "value": 12211,
+  "grade": 2,
+  "critical": true,
+  "confirmed_by": "nis-firms-second"
+ },
+ {
+  "id": "nis-firms-second",
+  "text": "Ниш: около 13 000 зарегистрированных предпринимателей, местное телевидение, округлённо.",
+  "quote": "korist u budućnosti imati oko 13.000 registrovanih preduzetnika u Nišu",
+  "url": "https://tvzonaplus.rs/nis-ulaze-u-mikro-mala-i-srednja-preduzeca-javni-poziv-od-1-aprila-za-opremu-softver-i-startape/",
+  "publisher": "TV Zona Plus",
+  "published": "2026-03",
+  "value": 13000,
+  "grade": 3
+ },
+ {
+  "id": "it-nis-package",
+  "text": "Обслуживание компьютеров фирм: пакет до 8 компьютеров с 8 выездами в месяц в Нише, Белграде, Нови-Саде и других стоит 13 000 динаров.",
+  "quote": "Beograd, Novi Sad, Niš, Čačak, Subotica 13.000 din",
+  "url": "http://www.podrskaiservis.rs/odrzavanje-racunara.html",
+  "publisher": "Podrška i servis",
+  "published": "2026-12",
+  "value": 13000,
+  "grade": 2
+ },
+ {
+  "id": "it-nis-package-size",
+  "text": "Тот же прайс: сколько компьютеров и выездов входит в пакеты.",
+  "quote": "Broj računara obuhvaćenih paketom 8 20 50 100 preko 100 Broj redovnih izlazaka na teren u roku od 24h u toku meseca 8 8 16 24 dogovor",
+  "url": "http://www.podrskaiservis.rs/odrzavanje-racunara.html",
+  "publisher": "Podrška i servis",
+  "published": "2026-12",
+  "value": 8,
+  "grade": 2
+ },
+ {
+  "id": "it-rasina-price",
+  "text": "Другой прайс (Расинский округ): 4 000 динаров за компьютер в месяц.",
+  "quote": "Osnovni paket 4000 din po računaru mesečno",
+  "url": "https://www.datainzenjering.co.rs/usluge/odrzavanje-racunara-firme/",
+  "publisher": "Data inženjering",
+  "published": "2026-12",
+  "value": 4000,
+  "grade": 2
+ },
+ {
+  "id": "it-belgrade-price",
+  "text": "Белград: месячное обслуживание от 4 500 динаров.",
+  "quote": "Mesečno održavanje računara je od 4.500 dinara",
+  "url": "https://www.popravkaracunara.com/odrzavanje-racunara.php",
+  "publisher": "Popravka računara",
+  "published": "2026-12",
+  "value": 4500,
+  "grade": 2
+ },
+ {
+  "id": "it-sabac-price",
+  "text": "Шабац: пакет для фирмы 16 000 динаров в месяц с НДС, выезд раз в неделю и до 8 часов техника.",
+  "quote": "ADVANCED PAKET 16.000,00 rsd sa PDV-om Maksimalno 1 nedeljni izlazak na teren, pon – pet , u radnom vremenu od 9h – 17h Maksimalnio ukupno 8 radnih sati tehničara na terenu na mesečnom nivou",
+  "url": "https://titiracunari.rs/mesecni-paketi-za-firme/",
+  "publisher": "Titi Računari",
+  "published": "2025-11",
+  "value": 16000,
+  "grade": 2
+ },
+ {
+  "id": "msp-churn",
+  "text": "ИТ-услуги, медиана по отчёту CustomerGauge: за год остаются 88% клиентов, уходят 12%.",
+  "quote": "IT Services 88% 12% Managed service stickiness + disruption fear",
+  "url": "https://customergauge.com/blog/average-customer-retention-rate-by-industry",
+  "publisher": "CustomerGauge",
+  "published": "2026-06",
+  "value": 0.12,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "msp-ticket-hour",
+  "text": "Слабые фирмы ИТ-обслуживания тратят на одну заявку полный час. Старая запись, 2015 год.",
+  "quote": "MSPs that are stuck below the barrier usually spend a full hour closing one ticket",
+  "url": "https://smartermsp.com/profitability-plateau-breaking-reactive-service-habits/",
+  "publisher": "SmarterMSP",
+  "published": "2015-12"
+ },
+ {
+  "id": "msp-tickets",
+  "text": "Те же фирмы: от 0,75 до одной заявки в месяц на устройство.",
+  "quote": "creates .75 to one ticket per month per endpoint",
+  "url": "https://smartermsp.com/profitability-plateau-breaking-reactive-service-habits/",
+  "publisher": "SmarterMSP",
+  "published": "2015-12"
+ },
+ {
+  "id": "it-course",
+  "text": "Курс Google по ИТ-поддержке для новичков: от трёх до шести месяцев до готовности к работе.",
+  "quote": "This program is designed to take beginner learners to job readiness in about three-to-six months",
+  "url": "https://www.coursera.org/professional-certificates/google-it-support",
+  "publisher": "Coursera",
+  "published": "2026-12"
+ },
+ {
+  "id": "ads-cpc-rs",
+  "text": "Цена клика в поиске Google в Сербии: от 19 до 180 динаров.",
+  "quote": "U Srbiji, prosečan CPC se kreće od 19 do 180 dinara po kliku",
+  "url": "https://monetiseads.com/blog/sta-je-google-ads-vodic",
+  "publisher": "Monetise Ads",
+  "published": "2026-05",
+  "value": 180,
+  "grade": 4
+ },
+ {
+  "id": "ads-cvr",
+  "text": "Поисковая реклама, США: из кликов по услугам для бизнеса заявкой кончаются 4,85%.",
+  "quote": "Beauty & Personal Care 10.35% Business Services 4.85%",
+  "url": "https://localiq.com/blog/search-advertising-benchmarks/",
+  "publisher": "LocaliQ",
+  "published": "2026-06",
+  "value": 0.0485,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "ads-close",
+  "text": "США, услуги для дома: из заявок с Google в заказ переходят 25–45%.",
+  "quote": "Close rate 10 % - 25 % 25 % - 45 %",
+  "url": "https://watsonco.marketing/blog/2026/07/facebook-ads-cost-home-services/",
+  "publisher": "Watson & Co",
+  "published": "2026-07",
+  "value": 0.25,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "few-reviews",
+  "text": "Опрос потребителей в США: 47% не пойдут к фирме, у которой меньше 20 отзывов.",
+  "quote": "47% of consumers won’t use a business with fewer than 20 reviews",
+  "url": "https://www.brightlocal.com/research/local-consumer-review-survey/",
+  "publisher": "BrightLocal",
+  "published": "2026-02",
+  "value": 0.47,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "vat-foreign",
+  "text": "На услуги из-за границы, включая рекламу Google, начисляют НДС 20% и тот, кто не в системе НДС.",
+  "quote": "obračunaš PDV po opštoj stopi (20% za većinu usluga)",
+  "url": "https://fakturko.io/blog/pdv-na-inostrane-usluge-kad-placate-i-kako-to-knjizite",
+  "publisher": "Fakturko",
+  "published": "2026-07",
+  "value": 0.2,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "invoice-b2b",
+  "text": "Услуга фирме или предпринимателю вне своего торгового помещения: по закону о фискализации это не розница, фискальное устройство не нужно.",
+  "quote": "Prometom na malo iz stava 1. ovog člana ne smatra se promet izvršen izvan maloprodajnog objekta ako je korisnik isporučenih dobara i pruženih usluga, odnosno dobara i usluga koje će biti isporučene ili pružene u slučaju primljenih avansa, pravno lice, odnosno obveznik poreza na prihode",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-fiskalizaciji-republike-srbije.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "fiscal-person",
+  "text": "Услуга частному лицу: это розница по закону о фискализации, нужен фискальный чек.",
+  "quote": "Prometom na malo iz stava 1. ovog člana smatra se svaki izvršen promet dobara i pružanje usluga fizičkim licima",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-fiskalizaciji-republike-srbije.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "esir-price",
+  "text": "Программа для фискальных чеков: от 990 динаров в месяц без оборудования.",
+  "quote": "Od 990 RSD mesečno, bez opreme i bez ugovora",
+  "url": "https://www.gosimple.agency/fiskalna-kasa",
+  "publisher": "GoSimple",
+  "published": "2026-12",
+  "value": 990,
+  "grade": 2
+ },
+ {
+  "id": "work-defects",
+  "text": "Закон об обязательствах, статья 618: заказчик может требовать, чтобы исполнитель устранил недостаток работы.",
+  "quote": "Naručilac koji je uredno obavestio poslenika da izvršeni rad ima neki nedostatak može zahtevati od njega da nedostatak ukloni",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_obligacionim_odnosima.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "platform-fee",
+  "text": "Площадка мастеров берёт с мастера членский взнос 600 динаров в месяц за профиль.",
+  "quote": "Članarina iznosi 600 RSD mesečno za svaki zaseban profil/struku",
+  "url": "https://www.sosmajstori.com/",
+  "publisher": "SOS majstori",
+  "published": "2026-12",
+  "value": 600,
+  "grade": 2
+ },
+ {
+  "id": "platform-credits",
+  "text": "На третьей площадке мастера покупают контакт заказчика за кредиты.",
+  "quote": "Majstor čiju ponudu prihvatite i najviše 5 majstora koji kreditima kupe vaš kontakt",
+  "url": "https://www.dobrimajstori.rs/",
+  "publisher": "Dobri majstori",
+  "published": "2026-12"
+ },
+ {
+  "id": "shadow-crafts",
+  "text": "Ремесленные и личные услуги в Сербии часто оказывают без регистрации и чека, за наличные.",
+  "quote": "I kod zanatskih i ličnih usluga, kao što su frizerske ili auto-mehaničarske, često se radi bez registrovanih delatnosti i fiskalne evidencije",
+  "url": "https://biznis.rs/preduzetnik/porezi/milioni-evra-dnevno-ostaju-van-budzeta-zbog-sive-ekonomije/",
+  "publisher": "Biznis.rs",
+  "published": "2025-09"
+ },
+ {
+  "id": "car-registration",
+  "text": "Регистрация семейной машины (1,9 л, 88 кВт, 8 лет) со страховкой и техосмотром: 37 000–40 000 динаров.",
+  "quote": "Konačan iznos za ovakvo vozilo je između 37.000 i 40.000 dinara.",
+  "url": "https://www.pink.rs/drustvo/812123/koliko-ce-kostati-registracija-vozila-po-novim-cenama-mup-a-ovo-je-racunica-po-godistu-i-kubikazi",
+  "publisher": "Pink",
+  "published": "2026-09",
+  "value": 37000,
+  "grade": 4
+ },
+ {
+  "id": "nis-buildings",
+  "text": "Ниш, перепись 2022 года: 5 186 жилых зданий на 3–9 квартир и 1 503 на 10 и больше (два последних числа строки).",
+  "quote": "56751 35044 13417 1491 110 5186 1503",
+  "url": "https://publikacije.stat.gov.rs/G2024/Pdf/G20244002.pdf",
+  "publisher": "Республиканский институт статистики Сербии",
+  "published": "2024-05",
+  "value": 5186,
+  "grade": 2
+ },
+ {
+  "id": "nis-households",
+  "text": "Перепись 2022 года, Ниш: 96 728 домохозяйств.",
+  "quote": "254240 241200 8616 249816 96728 137457",
+  "url": "https://publikacije.stat.gov.rs/G2022/HtmlL/G20221350.html",
+  "publisher": "Республиканский институт статистики Сербии",
+  "published": "2022-12",
+  "value": 96728,
+  "grade": 2
+ },
+ {
+  "id": "entrance-price",
+  "text": "Ниш: уборка здания два раза в неделю, 200 динаров с квартиры.",
+  "quote": "Čišćenje zgrada 3 x nedeljno 250 RSD/stan 2 x nedeljno 200 RSD/stan",
+  "url": "https://perfektnociscenje.rs/",
+  "publisher": "Perfektno čišćenje",
+  "published": "2026-12",
+  "value": 200,
+  "grade": 2
+ },
+ {
+  "id": "apartment-price",
+  "text": "Ниш: уборка квартиры фирмой по абонементу, 700 динаров за час.",
+  "quote": "Cena čišćenja po satu je 700 dinara 4 x mesečno po 4 sata 10.400 RSD",
+  "url": "https://perfektnociscenje.rs/",
+  "publisher": "Perfektno čišćenje",
+  "published": "2026-12",
+  "value": 700,
+  "grade": 2
+ },
+ {
+  "id": "cleaning-churn",
+  "text": "Постоянные клиенты домашней уборки уходят: 25–40% в год.",
+  "quote": "Regular domestic clients churn 25 to 40% a year",
+  "url": "https://www.pavadotech.com/blog/how-to-get-more-cleaning-company-clients",
+  "publisher": "Pavado",
+  "published": "2026-09",
+  "value": 0.25,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "contract-churn",
+  "text": "Небольшие коммерческие договоры уборки: уходят 15–25% в год.",
+  "quote": "Small commercial contracts churn at 15 to 25% and run 4 to 6.5 years",
+  "url": "https://www.pavadotech.com/blog/how-to-get-more-cleaning-company-clients",
+  "publisher": "Pavado",
+  "published": "2026-09",
+  "value": 0.15,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "plants-care-price",
+  "text": "Белград: уход за небольшим набором растений конторы от 150 евро в месяц, два визита.",
+  "quote": "Small setup: from €150 per month, which covers two visits within the month",
+  "url": "https://urbigrow.me/plant-services/office-plant-care",
+  "publisher": "Urbigrow",
+  "published": "2026-11",
+  "value": 150,
+  "grade": 2
+ },
+ {
+  "id": "plants-watering",
+  "text": "Разовый полив растений (до 10 штук): 1 000–1 500 динаров.",
+  "quote": "Osnovno zalivanje (do 10 biljaka) 1.000 - 1.500 RSD",
+  "url": "https://pomocnik.rs/cuvanje-biljaka-i-obilazak-stanova.html",
+  "publisher": "Pomoćnik",
+  "published": "2026-06",
+  "value": 1000,
+  "grade": 4
+ },
+ {
+  "id": "kitchen-vent-law",
+  "text": "Чистка жировой вентиляции кухонь предписана законом, проверяют инспекции (сообщает исполнитель).",
+  "quote": "Čišćenje ovih objekata propisan je zakonom i kontrolišu ga inspekcijske službe",
+  "url": "https://www.hemves2.com/ciscenje-i-odmascivanje-kuhinjske-masne-ventilacije.php",
+  "publisher": "HEM-VES 2",
+  "published": "2026-12"
+ },
+ {
+  "id": "new-site-visits",
+  "text": "У сайта с весом ссылок 0–10, как у нового, медиана 9 переходов из Google в месяц.",
+  "quote": "Domain Rating Median traffic Mean traffic Websites in sample 0-10 9 225 165,663",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 9,
+  "grade": 4
+ },
+ {
+  "id": "paint-price-nis",
+  "text": "Апрель 2024: покраска стен в Нише и Кралеве стоит минимум 150 динаров за квадратный метр.",
+  "quote": "do minimum 150 dinara u Nišu i Kraljevu",
+  "url": "https://www.kurir.rs/vesti/drustvo/4381685/koliko-kosta-krecenje-po-kvadratu",
+  "publisher": "Kurir",
+  "published": "2024-04",
+  "value": 150,
+  "grade": 3
+ },
+ {
+  "id": "painter-wait",
+  "text": "Тот же материал: маляра в Кралеве ждут два–три месяца, в других городах тоже месяцами.",
+  "quote": "Klijent ukoliko pozove sad, otprilike za dva tri meseca bi mogli možda",
+  "url": "https://www.kurir.rs/vesti/drustvo/4381685/koliko-kosta-krecenje-po-kvadratu",
+  "publisher": "Kurir",
+  "published": "2024-04"
+ },
+ {
+  "id": "craft-wait",
+  "text": "Ноябрь 2026: поиск хорошего мастера в Сербии может тянуться неделями.",
+  "quote": "potraga za dobrim majstorom može da se pretvori u višenedeljno čekanje",
+  "url": "https://24sedam.rs/drustvo/vesti/491421/da-li-zanati-izumiru/vest",
+  "publisher": "24sedam",
+  "published": "2026-11"
+ },
+ {
+  "id": "search-fences",
+  "text": "Самый частый запрос об услуге или товаре для дома в списке 2025 года: 9 900 в месяц на всю Сербию. Каким инструментом мерили, не названо.",
+  "quote": "“ograde za dvorište” ima oko 9900 mesečnih upita",
+  "url": "https://mojapreporuka.rs/blog/trazis-ideju-za-biznis-ovo-su-najtrazenije-usluge-u-srbiji/",
+  "publisher": "Moja preporuka",
+  "published": "2025-07",
+  "value": 9900,
+  "grade": 6
+ },
+ {
+  "id": "search-it",
+  "text": "Тот же список: запрос «сервис компьютеров» 2 400 раз в месяц на всю Сербию.",
+  "quote": "“servis računara” beleži 2400 pretraga",
+  "url": "https://mojapreporuka.rs/blog/trazis-ideju-za-biznis-ovo-su-najtrazenije-usluge-u-srbiji/",
+  "publisher": "Moja preporuka",
+  "published": "2025-07",
+  "value": 2400,
+  "grade": 6
+ },
+ {
+  "id": "ads-ctr",
+  "text": "Поисковая реклама, США: по услугам для бизнеса на объявление нажимают в 6,10% показов.",
+  "quote": "Beauty & Personal Care 6.75% Business Services 6.10%",
+  "url": "https://localiq.com/blog/search-advertising-benchmarks/",
+  "publisher": "LocaliQ",
+  "published": "2026-06",
+  "value": 0.061,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "serbia-population",
+  "text": "Перепись 2022 года: в Сербии 6 690 887 жителей.",
+  "quote": "REPUBLIKA SRBIJA 6869504 6472570 218317 6690887",
+  "url": "https://publikacije.stat.gov.rs/G2022/HtmlL/G20221350.html",
+  "publisher": "Республиканский институт статистики Сербии",
+  "published": "2022-12",
+  "value": 6690887,
+  "grade": 2
+ },
+ {
+  "id": "nis-population",
+  "text": "Перепись 2022 года: в городе Нише 249 816 жителей.",
+  "quote": "Grad Niš 254240 241200 8616 249816",
+  "url": "https://publikacije.stat.gov.rs/G2022/HtmlL/G20221350.html",
+  "publisher": "Республиканский институт статистики Сербии",
+  "published": "2022-12",
+  "value": 249816,
+  "grade": 2
+ }
+]
