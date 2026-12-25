@@ -1,0 +1,874 @@
+[
+ {
+  "id": "sql-firms",
+  "text": "66 115 фирм на 50–200 человек с SQL Server, все страны. Счёт продавца данных по следам в сети, обновлён 1 декабря 2026. Есть ли у фирмы свой администратор, он не говорит.",
+  "quote": "50–200 66,115 24%",
+  "value": 66115,
+  "url": "https://enlyft.com/tech/products/microsoft-sql-server",
+  "publisher": "Enlyft",
+  "published": "2026-12",
+  "grade": 4,
+  "critical": true,
+  "confirmed_by": "sql-firms-two"
+ },
+ {
+  "id": "sql-firms-small",
+  "text": "Там же: 68 873 фирмы на 10–50 человек.",
+  "quote": "10–50 68,873 25%",
+  "value": 68873,
+  "url": "https://enlyft.com/tech/products/microsoft-sql-server",
+  "publisher": "Enlyft",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "sql-us",
+  "text": "Там же: 101 080 фирм с SQL Server в США.",
+  "quote": "United States 101,080 36%",
+  "value": 101080,
+  "url": "https://enlyft.com/tech/products/microsoft-sql-server",
+  "publisher": "Enlyft",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "sql-uk",
+  "text": "Там же: 16 384 фирмы с SQL Server в Великобритании.",
+  "quote": "United Kingdom 16,384 6%",
+  "value": 16384,
+  "url": "https://enlyft.com/tech/products/microsoft-sql-server",
+  "publisher": "Enlyft",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "sql-firms-two",
+  "text": "Второй счёт: 535 684 фирмы всех размеров с SQL Server, 79% из них найдены по профилям работников.",
+  "quote": "420,772 of the 535,684 companies show up because employees list Microsoft SQL Server on their profiles",
+  "value": 535684,
+  "url": "https://sumble.com/tech/microsoft-sql-server.md",
+  "publisher": "Sumble",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "sql-size-two",
+  "text": "Там же: 54% этих фирм меньше 50 человек, 41% от 50 до 999.",
+  "quote": "| 50 to 999 | 41% | 38% |",
+  "value": 0.41,
+  "scale": 0.01,
+  "url": "https://sumble.com/tech/microsoft-sql-server.md",
+  "publisher": "Sumble",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "pg-firms",
+  "text": "87 527 фирм на 10–50 человек с PostgreSQL.",
+  "quote": "10–50 87,527 32%",
+  "value": 87527,
+  "url": "https://enlyft.com/tech/products/postgresql",
+  "publisher": "Enlyft",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "pbi-firms",
+  "text": "91 951 фирма на 50–200 человек с Power BI, все страны.",
+  "quote": "50–200 91,951 25%",
+  "value": 91951,
+  "url": "https://enlyft.com/tech/products/microsoft-power-bi",
+  "publisher": "Enlyft",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "pbi-firms-two",
+  "text": "Второй счёт: 474 947 фирм всех размеров с Power BI.",
+  "quote": "474,947 companies use Microsoft Power BI",
+  "value": 474947,
+  "url": "https://sumble.com/tech/microsoft-power-bi.md",
+  "publisher": "Sumble",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "fm-firms",
+  "text": "5535 фирм на 10–50 человек с FileMaker.",
+  "quote": "10–50 5,535 24%",
+  "value": 5535,
+  "url": "https://enlyft.com/tech/products/filemaker",
+  "publisher": "Enlyft",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "fm-firms-two",
+  "text": "Второй счёт: 28 387 фирм всех размеров с FileMaker.",
+  "quote": "26,230 of the 28,387 companies show up because employees list FileMaker on their profiles",
+  "value": 28387,
+  "url": "https://sumble.com/tech/filemaker.md",
+  "publisher": "Sumble",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "msp-count",
+  "text": "В мире больше 150 000 ИТ-фирм, которые обслуживают другие фирмы. Пишет продавец услуг этим фирмам.",
+  "quote": "The number of MSPs globally exceeds 150,000",
+  "value": 150000,
+  "url": "https://medhacloud.com/blog/managed-services-market-statistics-2026",
+  "publisher": "Medha Cloud",
+  "published": "2026-12",
+  "grade": 5
+ },
+ {
+  "id": "msp-white",
+  "text": "43% таких фирм берут хоть одну службу под своей маркой. Продавец ссылается на CompTIA.",
+  "quote": "43% of MSPs use white-label services for at least one service line",
+  "value": 0.43,
+  "scale": 0.01,
+  "url": "https://medhacloud.com/blog/managed-services-market-statistics-2026",
+  "publisher": "Medha Cloud",
+  "published": "2026-12",
+  "grade": 5
+ },
+ {
+  "id": "msp-north",
+  "text": "Северная Америка даёт 41% денег этого рынка. Там же.",
+  "quote": "North America represents 41% of global managed services revenue",
+  "value": 0.41,
+  "scale": 0.01,
+  "url": "https://medhacloud.com/blog/managed-services-market-statistics-2026",
+  "publisher": "Medha Cloud",
+  "published": "2026-12",
+  "grade": 5
+ },
+ {
+  "id": "white-margin",
+  "text": "Работа под чужой маркой: партнёр оставляет себе 30–60% цены клиента.",
+  "quote": "White-label and wholesale deals typically leave the reselling MSP 30-60% margin on the end-client price",
+  "value": 0.3,
+  "scale": 0.01,
+  "url": "https://elinkages.com/partner-ecosystem-guide",
+  "publisher": "eLinkages",
+  "published": "2026-03",
+  "grade": 5
+ },
+ {
+  "id": "dba-price",
+  "text": "Удалённый администратор: 750 долларов в месяц за одну базу, договор на год.",
+  "quote": "Typical price structure for Basic Remote DBA services: $750/per month per each database instance.",
+  "value": 750,
+  "url": "https://sats.net/servicescostscontent.shtml",
+  "publisher": "SATS",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "dba-hours",
+  "text": "Там же: в эту цену входят 10 часов в месяц.",
+  "quote": "10 hours per month of free consulting included.",
+  "value": 10,
+  "url": "https://sats.net/servicescostscontent.shtml",
+  "publisher": "SATS",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "dba-price-two",
+  "text": "Другая фирма берёт 1200 долларов в месяц, при оплате за год 990.",
+  "quote": "$1,200 $990 $2,200 $1,830",
+  "value": 990,
+  "url": "https://avp-consulting.pages.dev/pricing",
+  "publisher": "AVP Consulting",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "dba-hours-two",
+  "text": "Там же: за эту цену 10 часов в месяц, за 2200 долларов 20 часов.",
+  "quote": "DBA hours / mo 10h 20h",
+  "value": 10,
+  "url": "https://avp-consulting.pages.dev/pricing",
+  "publisher": "AVP Consulting",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "dba-access",
+  "text": "Там же: работа вся удалённая, вход только на чтение или с узкими правами.",
+  "quote": "Access is via secure, read-only or scoped credentials.",
+  "url": "https://avp-consulting.pages.dev/pricing",
+  "publisher": "AVP Consulting",
+  "published": "2026-12"
+ },
+ {
+  "id": "dba-hour",
+  "text": "Агентство: 90 долларов в час для примера, 20 часов в месяц на несколько спокойных баз.",
+  "quote": "20 hours a month $1,800 A few stable instances, business hours only.",
+  "value": 20,
+  "url": "https://www.kore1.com/remote-dba-services/",
+  "publisher": "KORE1",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "dba-au",
+  "text": "Австралийская фирма: от 999 австралийских долларов в месяц, до трёх баз SQL Server.",
+  "quote": "Our managed support starts from $999/mo ex-GST (includes up to 3 SQL instances).",
+  "value": 999,
+  "url": "https://www.dbaservices.com.au/",
+  "publisher": "DBA Services",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "hours-few",
+  "text": "Там же: большинству фирм хватает нескольких часов на базу в месяц. Числа нет.",
+  "quote": "Most businesses need just a few hours per instance per month.",
+  "url": "https://www.dbaservices.com.au/",
+  "publisher": "DBA Services",
+  "published": "2026-12"
+ },
+ {
+  "id": "hours-low",
+  "text": "Чешский администратор: начать можно с 2–4 часов в месяц.",
+  "quote": "2–4 hours per month can be enough to establish a relationship and identify the biggest risks",
+  "value": 4,
+  "url": "http://www.tomas-solar.com/blog/every-company-using-databases-should-have-an-experienced-dba-on-call/",
+  "publisher": "tomas-solar.com",
+  "published": "2026-09",
+  "grade": 4
+ },
+ {
+  "id": "hours-start",
+  "text": "Первая настройка: 8 часов на замер скорости и десять тяжёлых запросов, ещё 2–4 часа на проверку копий.",
+  "quote": "8 hours : performance baseline and the top ten queries tuned",
+  "value": 8,
+  "url": "https://24x7dba.nl/services",
+  "publisher": "24x7 DBA",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "red9-price",
+  "text": "Присмотр за SQL Server: от 395 долларов в месяц, с работой администратора от 1495.",
+  "quote": "Monitor Starting at $395/mo. Essentials Starting at $1,495/mo.",
+  "value": 395,
+  "url": "https://www.red9.com/services/managed-database-services/",
+  "publisher": "Red9",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "lets-price",
+  "text": "Поддержка Power BI: от 499 долларов в месяц за время до 10 часов.",
+  "quote": "Up to 10 hours at $499, about 30 hours at $1,500, about 80 hours at $4,000",
+  "value": 499,
+  "url": "https://lets-viz.com/blogs/power-bi-consulting-cost",
+  "publisher": "Let's Viz",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "lets-hour",
+  "text": "Там же: разовая правка 50 долларов в час.",
+  "quote": "one-off fixes are $50 per hour",
+  "value": 50,
+  "url": "https://lets-viz.com/blogs/power-bi-consulting-cost",
+  "publisher": "Let's Viz",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "databear-price",
+  "text": "Поддержка Power BI у британской фирмы: 975 фунтов в месяц за 12 часов.",
+  "quote": "£975/month 12 hours remote support 3 months contract",
+  "value": 975,
+  "url": "https://databear.com/power-bi-support-packages/",
+  "publisher": "DataBear",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "vidi-price",
+  "text": "Поддержка Power BI: от 500 долларов в месяц.",
+  "quote": "Maintenance from $500",
+  "value": 500,
+  "url": "https://vidi-corp.com/power-bi-managed-services/",
+  "publisher": "Vidi Corp",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "vidi-hour",
+  "text": "Там же: 100 долларов в час.",
+  "quote": "we bill at $100/hour",
+  "value": 100,
+  "url": "https://vidi-corp.com/power-bi-managed-services/",
+  "publisher": "Vidi Corp",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "powerbi-licence",
+  "text": "Лицензия Power BI Pro: 14 долларов за человека в месяц.",
+  "quote": "Power BI Pro $14.00 user/month, paid yearly",
+  "value": 14,
+  "url": "https://www.microsoft.com/en-us/power-platform/products/power-bi/pricing",
+  "publisher": "Microsoft",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "fm-price",
+  "text": "Поддержка FileMaker: 460 фунтов в месяц за полдня работы.",
+  "quote": "Rescue Minimum contract £460 per month",
+  "value": 460,
+  "url": "https://neptunedigital.co.uk/filemaker-support",
+  "publisher": "Neptune Digital",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "fm-price-two",
+  "text": "Поддержка FileMaker у американской фирмы: от 500 долларов в месяц.",
+  "quote": "Plans start at $500/month",
+  "value": 500,
+  "url": "https://www.productivecomputing.com/filemaker-maintenance-support-program/",
+  "publisher": "Productive Computing",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "site-ten",
+  "text": "У сайта с весом ссылок 10–20 из 100 медиана 60 переходов из Google в месяц (50 510 сайтов всех отраслей).",
+  "quote": "10-20 60 839 50,510",
+  "value": 60,
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "grade": 4
+ },
+ {
+  "id": "site-twenty",
+  "text": "Там же: при весе ссылок 20–30 медиана 133 перехода.",
+  "quote": "20-30 133 1,963 44,178",
+  "value": 133,
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "grade": 4
+ },
+ {
+  "id": "seo-fall",
+  "text": "Из 28 000 новых сайтов только 7,65% держали хоть одно место в первой сотне все 13 месяцев. Замер Semrush в пересказе.",
+  "quote": "of Semrush's 28,000 new domains, only 7.65% kept any top-100 ranking for the whole 13 months",
+  "value": 0.0765,
+  "scale": 0.01,
+  "url": "https://www.structurawp.com/en/learn/how-long-does-seo-take",
+  "publisher": "StructuraWP",
+  "published": "2026-10",
+  "grade": 4
+ },
+ {
+  "id": "visit-lead",
+  "text": "Из посетителей сайта ИТ-услуг заявку оставляют 1,5%.",
+  "quote": "IT & Managed Services 1.5%",
+  "value": 0.015,
+  "scale": 0.01,
+  "url": "https://firstpagesage.com/reports/b2b-conversion-rates-by-industry-fc/",
+  "publisher": "First Page Sage",
+  "published": "2025-12",
+  "grade": 4
+ },
+ {
+  "id": "lead-close",
+  "text": "ИТ-услуги: из заявок по рекомендации платят 18,89%, из заявок из поиска 8,65%.",
+  "quote": "IT and managed services 18.89% 8.65% 4.76% 1.36% 1.26%",
+  "value": 0.0865,
+  "scale": 0.01,
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "grade": 4
+ },
+ {
+  "id": "visit-buy-low",
+  "text": "Другой расчёт для ИТ-услуг: 2 клиента на 10 000 посетителей. Автор сам называет его порядком величины.",
+  "quote": "IT and managed services 19% 38% 41% 46% 2.0",
+  "value": 0.0002,
+  "scale": 0.0001,
+  "url": "https://octoagency.io/blog/b2b-website-conversion-rate/",
+  "publisher": "Octo Agency",
+  "published": "2026-11",
+  "grade": 5
+ },
+ {
+  "id": "churn-it",
+  "text": "ИТ-услуги для фирм: за год уходят 12% клиентов. Опрос 2025 года, фирмы крупнее нашей.",
+  "quote": "Energy / Utilities: 11% | IT Services: 12% | Computer Software: 14%",
+  "value": 0.12,
+  "scale": 0.01,
+  "url": "https://customergauge.com/blog/average-churn-rate-by-industry",
+  "publisher": "CustomerGauge",
+  "published": "2025-12",
+  "grade": 4
+ },
+ {
+  "id": "churn-pro",
+  "text": "Профессиональные услуги: за год уходят 27% клиентов. Тот же опрос.",
+  "quote": "Financial Services: 19% | Professional Services: 27%",
+  "value": 0.27,
+  "scale": 0.01,
+  "url": "https://customergauge.com/blog/average-churn-rate-by-industry",
+  "publisher": "CustomerGauge",
+  "published": "2025-12",
+  "grade": 4
+ },
+ {
+  "id": "search-consultant",
+  "text": "«power bi consultant»: 2900 поисков в месяц.",
+  "quote": "power bi consultant 2900",
+  "value": 2900,
+  "url": "https://www.keysearch.co/top-keywords/consulting-keywords",
+  "publisher": "Keysearch",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "search-consultant-two",
+  "text": "Второй список: тоже 2900. Скорее всего, оба берут число у Google.",
+  "quote": "power bi consultant 2 900",
+  "value": 2900,
+  "url": "https://www.seopital.co/blog/the-best-consultant-seo-keywords",
+  "publisher": "SEOpital",
+  "published": "2025-01",
+  "grade": 4
+ },
+ {
+  "id": "trust-eu",
+  "text": "Сербия для ЕС и Великобритании третья страна без решения о достаточной защите. Нужны договор об обработке данных, стандартные условия ЕС и оценка передачи.",
+  "quote": "Serbia is a third country without an adequacy decision from the EU or the UK. That is why you need a data processing agreement, the EU standard contractual clauses",
+  "url": "https://weconnect.rs/en/blog/gdpr-call-center-outsourcing/",
+  "publisher": "WeConnect",
+  "published": "2026-09"
+ },
+ {
+  "id": "trust-eu-two",
+  "text": "То же пишет другой издатель.",
+  "quote": "it does not benefit from an adequacy decision from the European Commission",
+  "url": "https://globallawexperts.com/news/data-transfers-serbia",
+  "publisher": "Global Law Experts",
+  "published": "2026-12"
+ },
+ {
+  "id": "trust-offshore",
+  "text": "83% руководителей беспокоит хранение данных за границей или у иностранной фирмы. Опрос в Новой Зеландии, фирмы крупнее наших.",
+  "quote": "83 percent of senior business and tech leaders surveyed are concerned about storing data offshore or with an overseas provider",
+  "value": 0.83,
+  "scale": 0.01,
+  "url": "https://istart.com.au/news/companies-worry-about-offshore-data-risks-few-have-a-plan/",
+  "publisher": "iStart",
+  "published": "2026-08",
+  "grade": 5
+ },
+ {
+  "id": "backup-never",
+  "text": "24% владельцев малых фирм США ни разу не проверяли, восстановится ли копия. Опрос 1000 человек, речь о сайтах.",
+  "quote": "24% say they have never tested their backup and restore process",
+  "value": 0.24,
+  "scale": 0.01,
+  "url": "https://www.dreamhost.com/blog/small-business-ransomware-study/",
+  "publisher": "DreamHost",
+  "published": "2026-08",
+  "grade": 4
+ },
+ {
+  "id": "eol-sql",
+  "text": "Обычная поддержка SQL Server 2016 кончилась 15 июля 2026 года.",
+  "quote": "SQL Server 2016 6/1/2016 8:00:00 AM 7/14/2021 6:59:59 AM 7/15/2026 6:59:59 AM",
+  "url": "https://learn.microsoft.com/en-us/lifecycle/products/sql-server-2016",
+  "publisher": "Microsoft",
+  "published": "2026-12"
+ },
+ {
+  "id": "eol-pg",
+  "text": "Поддержка PostgreSQL 14 кончилась 12 ноября 2026 года.",
+  "quote": "14 14.25 No September 30, 2021 November 12, 2026",
+  "url": "https://www.postgresql.org/support/versioning/",
+  "publisher": "PostgreSQL",
+  "published": "2026-12"
+ },
+ {
+  "id": "insurance-tech",
+  "text": "Страховка ИТ-подрядчика от ошибок: в среднем 110 долларов в месяц, цены США.",
+  "quote": "Technology errors and omissions insurance (tech E&O) : $110 per month",
+  "value": 110,
+  "url": "https://www.insureon.com/technology-business-insurance/cost",
+  "publisher": "Insureon",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "rate-gbp",
+  "text": "Курс на 23.12.2026: 1 фунт это 140,7248 динара.",
+  "quote": "GBP 826 Велика Британија 1 140,7248",
+  "value": 140.7248,
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "grade": 1
+ },
+ {
+  "id": "upwork-postgresql",
+  "text": "Upwork, навык PostgreSQL: 1359 заказов за 72 дня, медиана ставки 30 долларов в час, твёрдой цены 500.",
+  "quote": "PostgreSQL,1359,18.9,517,20,30,42,425,120,500,2000",
+  "url": "https://raw.githubusercontent.com/droopboop/upwork-jobs-data/v2026.11/data/rates-by-skill.csv",
+  "publisher": "Upwork jobs data",
+  "published": "2026-11"
+ },
+ {
+  "id": "upwork-power-bi",
+  "text": "Upwork, навык Dashboard: медиана ставки 35 долларов, твёрдой цены 150.",
+  "quote": "Dashboard,293,4.1,82,25,35,47,69,40,150,400",
+  "url": "https://raw.githubusercontent.com/droopboop/upwork-jobs-data/v2026.11/data/rates-by-skill.csv",
+  "publisher": "Upwork jobs data",
+  "published": "2026-11"
+ },
+ {
+  "id": "rs-base",
+  "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 57172,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "rate-usd",
+  "text": "Курс на 23.12.2026: 1 доллар это 110,3209 динара.",
+  "quote": "USD 840 САД 1 110,3209",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 110.3209,
+  "grade": 1
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 3
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "sender-price",
+  "text": "Программа рассылки: 39 долларов в месяц за 2000 адресатов и 6000 писем.",
+  "quote": "Base $39 /month Choose Base 2,000 contacts 6,000 Email sends",
+  "url": "https://www.smartlead.ai/pricing",
+  "publisher": "Smartlead",
+  "published": "2026-12",
+  "value": 39,
+  "grade": 2
+ },
+ {
+  "id": "mailbox-price",
+  "text": "Почтовый ящик для рассылки: 4,5 доллара в месяц.",
+  "quote": "$13/domain/year $4.5/mailbox/month",
+  "url": "https://www.smartlead.ai/pricing",
+  "publisher": "Smartlead",
+  "published": "2026-12",
+  "value": 4.5,
+  "grade": 2
+ },
+ {
+  "id": "domain-price",
+  "text": "Домен для рассылки: 13 долларов в год.",
+  "quote": "$13/domain/year $4.5/mailbox/month",
+  "url": "https://www.smartlead.ai/pricing",
+  "publisher": "Smartlead",
+  "published": "2026-12",
+  "value": 13,
+  "grade": 2
+ },
+ {
+  "id": "hosting-price",
+  "text": "Малый сервер: от 4 долларов в месяц.",
+  "quote": "Droplets Starting at $4 /month",
+  "url": "https://www.digitalocean.com/pricing",
+  "publisher": "DigitalOcean",
+  "published": "2026-12",
+  "value": 4,
+  "grade": 2
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 1
+ },
+ {
+  "id": "paypal-fee",
+  "text": "Комиссия PayPal за платёж от покупателя вне Европы: 5,39% (плюс фиксированная часть).",
+  "quote": "PayPal charges 5.39 percent to receive payments from buyers outside Europe",
+  "url": "https://alidropship.com/ai-dropshipping-in-serbia/",
+  "publisher": "AliDropship",
+  "published": "2026-09",
+  "value": 0.0539,
+  "scale": 0.01,
+  "grade": 3
+ },
+ {
+  "id": "paypal-rs",
+  "text": "PayPal по своей документации работает в Сербии: получать и выводить деньги можно.",
+  "quote": "Serbia Send, receive, and withdraw RS",
+  "url": "https://developer.paypal.com/docs/payouts/standard/reference/country-feature/",
+  "publisher": "PayPal",
+  "published": "2026-12"
+ },
+ {
+  "id": "paypal-law",
+  "text": "Нацбанк Сербии: по закону о валютных операциях резидент может получать платежи из-за границы за товары и услуги через эмитента электронных денег.",
+  "quote": "rezidenti mogu obavljati platni promet sa inostranstvom i preko izdavaoca elektronskog novca radi plaćanja i naplate po osnovu elektronske kupoprodaje robe i usluga",
+  "url": "https://www.nbs.rs/sr/scripts/showcontent/index.html?id=9879&konverzija=no",
+  "publisher": "Народный банк Сербии",
+  "published": "2016-07",
+  "why_old": "Разъяснение действующей статьи 32 закона, более нового ответа банка не нашли."
+ },
+ {
+  "id": "site-new",
+  "text": "Там же: у сайта с весом ссылок 0–10 из 100 медиана 9 переходов в месяц (165 663 сайта).",
+  "quote": "0-10 9 225 165,663",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "archive_url": "https://web.archive.org/web/20260811140852/https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 9,
+  "grade": 4
+ },
+ {
+  "id": "mail-one",
+  "text": "Продавец маркетинговых услуг: один платящий клиент на 17 788 адресатов холодных писем. Платящих всего семь, доля неточная.",
+  "quote": "4.9% of booked calls had become paying customers by October 6, 2026 (7 of 143), one customer per 17,788 contacts emailed",
+  "value": 17788,
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "email-share",
+  "text": "Проверенный адрес почты есть у 26,5% записей о стоматологиях США.",
+  "quote": "63,464 of 239,496 US dental practice records (26.5%) carry a verified email as of September 2026",
+  "value": 0.265,
+  "scale": 0.01,
+  "url": "https://cufinder.io/blog/local-business-database/dentist-email-list/",
+  "publisher": "CUFinder",
+  "published": "2026-09",
+  "grade": 4
+ },
+ {
+  "id": "call-average",
+  "text": "Средний звонящий назначает встречу в 0,25% наборов (замер Gong, 2024 год, все отрасли).",
+  "quote": "an average caller books a meeting on about 0.25% of dials",
+  "value": 0.0025,
+  "scale": 0.01,
+  "url": "https://scalelist.com/cold-calling-statistics/",
+  "publisher": "Scalelist",
+  "published": "2026-11",
+  "grade": 4
+ },
+ {
+  "id": "call-offshore",
+  "text": "Звонящие из своей страны продают до двух раз лучше, чем звонящие из-за границы. Как измеряли, не сказано.",
+  "quote": "Domestic cold callers outperform offshore reps by as much as 2x in conversion rate and call quality",
+  "value": 2,
+  "url": "https://focus-digital.co/average-cold-call-conversion-rate/",
+  "publisher": "Focus Digital",
+  "published": "2026-10",
+  "grade": 5
+ },
+ {
+  "id": "call-speed",
+  "text": "Вручную набирают 15–25 номеров в час. Это слова продавцов программ: независимого замера нет, об этом говорит сама страница.",
+  "quote": "Manual click-to-call 15 to 25 Kixie, JustCall, CallingAgency",
+  "url": "https://justcall.io/blog/auto-dialer-benchmarks-2026.html",
+  "publisher": "JustCall",
+  "published": "2026-12",
+  "value": 15,
+  "grade": 4
+ },
+ {
+  "id": "call-price",
+  "text": "Звонок на номер в США: 0,014 доллара за минуту.",
+  "quote": "Make Calls United States & Canada $0.0140 / min",
+  "url": "https://www.twilio.com/en-us/voice/pricing/us",
+  "publisher": "Twilio",
+  "published": "2026-12",
+  "value": 0.014,
+  "grade": 2
+ },
+ {
+  "id": "call-law",
+  "text": "Правила телемаркетинга США звонков от фирмы к фирме почти не касаются; запрет обмана остаётся.",
+  "quote": "Telephone calls between a telemarketer and any business to induce the purchase of goods or services",
+  "url": "https://www.law.cornell.edu/cfr/text/16/310.6",
+  "publisher": "Cornell Law School, 16 CFR 310.6",
+  "published": "2026-12"
+ },
+ {
+  "id": "mail-law",
+  "text": "Письма фирмам без согласия можно слать в США и Великобритании, пока адресат не откажется; в Германии, Канаде и Австралии нужно согласие.",
+  "quote": "B2B cold email is opt-out under CAN-SPAM, the UK's PECR, the CCPA, the LGPD and Singapore's PDPA: you can send until people object. Germany's UWG, CASL, POPIA and Australia's Spam Act need consent first",
+  "url": "https://ken.so/cold-email-laws",
+  "publisher": "Kenso",
+  "published": "2026-10"
+ },
+ {
+  "id": "referral-firms",
+  "text": "41% новых клиентов консалтинговых фирм приходят по рекомендации. Фирмы уже работают, опрос конца 2021 года.",
+  "quote": "Referrals are by far the most effective way to pick up new clients, with 41% of new clients coming from referrals",
+  "value": 0.41,
+  "scale": 0.01,
+  "url": "https://www.consultancygrowthnetwork.com/the-results-of-the-consultancy-benchpress-survey-2022/",
+  "publisher": "Consultancy Growth Network",
+  "published": "2022-01",
+  "grade": 5
+ },
+ {
+  "id": "referral-first",
+  "text": "Первого клиента по рекомендации получили 14% консультантов, 21% холодными звонками и письмами, 52% у бывшего работодателя. Опрос 2800 консультантов в пересказе.",
+  "quote": "52% got their first client from a former employer (24% their most recent one), 21% from outbound, 14% from a referral",
+  "value": 0.14,
+  "scale": 0.01,
+  "url": "https://mentoreconomy.com/articles/first-paying-mentee/",
+  "publisher": "Mentor Economy",
+  "published": "2026-07",
+  "grade": 5
+ },
+ {
+  "id": "repeat-two-years",
+  "text": "За два года 42% клиентов малых фирм получили один счёт, остальные платили ещё. Отсюда срок в два года, за который возвращаются клиенты.",
+  "quote": "About 42% of clients are billed exactly once in two years; the rest are repeat business (1,917 clients, 133 businesses)",
+  "value": 0.42,
+  "scale": 0.01,
+  "url": "https://www.billbooks.com/blog/good-at-the-work-no-clients/",
+  "publisher": "Billbooks",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "churn-small",
+  "text": "Агентства сохраняют за месяц 87,9% малых клиентов, с выручкой клиента до 10 млн долларов: уходит 12,1%. Замер First Page Sage в пересказе.",
+  "quote": "Small business (under $10M) 87.9% 21.3% 8.3 months",
+  "value": 0.879,
+  "scale": 0.01,
+  "url": "https://www.hausadvisors.com/blog/agency-client-retention-statistics",
+  "publisher": "Haus Advisors",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "site-pages",
+  "text": "У сайта, где в поиске 10–50 страниц, 97 переходов из Google в месяц (медиана, 87 037 сайтов всех отраслей, данные Search Console). Среднее 1161: его тянут вверх немногие большие.",
+  "quote": "10-50 97 1,161 87,037",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "archive_url": "https://web.archive.org/web/20260811140852/https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 97,
+  "grade": 4
+ },
+ {
+  "id": "upwork-columns",
+  "text": "Столбцы файла: навык, заказов, в день, с почасовой ставкой, ставка (четверть, медиана, три четверти), с твёрдой ценой, цена (четверть, медиана, три четверти).",
+  "quote": "skill,jobs,jobs_per_day,hourly_n,hourly_p25,hourly_median,hourly_p75,fixed_n,fixed_p25,fixed_median,fixed_p75",
+  "url": "https://raw.githubusercontent.com/droopboop/upwork-jobs-data/v2026.11/data/rates-by-skill.csv",
+  "publisher": "flconsole (открытый набор на GitHub)",
+  "published": "2026-11"
+ },
+ {
+  "id": "upwork-data-scope",
+  "text": "Набор собран не по всем заказам Upwork.",
+  "quote": "not every job on Upwork",
+  "url": "https://github.com/droopboop/upwork-jobs-data",
+  "publisher": "flconsole (открытый набор на GitHub)",
+  "published": "2026-11"
+ },
+ {
+  "id": "hire-software",
+  "text": "Upwork, веб, мобильная и другая разработка: наймом кончаются 47,3% заказов с твёрдой ценой и 24,4% почасовых; медиана откликов 17 и 26.",
+  "quote": "Web, Mobile & Software Dev 47.3% 24.4% 17 26",
+  "url": "https://uphunt.io/blog/upwork-hourly-vs-fixed-price-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-09",
+  "value": 0.244,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "upwork-bid",
+  "text": "Отклик на Upwork стоит в среднем 2,10 доллара (один исполнитель, три месяца).",
+  "quote": "14 × $0.15 = $2.10",
+  "url": "https://rabiem.com/insights/how-much-do-upwork-connects-cost/",
+  "publisher": "rabiem.com",
+  "published": "2026-12",
+  "value": 2.1,
+  "grade": 4
+ },
+ {
+  "id": "upwork-fee",
+  "text": "Upwork берёт с исполнителя от 0 до 15% оплаты по договору.",
+  "quote": "The fee ranges from 0% to 15% per contract",
+  "url": "https://support.upwork.com/hc/en-us/articles/211062538",
+  "archive_url": "https://web.archive.org/web/20261220015547/https://support.upwork.com/hc/en-us/articles/211062538",
+  "publisher": "Upwork",
+  "published": "2026-12",
+  "value": 0.15,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "seo-new-pages",
+  "text": "Только 1,74% новых страниц за год попадают в первую десятку Google (миллион случайных страниц). Это страницы, а не сайты.",
+  "quote": "Only 1.74% of newly published pages rank in the top 10 within a year",
+  "url": "https://ahrefs.com/blog/how-long-does-it-take-to-rank/",
+  "publisher": "Ahrefs",
+  "published": "2025-05",
+  "value": 0.0174,
+  "grade": 4,
+  "scale": 0.01
+ }
+]
