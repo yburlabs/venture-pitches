@@ -785,7 +785,7 @@
  },
  {
   "id": "task-price",
-  "text": "Автору задачи платят 255 долларов, медиана 19 цен; средняя половина 110–300.",
+  "text": "Автору задачи платят 255 долларов, медиана 19 цен; средняя половина 110–300. Это задачи и среды для обучения вообще: сколько из этих цен за задачи по коду, источник не говорит.",
   "quote": "$255 per task , median of 19 figures ; middle half $110 to $300",
   "url": "https://aidata.broker/data/datasets-environments",
   "publisher": "AIData.Broker",
@@ -793,6 +793,85 @@
   "value": 255,
   "grade": 3,
   "archive_url": "https://web.archive.org/web/20261023004240/https://aidata.broker/data/datasets-environments"
+ },
+ {
+  "id": "task-price-code",
+  "text": "Авторам данных по исходному коду платят 130 долларов за задачу, медиана семи цен; средняя половина 99–730.",
+  "quote": "$130 per task , median of 7 figures ; middle half $99 to $730",
+  "url": "https://aidata.broker/data/source-code",
+  "publisher": "AIData.Broker",
+  "published": "2026-12",
+  "value": 130,
+  "grade": 3,
+  "archive_url": "https://web.archive.org/web/20261023180003/https://aidata.broker/data/source-code"
+ },
+ {
+  "id": "task-week",
+  "text": "Mechanize ждёт от своих инженеров с зарплатой больше 400 тысяч долларов в год одну хорошую задачу в неделю. Это ожидание одной фирмы, а не замер на площадках.",
+  "quote": "Mechanize, for example, only expects the software engineers they pay $400k+ per year to make 1 good task per week",
+  "url": "https://newsletter.semianalysis.com/p/the-future-of-meta-superintelligence",
+  "publisher": "SemiAnalysis",
+  "published": "2026-07",
+  "value": 1,
+  "grade": 5,
+  "archive_url": "https://web.archive.org/web/20261113204855/https://newsletter.semianalysis.com/p/the-future-of-meta-superintelligence"
+ },
+ {
+  "id": "task-caps",
+  "text": "AfterQuery: часть исполнителей пишет, что число задач ограничено, а новые проекты редки и коротки. Размер предела не назван.",
+  "quote": "Some reviewers say task caps and pay tied to accepted work left their real hourly earnings far below the advertised rate. New projects are scarce and short, with long gaps between them.",
+  "url": "https://aitraining.jobs/platforms/afterquery",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261114000936/https://aitraining.jobs/platforms/afterquery"
+ },
+ {
+  "id": "task-earned",
+  "text": "AfterQuery: один разработчик пишет, что заработал больше 3500 долларов примерно за три месяца. За задачи или за часы, не сказано.",
+  "quote": "one says he earned over $3,500 in about three months",
+  "url": "https://aitraining.jobs/platforms/afterquery",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "value": 3500,
+  "grade": 6,
+  "archive_url": "https://web.archive.org/web/20261114000936/https://aitraining.jobs/platforms/afterquery"
+ },
+ {
+  "id": "turing-task",
+  "text": "Turing на 29 сентября 2026 года: 14 ролей с оплатой за принятую задачу, одна роль по коду за 100 долларов, девять по коду, инженерных и командных за 300.",
+  "quote": "Fourteen roles paid per approved task on Sep 29: two web research roles at about $30 per task, one coding role at $100, nine coding, engineering and team roles at $300",
+  "url": "https://parailabs.com/reviews/turing",
+  "publisher": "PARA AI Labs",
+  "published": "2026-09",
+  "value": 300,
+  "grade": 4
+ },
+ {
+  "id": "shipd-task",
+  "text": "Shipd платит за принятую задачу; в его примерах 80–220 долларов.",
+  "quote": "Per accepted bounty; Shipd's examples run $80–$220 a bounty",
+  "url": "https://aitraining.jobs/platforms/datacurve",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12",
+  "value": 80,
+  "grade": 3
+ },
+ {
+  "id": "shipd-invite",
+  "text": "Shipd: оплаченная работа только по приглашению в проект.",
+  "quote": "paid work comes only by invitation to a project",
+  "url": "https://aitraining.jobs/platforms/datacurve",
+  "publisher": "AITraining.jobs",
+  "published": "2026-12"
+ },
+ {
+  "id": "grant-inkind",
+  "text": "Snorkel Open Benchmarks Grants: помощь дают данными, вычислениями и временем инженеров, а не деньгами.",
+  "quote": "delivered as expert data services, compute credits, and engineering time rather than cash",
+  "url": "https://www.rlresearch.ai/blog/who-funds-open-agent-benchmarks/",
+  "publisher": "RL Research",
+  "published": "2026-10",
+  "archive_url": "https://web.archive.org/web/20261006003239/https://www.rlresearch.ai/blog/who-funds-open-agent-benchmarks/"
  },
  {
   "id": "task-range",
