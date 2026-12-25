@@ -1,0 +1,8 @@
+[
+  {"name": "Bingo Card Creator, 2008", "months": 12, "ramp": 1, "sold": 815, "price_once": 24.95, "costs": 12318.54, "revenue": 20707.40, "profit": 8823.06, "url": "https://www.kalzumeus.com/2008/12/21/bingo-card-creator-year-2008-in-review", "note": "расходы и прибыль за 2008 год взяты из обзора 2009 года, там они уточнены"},
+  {"name": "Bingo Card Creator, 2009", "months": 12, "ramp": 1, "sold": 1049, "price_once": 29.95, "costs": 12630.47, "revenue": 31156.18, "profit": 18525.71, "url": "https://www.kalzumeus.com/2009/12/18/bingo-card-creator-year-in-review-2009"},
+  {"name": "Bingo Card Creator, 2010", "months": 12, "ramp": 1, "sold": 1422, "price_once": 29.95, "costs": 16685.24, "revenue": 42589.90, "profit": 25904.66, "url": "https://www.kalzumeus.com/2010/12/17/bingo-card-creator-etc-year-in-review-2010"},
+  {"name": "Candy Japan, 2017", "months": 12, "start": 636, "end": 385, "price": 25, "costs": 102846, "revenue": 141220, "profit": 38374, "url": "https://www.candyjapan.com/behind-the-scenes/2017-year-in-review", "note": "цена из обзора 2014 года"},
+  {"name": "Candy Japan, 2018", "months": 12, "start": 385, "end": 323, "price": 25, "costs": 86000, "revenue": 100000, "profit": 13000, "url": "https://candyjapan.com/behind-the-scenes/2018-year-in-review", "note": "цена из обзора 2014 года"},
+  {"name": "Фрилансер на Upwork, первый год по кварталам", "months": 12, "ramp": 12, "quarters": [1040, 3350, 6600, 10100], "url": "https://www.johnbertonez.com/blog/freelancer-first-year-revenue-breakdown"}
+]

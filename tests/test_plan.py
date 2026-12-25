@@ -564,6 +564,16 @@ class PlanTest(unittest.TestCase):
             self.assertTrue(all(x.get(f) for f in ("value", "what", "who", "use", "weak", "published")) and x["url"].startswith("https://"), k)
             self.assertIn(x["input"], model.INPUTS, k)
 
+    def test_the_model_repeats_real_firms(self):
+        """Clients, price and costs a firm has published go in; the money it has published must come out."""
+        for x in json.loads((HERE / "real_firms.json").read_text()):
+            got = real(x)
+            if "quarters" in x:  # how fast sales grow, as shares of the year
+                for now, then in zip(got, x["quarters"]):
+                    self.assertAlmostEqual(now / sum(got), then / sum(x["quarters"]), delta=0.06, msg=x["name"])
+                continue
+            self.assertAlmostEqual(got / x["revenue"], 1, delta=0.15, msg=x["name"])
+
     def test_two_calculations_agree(self):
         money = {k for k, (what, _) in model.INPUTS.items() if what.startswith("деньги")}
         for churn, stay, wait, ramp, audience, scale in ((0.0, 1, 0, 3, 30000, 1), (0.03, 0.4, 6, 1, 700, 1e-3), (0.5, 1, 24, 2.5, 5000, 1e6), (1.0, 0, 80, 3, 10, 1), (0.1, 0.9, 2, 90, 4000, 1), (0, 0, 0, 0, 1000, 1)):
@@ -658,6 +668,19 @@ class PlanTest(unittest.TestCase):
             k = model.switching(a, key, lambda x: model.npv(x, 60, 0.5) >= 0)
             self.assertAlmostEqual(model.npv(model.scaled(a, key, k), 60, 0.5), 0, delta=1)
         self.assertIsNone(model.switching(quick(price=1, price_once=0), "price", lambda x: model.npv(x, 60, 0.5) >= 0))
+
+
+def real(x):
+    """What the model says such a firm takes in: over the year, or by quarters."""
+    if "start" in x:  # those who pay already, and the net loss of them a month
+        a = {"price": x["price"], "stay": 1, "churn": 1 - (x["end"] / x["start"]) ** (1 / x["months"])}
+        ch = {"audience": x["start"], "contacts_month": x["start"], "conversion": 1}
+    else:
+        n = x.get("sold", 1000)
+        a, ch = {"price_once": x.get("price_once", 1), "ramp_months": x["ramp"]}, {"audience": 1e9, "contacts_month": n / x["months"], "conversion": 1}
+    a = {**dict.fromkeys(model.OWN, 0), **a, "channels": [{**dict.fromkeys(model.CHANNEL, 0), **ch}]}
+    flows = [m["flow"] for m in model.simulate(a, x["months"])]
+    return [sum(flows[i:i + 3]) for i in range(0, 12, 3)] if "quarters" in x else sum(flows)
 
 
 def quick(**change):
