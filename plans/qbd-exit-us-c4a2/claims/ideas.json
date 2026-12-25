@@ -42,14 +42,6 @@
   "grade": 4
  },
  {
-  "id": "cleanup-separate",
-  "text": "Чистку запущенных книг подрядчики обычно считают отдельно от месячной платы.",
-  "quote": "cleanup work is usually quoted separately",
-  "url": "https://asquaire.com/blog/white-label-bookkeeping-for-cpa-firms",
-  "publisher": "Asquaire",
-  "published": "2026-12"
- },
- {
   "id": "conv-price",
   "text": "Готовый перенос из Desktop в Online с проверкой CPA: от 399 долларов за файл.",
   "quote": "From $399 USD per file",
@@ -77,16 +69,6 @@
   "publisher": "ModLedger",
   "published": "2026-12",
   "value": 997,
-  "grade": 2
- },
- {
-  "id": "cleanup-8795",
-  "text": "Чистка книг за срок до шести месяцев с несколькими счетами у той же фирмы: 8795 долларов.",
-  "quote": "Many months of clean-up, with multiple accounts $ 8,795",
-  "url": "https://modledger.com/bookkeeping-services/",
-  "publisher": "ModLedger",
-  "published": "2026-12",
-  "value": 8795,
   "grade": 2
  },
  {
@@ -118,17 +100,6 @@
   "published": "2025-12",
   "value": 0.24,
   "grade": 5,
-  "scale": 0.01
- },
- {
-  "id": "desktop-revenue",
-  "text": "Выручка экосистемы Desktop у Intuit за финансовый 2026 год выросла на 6%.",
-  "quote": "Desktop ecosystem revenue grew 3 percent in Q4 and 6 percent for the full year.",
-  "url": "https://investors.intuit.com/_assets/_47c34c4bdc3a2daa838f135a69c13d29/intuit/db/946/10378/webcast_transcript/Q4+FY26+Earnings+Script.pdf",
-  "publisher": "Intuit",
-  "published": "2026-08",
-  "value": 0.06,
-  "grade": 1,
   "scale": 0.01
  },
  {
@@ -173,16 +144,6 @@
   "publisher": "Los Angeles QuickBooks Help",
   "published": "2026-09",
   "value": 270,
-  "grade": 3
- },
- {
-  "id": "view-only",
-  "text": "После конца подписки Desktop Plus файл 12 месяцев открывается только на просмотр и выгрузку.",
-  "quote": "you will have view-only access to your data for 12 months",
-  "url": "https://acbobooks.com/blog/quickbooks-desktop-file-after-subscription-ends/",
-  "publisher": "AcboBooks",
-  "published": "2026-10",
-  "value": 12,
   "grade": 3
  },
  {
@@ -232,47 +193,6 @@
   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=18.04.345",
   "publisher": "Washington State Legislature",
   "published": "2026-12"
- },
- {
-  "id": "mail-meeting",
-  "text": "Холодные письма фирмам: встреча в среднем с 1,1% адресатов.",
-  "quote": "Meeting booked rate < 0.3% 1.1% 2% 3.5%+",
-  "url": "https://www.revenueboost.net/blog/cold-email-statistics-2026",
-  "publisher": "Revenue Boost",
-  "published": "2026-04",
-  "value": 0.011,
-  "scale": 0.01,
-  "grade": 4
- },
- {
-  "id": "mail-meeting-low",
-  "text": "Другое исследование 28 400 адресатов: медиана 0,34% встреч.",
-  "quote": "0.34% Median meeting-booked rate",
-  "url": "https://visionary-marketing.co.uk/blog/b2b-cold-email-statistics-2026",
-  "publisher": "Visionary Marketing",
-  "published": "2026-04",
-  "value": 0.0034,
-  "scale": 0.01,
-  "grade": 4
- },
- {
-  "id": "proposal-20",
-  "text": "Из отправленных предложений принимают около 20% (все отрасли).",
-  "quote": "against an industry average close rate of roughly 20%",
-  "url": "https://www.hausadvisors.com/blog/agency-sales-statistics",
-  "publisher": "Haus Advisors",
-  "published": "2026-12",
-  "value": 0.2,
-  "scale": 0.01,
-  "grade": 4
- },
- {
-  "id": "mail-law",
-  "text": "Письма фирмам без согласия можно слать в США и Великобритании, пока адресат не откажется; в Германии, Канаде и Австралии нужно согласие.",
-  "quote": "B2B cold email is opt-out under CAN-SPAM, the UK's PECR, the CCPA, the LGPD and Singapore's PDPA: you can send until people object. Germany's UWG, CASL, POPIA and Australia's Spam Act need consent first",
-  "url": "https://ken.so/cold-email-laws",
-  "publisher": "Kenso",
-  "published": "2026-10"
  },
  {
   "id": "exchange-win",
@@ -383,5 +303,463 @@
   "value": 0.0539,
   "scale": 0.01,
   "grade": 3
+ },
+ {
+  "id": "upwork-bid",
+  "text": "Отклик на Upwork стоит в среднем 2,10 доллара (один исполнитель, три месяца).",
+  "quote": "14 × $0.15 = $2.10",
+  "url": "https://rabiem.com/insights/how-much-do-upwork-connects-cost/",
+  "publisher": "rabiem.com",
+  "published": "2026-12",
+  "value": 2.1,
+  "grade": 4
+ },
+ {
+  "id": "upwork-fee",
+  "text": "Upwork берёт с исполнителя от 0 до 15% оплаты по договору.",
+  "quote": "The fee ranges from 0% to 15% per contract",
+  "url": "https://support.upwork.com/hc/en-us/articles/211062538",
+  "publisher": "Upwork",
+  "published": "2026-12",
+  "value": 0.15,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "upwork-rs",
+  "text": "Upwork выводит деньги на счёт в банке Сербии: от 5 до 10 000 долларов за раз.",
+  "quote": "Serbia Minimum: $5 USD Limit: $10,000 USD",
+  "url": "https://support.upwork.com/hc/en-us/articles/211060578-What-are-the-fees-limits-and-timing-of-Direct-to-Local-Bank-payments",
+  "publisher": "Upwork",
+  "published": "2026-12"
+ },
+ {
+  "id": "desktop-active",
+  "text": "Действующих подписок QuickBooks Desktop Enterprise на 1 января 2026 года: 268 493. Это число Intuit в пересказе Imprest, страница Intuit в проверке не открылась. Pro и Premier в него не входят.",
+  "quote": "based on 268,493 active subscriptions on January 1, 2026",
+  "url": "https://imprest.ai/learn/is-quickbooks-desktop-being-discontinued",
+  "publisher": "Imprest",
+  "published": "2026-11",
+  "value": 268493,
+  "grade": 3,
+  "critical": true,
+  "confirmed_by": "desktop-list"
+ },
+ {
+  "id": "desktop-list",
+  "text": "Продавец списков насчитал 287 456 организаций с QuickBooks Desktop. Это весь мир и другой способ счёта; подтверждает порядок, а не само число.",
+  "quote": "287,456 verified organisations are running QuickBooks Desktop",
+  "url": "https://www.elpdata.com/app/quickbooks-desktop",
+  "publisher": "ELP Data",
+  "published": "2026-12",
+  "value": 287456,
+  "grade": 4
+ },
+ {
+  "id": "mail-accounting",
+  "text": "Холодные письма бухгалтерским фирмам США: 20 742 адресата, интерес у 0,35%.",
+  "quote": "Accounting, United States 20,742 60,578 0.35% 284",
+  "url": "https://newlead.io/research/cold-email-benchmarks-2026",
+  "publisher": "Newlead",
+  "published": "2026-10",
+  "value": 0.0035,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "mail-small",
+  "text": "Холодные письма фирмам до 10 человек: с интересом отвечают 0,48% адресатов.",
+  "quote": "Contacts at companies with 1 to 10 employees replied positively at 0.48%",
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "value": 0.0048,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "mail-positive",
+  "text": "В той же рассылке на 124 513 адресатов с интересом ответили 296.",
+  "quote": "Positive reply 296 0.24% 421",
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "value": 296,
+  "grade": 4
+ },
+ {
+  "id": "mail-booked",
+  "text": "Там же: из ответивших лично на звонок записались 98.",
+  "quote": "8.4% of the people who replied in person went on to book a call (98 of 1,169)",
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "value": 98,
+  "grade": 4
+ },
+ {
+  "id": "mail-paid",
+  "text": "Там же: купили 4,9% записавшихся на звонок, 7 из 143.",
+  "quote": "4.9% of booked calls had become paying customers by October 6, 2026 (7 of 143), one customer per 17,788 contacts emailed",
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "value": 0.049,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "mail-direct",
+  "text": "Там же: купили 0,006% всех адресатов, один из 17 788.",
+  "quote": "Became a paying customer 7 0.006% 17,788",
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "value": 6e-05,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "win-novice",
+  "text": "У новичков на Upwork наймом часто кончаются 2% откликов. Блог продавца программы для откликов, способ замера не назван.",
+  "quote": "At 2%, which is common for newer freelancers or those applying too late",
+  "url": "https://useoutbid.com/blog/upwork-connects-cost-per-proposal-2026",
+  "publisher": "Outbid",
+  "published": "2026-03",
+  "value": 0.02,
+  "scale": 0.01,
+  "grade": 6
+ },
+ {
+  "id": "win-hourly",
+  "text": "Найм на один отклик на Upwork: 3,03% у заказов с твёрдой ценой, 1,18% у почасовых (все отрасли, исполнители с любым стажем).",
+  "quote": "Wins per proposal 3.03% 1.18%",
+  "url": "https://uphunt.io/blog/upwork-hourly-vs-fixed-price-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-09",
+  "value": 0.0118,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "posts-qb-90",
+  "text": "Заказов на Upwork с навыком QuickBooks за 90 дней (15 марта – 13 июня 2026): 2328. Версия программы не выделена.",
+  "quote": "Intuit QuickBooks (2,328)",
+  "url": "https://upalerts.app/blog/high-paying-accounting-skills-upwork",
+  "publisher": "UpAlerts",
+  "published": "2026-06",
+  "value": 2328,
+  "grade": 3
+ },
+ {
+  "id": "posts-qb-30",
+  "text": "Другой подсчёт за 30 дней: 198 заказов с навыком QuickBooks. Описаны как работа в Online, Desktop не назван.",
+  "quote": "QuickBooks 198 Bookkeeping, cleanup, setup and migration in QuickBooks Online",
+  "url": "https://tryvibeworker.com/blog/freelance-finance-accounting-jobs-upwork",
+  "publisher": "Vibeworker",
+  "published": "2026-10",
+  "value": 198,
+  "grade": 3
+ },
+ {
+  "id": "posts-us-only",
+  "text": "Только для исполнителей из США открыты 15,8% заказов по бухгалтерии и консалтингу.",
+  "quote": "Accounting & Consulting: 15.8%",
+  "url": "https://uphunt.io/blog/upwork-us-only-jobs-2026-data",
+  "publisher": "UpHunt",
+  "published": "2026-10",
+  "value": 0.158,
+  "scale": 0.01,
+  "grade": 3
+ },
+ {
+  "id": "price-hour",
+  "text": "Медиана ставки в заказах с QuickBooks на Upwork: 15 долларов в час.",
+  "quote": "all pay a $15 median",
+  "url": "https://upalerts.app/blog/high-paying-accounting-skills-upwork",
+  "publisher": "UpAlerts",
+  "published": "2026-06",
+  "value": 15,
+  "grade": 3
+ },
+ {
+  "id": "price-fixed",
+  "text": "Заказы по финансам и учёту с твёрдой ценой: медиана 123,5 доллара, верхняя четверть от 350.",
+  "quote": "Fixed-price jobs had a median of $123.50, with the top quarter at $350 or more",
+  "url": "https://tryvibeworker.com/blog/freelance-finance-accounting-jobs-upwork",
+  "publisher": "Vibeworker",
+  "published": "2026-10",
+  "value": 123.5,
+  "grade": 3
+ },
+ {
+  "id": "cleanup-freelance",
+  "text": "Чистка на 20 часов у недорогого фрилансера из США: 300–500 долларов.",
+  "quote": "$300–$500 with a mid-tier US freelancer",
+  "url": "https://zedtreeo.com/blog/quickbooks-cleanup-cost",
+  "publisher": "Zedtreeo",
+  "published": "2026-11",
+  "value": 300,
+  "grade": 4
+ },
+ {
+  "id": "cleanup-hours",
+  "text": "Обычная чистка с восстановлением записей занимает от 10 до 40 часов и больше.",
+  "quote": "A typical catch-up bookkeeping project requires roughly 10 to 40+ hours of dedicated review work",
+  "url": "https://www.haraccounting.com/post/how-long-does-a-quickbooks-cleanup-take",
+  "publisher": "HAR Accounting",
+  "published": "2026-12",
+  "value": 10,
+  "grade": 4
+ },
+ {
+  "id": "retainer-advice",
+  "text": "Чистку и потом месячное ведение советуют продавать, но доли согласившихся источник не даёт.",
+  "quote": "Offer a cleanup, then a monthly retainer",
+  "url": "https://tryvibeworker.com/blog/freelance-finance-accounting-jobs-upwork",
+  "publisher": "Vibeworker",
+  "published": "2026-10"
+ },
+ {
+  "id": "keep-firm",
+  "text": "Одна фирма ведения, около 150 клиентов: через 12 месяцев остаются 80%.",
+  "quote": "80% are still with us after 12 months",
+  "url": "https://catchingnumbers.com/blog/small-business-bookkeeping-statistics/",
+  "publisher": "Catching Numbers",
+  "published": "2026-12",
+  "value": 0.8,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "keep-norm",
+  "text": "Фирмы ведения в среднем удерживают за год 65–75% клиентов.",
+  "quote": "Bookkeeping Firms 65% to 75% 88% to 94%",
+  "url": "https://smartfirm.io/faq/good-client-retention-rate-accounting-firm/",
+  "publisher": "SmartFirm",
+  "published": "2026-12",
+  "value": 0.65,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "upwork-fee-fixed",
+  "text": "Комиссия Upwork берётся с дохода по договору, её доля до конца договора не меняется. Значит, она идёт и с месячных платежей.",
+  "quote": "the fee is fixed and won’t change",
+  "url": "https://support.upwork.com/hc/en-us/articles/211062538",
+  "publisher": "Upwork",
+  "published": "2026-12"
+ },
+ {
+  "id": "upwork-exit",
+  "text": "Чтобы платить исполнителю мимо Upwork, клиент платит бирже 13,5% от ставки за 2080 часов.",
+  "quote": "Conversion Fee = 13.5% of (hourly rate x 2,080 hours)",
+  "url": "https://digitaldialogue.pk/blogs/freelancing/take-upwork-client-off-upwork",
+  "publisher": "Digital Dialogue",
+  "published": "2026-11",
+  "value": 0.135,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "no-certificate",
+  "text": "Для большей части заказов на ведение учёта сертификат не нужен, но помогает выделиться.",
+  "quote": "Not for most bookkeeping work, though a QuickBooks or Xero certification helps you stand out",
+  "url": "https://tryvibeworker.com/blog/freelance-finance-accounting-jobs-upwork",
+  "publisher": "Vibeworker",
+  "published": "2026-10"
+ },
+ {
+  "id": "glba-who",
+  "text": "Финансовой организацией по правилу FTC назван бухгалтер, который составляет налоговые декларации. Ведение учёта без деклараций в примере не названо.",
+  "quote": "An accountant or other tax preparation service that is in the business of completing income tax returns is a financial institution",
+  "url": "https://www.law.cornell.edu/cfr/text/16/314.2",
+  "publisher": "Legal Information Institute, Cornell",
+  "published": "2026-12"
+ },
+ {
+  "id": "glba-small",
+  "text": "Часть требований того же правила не касается тех, у кого сведения меньше чем о 5000 потребителей.",
+  "quote": "do not apply to financial institutions that maintain customer information concerning fewer than five thousand consumers",
+  "url": "https://www.law.cornell.edu/cfr/text/16/314.6",
+  "publisher": "Legal Information Institute, Cornell",
+  "published": "2026-12"
+ },
+ {
+  "id": "data-countries",
+  "text": "Правило США о передаче массовых личных данных называет шесть стран: Китай, Кубу, Иран, Северную Корею, Россию и Венесуэлу. Сербии среди них нет.",
+  "quote": "(1) China ; (2) Cuba ; (3) Iran ; (4) North Korea ; (5) Russia ; and (6) Venezuela",
+  "url": "https://www.law.cornell.edu/cfr/text/28/202.601",
+  "publisher": "Legal Information Institute, Cornell",
+  "published": "2026-12"
+ },
+ {
+  "id": "eula-user",
+  "text": "Условия Intuit для Desktop: владелец лицензии может дать доступ к своим данным другому лицу, например бухгалтеру.",
+  "quote": "(e.g., your accountant or trusted financial advisor, etc.) who you designate or authorize to access and/or modify your Software data on your behalf",
+  "url": "https://www.intuit.com/legal/terms/en-us/quickbooks/desktop-payroll-2024/",
+  "publisher": "Intuit",
+  "published": "2026-12"
+ },
+ {
+  "id": "eula-hosting",
+  "text": "Те же условия запрещают размещать программу на сервисе удалённых рабочих столов или хостинге.",
+  "quote": "make the Platform available on any file-sharing, virtual desktop or application hosting service",
+  "url": "https://www.intuit.com/legal/terms/en-us/quickbooks/desktop-payroll-2024/",
+  "publisher": "Intuit",
+  "published": "2026-12"
+ },
+ {
+  "id": "trial-30",
+  "text": "Пробная версия Accountant открывает файл Desktop без подписки 30 дней, один раз на компьютер. Условия написаны для бухгалтеров, которые работают с клиентами.",
+  "quote": "30 days is firm. No extensions, no second trials on the same machine.",
+  "url": "https://www.sealedledger.com/html/guides/open-qbb-without-quickbooks.html",
+  "publisher": "SealedLedger",
+  "published": "2026-05"
+ },
+ {
+  "id": "seo-visit",
+  "text": "На сайте бухгалтерской фирмы заявку оставляют 2,6–2,7% посетителей из поиска.",
+  "quote": "Organic search visitors from SEO convert at about 2.6% to 2.7%",
+  "url": "https://www.progeektech.com/post/realistic-website-conversion-rate-accounting-firm-2026",
+  "publisher": "ProGeekTech",
+  "published": "2026-08",
+  "value": 0.026,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "seo-close",
+  "text": "Из заявок, пришедших из поиска, покупают 14,6%.",
+  "quote": "SEO and organic convert at about 14.6%",
+  "url": "https://www.webtonic.io/blog/tax-accounting-marketing-attribution-statistics",
+  "publisher": "Webtonic",
+  "published": "2026-10",
+  "value": 0.146,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "xero-conv",
+  "text": "Перенос файла Desktop в Xero у конвертера: 200–500 долларов.",
+  "quote": "$200-$500 per file for QuickBooks Desktop to Xero conversion",
+  "url": "https://costbench.com/software/accounting/xero/",
+  "publisher": "Costbench",
+  "published": "2026-12",
+  "value": 200,
+  "grade": 4
+ },
+ {
+  "id": "fathom-price",
+  "text": "Программа отчётов Fathom читает и Desktop: 59 долларов в месяц за компанию.",
+  "quote": "US$59/company/mo QBO, QBD, Xero, MYOB",
+  "url": "https://accountingtechstack.com/best/quickbooks-apps/",
+  "publisher": "Accounting Tech Stack",
+  "published": "2026-11",
+  "value": 59,
+  "grade": 4
+ },
+ {
+  "id": "support-4h",
+  "text": "Консультант по QuickBooks продаёт поддержку: 4 часа за 460 долларов.",
+  "quote": "consists of a total of 4 hours for a cost of $460.00",
+  "url": "https://consulting4qb.com/for-current-clients/",
+  "publisher": "Consulting4QB",
+  "published": "2026-12",
+  "value": 460,
+  "grade": 2
+ },
+ {
+  "id": "win-fixed",
+  "text": "Там же: у заказов с твёрдой ценой наймом кончаются 3,03% откликов.",
+  "quote": "Wins per proposal 3.03% 1.18%",
+  "url": "https://uphunt.io/blog/upwork-hourly-vs-fixed-price-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-09",
+  "value": 0.0303,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "visit-software",
+  "text": "Разработка программ: 1,1% посетителей сайта оставляют заявку или делают другое нужное действие. Среднее по клиентам SEO-фирмы.",
+  "quote": "Software Development 1.1%",
+  "url": "https://firstpagesage.com/reports/b2b-conversion-rates-by-industry-fc/",
+  "publisher": "First Page Sage",
+  "published": "2025-09",
+  "value": 0.011,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "site-pages",
+  "text": "У сайта, где в поиске 10–50 страниц, 97 переходов из Google в месяц (медиана, 87 037 сайтов всех отраслей, данные Search Console). Среднее 1161: его тянут вверх немногие большие.",
+  "quote": "10-50 97 1,161 87,037",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "archive_url": "https://web.archive.org/web/20260811140852/https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 97,
+  "grade": 4
+ },
+ {
+  "id": "site-new",
+  "text": "Там же: у сайта с весом ссылок 0–10 из 100 медиана 9 переходов в месяц (165 663 сайта).",
+  "quote": "0-10 9 225 165,663",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "archive_url": "https://web.archive.org/web/20260811140852/https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 9,
+  "grade": 4
+ },
+ {
+  "id": "posts-qb-72",
+  "text": "Заказов на Upwork с навыком QuickBooks за 72 дня (14 сентября – 24 ноября 2026): 1388. Desktop отдельной строки не имеет.",
+  "quote": "Intuit QuickBooks,1388",
+  "url": "https://raw.githubusercontent.com/droopboop/upwork-jobs-data/v2026.11/data/rates-by-skill.csv",
+  "publisher": "flconsole",
+  "published": "2026-11",
+  "value": 1388,
+  "grade": 3
+ },
+ {
+  "id": "posts-qb-fixed",
+  "text": "Строка той же таблицы целиком: из 1388 заказов с QuickBooks у 356 твёрдая цена (столбец fixed_n), медиана почасовой ставки 15 долларов.",
+  "quote": "Intuit QuickBooks,1388,19.3,650,10,15,20,356,20,60,250,0.6607,0.7976",
+  "url": "https://raw.githubusercontent.com/droopboop/upwork-jobs-data/v2026.11/data/rates-by-skill.csv",
+  "publisher": "flconsole",
+  "published": "2026-11"
+ },
+ {
+  "id": "posts-qb-online",
+  "text": "Там же: с навыком QuickBooks Online 697 заказов.",
+  "quote": "QuickBooks Online,697",
+  "url": "https://raw.githubusercontent.com/droopboop/upwork-jobs-data/v2026.11/data/rates-by-skill.csv",
+  "publisher": "flconsole",
+  "published": "2026-11",
+  "value": 697,
+  "grade": 3
+ },
+ {
+  "id": "stay-seller",
+  "text": "Продавец списков пишет, что после чистки на ведение остаются 60–70% клиентов. Ни источника, ни замера нет, в расчёт не взято.",
+  "quote": "60–70% of cleanup clients convert to monthly bookkeeping",
+  "url": "https://www.kokoquest.com/resources/b2b-services/bookkeeping-lead-generation",
+  "publisher": "KokoQuest",
+  "published": "2026-12",
+  "value": 0.6,
+  "scale": 0.01,
+  "grade": 6
+ },
+ {
+  "id": "practice-price",
+  "text": "Малые бухгалтерские и налоговые практики в 2021–2025 годах продавали за 1,02 годовой выручки (медиана сделок BizBuySell).",
+  "quote": "1.02× gross revenue BizBuySell accounting & tax practices sold 2021–2025",
+  "url": "https://accounting8.com/guides/accounting-practice-valuation/",
+  "publisher": "accounting8",
+  "published": "2026-12",
+  "value": 1.02,
+  "grade": 4
  }
 ]
