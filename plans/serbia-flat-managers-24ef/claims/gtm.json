@@ -1,0 +1,158 @@
+[
+ {
+  "id": "field-sit",
+  "text": "Полевые визиты без приглашения, один продавец за две недели: из 19 заходов шесть разговоров с тем, кто решает, и три встречи. Пример выбрал сам продавец обучения; за один день у его учеников бывало и 7 из 10.",
+  "quote": "19 stops → 6 sits → 3 meetings (across two weeks)",
+  "url": "https://modernsalestraining.com/blog/cold-calling/does-cold-calling-still-work/",
+  "publisher": "Modern Sales Training",
+  "published": "2026-05",
+  "value": 6,
+  "grade": 5
+ },
+ {
+  "id": "talk-meeting",
+  "text": "Уборка для бизнеса, Техас, звонки управляющим недвижимостью и владельцам: из 2015 разговоров с тем, кто решает, назначили 129 встреч, это 6,4%. Считал продавец звонков.",
+  "quote": "11,193 calls produced 2,015 decision-maker conversations and 129 qualified sales appointments",
+  "url": "https://leadsatscale.com/portfolio/commercial-cleaning-b2b-appointments-case-study",
+  "publisher": "Leads at Scale",
+  "published": "2026-12",
+  "value": 129,
+  "grade": 4
+ },
+ {
+  "id": "meeting-show",
+  "text": "На назначенную встречу приходят в среднем 70–80%.",
+  "quote": "Meeting attendance rate 70–80% 85–90% 90%+",
+  "url": "https://updately.ai/blog/cost-per-meeting-benchmarks-2026",
+  "publisher": "Updately, по отчёту ORRJO",
+  "published": "2026-11",
+  "value": 0.7,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "meeting-contract",
+  "text": "Уборка для бизнеса, США: из проведённых осмотров договором кончаются 15–30%. Это вывод автора из чужих примеров, общего замера, по его словам, нет.",
+  "quote": "15% to 30% of walkthroughs become signed contracts",
+  "url": "https://www.acquisity.ai/guides/commercial-cleaning-contracts",
+  "publisher": "Acquisity",
+  "published": "2026-11",
+  "value": 0.15,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "mail-meetings",
+  "text": "Рассылка одной уборочной фирмы, США: из 14 ответивших с интересом семь дошли до осмотра. Из всех 313 ответов это 2,2%.",
+  "quote": "12,035 Emails sent 313 Replies 14 Interested 7 Walkthroughs 2 Contracts",
+  "url": "https://www.acquisity.ai/guides/commercial-cleaning-contracts",
+  "publisher": "Acquisity",
+  "published": "2026-11",
+  "value": 7,
+  "grade": 5
+ },
+ {
+  "id": "letter-answer",
+  "text": "На бумажное письмо незнакомым отвечают в среднем 0,9% (JICMAIL, Британия, 2025 год, все отрасли).",
+  "quote": "0.9% average response rate, cold direct mail",
+  "url": "https://yotru.com/blog/b2b-direct-mail-statistics",
+  "publisher": "Yotru, по данным JICMAIL",
+  "published": "2026-10",
+  "value": 0.009,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "letter-warm",
+  "text": "На бумажное письмо от знакомой фирмы отвечают в среднем 7,2% (тот же замер).",
+  "quote": "7.2% average response rate, warm direct mail",
+  "url": "https://yotru.com/blog/b2b-direct-mail-statistics",
+  "publisher": "Yotru, по данным JICMAIL",
+  "published": "2026-10",
+  "value": 0.072,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "letter-post",
+  "text": "Письмо до 20 граммов по Сербии: 67 динаров, цена с декабря 2025 года.",
+  "quote": "cena za prenos neregistrovanog pisma mase do 20 g iznosi 67 dinara",
+  "url": "https://zrenjaninski.com/ekonomija/poskupljuju-usluge-poste-srbije-objavljene-nove-cene/",
+  "publisher": "Zrenjaninski",
+  "published": "2025-12",
+  "value": 67,
+  "grade": 3
+ },
+ {
+  "id": "print-price",
+  "text": "Белградская печать: цветная страница А4 36 динаров с НДС, если страниц до 20.",
+  "quote": "KOLOR ŠTAMPA A4 Jednostrano Strane Dvostrano 36,00 1-20 33,60",
+  "url": "https://printstop.rs/digitalna-stampa/",
+  "publisher": "Print Stop",
+  "published": "2026-10",
+  "value": 36,
+  "grade": 2
+ },
+ {
+  "id": "fuel-price",
+  "text": "Наибольшая цена бензина в Сербии с 18 по 25 декабря 2026 года: 190 динаров за литр.",
+  "quote": "a benzin evropremijum BMB 95 najviše 190 dinara po litru",
+  "url": "https://srpske.rs/vesti/ekonomija/2026/12/18/gorivo-do-25-decembra-benzin-190-dizel-227-dinara",
+  "publisher": "Srpske.rs",
+  "published": "2026-12",
+  "value": 190,
+  "grade": 3
+ },
+ {
+  "id": "software-users",
+  "text": "Программа для управителей e-Upravnik: больше 200 управителей. Это слова самой программы; сколько из них платят и сколько это фирм, не сказано.",
+  "quote": "zajedno sa preko 200 upravnika iz cele Srbije",
+  "url": "https://e-upravnik.rs/zadovoljan-upravnik",
+  "publisher": "e-Upravnik",
+  "published": "2026-12",
+  "value": 200,
+  "grade": 4
+ },
+ {
+  "id": "software-users-two",
+  "text": "Программа ZgradaHub: больше 100 управителей, тоже слова самой программы.",
+  "quote": "Koristi 100+ upravnika u Srbiji",
+  "url": "https://zgradahub.rs/",
+  "publisher": "ZgradaHub",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 4
+ },
+ {
+  "id": "partner-active",
+  "text": "Из партнёров по рекомендациям хотя бы одну заявку приносят 30–50%.",
+  "quote": "Referral partners 30%–50% Lower friction to first activity (submitting a lead vs. closing a deal)",
+  "url": "https://www.unifyr.com/atlas/activation-rate",
+  "publisher": "Unifyr",
+  "published": "2026-12",
+  "value": 0.3,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "partner-close",
+  "text": "Из заявок от платных партнёров клиентами становятся 8–15%. Речь о программах, не об услугах для управителей.",
+  "quote": "Partner-sourced leads 8–15%.",
+  "url": "https://meetcatcher.com/knowledge-base/what-is-a-good-conversion-rate-for-saas-referral-leads",
+  "publisher": "Meetcatcher",
+  "published": "2026-12",
+  "value": 0.08,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "association-firms",
+  "text": "Объединение фирм, которые управляют домами и обслуживают их: 23 фирмы в октябре 2017 года. Свежего числа не нашли.",
+  "quote": "Udruženje broji 23 kompanije koje se bave poslovima upravljanja i održavanja zgrada",
+  "url": "https://nuns.rs/kako-obezbediti-kvalitetno-profesionalno-upravljanje-zgradama/",
+  "publisher": "NUNS",
+  "published": "2017-10",
+  "value": 23,
+  "grade": 4
+ }
+]
