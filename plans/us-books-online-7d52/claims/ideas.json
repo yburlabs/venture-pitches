@@ -1,0 +1,899 @@
+[
+ {
+  "id": "offshore-client",
+  "text": "Офшорный подрядчик берёт за ведение одного клиента фирмы 150–500 долларов в месяц.",
+  "quote": "Offshore per-client (India) $150 to $500 per client/month",
+  "url": "https://kmkventures.com/white-label-bookkeeping/",
+  "publisher": "KMK Ventures",
+  "published": "2026-12",
+  "value": 150,
+  "grade": 4
+ },
+ {
+  "id": "client-hours",
+  "text": "Обычный клиент требует у бухгалтера 4–6 часов в месяц (расчёт автора, не опрос).",
+  "quote": "A typical straightforward client costs 4 to 6 hours a month",
+  "url": "https://growthy.com/blog/how-many-clients-can-one-bookkeeper-handle",
+  "publisher": "Growthy",
+  "published": "2026-12",
+  "value": 6,
+  "grade": 6
+ },
+ {
+  "id": "cleanup-hours",
+  "text": "Обычная чистка с восстановлением записей занимает от 10 до 40 часов и больше.",
+  "quote": "A typical catch-up bookkeeping project requires roughly 10 to 40+ hours of dedicated review work",
+  "url": "https://www.haraccounting.com/post/how-long-does-a-quickbooks-cleanup-take",
+  "publisher": "HAR Accounting",
+  "published": "2026-12",
+  "value": 10,
+  "grade": 4
+ },
+ {
+  "id": "tax-consent",
+  "text": "Чтобы передать сведения налоговой декларации сотруднику за пределами США, налоговому составителю нужно предварительное согласие клиента (26 CFR 301.7216-2).",
+  "quote": "is located outside of the United States or any territory or possession of the United States, the taxpayer 's consent",
+  "url": "https://www.law.cornell.edu/cfr/text/26/301.7216-2",
+  "publisher": "Legal Information Institute, Cornell",
+  "published": "2026-12"
+ },
+ {
+  "id": "safeguards",
+  "text": "FTC Safeguards Rule: фирма обязана выбирать подрядчиков, способных защищать данные клиентов, и требовать этого договором (16 CFR 314.4(f)).",
+  "quote": "Taking reasonable steps to select and retain service providers that are capable of maintaining appropriate safeguards",
+  "url": "https://www.law.cornell.edu/cfr/text/16/314.4",
+  "publisher": "Legal Information Institute, Cornell",
+  "published": "2026-12"
+ },
+ {
+  "id": "state-license",
+  "text": "В штате Вашингтон ведение учёта разрешено и без лицензии CPA, если не выпускать заключений (RCW 18.04.345, действующий закон).",
+  "quote": "Nothing in this chapter prohibits any person or firm composed of persons not holding a license under this chapter from offering or rendering to the public bookkeeping, accounting, tax services",
+  "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=18.04.345",
+  "publisher": "Washington State Legislature",
+  "published": "2026-12"
+ },
+ {
+  "id": "exchange-win",
+  "text": "Новичок на бирже выигрывает меньше одного отклика из двадцати.",
+  "quote": "under 1 in 20 proposals for new freelancers with unproven profiles",
+  "url": "https://bidcrafter.co/guides/upwork-win-rate-benchmarks",
+  "publisher": "BidCrafter",
+  "published": "2026-07",
+  "value": 20,
+  "grade": 4
+ },
+ {
+  "id": "rs-base",
+  "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 57172,
+  "grade": 2
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "hosting-price",
+  "text": "Малый сервер: от 4 долларов в месяц.",
+  "quote": "Droplets Starting at $4 /month",
+  "url": "https://www.digitalocean.com/pricing",
+  "publisher": "DigitalOcean",
+  "published": "2026-12",
+  "value": 4,
+  "grade": 2
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "rate-usd",
+  "text": "Курс на 23.12.2026: 1 доллар это 110,3209 динара.",
+  "quote": "USD 840 САД 1 110,3209",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 110.3209,
+  "grade": 1
+ },
+ {
+  "id": "paypal-rs",
+  "text": "PayPal по своей документации работает в Сербии: получать и выводить деньги можно.",
+  "quote": "Serbia Send, receive, and withdraw RS",
+  "url": "https://developer.paypal.com/docs/payouts/standard/reference/country-feature/",
+  "publisher": "PayPal",
+  "published": "2026-12"
+ },
+ {
+  "id": "paypal-fee",
+  "text": "Комиссия PayPal за платёж от покупателя вне Европы: 5,39% (плюс фиксированная часть).",
+  "quote": "PayPal charges 5.39 percent to receive payments from buyers outside Europe",
+  "url": "https://alidropship.com/ai-dropshipping-in-serbia/",
+  "publisher": "AliDropship",
+  "published": "2026-09",
+  "value": 0.0539,
+  "scale": 0.01,
+  "grade": 3
+ },
+ {
+  "id": "upwork-bid",
+  "text": "Отклик на Upwork стоит в среднем 2,10 доллара (один исполнитель, три месяца).",
+  "quote": "14 × $0.15 = $2.10",
+  "url": "https://rabiem.com/insights/how-much-do-upwork-connects-cost/",
+  "publisher": "rabiem.com",
+  "published": "2026-12",
+  "value": 2.1,
+  "grade": 4
+ },
+ {
+  "id": "upwork-fee",
+  "text": "Upwork берёт с исполнителя от 0 до 15% оплаты по договору.",
+  "quote": "The fee ranges from 0% to 15% per contract",
+  "url": "https://support.upwork.com/hc/en-us/articles/211062538",
+  "publisher": "Upwork",
+  "published": "2026-12",
+  "value": 0.15,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "upwork-rs",
+  "text": "Upwork выводит деньги на счёт в банке Сербии: от 5 до 10 000 долларов за раз.",
+  "quote": "Serbia Minimum: $5 USD Limit: $10,000 USD",
+  "url": "https://support.upwork.com/hc/en-us/articles/211060578-What-are-the-fees-limits-and-timing-of-Direct-to-Local-Bank-payments",
+  "publisher": "Upwork",
+  "published": "2026-12"
+ },
+ {
+  "id": "upwork-fee-fixed",
+  "text": "Комиссия Upwork берётся с дохода по договору, её доля до конца договора не меняется. Значит, она идёт и с месячных платежей.",
+  "quote": "the fee is fixed and won’t change",
+  "url": "https://support.upwork.com/hc/en-us/articles/211062538",
+  "publisher": "Upwork",
+  "published": "2026-12"
+ },
+ {
+  "id": "upwork-exit",
+  "text": "Чтобы платить исполнителю мимо Upwork, клиент платит бирже 13,5% от ставки за 2080 часов.",
+  "quote": "Conversion Fee = 13.5% of (hourly rate x 2,080 hours)",
+  "url": "https://digitaldialogue.pk/blogs/freelancing/take-upwork-client-off-upwork",
+  "publisher": "Digital Dialogue",
+  "published": "2026-11",
+  "value": 0.135,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "mail-accounting",
+  "text": "Холодные письма бухгалтерским фирмам США: 20 742 адресата, интерес у 0,35%.",
+  "quote": "Accounting, United States 20,742 60,578 0.35% 284",
+  "url": "https://newlead.io/research/cold-email-benchmarks-2026",
+  "publisher": "Newlead",
+  "published": "2026-10",
+  "value": 0.0035,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "mail-booked",
+  "text": "Там же: из ответивших лично на звонок записались 98.",
+  "quote": "8.4% of the people who replied in person went on to book a call (98 of 1,169)",
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "value": 98,
+  "grade": 4
+ },
+ {
+  "id": "mail-positive",
+  "text": "В той же рассылке на 124 513 адресатов с интересом ответили 296.",
+  "quote": "Positive reply 296 0.24% 421",
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "value": 296,
+  "grade": 4
+ },
+ {
+  "id": "mail-paid",
+  "text": "Там же: купили 4,9% записавшихся на звонок, 7 из 143.",
+  "quote": "4.9% of booked calls had become paying customers by October 6, 2026 (7 of 143), one customer per 17,788 contacts emailed",
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "value": 0.049,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "mail-small",
+  "text": "Холодные письма фирмам до 10 человек: с интересом отвечают 0,48% адресатов.",
+  "quote": "Contacts at companies with 1 to 10 employees replied positively at 0.48%",
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "value": 0.0048,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "win-hourly",
+  "text": "Найм на один отклик на Upwork: 3,03% у заказов с твёрдой ценой, 1,18% у почасовых (все отрасли, исполнители с любым стажем).",
+  "quote": "Wins per proposal 3.03% 1.18%",
+  "url": "https://uphunt.io/blog/upwork-hourly-vs-fixed-price-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-09",
+  "value": 0.0118,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "win-fixed",
+  "text": "Там же: у заказов с твёрдой ценой наймом кончаются 3,03% откликов.",
+  "quote": "Wins per proposal 3.03% 1.18%",
+  "url": "https://uphunt.io/blog/upwork-hourly-vs-fixed-price-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-09",
+  "value": 0.0303,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "win-novice",
+  "text": "У новичков на Upwork наймом часто кончаются 2% откликов. Блог продавца программы для откликов, способ замера не назван.",
+  "quote": "At 2%, which is common for newer freelancers or those applying too late",
+  "url": "https://useoutbid.com/blog/upwork-connects-cost-per-proposal-2026",
+  "publisher": "Outbid",
+  "published": "2026-03",
+  "value": 0.02,
+  "scale": 0.01,
+  "grade": 6
+ },
+ {
+  "id": "posts-qb-online",
+  "text": "Открытые данные Upwork за 72 дня: с навыком QuickBooks Online 697 заказов.",
+  "quote": "QuickBooks Online,697",
+  "url": "https://raw.githubusercontent.com/droopboop/upwork-jobs-data/v2026.11/data/rates-by-skill.csv",
+  "publisher": "flconsole",
+  "published": "2026-11",
+  "value": 697,
+  "grade": 3
+ },
+ {
+  "id": "posts-us-only",
+  "text": "Только для исполнителей из США открыты 15,8% заказов по бухгалтерии и консалтингу.",
+  "quote": "Accounting & Consulting: 15.8%",
+  "url": "https://uphunt.io/blog/upwork-us-only-jobs-2026-data",
+  "publisher": "UpHunt",
+  "published": "2026-10",
+  "value": 0.158,
+  "scale": 0.01,
+  "grade": 3
+ },
+ {
+  "id": "price-hour",
+  "text": "Медиана ставки в заказах с QuickBooks на Upwork: 15 долларов в час.",
+  "quote": "all pay a $15 median",
+  "url": "https://upalerts.app/blog/high-paying-accounting-skills-upwork",
+  "publisher": "UpAlerts",
+  "published": "2026-06",
+  "value": 15,
+  "grade": 3
+ },
+ {
+  "id": "stay-seller",
+  "text": "Продавец списков пишет, что после чистки на ведение остаются 60–70% клиентов. Ни источника, ни замера нет, в расчёт не взято.",
+  "quote": "60–70% of cleanup clients convert to monthly bookkeeping",
+  "url": "https://www.kokoquest.com/resources/b2b-services/bookkeeping-lead-generation",
+  "publisher": "KokoQuest",
+  "published": "2026-12",
+  "value": 0.6,
+  "scale": 0.01,
+  "grade": 6
+ },
+ {
+  "id": "keep-firm",
+  "text": "Одна фирма ведения, около 150 клиентов: через 12 месяцев остаются 80%.",
+  "quote": "80% are still with us after 12 months",
+  "url": "https://catchingnumbers.com/blog/small-business-bookkeeping-statistics/",
+  "publisher": "Catching Numbers",
+  "published": "2026-12",
+  "value": 0.8,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "keep-norm",
+  "text": "Фирмы ведения в среднем удерживают за год 65–75% клиентов.",
+  "quote": "Bookkeeping Firms 65% to 75% 88% to 94%",
+  "url": "https://smartfirm.io/faq/good-client-retention-rate-accounting-firm/",
+  "publisher": "SmartFirm",
+  "published": "2026-12",
+  "value": 0.65,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "no-certificate",
+  "text": "Для большей части заказов на ведение учёта сертификат не нужен, но помогает выделиться.",
+  "quote": "Not for most bookkeeping work, though a QuickBooks or Xero certification helps you stand out",
+  "url": "https://tryvibeworker.com/blog/freelance-finance-accounting-jobs-upwork",
+  "publisher": "Vibeworker",
+  "published": "2026-10"
+ },
+ {
+  "id": "proadvisor",
+  "text": "Программа Intuit ProAdvisor открыта только постоянно живущим в США, Канаде, Великобритании и Австралии.",
+  "quote": "The Program is open only to legal residents of the country supporting the applicable Program",
+  "url": "https://www.intuit.com/legal/terms/en-global/quickbooks/proadvisor/",
+  "publisher": "Intuit",
+  "published": "2026-12"
+ },
+ {
+  "id": "glba-who",
+  "text": "Финансовой организацией по правилу FTC назван бухгалтер, который составляет налоговые декларации. Ведение учёта без деклараций в примере не названо.",
+  "quote": "An accountant or other tax preparation service that is in the business of completing income tax returns is a financial institution",
+  "url": "https://www.law.cornell.edu/cfr/text/16/314.2",
+  "publisher": "Legal Information Institute, Cornell",
+  "published": "2026-12"
+ },
+ {
+  "id": "glba-small",
+  "text": "Часть требований того же правила не касается тех, у кого сведения меньше чем о 5000 потребителей.",
+  "quote": "do not apply to financial institutions that maintain customer information concerning fewer than five thousand consumers",
+  "url": "https://www.law.cornell.edu/cfr/text/16/314.6",
+  "publisher": "Legal Information Institute, Cornell",
+  "published": "2026-12"
+ },
+ {
+  "id": "data-countries",
+  "text": "Правило США о передаче массовых личных данных называет шесть стран: Китай, Кубу, Иран, Северную Корею, Россию и Венесуэлу. Сербии среди них нет.",
+  "quote": "(1) China ; (2) Cuba ; (3) Iran ; (4) North Korea ; (5) Russia ; and (6) Venezuela",
+  "url": "https://www.law.cornell.edu/cfr/text/28/202.601",
+  "publisher": "Legal Information Institute, Cornell",
+  "published": "2026-12"
+ },
+ {
+  "id": "seo-visit",
+  "text": "На сайте бухгалтерской фирмы заявку оставляют 2,6–2,7% посетителей из поиска.",
+  "quote": "Organic search visitors from SEO convert at about 2.6% to 2.7%",
+  "url": "https://www.progeektech.com/post/realistic-website-conversion-rate-accounting-firm-2026",
+  "publisher": "ProGeekTech",
+  "published": "2026-08",
+  "value": 0.026,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "site-pages",
+  "text": "У сайта, где в поиске 10–50 страниц, 97 переходов из Google в месяц (медиана, 87 037 сайтов всех отраслей, данные Search Console). Среднее 1161: его тянут вверх немногие большие.",
+  "quote": "10-50 97 1,161 87,037",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "archive_url": "https://web.archive.org/web/20260811140852/https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 97,
+  "grade": 4
+ },
+ {
+  "id": "site-new",
+  "text": "Там же: у сайта с весом ссылок 0–10 из 100 медиана 9 переходов в месяц (165 663 сайта).",
+  "quote": "0-10 9 225 165,663",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "archive_url": "https://web.archive.org/web/20260811140852/https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 9,
+  "grade": 4
+ },
+ {
+  "id": "cleanup-freelance",
+  "text": "Чистка на 20 часов у недорогого фрилансера из США: 300–500 долларов.",
+  "quote": "$300–$500 with a mid-tier US freelancer",
+  "url": "https://zedtreeo.com/blog/quickbooks-cleanup-cost",
+  "publisher": "Zedtreeo",
+  "published": "2026-11",
+  "value": 300,
+  "grade": 4
+ },
+ {
+  "id": "cpa-bls",
+  "text": "Заведений CPA (NAICS 541211) в частном секторе США в 2025 году: 62 904. Это конторы, а не фирмы.",
+  "quote": "\"541211\",\"18\",\"0\",\"2025\",\"A\",\"\",62904,",
+  "url": "https://data.bls.gov/cew/data/api/2025/a/industry/541211.csv",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "published": "2026-06",
+  "value": 62904,
+  "grade": 2,
+  "critical": true,
+  "confirmed_by": "cpa-susb"
+ },
+ {
+  "id": "insurance-rs",
+  "text": "Сербский посредник: пример полиса профессиональной ответственности с покрытием только в Сербии и Европе, без США.",
+  "quote": "Teritorijalno pokriće: Srbija i Evropa",
+  "url": "https://vib.rs/osiguranje-od-profesionalne-odgovornosti-vodic/",
+  "publisher": "VIB",
+  "published": "2026-12"
+ },
+ {
+  "id": "seo-close-services",
+  "text": "У фирм профессиональных услуг для бизнеса покупают 10,15% заявок из поиска (от заявки до оплаты, 2026 год).",
+  "quote": "B2B professional services 22.28% 10.15% 5.56% 1.59% 1.55%",
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.1015,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "directory-close",
+  "text": "Из заявок с каталогов, которые шлют запрос нескольким исполнителям, покупают 3,31%.",
+  "quote": "Directories and lead aggregators (Angi, Avvo, Clutch) 33.71% 9.82% 3.31%",
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.0331,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "qbo-us",
+  "text": "С QuickBooks Online работают 32 688 фирм в США из 42 217, которые нашла база Enlyft. База видит не всех, это нижняя оценка.",
+  "quote": "United States 32,688 77%",
+  "url": "https://enlyft.com/tech/products/quickbooks-online",
+  "publisher": "Enlyft",
+  "published": "2026-12",
+  "value": 32688,
+  "grade": 4,
+  "critical": true,
+  "confirmed_by": "qbo-us-list"
+ },
+ {
+  "id": "qbo-us-list",
+  "text": "Продавец списков ELP Data насчитал в США 305 022 компании с QuickBooks Online. Способ счёта другой, расхождение в девять раз: порядок «десятки тысяч и больше» подтверждён, само число нет.",
+  "quote": "United States 305,022+ 36 %",
+  "url": "https://elpdata.com/app/quickbooks-online",
+  "publisher": "ELP Data",
+  "published": "2026-12",
+  "value": 305022,
+  "grade": 4
+ },
+ {
+  "id": "qbo-rate",
+  "text": "Заказы с QuickBooks Online на Upwork: 240 почасовых, ставка 9, 15 и 20 долларов в час (нижняя четверть, медиана, верхняя четверть). Твёрдая цена у 141 заказа: 20, 100 и 350 долларов.",
+  "quote": "QuickBooks Online,697,9.7,240,9,15,20,141,20,100,350",
+  "url": "https://raw.githubusercontent.com/droopboop/upwork-jobs-data/v2026.11/data/rates-by-skill.csv",
+  "publisher": "flconsole",
+  "published": "2026-11"
+ },
+ {
+  "id": "xero-rate",
+  "text": "Там же: с Xero 559 заказов, медиана 15 долларов в час, твёрдая цена 150; клиентов из США 31%.",
+  "quote": "Xero,559,7.8,206,11,15,22,84,74,150,462",
+  "url": "https://raw.githubusercontent.com/droopboop/upwork-jobs-data/v2026.11/data/rates-by-skill.csv",
+  "publisher": "flconsole",
+  "published": "2026-11"
+ },
+ {
+  "id": "acc-hire",
+  "text": "Заказы Accounting & Consulting на Upwork: наймом кончаются 36,4% с твёрдой ценой и 30,4% почасовых, откликов в середине 10 и 11. Это около 2,8–3,6% на отклик у всех исполнителей, а не у новичка.",
+  "quote": "Accounting & Consulting 36.4% 30.4% 10 11",
+  "url": "https://uphunt.io/blog/upwork-hourly-vs-fixed-price-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-09",
+  "value": 0.304,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "price-services",
+  "text": "Служба онлайн-учёта с живым человеком: 199–469 долларов в месяц (цены 13 служб, прочитаны 19 октября 2026).",
+  "quote": "The middle of the market, where a person does your books, sits between $199 and $469 per month",
+  "url": "https://www.bookkeepingforsmallbusiness.com/best-online-bookkeeping-services",
+  "publisher": "Bookkeeping for Small Business",
+  "published": "2026-10",
+  "value": 199,
+  "grade": 4
+ },
+ {
+  "id": "price-ai",
+  "text": "Там же: книги, которые ведёт ИИ, стоят от 99 долларов в месяц (Pilot Essentials).",
+  "quote": "costs from US$99 per month (Pilot Essentials, where AI does the books)",
+  "url": "https://www.bookkeepingforsmallbusiness.com/best-online-bookkeeping-services",
+  "publisher": "Bookkeeping for Small Business",
+  "published": "2026-10",
+  "value": 99,
+  "grade": 4
+ },
+ {
+  "id": "bench-shut",
+  "text": "Крупная служба Bench закрылась 27 декабря 2024 года без предупреждения.",
+  "quote": "On 27 December 2024, Bench shut its platform without warning",
+  "url": "https://www.bookkeepingforsmallbusiness.com/best-online-bookkeeping-services",
+  "publisher": "Bookkeeping for Small Business",
+  "published": "2026-10"
+ },
+ {
+  "id": "merritt-250",
+  "text": "Ведение в своём QuickBooks клиента у Merritt: 250 долларов в месяц без надбавок, запущенный месяц 200 долларов.",
+  "quote": "Merritt Bookkeeping $250 flat Bookkeeping team QuickBooks $200 per month behind",
+  "url": "https://houseofbookkeepers.com/bench-alternatives",
+  "publisher": "House of Bookkeepers",
+  "published": "2026-12",
+  "value": 250,
+  "grade": 4
+ },
+ {
+  "id": "contractor-price",
+  "text": "Служба учёта для строителей берёт от 350 долларов в месяц; учёт по объектам и объём работ поднимают цену.",
+  "quote": "Monthly bookkeeping starts from $350 a month",
+  "url": "https://www.numerawisesolutions.com/bookkeeping/construction/",
+  "publisher": "NumeraWise",
+  "published": "2026-12",
+  "value": 350,
+  "grade": 2
+ },
+ {
+  "id": "white-label",
+  "text": "Ведение под чужой маркой: 150–800 долларов в месяц за клиента; зарубежной команде платят 10–25 долларов в час, американской 40–75.",
+  "quote": "roughly $10 to $25 an hour for offshore teams against $40 to $75 for US-based ones",
+  "url": "https://sfbusinesssolutions.com/guides/white-label-bookkeeping-pricing",
+  "publisher": "SF Business Solutions",
+  "published": "2026-10",
+  "value": 10,
+  "grade": 4
+ },
+ {
+  "id": "catchup-month",
+  "text": "Семь фирм берут за запущенный месяц от 75 до 400 долларов.",
+  "quote": "start at $75 to $400 for each month",
+  "url": "https://labs.silvertaza.com/bookkeeping-cleanup-pricing-calculator",
+  "publisher": "Silvertaza Labs",
+  "published": "2026-12",
+  "value": 75,
+  "grade": 4
+ },
+ {
+  "id": "cleanup-cpa",
+  "text": "Чистка книг у фирмы CPA: обычно 1500–5000 долларов, не меньше 499.",
+  "quote": "A typical catch-up and cleanup costs $1,500 to $5,000, with a $499 minimum",
+  "url": "https://catchingnumbers.com/blog/small-business-bookkeeping-statistics/",
+  "publisher": "Catching Numbers",
+  "published": "2026-12",
+  "value": 499,
+  "grade": 2
+ },
+ {
+  "id": "books-behind",
+  "text": "Из примерно 150 клиентов той же фирмы 45% пришли с отставанием на полгода и больше.",
+  "quote": "45% are 6 months or more behind on their books",
+  "url": "https://catchingnumbers.com/blog/small-business-bookkeeping-statistics/",
+  "publisher": "Catching Numbers",
+  "published": "2026-12",
+  "value": 0.45,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "close-paid",
+  "text": "Фирмы профессиональных услуг для бизнеса: из заявок с платного поиска покупают 5,56%, из обычного поиска 10,15%, по рекомендации 22,28%.",
+  "quote": "B2B professional services 22.28% 10.15% 5.56% 1.59% 1.55%",
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.0556,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "close-referral",
+  "text": "Там же: из заявок по рекомендации покупают 22,28%.",
+  "quote": "B2B professional services 22.28% 10.15% 5.56% 1.59% 1.55%",
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.2228,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "lead-154",
+  "text": "Заявка на ведение учёта из рекламы Google: 154 доллара. На той же странице средняя цена заявки 48 долларов, автор разницу не объясняет.",
+  "quote": "Bookkeeping $8 5.2% $154 $2,000–$5,000",
+  "url": "https://www.webtonic.io/blog/tax-accounting-google-ads-statistics",
+  "publisher": "Webtonic",
+  "published": "2026-10",
+  "value": 154,
+  "grade": 6
+ },
+ {
+  "id": "lead-94",
+  "text": "Заявка из поисковой рекламы, все услуги для бизнеса: 93,69 доллара. Отдельной строки для учёта нет.",
+  "quote": "Business Services $93.69",
+  "url": "https://localiq.com/blog/search-advertising-benchmarks/",
+  "publisher": "LocaliQ",
+  "published": "2026-06",
+  "value": 93.69,
+  "grade": 4
+ },
+ {
+  "id": "found-how",
+  "text": "Как 353 фирмы США нашли своего бухгалтера: рекомендация 58%, поиск 17%, реклама 3% (опрос TaxDome, 2025, в пересказе).",
+  "quote": "Referral (business or person): 58%; Online search: 17%",
+  "url": "https://www.thefirm.media/articles/accounting-firm-marketing-guide",
+  "publisher": "The Firm",
+  "published": "2026-12",
+  "value": 0.58,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "found-ads",
+  "text": "Там же: на рекламу откликнулись 3%.",
+  "quote": "Responded to an advertisement: 3%",
+  "url": "https://www.thefirm.media/articles/accounting-firm-marketing-guide",
+  "publisher": "The Firm",
+  "published": "2026-12",
+  "value": 0.03,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "thumbtack-us",
+  "text": "Thumbtack доступен клиентам и исполнителям только в США.",
+  "quote": "Thumbtack is only available to clients and contractors in the United States",
+  "url": "https://sidehustles.com/is-thumbtack-worth-it/",
+  "publisher": "SideHustles",
+  "published": "2025-11",
+  "archive_url": "https://web.archive.org/web/2026id_/https://sidehustles.com/is-thumbtack-worth-it/"
+ },
+ {
+  "id": "bark-countries",
+  "text": "Bark называет десять стран, где можно брать заказы: Британия, Ирландия, США, Канада, Австралия, Новая Зеландия, Сингапур, ЮАР, Франция, Германия. Сербии среди них нет.",
+  "quote": "South Africa help.bark.com/hc/en-za 🇫🇷 France help.bark.com/hc/fr-fr 🇩🇪 Germany help.bark.com/hc/de-de Bark is always expanding",
+  "url": "https://help.bark.com/hc/en-us/articles/29257214319132-Which-countries-and-regions-does-Bark-operate-in",
+  "publisher": "Bark",
+  "published": "2026-07"
+ },
+ {
+  "id": "xero-partner",
+  "text": "Партнёр Xero это бухгалтерская практика, где есть хотя бы один зарегистрированный бухгалтер.",
+  "quote": "Be an accounting practice with at least one registered accountant",
+  "url": "https://www.xero.com/us/partner-programme/",
+  "publisher": "Xero",
+  "published": "2026-12"
+ },
+ {
+  "id": "billable",
+  "text": "Один бухгалтер за 160 часов в месяц тратит на клиентов около 112; остальное уходит на продажи и свои дела (расчёт автора).",
+  "quote": "a full-time solo bookkeeper has roughly 112 billable hours a month",
+  "url": "https://growthy.com/blog/how-many-clients-can-one-bookkeeper-handle",
+  "publisher": "Growthy",
+  "published": "2026-12",
+  "value": 112,
+  "grade": 6
+ },
+ {
+  "id": "hours-october",
+  "text": "Учёт в примере фирмы: в октябре нужно 182 часа (расчёт автора на одной фирме).",
+  "quote": "October 182 230 79%",
+  "url": "https://www.booxkeeping.com/blog/busy-season-capacity-math",
+  "publisher": "BooXkeeping",
+  "published": "2026-10",
+  "value": 182,
+  "grade": 6
+ },
+ {
+  "id": "hours-january",
+  "text": "Там же: в январе 237 часов, в 1,3 раза больше, чем в октябре.",
+  "quote": "January 237 150 158%",
+  "url": "https://www.booxkeeping.com/blog/busy-season-capacity-math",
+  "publisher": "BooXkeeping",
+  "published": "2026-10",
+  "value": 237,
+  "grade": 6
+ },
+ {
+  "id": "insurance-eo",
+  "text": "Страховка от ошибок для бухгалтеров в США: в среднем 37 долларов в месяц, покрытие 1 млн долларов, первые 1000 платит сам бухгалтер.",
+  "quote": "Errors and omissions insurance : $37 per month",
+  "url": "https://www.insureon.com/finance-accounting-business-insurance/bookkeepers/cost",
+  "publisher": "Insureon",
+  "published": "2026-12",
+  "value": 37,
+  "grade": 3,
+  "archive_url": "https://web.archive.org/web/2026id_/https://www.insureon.com/finance-accounting-business-insurance/bookkeepers/cost"
+ },
+ {
+  "id": "liability-cap",
+  "text": "Образец договора на ведение ограничивает ответственность бухгалтера платой за последние 12 месяцев.",
+  "quote": "limited to the total fees you have paid us in the [12] months preceding the claim",
+  "url": "https://tidyflow.com/resources/templates/bookkeeping-engagement-letter-template/",
+  "publisher": "TidyFlow",
+  "published": "2026-12"
+ },
+ {
+  "id": "preparer-signs",
+  "text": "За верность декларации отвечает платный составитель, он её и подписывает.",
+  "quote": "A paid tax return preparer is primarily responsible for the overall substantive accuracy of your return",
+  "url": "https://www.irs.gov/taxtopics/tc254",
+  "publisher": "IRS",
+  "published": "2026-12"
+ },
+ {
+  "id": "ptin-2027",
+  "text": "PTIN нужен каждому, кто за плату готовит федеральную декларацию или помогает её готовить.",
+  "quote": "Anyone who prepares or assists in preparing federal tax returns for compensation must have a valid 2027 PTIN",
+  "url": "https://www.irs.gov/tax-professionals/ptin-requirements-for-tax-return-preparers",
+  "publisher": "IRS",
+  "published": "2026-12"
+ },
+ {
+  "id": "uaa-nonlicensee",
+  "text": "Образец закона штатов о бухгалтерах: без лицензии можно выполнять работы, где нужны навыки учёта, в том числе готовить отчётность без заключения по ней. Штаты принимают свои редакции.",
+  "quote": "or prohibit the performance by any non-licensee of other services involving the use of accounting skills",
+  "url": "https://nasba.org/wp-content/uploads/2025/10/Uniform-Accountancy-Act-9th-Edition-Corrected.pdf",
+  "publisher": "NASBA",
+  "published": "2025-10"
+ },
+ {
+  "id": "qbo-readonly",
+  "text": "Роль «только отчёты» есть в QuickBooks Online Plus и Advanced; на младших тарифах её нет.",
+  "quote": "To give read-only access in QuickBooks Online Plus or Advanced, go to Settings",
+  "url": "https://deepledger.ai/blog/quickbooks-online-read-only-access",
+  "publisher": "DeepLedger",
+  "published": "2026-11"
+ },
+ {
+  "id": "qbo-accountant",
+  "text": "Приглашённый бухгалтер в QuickBooks Online может править книги, это не доступ только на чтение.",
+  "quote": "Intuit says accountant users get tools to review your books and make corrections",
+  "url": "https://deepledger.ai/blog/quickbooks-online-read-only-access",
+  "publisher": "DeepLedger",
+  "published": "2026-11"
+ },
+ {
+  "id": "rs-processor",
+  "text": "Закон Сербии: обработчик работает с личными данными по письменному договору.",
+  "quote": "Obrada od strane obrađivača mora biti uređena ugovorom ili drugim pravno obavezujućim aktom",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_zastiti_podataka_o_licnosti.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "model-no-train",
+  "text": "По коммерческим условиям Anthropic не обучает модели на данных клиентов.",
+  "quote": "Anthropic may not train models on Customer Content from Services",
+  "url": "https://www.anthropic.com/legal/commercial-terms",
+  "publisher": "Anthropic",
+  "published": "2026-12"
+ },
+ {
+  "id": "ai-drift",
+  "text": "Модели общего назначения в замере начали с отклонения около 1% от остатков CPA, за год оно выросло больше чем до 15%.",
+  "quote": "started within about 1% of a CPA’s balances and drifted past 15% over a year",
+  "url": "https://hirencs.com/switching-to-ai-bookkeeping-or-a-new-cpa/",
+  "publisher": "NCS",
+  "published": "2026-11",
+  "value": 0.15,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "owner-many",
+  "text": "Треть владений фирмами в США (33,7%) у тех, кто в том же году владеет ещё одной. Данные 2014–2018 годов; считали владения, а не людей.",
+  "quote": "about one-third (33.7%) of jobs are held by an owner with concurrent ownership of more than one active business",
+  "url": "https://www2.census.gov/library/working-papers/2025/adrm/ces/CES-WP-25-60.pdf",
+  "publisher": "U.S. Census Bureau",
+  "published": "2025-09",
+  "value": 0.337,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "shopify-us",
+  "text": "В США 1 230 214 живых магазинов на Shopify (Store Leads, 23 октября 2026).",
+  "quote": "1,230,214 live Shopify stores operate in the United States",
+  "url": "https://www.clickpost.ai/en-us/blog/shopify-statistics",
+  "publisher": "ClickPost",
+  "published": "2026-10",
+  "value": 1230214,
+  "grade": 4
+ },
+ {
+  "id": "house-catchup",
+  "text": "Фирма из Техаса берёт за прошлый месяц 30 долларов (до 100 операций) или 50 (до 200), чистка по тем же ценам; ведение от 99 долларов в месяц.",
+  "quote": "$30 per past month (up to 100 transactions) or $50 (up to 200)",
+  "url": "https://houseofbookkeepers.com/bench-alternatives",
+  "publisher": "House of Bookkeepers",
+  "published": "2026-12",
+  "value": 30,
+  "grade": 2
+ },
+ {
+  "id": "ai-hours",
+  "text": "Бухгалтеры с ИИ вели на 55% больше клиентов в неделю (исследование Stanford и MIT в пересказе). Часов на одного клиента в пересказе нет.",
+  "quote": "Accountants using gen AI handled 55% more clients per week",
+  "url": "https://www.pymnts.com/news/artificial-intelligence/2025/does-gen-ai-in-accounting-live-up-to-the-hype/",
+  "publisher": "PYMNTS",
+  "published": "2025-08",
+  "value": 0.55,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "tax-season",
+  "text": "Один из авторов: в марте и апреле недельная нагрузка может удваиваться даже при фиксированной плате.",
+  "quote": "These months can double your weekly workload, even for clients who pay a flat monthly fee",
+  "url": "https://receiptchase.com/blog/capacity-math-for-solo-bookkeepers/",
+  "publisher": "ReceiptChase",
+  "published": "2026-12"
+ },
+ {
+  "id": "model-30d",
+  "text": "Anthropic удаляет запросы и ответы API в течение 30 дней, с оговоренными исключениями.",
+  "quote": "we automatically delete inputs and outputs on our backend within 30 days of receipt or generation",
+  "url": "https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data",
+  "publisher": "Anthropic",
+  "published": "2026-12"
+ },
+ {
+  "id": "rs-transfer",
+  "text": "Закон Сербии: передать личные данные за границу можно при соответствующих мерах защиты (статья 65).",
+  "quote": "Prenos uz primenu odgovarajućih mera zaštite",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_zastiti_podataka_o_licnosti.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "cpa-susb",
+  "text": "Фирм CPA с работниками в США в 2022 году: 50 885 (по таблицам Census SUSB).",
+  "quote": "Offices of certified public accountants 541211 50,885",
+  "url": "https://axiagrowth.com/blog/most-fragmented-industries-for-roll-ups",
+  "publisher": "Axia Growth",
+  "published": "2026-12",
+  "value": 50885,
+  "grade": 3
+ }
+]
