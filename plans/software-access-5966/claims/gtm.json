@@ -196,5 +196,56 @@
   "value": 0.0556,
   "grade": 4,
   "scale": 0.01
+ },
+ {
+  "id": "site-pages",
+  "text": "У сайта, где в поиске 10–50 страниц, 97 переходов из Google в месяц (медиана, 87 037 сайтов всех отраслей, данные Search Console). Среднее 1161: его тянут вверх немногие большие.",
+  "quote": "10-50 97 1,161 87,037",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "archive_url": "https://web.archive.org/web/20260811140852/https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 97,
+  "grade": 4
+ },
+ {
+  "id": "site-new",
+  "text": "Там же: у сайта с весом ссылок 0–10 из 100 медиана 9 переходов в месяц (165 663 сайта).",
+  "quote": "0-10 9 225 165,663",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "archive_url": "https://web.archive.org/web/20260811140852/https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 9,
+  "grade": 4
+ },
+ {
+  "id": "site-grown",
+  "text": "Там же: у сайта с весом ссылок 30–40 из 100 медиана 308 переходов в месяц (34 027 сайтов).",
+  "quote": "30-40 308 4,209 34,027",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "archive_url": "https://web.archive.org/web/20260811140852/https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 308,
+  "grade": 4
+ },
+ {
+  "id": "call-attempts",
+  "text": "Из наборов с известным номером попытки 80 499 были первыми, всего их 149 436: 1,856 набора на человека.",
+  "quote": "1st dial 80,499 14.8% 0.62% 2nd dial 34,378 11.8% 0.47% 3rd dial 17,292 9.9% 0.43% 4th dial 10,897 8.6% 0.43% 5th dial 3,804 7.3% 0.34% 6th and later 2,566 8.2% 0.59%",
+  "url": "https://salessourcers.com/research/cold-calling-benchmark/",
+  "publisher": "SalesSourcers",
+  "published": "2026-12",
+  "value": 80499,
+  "grade": 3
+ },
+ {
+  "id": "call-three",
+  "text": "Belkins: в среднем три набора на человека.",
+  "quote": "The data shows an average of three dial attempts per prospect",
+  "url": "https://belkins.io/blog/cold-calling-benchmarks",
+  "publisher": "Belkins",
+  "published": "2026-06"
  }
 ]
