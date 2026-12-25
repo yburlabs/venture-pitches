@@ -1,0 +1,498 @@
+[
+ {
+  "id": "homes-ten-flats",
+  "text": "Перепись 2022 года: в Сербии 34 140 жилых домов, где десять квартир и больше; домов на 3–9 квартир 49 225.",
+  "quote": "РЕПУБЛИКА СРБИЈА 2261051 1983269 137158 51344 5915 49225 34140",
+  "url": "https://publikacije.stat.gov.rs/G2024/Pdf/G20244002.pdf",
+  "publisher": "Республиканское статистическое бюро Сербии",
+  "published": "2024-05",
+  "value": 34140,
+  "grade": 3,
+  "critical": true,
+  "confirmed_by": "homes-ten-flats-press"
+ },
+ {
+  "id": "homes-ten-flats-press",
+  "text": "Forbes Srbija со ссылкой на статистику: домов больше чем на 10 квартир 34 140. Это пересказ той же переписи, а не второй подсчёт.",
+  "quote": "A zgrada sa više od 10 stanova je 34.140",
+  "url": "https://forbes.n1info.rs/novac/ko-treba-da-proveri-stabilnost-stambenih-zgrada-iz-vremena-jugoslavije-nadstresnica-je-opomena-o-vaznosti-redovnih-pregleda/",
+  "publisher": "Forbes Srbija",
+  "published": "2025-12",
+  "value": 34140,
+  "grade": 3
+ },
+ {
+  "id": "belgrade-ten-flats",
+  "text": "Перепись 2022 года: в Белграде 15 697 домов от десяти квартир (46% страны) и 20 692 дома на 3–9 квартир (42%).",
+  "quote": "Београдски регион 280948 204533 27444 10632 1950 20692 15697",
+  "url": "https://publikacije.stat.gov.rs/G2024/Pdf/G20244002.pdf",
+  "publisher": "Республиканское статистическое бюро Сербии",
+  "published": "2024-05",
+  "value": 15697,
+  "grade": 3
+ },
+ {
+  "id": "lift-homes",
+  "text": "Перепись 2022 года: домов с лифтом в Сербии 15 216, из них с верхним этажом десятым и выше 1002 + 267.",
+  "quote": "9895 12627 1002 267 15216 REPUBLIC OF SERBIA",
+  "url": "https://publikacije.stat.gov.rs/G2024/Pdf/G20244002.pdf",
+  "publisher": "Республиканское статистическое бюро Сербии",
+  "published": "2024-05",
+  "value": 15216,
+  "grade": 3
+ },
+ {
+  "id": "belgrade-lift-homes",
+  "text": "Перепись 2022 года: домов с лифтом в Белграде 8112, это 53% страны; с верхним этажом десятым и выше 523 + 197.",
+  "quote": "4285 6158 523 197 8112 Beogradski region",
+  "url": "https://publikacije.stat.gov.rs/G2024/Pdf/G20244002.pdf",
+  "publisher": "Республиканское статистическое бюро Сербии",
+  "published": "2024-05",
+  "value": 8112,
+  "grade": 3
+ },
+ {
+  "id": "belgrade-communities",
+  "text": "Министерство, 2019 год: в реестре 40 888 жилищных сообществ, в Белграде 19 845, это 48,5%.",
+  "quote": "u Srbiji je registrovano 40.888 zajednica, dok je u Beogradu 19.845",
+  "url": "https://www.paragraf.rs/dnevne-vesti/191218/191218-vest2.html",
+  "publisher": "Paragraf",
+  "published": "2019-12",
+  "value": 19845,
+  "grade": 4
+ },
+ {
+  "id": "self-managed",
+  "text": "Представитель палаты: около 60% домов берут управителя из своих жильцов, 40% профессионального. Речь обо всех домах, не только о домах от десяти квартир.",
+  "quote": "Oko 60 posto zgrada angažuje upravnike iz svojih redova, a 40 posto iz redova profesionalnih upravnika",
+  "url": "https://biznis.kurir.rs/info-biz/9992653/koliko-zaradjuju-profesionalni-upravnici-zgrada",
+  "publisher": "Kurir Biznis",
+  "published": "2026-05",
+  "value": 60,
+  "grade": 4
+ },
+ {
+  "id": "load-average",
+  "text": "Министерство, 2019 год: на одного управителя с лицензией в среднем 16 домов. При 160 часах в месяц это 10 часов на дом.",
+  "quote": "u proseku jedan upravnik trebalo da upravlja u 16 stambenih zajednica",
+  "url": "https://www.paragraf.rs/dnevne-vesti/191218/191218-vest2.html",
+  "publisher": "Paragraf",
+  "published": "2019-12",
+  "value": 16,
+  "grade": 4
+ },
+ {
+  "id": "load-firm",
+  "text": "Белградская фирма: её управители ведут не больше 20 домов. При 160 часах это от 8 часов на дом.",
+  "quote": "upravnici zgrada imaju maksimalno do 20 zgrada kojima upravljaju",
+  "url": "https://www.upravnikzgradepozitiv.co.rs/",
+  "publisher": "Pozitiv Zgrade",
+  "published": "2026-12",
+  "value": 20,
+  "grade": 4
+ },
+ {
+  "id": "load-best",
+  "text": "Та же фирма: лучшее число домов на управителя чаще всего около тридцати. При 160 часах это 5,3 часа на дом, но звонки и бумаги у фирмы делают другие люди.",
+  "quote": "optimalan broj zgrada kojima upravlja jedan upravnik je najčešće oko trideset",
+  "url": "https://www.upravnikzgradepozitiv.co.rs/",
+  "publisher": "Pozitiv Zgrade",
+  "published": "2026-12"
+ },
+ {
+  "id": "market-price",
+  "text": "Жильцы платят профессиональному управлению 400–700 динаров с квартиры в месяц, деньги получает организатор.",
+  "quote": "Stanari za profesionalno upravljanje izdvajaju 400 do 700 dinara po stanu mesečno",
+  "url": "https://biznis.kurir.rs/nekretnine/10171335/koliko-novca-upravnik-zgrade-zaradjuje-mesecno",
+  "publisher": "Kurir Biznis",
+  "published": "2026-11",
+  "value": 400,
+  "grade": 3
+ },
+ {
+  "id": "start-price",
+  "text": "Прайс белградского управителя: начальная цена рынка в Белграде около 400 динаров с квартиры.",
+  "quote": "početna tržišna cena u Beogradu iznosi u proseku oko 400 dinara po stanu",
+  "url": "https://upravnikzgrada.rs/upravnik-zgrade-cena/",
+  "publisher": "Upravnikzgrada.rs",
+  "published": "2026-12",
+  "value": 400,
+  "grade": 2
+ },
+ {
+  "id": "beostan-price",
+  "text": "Прайс белградской фирмы: 590 динаров с квартиры в доме на 30–50 квартир.",
+  "quote": "Od 30 do 50 stanova 590 RSD",
+  "url": "https://beostanupravnik.com/upravljanje-zgradom/profesionalni-upravnik/beograd/",
+  "publisher": "Beostan",
+  "published": "2026-12",
+  "value": 590,
+  "grade": 2
+ },
+ {
+  "id": "domar-price",
+  "text": "Прайс другой фирмы с НДС: 1200 динаров с квартиры в доме до 20 квартир, 900 в доме на 21–50, 600 в большем.",
+  "quote": "do 20 stanova 1.200 RSD 1.700 RSD 2.900 RSD 21–50 stanova 900 RSD",
+  "url": "https://domar.rs/saveti/sta-radi-profesionalni-upravnik-zgrade/",
+  "publisher": "Domar",
+  "published": "2026-11",
+  "value": 1200,
+  "grade": 2
+ },
+ {
+  "id": "manage-price-same",
+  "text": "Прайс белградской фирмы: полное управление домом от 400 динаров с квартиры в месяц.",
+  "quote": "STAMBENE ZAJEDNICE od 400 rsd",
+  "url": "https://www.upravnikzgradepozitiv.co.rs/Upravnik-zgrade-Beograd-Cene/",
+  "publisher": "Pozitiv Zgrade",
+  "published": "2026-12",
+  "value": 400,
+  "grade": 2
+ },
+ {
+  "id": "support-price-high",
+  "text": "Та же фирма: помощь управителю из жильцов (звонки, счета, проводки, собрания, письма) от 300 динаров с квартиры в месяц.",
+  "quote": "PODRŠKA UPRAVNICIMA IZ REDOVA STANARA od 300 rsd",
+  "url": "https://www.upravnikzgradepozitiv.co.rs/Upravnik-zgrade-Beograd-Cene/",
+  "publisher": "Pozitiv Zgrade",
+  "published": "2026-12",
+  "value": 300,
+  "grade": 2
+ },
+ {
+  "id": "support-pro-price",
+  "text": "Та же фирма: помощь профессиональным управителям от 200 динаров с квартиры в месяц.",
+  "quote": "PODRŠKU PROFESIONALNIM UPRAVNICIMA od 200 rsd",
+  "url": "https://www.upravnikzgradepozitiv.co.rs/Upravnik-zgrade-Beograd-Cene/",
+  "publisher": "Pozitiv Zgrade",
+  "published": "2026-12",
+  "value": 200,
+  "grade": 2
+ },
+ {
+  "id": "support-price-low",
+  "text": "Программа учёта вместе с работой их людей: 133 динара с квартиры в месяц с НДС, из них программа 13.",
+  "quote": "133 dinara po stanu / mesečno Sa uključenim PDV-om 13 din. program + 120 din.",
+  "url": "https://troskovi.com/upravnik-iz-redova-stanara",
+  "publisher": "Troškovi.com",
+  "published": "2026-12",
+  "value": 133,
+  "grade": 2
+ },
+ {
+  "id": "forced-price",
+  "text": "Наименьшая плата за принудительное управление: около 336 динаров с квартиры.",
+  "quote": "to je neka cena od oko 336 dinara po stanu",
+  "url": "https://biznis.rs/vesti/srbija/kako-profesionalni-upravnici-u-srbiji-upravljaju-budzetima-zgrada/",
+  "publisher": "Biznis.rs",
+  "published": "2025-10",
+  "value": 336,
+  "grade": 4
+ },
+ {
+  "id": "licensed-managers",
+  "text": "По данным палаты, в Сербии 1442 профессиональных управителя.",
+  "quote": "registrovano 1.442 profesionalna upravnika",
+  "url": "https://biznis.rs/vesti/srbija/kako-profesionalni-upravnici-u-srbiji-upravljaju-budzetima-zgrada/",
+  "publisher": "Biznis.rs",
+  "published": "2025-10",
+  "value": 1442,
+  "grade": 2
+ },
+ {
+  "id": "management-firms",
+  "text": "Управление недвижимостью за плату: 626 фирм в Сербии. Сюда входят и торговые центры, и сдача квартир.",
+  "quote": "broj registrovanih firmi veći za 96, i sada iznosi 626",
+  "url": "https://biznis.rs/novac/investicije/za-samo-godinu-dana-milionsko-uvecanje-dobiti-u-delatnosti-upravljanja-nekretninama/",
+  "publisher": "Biznis.rs",
+  "published": "2024-05",
+  "value": 626,
+  "grade": 3
+ },
+ {
+  "id": "management-companies",
+  "text": "Та же деятельность 6832 в справочнике обществ: 360 компаний, без предпринимателей. Копия от 22.07.2026.",
+  "quote": "Prikazano 1 - 24 od 360 kompanija",
+  "url": "https://www.kompanije.co.rs/delatnost/6832",
+  "publisher": "Kompanije.co.rs",
+  "published": "2026-07",
+  "value": 360,
+  "grade": 3,
+  "archive_url": "https://web.archive.org/web/20260722203707id_/https://www.kompanije.co.rs/delatnost/6832"
+ },
+ {
+  "id": "law-organizer",
+  "text": "Закон о жилье, статья 51: организатор работает, если у него есть хотя бы один управитель из реестра палаты в трудовых отношениях, бессрочно и на полный день.",
+  "quote": "ako ima najmanje jedno lice u radnom odnosu na neodređeno vreme sa punim radnim vremenom koje je upisano u registar profesionalnih upravnika",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_stanovanju_i_odrzavanju_zgrada.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-around-clock",
+  "text": "Закон о жилье: профессиональный управитель принимает сообщения о поломках каждый день с 00 до 24.",
+  "quote": "svakim danom u nedelji u periodu od 00-24 časa",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_stanovanju_i_odrzavanju_zgrada.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "ministry-employed",
+  "text": "Ответы министерства: профессиональный управитель это человек, который работает у организатора.",
+  "quote": "koje je zaposleno kod organizatora profesionalnog upravljanja",
+  "url": "https://stanovanje.gov.rs/latinica/pitanja-i-odgovori.php",
+  "publisher": "Министерство строительства Сербии",
+  "published": "2026-12"
+ },
+ {
+  "id": "chamber-solo",
+  "text": "Представитель палаты: управитель, который работает сам, открывает дело предпринимателя или общество.",
+  "quote": "ukoliko radi samostalno, osnovao je preduzetničku radnju ili je osnovao privredno društvo",
+  "url": "https://biznis.kurir.rs/info-biz/9992653/koliko-zaradjuju-profesionalni-upravnici-zgrada",
+  "publisher": "Kurir Biznis",
+  "published": "2026-05"
+ },
+ {
+  "id": "ministry-solo",
+  "text": "Министерство, 2017 год: управители с лицензией смогут стать предпринимателями и работать сами на себя.",
+  "quote": "registruju kao preduzetnici i sami za sebe obavljaju taj posao",
+  "url": "https://mondo.rs/a1010997/Info/Drustvo/Upravnici-zgrada-danas-pocinje-obuka.html",
+  "publisher": "Mondo",
+  "published": "2017-05"
+ },
+ {
+  "id": "labor-founder",
+  "text": "Закон о труде, статья о правах при банкротстве: у учредителя общества этих прав нет, если он не вступил в трудовые отношения. Значит, трудовые отношения у учредителя закон допускает.",
+  "quote": "kao i osnivač, odnosno član privrednog društva i drugog privrednog subjekta, osim ako je zasnovao radni odnos u skladu sa zakonom",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_radu.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "exam-price",
+  "text": "Экзамен управителя в сентябре 2026 года: 12 000 динаров с НДС.",
+  "quote": "naknada za ispit iznosi 12.000 dinara sa PDV-om",
+  "url": "https://troskovi.com/blog/kako-postati-profesionalni-upravnik-u-srbiji",
+  "publisher": "Troškovi.com",
+  "published": "2026-09",
+  "value": 12000,
+  "grade": 4
+ },
+ {
+  "id": "course-price",
+  "text": "Курс перед экзаменом не обязателен: около 25 000 динаров без НДС.",
+  "quote": "Cena obuke (nije obavezna): oko 25.000 RSD + PDV",
+  "url": "https://beostanupravnik.com/blog/licenca-za-upravnika-zgrade/",
+  "publisher": "Beostan",
+  "published": "2026-12",
+  "value": 25000,
+  "grade": 4
+ },
+ {
+  "id": "consent-person",
+  "text": "Закон о рекламе, статья 63: прямая реклама частным лицам только с их согласия заранее.",
+  "quote": "Za direktno oglašavanje prema fizičkim licima potrebna je njihova prethodna saglasnost",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_oglasavanju.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "quit-managers",
+  "text": "За девять лет выдали больше 2000 лицензий управителя, почти треть отозвали.",
+  "quote": "izdato više od 2.000 licenci za profesionalne upravnike zgrada , ali je skoro trećina oduzeta",
+  "url": "https://biznis.kurir.rs/info-biz/9992653/koliko-zaradjuju-profesionalni-upravnici-zgrada",
+  "publisher": "Kurir Biznis",
+  "published": "2026-05"
+ },
+ {
+  "id": "rs-base",
+  "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 57172,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "insurance",
+  "text": "Страхование ответственности малой фирмы: от 2000 динаров в месяц.",
+  "quote": "osiguranje odgovornosti od 2.000 RSD mesečno",
+  "value": 2000,
+  "url": "https://konektaplus.rs/osiguranje-za-mala-i-srednja-preduzeca-u-srbiji-2-deo/",
+  "publisher": "Konekta Plus",
+  "published": "2025-07",
+  "grade": 4
+ },
+ {
+  "id": "hosting-price",
+  "text": "Малый сервер: от 4 долларов в месяц.",
+  "quote": "Droplets Starting at $4 /month",
+  "url": "https://www.digitalocean.com/pricing",
+  "publisher": "DigitalOcean",
+  "published": "2026-12",
+  "value": 4,
+  "grade": 2
+ },
+ {
+  "id": "esir-price",
+  "text": "Программа для фискальных чеков: от 990 динаров в месяц без оборудования.",
+  "quote": "Od 990 RSD mesečno, bez opreme i bez ugovora",
+  "url": "https://www.gosimple.agency/fiskalna-kasa",
+  "publisher": "GoSimple",
+  "published": "2026-12",
+  "value": 990,
+  "grade": 2
+ },
+ {
+  "id": "pay-ips",
+  "text": "Мгновенные платежи Народного банка Сербии: оплата в динарах по счёту и на месте у продавца.",
+  "quote": "инфраструктура IPS НБС система омогућава реализацију инстант плаћања на продајном месту трговца, као и услугу преузимања података о рачуну односно фактури",
+  "url": "https://www.nbs.rs/sr_RS/ciljevi-i-funkcije/platni-sistem/nbs-operator/ips-nbs/",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12"
+ },
+ {
+  "id": "new-site-visits",
+  "text": "У сайта с весом ссылок 0–10, как у нового, медиана 9 переходов из Google в месяц.",
+  "quote": "Domain Rating Median traffic Mean traffic Websites in sample 0-10 9 225 165,663",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 9,
+  "grade": 4
+ },
+ {
+  "id": "site-pages",
+  "text": "У сайта, где в поиске 10–50 страниц, 97 переходов из Google в месяц (медиана, 87 037 сайтов всех отраслей, данные Search Console). Среднее 1161: его тянут вверх немногие большие.",
+  "quote": "10-50 97 1,161 87,037",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "archive_url": "https://web.archive.org/web/20260811140852/https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 97,
+  "grade": 4
+ },
+ {
+  "id": "visit-sale",
+  "text": "Одна продажа на 80–125 визитов без приглашения. Оценка одного практика для договоров об уходе за территорией, США, 2000 год. Как считали, не сказано.",
+  "quote": "It takes 80 to 125 cold property visits to result in one",
+  "url": "https://archive.lib.msu.edu/tic/wetrt/page/2000nov31-40.pdf",
+  "publisher": "Landscape Management, архив MSU",
+  "published": "2000-11",
+  "value": 80,
+  "grade": 6
+ },
+ {
+  "id": "visits-day",
+  "text": "Выездной продавец в среднем делает 5,1 визита в день; данные программы за январь–июль 2025 года.",
+  "quote": "The average outside sales rep makes 5.1 visits per day",
+  "url": "https://repmove.app/what-is-outside-sales/",
+  "publisher": "RepMove",
+  "published": "2025-08",
+  "value": 5.1,
+  "grade": 4
+ },
+ {
+  "id": "law-visit",
+  "text": "Статья 63 закона о рекламе: согласие заранее не нужно, если предложение делают предпринимателю по его делу.",
+  "quote": "ne odnosi se na oglašavanje prema licima koja obavljaju profesionalnu ili poslovnu delatnost, u vezi sa tom delatnošću",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_oglasavanju.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "mail-consent",
+  "text": "Сербия: звонки и электронные письма ради прямой рекламы только с предварительного согласия.",
+  "quote": "elektronske pošte ili drugih vrsta elektronskih poruka, radi neposrednog oglašavanja, dopušteno je samo uz prethodni pristanak krajnjeg korisnika",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-elektronskim-komunikacijama.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "ads-cpc-rs",
+  "text": "Цена клика в поиске Google в Сербии: от 19 до 180 динаров.",
+  "quote": "U Srbiji, prosečan CPC se kreće od 19 do 180 dinara po kliku",
+  "url": "https://monetiseads.com/blog/sta-je-google-ads-vodic",
+  "publisher": "Monetise Ads",
+  "published": "2026-05",
+  "value": 180,
+  "grade": 4
+ },
+ {
+  "id": "ads-cvr",
+  "text": "Поисковая реклама, США: из кликов по услугам для бизнеса заявкой кончаются 4,85%.",
+  "quote": "Beauty & Personal Care 10.35% Business Services 4.85%",
+  "url": "https://localiq.com/blog/search-advertising-benchmarks/",
+  "publisher": "LocaliQ",
+  "published": "2026-06",
+  "value": 0.0485,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "ads-close",
+  "text": "США, услуги для дома: из заявок с Google в заказ переходят 25–45%.",
+  "quote": "Close rate 10 % - 25 % 25 % - 45 %",
+  "url": "https://watsonco.marketing/blog/2026/07/facebook-ads-cost-home-services/",
+  "publisher": "Watson & Co",
+  "published": "2026-07",
+  "value": 0.25,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "few-reviews",
+  "text": "Опрос потребителей в США: 47% не пойдут к фирме, у которой меньше 20 отзывов.",
+  "quote": "47% of consumers won’t use a business with fewer than 20 reviews",
+  "url": "https://www.brightlocal.com/research/local-consumer-review-survey/",
+  "publisher": "BrightLocal",
+  "published": "2026-02",
+  "value": 0.47,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "contract-churn",
+  "text": "Небольшие коммерческие договоры уборки: уходят 15–25% в год.",
+  "quote": "Small commercial contracts churn at 15 to 25% and run 4 to 6.5 years",
+  "url": "https://www.pavadotech.com/blog/how-to-get-more-cleaning-company-clients",
+  "publisher": "Pavado",
+  "published": "2026-09",
+  "value": 0.15,
+  "scale": 0.01,
+  "grade": 5
+ }
+]
