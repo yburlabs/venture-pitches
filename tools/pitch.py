@@ -137,10 +137,10 @@ def draw(p, mandate, verdict, sizes, channels, a, sure, objections):
         for x, s in zip(cols, row):
             c.text(x, yr, p.text(str(s)), 14, i == 0, 88)
     head(X[2], y, "Когда план ломается")
-    names = {"price_once": "Цена один раз", "price": "Цена в месяц", "variable_cost": "Затраты в месяц", "cost_once": "Затраты один раз", "stay": "Остаются платить", "churn": "Уход в месяц", "conversion": "Покупают из канала", "fixed_cost": "Постоянные затраты", "contacts_month": "Контактов в месяц", "cost_contact": "Цена контакта", "audience": "Людей в канале", "launch_cost": "Затраты на запуск", "launch_months": "Месяцев до продаж", "ramp_months": "Месяцев разгона", "hours_once": "Часов на нового", "hours_client": "Часов в месяц", "hours_contact": "Часов на контакт"}
+    names = {"price_once": "Цена один раз", "price": "Цена в месяц", "variable_cost": "Затраты в месяц", "cost_once": "Затраты один раз", "stay": "Остаются платить", "churn": "Уход в месяц", "conversion": "Покупают из канала", "fixed_cost": "Постоянные затраты", "contacts_month": "Контактов в месяц", "cost_contact": "Цена контакта", "audience": "Людей в канале", "launch_cost": "Затраты на запуск", "launch_months": "Месяцев до продаж", "ramp_months": "Месяцев разгона", "hours_once": "Часов на нового", "hours_client": "Часов в месяц", "hours_contact": "Часов на контакт", "referral": "Приводит клиентов", "repeat": "Повторных заказов", "back_months": "Срок возврата"}
     one = lambda x: {**x, **(x["channels"][0] if len(x["channels"]) == 1 else {})}
     plan_value, safe = one(a), one(sure)
-    show = lambda k, v: f"{num(v * 100)}%" if k in ("churn", "conversion", "stay") else num(float(f"{v:.3g}"))
+    show = lambda k, v: f"{num(v * 100)}%" if k in ("churn", "conversion", "stay", "referral", "repeat") else num(float(f"{v:.3g}"))
     rows = sorted(((k, m["switching"][k]) for k in names if m["switching"][k] is not None), key=lambda r: abs(r[1] - 1))[:5]
     for x, s in ((195, "в плане"), (275, "с поправкой"), (368, "предел")):
         c.text(X[2] + x, y + 26, s, 13, False, 90, GREY)

@@ -20,6 +20,9 @@ OWN = {  # name: (what it is, direction in which it gets worse); money is in the
     "ramp_months": ("месяцев до полного темпа продаж", 1),
     "hours_once": ("часов своей работы на нового клиента", 1),
     "hours_client": ("часов своей работы в месяц на клиента, который платит каждый месяц", 1),
+    "referral": ("новых клиентов, которых приводит один клиент", -1),
+    "repeat": ("разовых заказов, которые тот же клиент делает после каждого заказа", -1),
+    "back_months": ("за сколько месяцев приходят рекомендации и повторные заказы", 1),
 }
 CHANNEL = {
     "audience": ("сколько людей или фирм есть в канале за весь срок плана", -1),
@@ -30,26 +33,43 @@ CHANNEL = {
     "hours_contact": ("часов своей работы на один контакт", 1),
 }
 INPUTS = {**OWN, **CHANNEL}
-SHARES = {"stay", "churn", "conversion"}
+SHARES = {"stay", "churn", "conversion", "referral", "repeat"}
+APART = {"referral", "repeat"}  # they add to the income instead of being a factor of all of it, so each has its own correction
 
 
 def ltv(a, months, rate_year):
     """What one new client leaves over the horizon, discounted, before the price of finding him."""
     keep = (1 - a["churn"]) / (1 + rate_year) ** (1 / 12)
     kept = months if keep == 1 else (1 - keep**months) / (1 - keep)
-    return a["price_once"] - a["cost_once"] + a["stay"] * (a["price"] - a["variable_cost"]) * kept
+    r = (1 + rate_year) ** (1 / 12)
+    orders = sum(x / r**t for t, x in enumerate(echo(a["repeat"], lag(a), months))) if a["repeat"] else 1
+    return (a["price_once"] - a["cost_once"]) * orders + a["stay"] * (a["price"] - a["variable_cost"]) * kept
 
 
 def cac(ch):
     return ch["cost_contact"] / ch["conversion"] + ch["cost_client"] if ch["conversion"] else None
 
 
+def lag(a):
+    return max(1, round(a["back_months"]))
+
+
+def echo(share, n, months):
+    """How many come in each month after one that came at the start, when each brings `share` more, spread over the next n months."""
+    out = [1.0]
+    for t in range(1, months):
+        out.append(share / n * sum(out[max(0, t - n):t]))
+    return out
+
+
 def simulate(a, months):
     """Month by month: contacts, clients, hours of own work and the money accumulated from zero."""
     wait = round(a["launch_months"])
     left, clients, total, out = [ch["audience"] for ch in a["channels"]], 0.0, -a["launch_cost"], []
+    n, came, orders = lag(a), [], []  # by month: new clients, and one-time orders of new and old ones
     for t in range(1, months + 1):
-        pace, new, spent, hours = min(1.0, max(0, t - wait) / max(1.0, a["ramp_months"])), 0.0, 0.0, 0.0
+        pace, spent, hours = min(1.0, max(0, t - wait) / max(1.0, a["ramp_months"])), 0.0, 0.0
+        new, again = a["referral"] and a["referral"] / n * sum(came[-n:]), a["repeat"] and a["repeat"] / n * sum(orders[-n:])
         for i, ch in enumerate(a["channels"]):
             contacts = min(left[i], ch["contacts_month"] * pace)
             left[i] -= contacts
@@ -57,10 +77,12 @@ def simulate(a, months):
             new += won
             spent += contacts * ch["cost_contact"] + won * ch["cost_client"]
             hours += contacts * ch["hours_contact"]
+        came.append(new)
+        orders.append(new + again)
         clients = clients * (1 - a["churn"]) + new * a["stay"]
-        flow = clients * (a["price"] - a["variable_cost"]) + new * (a["price_once"] - a["cost_once"]) - spent - (a["fixed_cost"] if t > wait else a["launch_monthly"])
+        flow = clients * (a["price"] - a["variable_cost"]) + (new + again) * (a["price_once"] - a["cost_once"]) - spent - (a["fixed_cost"] if t > wait else a["launch_monthly"])
         total += flow
-        out.append({"new": new, "clients": clients, "flow": flow, "total": total, "hours": hours + new * a["hours_once"] + clients * a["hours_client"]})
+        out.append({"new": new, "clients": clients, "flow": flow, "total": total, "hours": hours + (new + again) * a["hours_once"] + clients * a["hours_client"]})
     return out
 
 
@@ -74,11 +96,18 @@ def total_by_cohorts(a, months):
         n = min(k, whole)
         return min(ch["audience"], ch["contacts_month"] * (n * (n + 1) / 2 / ramp + max(0, k - whole)))
 
+    n = lag(a)
+    orders, brought = echo(a["repeat"], n, months), echo(a["referral"], n, months)
+
+    def alone(life):  # what one client leaves in so many months, without those he brings
+        kept = life if keep == 1 else (1 - keep**life) / (1 - keep)
+        return (a["price_once"] - a["cost_once"]) * sum(orders[:life]) + a["stay"] * margin * kept
+
+    worth = [alone(life) for life in range(selling + 1)]
     total = -a["launch_cost"] - a["launch_monthly"] * min(wait, months) - a["fixed_cost"] * selling
     for start in range(1, selling + 1):
         life = selling - start + 1
-        kept = life if keep == 1 else (1 - keep**life) / (1 - keep)
-        client = a["price_once"] - a["cost_once"] + a["stay"] * margin * kept
+        client = sum(brought[k] * worth[life - k] for k in range(life))
         for ch in a["channels"]:
             size = contacted(ch, start) - contacted(ch, start - 1)
             total += size * (ch["conversion"] * (client - ch["cost_client"]) - ch["cost_contact"])
@@ -102,7 +131,7 @@ def break_even(path):
 
 def planned(a):
     """The same plan with as many clients as it hopes for: they are the ones who need the market and the hours."""
-    return {**a, "channels": [{**ch, "conversion": ch["conversion"] / ch.get("sure", 1)} for ch in a["channels"]]}
+    return {**a, **a.get("full", {}), "channels": [{**ch, "conversion": ch["conversion"] / ch.get("sure", 1)} for ch in a["channels"]]}
 
 
 def fails(a, m, customers=None, hours=None):
@@ -198,6 +227,8 @@ def corrected(a, grades, m):
     out = {k: v * (1 + share(k)) if INPUTS[k][1] > 0 and k != "churn" else v for k, v in a.items() if k != "channels"}
     if share("launch_months"):
         out["launch_months"] = math.ceil(out["launch_months"] - 1e-9)  # a month that has begun is paid
+    out["full"] = {k: a[k] for k in APART}
+    out.update({k: a[k] * (1 - share(k)) for k in APART})
     less = 1 - max([share(k) for k in ("price_once", "price")])
     sure = min(1.0, (1 - max([share(k) for k in grades if gain(k)], default=0)) / less)
     out["price_once"], out["price"] = out["price_once"] * less, out["price"] * less
@@ -209,7 +240,7 @@ def corrected(a, grades, m):
 
 def gain(name):
     """Is this one of the numbers the income is made of?"""
-    return name == "churn" or not name.endswith(":monthly") and direction(name) < 0
+    return name == "churn" or name not in APART and not name.endswith(":monthly") and direction(name) < 0
 
 
 def scenarios(spec, m, change=lambda a: a, raw=False):

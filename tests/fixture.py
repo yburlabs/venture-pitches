@@ -39,6 +39,8 @@ def longlist(k):
     sources, patterns = RULES["opportunity_sources"]["value"], RULES["business_patterns"]["value"]
     rows = [row(f"Идея {i}", sources[i // 5], patterns[i], k, price=(10 + i // 5) * k) for i in range(35)]
     rows[0] = row("Учёт запасов", sources[0], "Subscription", k)
+    other = {"audience": 30000, "contacts_month": 200, "conversion": 0.0001, "cost_contact": 3 * k, "hours_contact": 0.2, "apart": "другие люди"}
+    rows[0]["more"] = [{"channel": x, **other} for x in ("Trade Shows", "Search Engine Optimization")]
     return rows
 
 
@@ -106,7 +108,7 @@ def files(scale=1, mandate="start"):
         "assumptions.json": {
             "price_once": num(60 * k, "setup", 60 / 90), "cost_once": num(10 * k), "price": num(49 * k, "rival", 49 / 79), "variable_cost": num(9 * k),
             "stay": num(0.6, "stay"), "churn": num(0.03, "churn"), "fixed_cost": num(40 * k), "launch_cost": num(100 * k), "launch_monthly": num(20 * k), "launch_months": num(1), "ramp_months": num(3),
-            "hours_once": num(1), "hours_client": num(0.1),
+            "hours_once": num(1), "hours_client": num(0.1), "referral": none(), "repeat": none(), "back_months": none(),
         },
         "risks.json": [{"name": n, "input": a, "stressed": s, "stop_rule": r, "response": "сменить канал"} for n, a, s, r in (
             ("Не платят", "conversion", 0.01, "Партнёр не приводит клиентов"), ("Дорогой контакт", "cost_contact", 5, "Дороже предела два месяца"), ("Быстро уходят", "churn", 0.06, "Отток выше предела квартал"),

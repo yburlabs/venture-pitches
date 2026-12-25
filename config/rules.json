@@ -75,6 +75,12 @@
     "source": "Terwiesch и Ulrich, Innovation Tournaments: каждому участнику ставят цель 5–10 идей. Наше применение: цель участника турнира взята как минимум для каждого источника Друкера",
     "url": "https://burnsclay.pbworks.com/f/T&U-ChIto3-Preprint-Oct09.pdf"
   },
+  "areas_per_round": {
+    "value": 10,
+    "what": "областей, которые сравнивают одной строкой чисел, прежде чем разбирать одну",
+    "source": "Terwiesch и Ulrich, Innovation Tournaments: сначала много возможностей и дешёвый отбор, каждому участнику ставят цель 5–10 идей. Наше применение: верх этой цели взят для областей",
+    "url": "https://burnsclay.pbworks.com/f/T&U-ChIto3-Preprint-Oct09.pdf"
+  },
   "business_patterns": {
     "value": [
       "Add-on",
@@ -170,7 +176,7 @@
   },
   "inner_circle": {
     "value": 3,
-    "what": "каналов, которые считают подробно",
+    "what": "каналов, которые считают подробно, уже на этапе идеи",
     "source": "Traction, глава 2: внутренний круг из трёх каналов",
     "url": "https://leananalyticsbook.com/wp-content/uploads/2014/08/Traction-1-3.pdf"
   },

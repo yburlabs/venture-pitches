@@ -255,11 +255,45 @@ class PlanTest(unittest.TestCase):
 
     def test_too_small_market_kills_and_passes(self):
         def small(d):
-            d["claims/ideas.json"][0].update(value=200, quote="There are 200 independent cafes in the region")
+            d["claims/ideas.json"][0].update(value=50, quote="There are 50 independent cafes in the region")
             for x in d["longlist.json"]["ideas"]:
-                x["numbers"]["customers"] = 200
+                x["numbers"]["customers"] = 50
         self.decides("kill", "idea", small, "клиентов")
         self.assertEqual(list(plan.gates(make(small, stages=UPTO["finance"]))), ["idea"])  # later files do not count
+
+    def test_the_chosen_idea_has_three_channels_and_the_best_of_them_count(self):
+        idea = lambda d: d["longlist.json"]["ideas"][0]
+        self.broken("3 разных канала", lambda d: idea(d).pop("more"), stages=UPTO["idea"])
+        self.broken("3 разных канала", lambda d: idea(d)["more"][0].update(channel="Business Development"), stages=UPTO["idea"])
+        self.broken("apart", lambda d: idea(d)["more"][0].pop("apart"), stages=UPTO["idea"])
+        self.broken("канала в more нужны числа", lambda d: idea(d)["more"][0].pop("audience"), stages=UPTO["idea"])
+
+        def slow(d, help=False):  # no channel alone sells enough
+            for x in d["longlist.json"]["ideas"]:
+                x["numbers"].update(contacts_month=50)
+            if help:
+                idea(d)["more"][1].update(contacts_month=200, conversion=0.03, cost_contact=0.6)
+        self.decides("kill", "idea", slow)
+        self.decides("go", "idea", lambda d: slow(d, True))
+        p = make(lambda d: slow(d, True), stages=UPTO["idea"])
+        self.assertEqual(len(plan.numbers(p)["channels"]), 2)  # the third one only costs money
+
+    def test_more_clients_than_hours_slow_the_search_down(self):
+        n = lambda d: d["longlist.json"]["ideas"][0]["numbers"]
+        busy = make(lambda d: n(d).update(contacts_month=2000), stages=UPTO["idea"])
+        self.assertEqual((busy.errors, plan.gates(busy)["idea"]["decision"]), ([], "go"))
+        self.assertLess(plan.numbers(busy)["channels"][0]["contacts_month"], 2000)
+        usual = make(stages=UPTO["idea"])
+        self.assertEqual(plan.numbers(usual)["channels"][0]["contacts_month"], 200)
+
+    def test_a_tournament_of_areas(self):
+        rows = [{**fixture.row(f"Область {i}", "демография", "x", 1, price=10 + i), "why": "прикидка"} for i in range(10)]
+        lines, good = plan.areas("start", rows)
+        self.assertTrue(good)
+        self.assertIn("Область 9", lines[0])
+        self.assertFalse(plan.areas("start", rows[:9])[1])
+        self.assertFalse(plan.areas("start", [{**rows[0], "source": "магия"}, *rows[1:]])[1])
+        self.assertFalse(plan.areas("start", [{**rows[0], "numbers": {}}, *rows[1:]])[1])
 
     # market and channel
 
@@ -525,6 +559,11 @@ class PlanTest(unittest.TestCase):
             self.assertTrue(x["what"] and x["source"], k)
             self.assertTrue(x.get("url", "").startswith("https://") or x["source"].startswith(("техническая настройка", "форма экрана", "наше применение", "выбор владельца")), k)
 
+    def test_every_benchmark_names_its_source_and_its_limits(self):
+        for k, x in json.loads((HERE.parent / "config/benchmarks.json").read_text()).items():
+            self.assertTrue(all(x.get(f) for f in ("value", "what", "who", "use", "weak", "published")) and x["url"].startswith("https://"), k)
+            self.assertIn(x["input"], model.INPUTS, k)
+
     def test_two_calculations_agree(self):
         money = {k for k, (what, _) in model.INPUTS.items() if what.startswith("деньги")}
         for churn, stay, wait, ramp, audience, scale in ((0.0, 1, 0, 3, 30000, 1), (0.03, 0.4, 6, 1, 700, 1e-3), (0.5, 1, 24, 2.5, 5000, 1e6), (1.0, 0, 80, 3, 10, 1), (0.1, 0.9, 2, 90, 4000, 1), (0, 0, 0, 0, 1000, 1)):
@@ -534,6 +573,34 @@ class PlanTest(unittest.TestCase):
             b = {**up({k: v for k, v in b.items() if k != "channels"}), "channels": [up(c) for c in b["channels"]]}
             one, two = model.simulate(b, 60)[-1]["total"], model.total_by_cohorts(b, 60)
             self.assertLess(abs(one - two), 1e-9 * model.a_size(b, 60), (churn, wait, ramp))
+
+    def test_two_calculations_agree_on_those_who_come_back(self):
+        for referral, repeat, back, wait in ((0.3, 0, 12, 2), (0, 0.6, 5, 0), (0.7, 0.8, 12, 3), (0.99, 0.99, 1, 0), (0.2, 0.1, 90, 1)):
+            b = quick(referral=referral, repeat=repeat, back_months=back, launch_months=wait, audience=900)
+            self.assertLess(abs(model.simulate(b, 60)[-1]["total"] - model.total_by_cohorts(b, 60)), 1e-9 * model.a_size(b, 60), (referral, repeat, back))
+
+    def test_referrals_and_repeat_orders(self):
+        all_new = lambda a, months: sum(m["new"] for m in model.simulate(a, months))
+        a = quick(audience=1000, churn=0)
+        self.assertAlmostEqual(all_new({**a, "referral": 0.5, "back_months": 1}, 200), 2 * all_new(a, 200), places=3)  # 1 + 1/2 + 1/4 + ...
+        once = quick(price=0, variable_cost=0, stay=0, price_once=100, cost_once=0)
+        self.assertAlmostEqual(model.ltv({**once, "repeat": 0.5, "back_months": 1}, 60, 0), 200)
+        self.assertEqual(all_new({**once, "repeat": 0.5, "back_months": 1}, 60), all_new(once, 60))  # an old client is not a new one
+        self.assertEqual(model.ltv({**a, "referral": 0.5, "back_months": 1}, 60, 0.5), model.ltv(a, 60, 0.5))
+
+    def test_a_weak_source_of_referrals_corrects_only_them(self):
+        a = quick(referral=0.5, repeat=0.2, back_months=10)
+        b = model.corrected(a, {"referral": 6, "back_months": 5}, plan.RULES)
+        self.assertEqual((b["referral"], b["repeat"], b["back_months"]), (0.3, 0.2, 12.5))
+        self.assertEqual((b["price"], b["channels"][0]["conversion"]), (a["price"], a["channels"][0]["conversion"]))
+        self.assertEqual(model.planned(b)["referral"], 0.5)  # the market and the hours are asked for all of them
+
+    def test_referrals_need_a_time_and_do_not_grow_forever(self):
+        n = lambda d: d["longlist.json"]["ideas"][0]["numbers"]
+        self.broken("меньше 1", lambda d: n(d).update(referral=1, back_months=12), stages=UPTO["idea"])
+        self.broken("back_months", lambda d: n(d).update(referral=0.2), stages=UPTO["idea"])
+        self.broken("price_once", lambda d: n(d).update(repeat=0.2, back_months=12, price_once=0), stages=UPTO["idea"])
+        self.decides("go", "idea", lambda d: n(d).update(referral=0.2, back_months=12))
 
     def test_npv_is_the_library_one(self):
         try:

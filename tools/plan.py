@@ -3,6 +3,7 @@
   python3 tools/plan.py check [plans/<slug> ...] [--online]   every rule; --online also finds each quote at its source
   python3 tools/plan.py status plans/<slug>                   the stage and the gate decisions, as JSON
   python3 tools/plan.py need <profile> <costs a month>       what any business has to earn to pass on this budget
+  python3 tools/plan.py areas <profile> <file.json>           areas to search in, one line of numbers each, the strongest first
   python3 tools/plan.py rank plans/<slug>                     the ideas of longlist.json and the channels, the strongest first
   python3 tools/plan.py model plans/<slug>                    writes model.json
   python3 tools/plan.py audit plans/<slug>                    writes the empty rows of audit.json, keeps the ones still valid
@@ -16,6 +17,7 @@ import copy
 import datetime
 import hashlib
 import html
+import itertools
 import json
 import os
 import pathlib
@@ -207,10 +209,25 @@ def chosen(p):
 QUICK = ("customers", "hours_team", "fixed_cost", "launch_cost", "launch_monthly", "launch_months", "ramp_months", "audience", "contacts_month", "conversion", "cost_contact", "hours_contact", "hours_once", "hours_client")
 
 
-def screen(row):
-    """The quick numbers of an idea as the inputs of the model, with one channel."""
+def screen(row, use=(0,)):
+    """The quick numbers of an idea as the inputs of the model: `use` names its channels, 0 is the main one and 1, 2 are those in `more`."""
+    n, all_channels = row["numbers"], [row["numbers"], *(row.get("more") or [])]
+    return {**{k: float(n.get(k, 0)) for k in model.OWN}, "channels": [{k: float(all_channels[i].get(k, 0)) for k in model.CHANNEL} for i in use]}
+
+
+PACES = 20  # the paces tried, from the whole one down; a finer step changes nothing but the time
+
+
+def best(p, row):
+    """The idea with the channels that make it strongest, any one of those counted or several side by side, and at its best pace.
+
+    How many people to contact is a decision of the plan: the founder may do less than the row says, never more.
+    """
+    some = range(1 + len(row.get("more") or []))
     n = row["numbers"]
-    return {**{k: float(n.get(k, 0)) for k in model.OWN}, "channels": [{k: float(n.get(k, 0)) for k in model.CHANNEL}]}
+    sets = [c for k in range(1, len(some) + 1) for c in itertools.combinations(some, k)]
+    slower = lambda a, k: {**a, "channels": [{**c, "contacts_month": c["contacts_month"] * k} for c in a["channels"]]}
+    return max((slower(screen(row, c), k / PACES) for c in sets for k in range(PACES, 0, -1)), key=lambda a: strength(p, a, float(n["customers"]), float(n["hours_team"])))
 
 
 def strength(p, a, customers=None, hours=None):
@@ -224,7 +241,7 @@ def ranked(rows, by):
 
 
 def idea_strength(p):
-    return lambda x: strength(p, screen(x), float(x["numbers"]["customers"]), float(x["numbers"]["hours_team"]))
+    return lambda x: strength(p, best(p, x), float(x["numbers"]["customers"]), float(x["numbers"]["hours_team"]))
 
 
 def check_variety(p, rows):
@@ -259,6 +276,11 @@ def check_idea(p):
             p.err(f"{w}: нужны числа от нуля: {', '.join(sorted(bad))}" if bad else f"{w}: модель не знает {', '.join(sorted(unknown))}")
         else:
             check_income(p, w, {k: n.get(k, 0) for k in model.INPUTS})
+        for c in x.get("more") or []:
+            if c.get("channel") not in p.m["traction_channels"] or not c.get("apart"):
+                p.err(f"{w}: у канала в more нужны channel из traction_channels и apart: почему там другие люди")
+            if set(c) - {"channel", "apart", *model.CHANNEL} or any(not isinstance(c.get(k), (int, float)) or c[k] < 0 for k in model.CHANNEL if k != "cost_client" or k in c) or c["conversion"] > 1:
+                p.err(f"{w}: у канала в more нужны числа от нуля: {', '.join(model.CHANNEL)}")
     if p.errors:
         return
     row = chosen(p)
@@ -268,13 +290,17 @@ def check_idea(p):
     if row.get("out"):
         p.err("idea.chosen: выбрана идея, отложенная по причине out")
         return
+    kinds = {row["channel"], *(c["channel"] for c in row.get("more") or [])}
+    if len(kinds) != p.m["inner_circle"] or len(row.get("more") or []) != p.m["inner_circle"] - 1:
+        p.err(f"idea.chosen: у выбранной идеи посчитай {p.m['inner_circle']} разных канала: главный в numbers, остальные в more")
+        return
     if p.value("idea.customers_claim", d["customers_claim"]) != row["numbers"]["customers"]:
         p.err("idea: customers в longlist должно равняться числу факта customers_claim")
     if not p.claims.get(d["customers_claim"], {}).get("critical"):
         p.err("idea.customers_claim: число клиентов — важный факт, нужен critical и второе подтверждение")
-    best, first = ranked(rows, idea_strength(p))[0]
-    if idea_strength(p)(row) < best:
-        p.err(f"idea.chosen: идея «{first['title']}» сильнее (NPV {pitch.num(best[1])}). Возьми её или напиши в out, почему она не годится")
+    top, first = ranked(rows, idea_strength(p))[0]
+    if idea_strength(p)(row) < top:
+        p.err(f"idea.chosen: идея «{first['title']}» сильнее (NPV {pitch.num(top[1])}). Возьми её или напиши в out, почему она не годится")
 
 
 def check_income(p, where, n):
@@ -283,6 +309,12 @@ def check_income(p, where, n):
         p.err(f"{where}: клиент не платит: нужна price_once (один раз), price (в месяц) или обе")
     if bool(n["price"]) != bool(n["stay"]) or n["stay"] > 1 or n["churn"] > 1:
         p.err(f"{where}: для платы в месяц нужны price, stay (доля новых, кто платит каждый месяц) и churn, доли не больше 1")
+    if max(n["referral"], n["repeat"]) >= 1:
+        p.err(f"{where}: referral и repeat меньше 1, иначе клиенты растут сами без конца")
+    if (n["referral"] or n["repeat"]) and not n["back_months"]:
+        p.err(f"{where}: к referral и repeat нужен срок back_months")
+    if n["repeat"] and not n["price_once"]:
+        p.err(f"{where}: repeat это повторная разовая оплата, без price_once его нет")
     if n.get("conversion", 0) > 1:
         p.err(f"{where}: conversion не больше 1")
 
@@ -354,15 +386,15 @@ def channel_spec(p, ch, i=0):
 
 def spec(p):
     """Every number of the plan. What no scope has worked out yet comes from the longlist and has no grade."""
-    row = screen(chosen(p))
+    row = best(p, chosen(p)) if not used_channels(p) else screen(chosen(p))
     out = {k: {"value": row[k]} for k in model.OWN}
     if p.get("assumptions.json"):
         out = {k: {**x, "grade": grade(p, x)} for k, x in p.get("assumptions.json").items()}
     for i, ch in enumerate(used_channels(p)):
         out.update(channel_spec(p, ch, i))
     if not used_channels(p):
-        quick = row["channels"][0]
-        out.update({f"0:{'step:' if k == 'conversion' else ''}{k}": {"value": v} for k, v in quick.items()})
+        for i, quick in enumerate(row["channels"]):
+            out.update({f"{i}:{'step:' if k == 'conversion' else ''}{k}": {"value": v} for k, v in quick.items()})
     return out
 
 
@@ -411,7 +443,7 @@ def missing(p, s):
     weak = {k: x["grade"] for k, x in spec(p).items() if x.get("grade") and x["grade"] > 1}
     who = lambda k: f"{'go-to-market' if ':' in k else 'finance'}: {label(p, k)} (источник {weak[k]} из 6)"
     out = ["market: число клиентов, доля доступных и вторая оценка"] if fails(weak, s["low"]) else []
-    costs = [k for k in weak if k != "churn" and model.direction(k) > 0]
+    costs = [k for k in weak if k in model.APART or k != "churn" and model.direction(k) > 0]
     gains = [k for k in weak if k not in costs]
     worst = [k for k in gains if weak[k] == max(weak[g] for g in gains)]  # the benefit is corrected by its worst source
     alone = [k for k in costs if not fails([k], s["high"])] + (worst if gains and not fails(gains, s["high"]) else [])
@@ -964,12 +996,30 @@ def rank(p):
         return print("В numbers у идей не хватает чисел (в старых списках их не было, допиши): " + ", ".join(sorted(lost)))
     line = lambda s: f"{'держится' if s[0] else '   нет  '}  NPV {pitch.num(s[1]):>9}"
     for s, x in ranked(rows, idea_strength(p)):
-        why = "; ".join(model.fails(screen(x), p.m, float(x["numbers"]["customers"]), float(x["numbers"]["hours_team"])))
+        why = "; ".join(model.fails(best(p, x), p.m, float(x["numbers"]["customers"]), float(x["numbers"]["hours_team"])))
         print(f"{line(s)}  {x['title']}" + (f": {why}" if why else ""))
     for x in (x for x in rows if x.get("out")):
         print(f"отложена  {x['title']}: {x['out']}")
     for s, c in ranked(p.get("gtm.json").get("channels") or [], channel_strength(p)):
         print(f"{line(s)}  канал {c['name']}")
+
+
+def areas(name, rows):
+    """A tournament of areas before any of them is worked out: one line of numbers each, by the same model."""
+    p = Plan.__new__(Plan)
+    p.m, p.errors = {**RULES, **MANDATES[name]}, []
+    for x in rows:
+        lost = [k for k in QUICK if k not in x.get("numbers", {})]
+        if not x.get("title") or not x.get("why") or x.get("source") not in p.m["opportunity_sources"] or lost:
+            p.err(f"{x.get('title')}: нужны title, source, why (откуда числа) и numbers: {', '.join(lost) or 'все есть'}")
+        else:
+            check_income(p, x["title"], {k: x["numbers"].get(k, 0) for k in model.INPUTS})
+    if len(rows) < p.m["areas_per_round"]:
+        p.err(f"нужно не меньше {p.m['areas_per_round']} областей, есть {len(rows)}")
+    if p.errors:
+        return p.errors, False
+    out = [(s, x, model.fails(best(p, x), p.m, float(x["numbers"]["customers"]), float(x["numbers"]["hours_team"]))) for s, x in ranked(rows, idea_strength(p))]
+    return [f"{'держится' if s[0] else '   нет  '}  NPV {pitch.num(s[1]):>9}  {x['title']}" + (f": {'; '.join(why)}" if why else "") for s, x, why in out], True
 
 
 def main(args):
@@ -1020,6 +1070,10 @@ def main(args):
     if cmd == "need" and len(paths) == 2 and paths[0] in MANDATES:
         print(bounds(paths[0], float(paths[1])))
         return 0
+    if cmd == "areas" and len(paths) == 2 and paths[0] in MANDATES:
+        lines, good = areas(paths[0], json.loads(pathlib.Path(paths[1]).read_text()))
+        print("\n".join(lines))
+        return 0 if good else 1
     if cmd == "rank" and paths:
         rank(Plan(paths[0]))
         return 0
