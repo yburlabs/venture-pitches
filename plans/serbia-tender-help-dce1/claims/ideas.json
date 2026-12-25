@@ -601,5 +601,167 @@
   "value": 0.05,
   "grade": 4,
   "scale": 0.01
+ },
+ {
+  "id": "naled-bids-4y",
+  "text": "Опрос NALED, конец 2024 года: участники за четыре года были в среднем в 32 процедурах. Это процедуры, а не партии, со слов самих фирм.",
+  "quote": "Ponuđači su u protekle četiri godine učestvovali u 32 postupaka u proseku",
+  "url": "https://naled.rs/htdocs/Files/18195/Javne-nabavke-Istrazivanje-2024.pdf",
+  "publisher": "NALED",
+  "published": "2025-08",
+  "value": 32,
+  "grade": 3
+ },
+ {
+  "id": "naled-bids-range",
+  "text": "Там же: половина участников называет от 6 до 150 участий за четыре года. Долю тех, у кого больше 150, отчёт даёт только графиком на стр. 34.",
+  "quote": "navodi da je imala između 6 i 150 učestvovanja u javnim nabavkama u poslednje četiri godine",
+  "url": "https://naled.rs/htdocs/Files/18195/Javne-nabavke-Istrazivanje-2024.pdf",
+  "publisher": "NALED",
+  "published": "2025-08"
+ },
+ {
+  "id": "naled-staff-2021",
+  "text": "Опрос NALED 2021 года, все опрошенные фирмы: у 82% нет человека по закупкам (график на стр. 4). Отдельно по частым участникам этого нет.",
+  "quote": "Osoba za javne nabavke 82",
+  "url": "https://naled.rs/htdocs/Files/07771/Istrazivanje-opste-populacije-ponudjaca-i-narucilaca-u-postupcima-javnih-nabavki-u-Srbiji.pdf",
+  "publisher": "NALED",
+  "published": "2021-06",
+  "value": 0.82,
+  "grade": 6,
+  "scale": 0.01
+ },
+ {
+  "id": "naled-success-2021",
+  "text": "Опрос NALED 2021 года: из 68 процедур за три года участники назвали успешными 47. Что значит «успешно», не сказано.",
+  "quote": "Od prosečno 68 javnih nabavki u kojima su ponuđači učestvovali u prethodne tri godine, prosečno 47 je bilo uspešno",
+  "url": "https://naled.rs/htdocs/Files/07771/Istrazivanje-opste-populacije-ponudjaca-i-narucilaca-u-postupcima-javnih-nabavki-u-Srbiji.pdf",
+  "publisher": "NALED",
+  "published": "2021-06",
+  "value": 47,
+  "grade": 6
+ },
+ {
+  "id": "se-win-share",
+  "text": "Швеция, закупки 2025 года: 4 из 10 заявок дают договор, малые фирмы выигрывают почти так же часто, как большие. Счёт по заявкам, про партии не сказано.",
+  "quote": "4 av 10 anbud leder till avtal. Små företag vinner i stort sett lika ofta som stora.",
+  "url": "https://www.upphandlingsmyndigheten.se/nyheter/2026/farre-anbud-per-upphandling-2025/",
+  "publisher": "Upphandlingsmyndigheten",
+  "published": "2026-11",
+  "value": 0.4,
+  "grade": 5,
+  "scale": 0.1
+ },
+ {
+  "id": "se-lot-size",
+  "text": "Швеция: договоры больших фирм, вероятно, заметно дороже договоров меньших фирм. Это предположение авторов отчёта, не замер.",
+  "quote": "De avtal som tilldelas stora företag kan antas ha betydligt högre genomsnittligt värde än de avtal som tilldelas mindre företag.",
+  "url": "https://www.upphandlingsmyndigheten.se/globalassets/dokument/publikationer/rapport-om-utvecklingen-pa-upphandlingsomradet-2025.pdf",
+  "publisher": "Upphandlingsmyndigheten",
+  "published": "2026-11"
+ },
+ {
+  "id": "ro-win-fee",
+  "text": "Румыния: доплата за победу при заявке до 1 000 000 леев 1%, не меньше 1 000 леев.",
+  "quote": "până la 1.000.000 lei 1,00% (minimum 1.000 lei)",
+  "url": "https://achizitiipublice.expert/tarife/",
+  "publisher": "Consultant SEAP (LAZARUS GROUP GLOBAL)",
+  "published": "2026-12",
+  "value": 0.01,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "ro-win-base",
+  "text": "Там же: доплату считают от своей доли в выигравшей заявке, без НДС.",
+  "quote": "Se calculează pe cota dumneavoastră din valoarea ofertei câștigătoare, fără TVA, nu pe valoarea estimată.",
+  "url": "https://achizitiipublice.expert/tarife/",
+  "publisher": "Consultant SEAP (LAZARUS GROUP GLOBAL)",
+  "published": "2026-12"
+ },
+ {
+  "id": "ro-win-paid",
+  "text": "Там же: счёт выставляют в день приглашения подписать договор, срок оплаты 10 рабочих дней.",
+  "quote": "Îl facturăm la data invitației la semnare, cu plata în 10 zile lucrătoare.",
+  "url": "https://achizitiipublice.expert/tarife/",
+  "publisher": "Consultant SEAP (LAZARUS GROUP GLOBAL)",
+  "published": "2026-12"
+ },
+ {
+  "id": "ro-win-goods",
+  "text": "Там же: для поставки товаров без сметы доплата умножается на 0,6, но не меньше 1 000 леев.",
+  "quote": "comisionul de succes × 0,60, cu minimul de 1.000 lei aplicat după coeficient",
+  "url": "https://achizitiipublice.expert/tarife/",
+  "publisher": "Consultant SEAP (LAZARUS GROUP GLOBAL)",
+  "published": "2026-12",
+  "value": 0.6,
+  "grade": 5
+ },
+ {
+  "id": "ro-doc-fee",
+  "text": "Там же: постоянная часть за документы при партии до 150 000 леев 4 000 леев.",
+  "quote": "Onorariu de documentație (marginal) 4.000 lei sub 150.000 lei",
+  "url": "https://achizitiipublice.expert/tarife/",
+  "publisher": "Consultant SEAP (LAZARUS GROUP GLOBAL)",
+  "published": "2026-12",
+  "value": 4000,
+  "grade": 5
+ },
+ {
+  "id": "ro-win-practice",
+  "text": "Румыния, другая фирма: консультанты обычно берут либо твёрдую цену за процедуру, либо процент от выигранного договора. Обычную ставку она не называет.",
+  "quote": "Firmele de consultanță în achiziții publice practică de regulă fie tarife fixe pe procedură, fie procent din valoarea contractului câștigat.",
+  "url": "https://infomedpro.ro/2026/01/10/cum-poti-castiga-contracte-cu-statul/",
+  "archive_url": "https://web.archive.org/web/20260611100417/https://infomedpro.ro/2026/01/10/cum-poti-castiga-contracte-cu-statul/",
+  "publisher": "InfomedPro",
+  "published": "2026-01"
+ },
+ {
+  "id": "ron-rate",
+  "text": "Курс на 23.12.2026: 1 румынский лей это 22,0089 динара.",
+  "quote": "RON 946 Румунија 1 22,0089",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 22.0089,
+  "grade": 1
+ },
+ {
+  "id": "law-pay-45",
+  "text": "Заказчик из публичного сектора платит фирме не позже чем через 45 дней.",
+  "quote": "ne može se predvideti rok za izmirenje novčanih obaveza duži od 45 dana, u slučaju kada je u tom ugovornom odnosu javni sektor dužnik",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_rokovima_izmirenja_novcanih_obaveza_u_komercijalnim_transakcijama.html",
+  "publisher": "Paragraf, закон о сроках расчётов",
+  "published": "2026-12"
+ },
+ {
+  "id": "lots-novat",
+  "text": "Стоимости партий это оценки заказчика без НДС, а не цены договоров.",
+  "quote": "Vrednosti su bez PDV-a, kako ih objavljuje naručilac.",
+  "url": "https://strazanabavki.rs/vodic/trziste-javnih-nabavki",
+  "publisher": "Straža Nabavki",
+  "published": "2026-10"
+ },
+ {
+  "id": "goods-median",
+  "text": "Медианная партия товаров 2,50 млн динаров.",
+  "quote": "Dobra 7.619 83,3 2,50 mil.",
+  "url": "https://strazanabavki.rs/vodic/trziste-javnih-nabavki",
+  "publisher": "Straža Nabavki",
+  "published": "2026-10",
+  "value": 2500000,
+  "grade": 3,
+  "scale": 1000000
+ },
+ {
+  "id": "works-median",
+  "text": "Партий строительных работ за четыре месяца 1 408, медиана 7,59 млн динаров.",
+  "quote": "Radovi 1.408 74,0 7,59 mil.",
+  "url": "https://strazanabavki.rs/vodic/trziste-javnih-nabavki",
+  "publisher": "Straža Nabavki",
+  "published": "2026-10",
+  "value": 7590000,
+  "grade": 3,
+  "scale": 1000000
  }
 ]
