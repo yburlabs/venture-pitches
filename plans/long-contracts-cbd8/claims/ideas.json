@@ -233,12 +233,12 @@
  },
  {
   "id": "upwork-bid",
-  "text": "Отклик на Upwork стоит в среднем 2,10 доллара (один исполнитель, три месяца).",
-  "quote": "14 × $0.15 = $2.10",
-  "url": "https://rabiem.com/insights/how-much-do-upwork-connects-cost/",
-  "publisher": "rabiem.com",
-  "published": "2026-12",
-  "value": 2.1,
+  "text": "Отклик на Upwork стоит 2,25 доллара: медиана 1040 откликов за месяц, большая часть у одного агентства.",
+  "quote": "Across 1,040 proposals the median asked 15 Connects, $2.25, and nothing asked more than 27.",
+  "url": "https://www.upsight.fyi/blog/upwork-connects-per-proposal",
+  "publisher": "Upsight",
+  "published": "2026-11",
+  "value": 2.25,
   "grade": 4
  },
  {
@@ -573,10 +573,10 @@
  },
  {
   "id": "reg-dues",
-  "text": "Обязательные платежи идут с даты начала деятельности.",
-  "quote": "Од датума почетка обављања делатности, предузетнику почињу да теку све обавезе јавних прихода",
-  "url": "https://www.apr.gov.rs/media/v1qdpquu/jrpps_pr___osnivanje_2025_t.pdf",
-  "publisher": "Агентство реестров Сербии",
+  "text": "Закон Сербии: страхование предпринимателя, за которое платят взносы, начинается со дня начала деятельности.",
+  "quote": "Svojstvo osiguranika stiče se danom početka a prestaje danom prestanka zaposlenja, obavljanja samostalne ili poljoprivredne delatnosti",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_penzijskom_i_invalidskom_osiguranju.html",
+  "publisher": "Paragraf",
   "published": "2026-12"
  },
  {
