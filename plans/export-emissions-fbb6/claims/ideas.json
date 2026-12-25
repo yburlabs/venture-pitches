@@ -1,0 +1,848 @@
+[
+ {
+  "id": "rs-base",
+  "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 57172,
+  "grade": 2
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "hosting-price",
+  "text": "Малый сервер: от 4 долларов в месяц.",
+  "quote": "Droplets Starting at $4 /month",
+  "url": "https://www.digitalocean.com/pricing",
+  "publisher": "DigitalOcean",
+  "published": "2026-12",
+  "value": 4,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "paypal-rs",
+  "text": "PayPal по своей документации работает в Сербии: получать и выводить деньги можно.",
+  "quote": "Serbia Send, receive, and withdraw RS",
+  "url": "https://developer.paypal.com/docs/payouts/standard/reference/country-feature/",
+  "publisher": "PayPal",
+  "published": "2026-12"
+ },
+ {
+  "id": "paypal-fee",
+  "text": "Комиссия PayPal за платёж от покупателя вне Европы: 5,39% (плюс фиксированная часть).",
+  "quote": "PayPal charges 5.39 percent to receive payments from buyers outside Europe",
+  "url": "https://alidropship.com/ai-dropshipping-in-serbia/",
+  "publisher": "AliDropship",
+  "published": "2026-09",
+  "value": 0.0539,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "paypal-law",
+  "text": "Нацбанк Сербии: по закону о валютных операциях резидент может получать платежи из-за границы за товары и услуги через эмитента электронных денег.",
+  "quote": "rezidenti mogu obavljati platni promet sa inostranstvom i preko izdavaoca elektronskog novca radi plaćanja i naplate po osnovu elektronske kupoprodaje robe i usluga",
+  "url": "https://www.nbs.rs/sr/scripts/showcontent/index.html?id=9879&konverzija=no",
+  "publisher": "Народный банк Сербии",
+  "published": "2016-07",
+  "why_old": "Разъяснение действующей статьи 32 закона, более нового ответа банка не нашли."
+ },
+ {
+  "id": "insurance-us",
+  "text": "Страховка ответственности подготовителя отчётов в США: в среднем 34 доллара в месяц.",
+  "quote": "costs an average of $34 per month",
+  "url": "https://www.insureon.com/finance-accounting-business-insurance/tax-preparers/cost",
+  "publisher": "Insureon",
+  "published": "2026-08",
+  "value": 34,
+  "grade": 5,
+  "archive_url": "https://web.archive.org/web/20260816033942id_/https://www.insureon.com/finance-accounting-business-insurance/tax-preparers/cost"
+ },
+ {
+  "id": "seo-visit",
+  "text": "На сайте бухгалтерской фирмы заявку оставляют 2,6–2,7% посетителей из поиска.",
+  "quote": "Organic search visitors from SEO convert at about 2.6% to 2.7%",
+  "url": "https://www.progeektech.com/post/realistic-website-conversion-rate-accounting-firm-2026",
+  "publisher": "ProGeekTech",
+  "published": "2026-08",
+  "value": 0.026,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "seo-close",
+  "text": "Из заявок, пришедших из поиска, покупают 14,6%.",
+  "quote": "SEO and organic convert at about 14.6%",
+  "url": "https://www.webtonic.io/blog/tax-accounting-marketing-attribution-statistics",
+  "publisher": "Webtonic",
+  "published": "2026-10",
+  "value": 0.146,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "call-construction",
+  "text": "Холодные звонки в стройке и недвижимости: 11 228 наборов, дозвонились в 11,5%, встречу назначили в 0,36% наборов. Продавали разное, не подсчёты.",
+  "quote": "Real estate and construction 11,228 11.5% 0.36% 5.5%",
+  "url": "https://salessourcers.com/research/cold-calling-benchmark/",
+  "publisher": "SalesSourcers",
+  "published": "2026-12",
+  "value": 0.0036,
+  "scale": 0.01,
+  "grade": 3
+ },
+ {
+  "id": "meeting-show",
+  "text": "На назначенную встречу приходят в среднем 70–80%.",
+  "quote": "Meeting attendance rate 70–80% 85–90% 90%+",
+  "url": "https://updately.ai/blog/cost-per-meeting-benchmarks-2026",
+  "publisher": "Updately, по отчёту ORRJO",
+  "published": "2026-11",
+  "value": 0.7,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "meeting-services",
+  "text": "Там же для профессиональных услуг: до обсуждения покупки доходят 50–60% встреч, платят 25–35% из них.",
+  "quote": "Professional services 50–60% 25–35%",
+  "url": "https://updately.ai/blog/cost-per-meeting-benchmarks-2026",
+  "publisher": "Updately, по отчёту ORRJO",
+  "published": "2026-11",
+  "value": 0.6,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "ec-applications",
+  "text": "К 7 января 2026 года заявление на статус декларанта CBAM подали больше 12 000 фирм ЕС.",
+  "quote": "More than 12000 of economic operators submitted an application for CBAM authorisation till 7th January 2026.",
+  "url": "https://taxation-customs.ec.europa.eu/news/cbam-successfully-entered-force-1-january-2026-2026-01-14_en",
+  "publisher": "Европейская комиссия",
+  "published": "2026-01",
+  "value": 12000,
+  "grade": 2,
+  "critical": true,
+  "confirmed_by": "pulse-12000"
+ },
+ {
+  "id": "pulse-12000",
+  "text": "Отдельный расчёт по данным переходного периода: при пороге 50 тонн остаётся около 12 000 импортёров из 41 000.",
+  "quote": "declarants from 32,000 to 12,000 and importers from 41,000 to 12,000",
+  "url": "https://cbampulse.com/guides/cbam-by-the-numbers",
+  "publisher": "CBAM Pulse",
+  "published": "2026-08",
+  "value": 12000,
+  "grade": 4
+ },
+ {
+  "id": "ec-declarants",
+  "text": "Статус декларанта к тому же дню получили больше 4100 фирм.",
+  "quote": "More than 4100 CBAM economic operators successfully obtained CBAM authorized declarant status",
+  "url": "https://taxation-customs.ec.europa.eu/news/cbam-successfully-entered-force-1-january-2026-2026-01-14_en",
+  "publisher": "Европейская комиссия",
+  "published": "2026-01",
+  "value": 4100,
+  "grade": 2
+ },
+ {
+  "id": "threshold-50",
+  "text": "Обязанности есть у тех, кто ввозит больше 50 тонн товаров CBAM в год.",
+  "quote": "importing more than the single mass-based threshold of 50 tonnes of CBAM goods",
+  "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-communication-and-news_en",
+  "publisher": "Европейская комиссия",
+  "published": "2026-12",
+  "value": 50,
+  "grade": 1
+ },
+ {
+  "id": "threshold-kept",
+  "text": "Оценка Комиссии от 30 сентября 2026 года: порог освобождает 0,87% выбросов и остаётся.",
+  "quote": "exempts 0.87 percent of the emissions embedded in imported CBAM goods",
+  "url": "https://cbamguide.com/news/2026-09-30-cbam-de-minimis-assessment-threshold-survives/",
+  "publisher": "CBAM Guide",
+  "published": "2026-09",
+  "value": 0.0087,
+  "grade": 3,
+  "scale": 0.01
+ },
+ {
+  "id": "first-declaration",
+  "text": "Первую годовую декларацию за 2026 год сдают до 30 сентября 2027 года.",
+  "quote": "for the first time by 30 September 2027 for the 2026 import-year, they must submit a CBAM declaration",
+  "url": "https://taxation-customs.ec.europa.eu/document/download/013fa763-5dce-4726-a204-69fec04d5ce2_en?filename=CBAM_Questions%20and%20Answers.pdf",
+  "publisher": "Европейская комиссия, вопросы и ответы",
+  "published": "2026-12"
+ },
+ {
+  "id": "certificates-2027",
+  "text": "Сертификаты за 2026 год покупают с февраля 2027 года.",
+  "quote": "on the CCP from February 2027 and before 30 September 2027",
+  "url": "https://taxation-customs.ec.europa.eu/document/download/013fa763-5dce-4726-a204-69fec04d5ce2_en?filename=CBAM_Questions%20and%20Answers.pdf",
+  "publisher": "Европейская комиссия, вопросы и ответы",
+  "published": "2026-12"
+ },
+ {
+  "id": "qa-liability",
+  "text": "За содержание декларации, включая отчёт проверяющего, по закону отвечает только декларант.",
+  "quote": "The declarant is the only person legally responsible for the content of the CBAM declaration, which includes the verification report.",
+  "url": "https://taxation-customs.ec.europa.eu/document/download/013fa763-5dce-4726-a204-69fec04d5ce2_en?filename=CBAM_Questions%20and%20Answers.pdf",
+  "publisher": "Европейская комиссия, вопросы и ответы",
+  "published": "2026-12"
+ },
+ {
+  "id": "qa-delegate",
+  "text": "Техническую подачу декларации можно передать другому лицу, ответственность остаётся у декларанта.",
+  "quote": "Such delegation does not affect legal responsibility, which remains with the authorised CBAM declarant.",
+  "url": "https://taxation-customs.ec.europa.eu/document/download/013fa763-5dce-4726-a204-69fec04d5ce2_en?filename=CBAM_Questions%20and%20Answers.pdf",
+  "publisher": "Европейская комиссия, вопросы и ответы",
+  "published": "2026-12"
+ },
+ {
+  "id": "qa-repeat",
+  "text": "Комиссия: заводы, которые раз дали проверенные данные, скорее повторят это в следующие годы. Доли нет.",
+  "quote": "are more likely to repeat this exercise for the future reporting years",
+  "url": "https://taxation-customs.ec.europa.eu/document/download/013fa763-5dce-4726-a204-69fec04d5ce2_en?filename=CBAM_Questions%20and%20Answers.pdf",
+  "publisher": "Европейская комиссия, вопросы и ответы",
+  "published": "2026-12"
+ },
+ {
+  "id": "eori-member-state",
+  "text": "Регламент 2025/2083: тот, кому декларант передаёт доступ, должен иметь номер EORI и быть учреждён в стране ЕС.",
+  "quote": "including holding an Economic Operators Registration and Identification (EORI) number and being established in a Member State",
+  "url": "https://oneclicklca.com/hubfs/CBAM_simplification_10_2025.pdf",
+  "publisher": "Официальный журнал ЕС (копия на oneclicklca.com)",
+  "published": "2025-10"
+ },
+ {
+  "id": "price-ecocomply",
+  "text": "EcoComply: данные поставщиков, расчёт и декларация от 1500 евро в год.",
+  "quote": "Service fees start at €1,500 per year.",
+  "url": "https://ecocomply.ai/cbam-reporting",
+  "publisher": "EcoComply",
+  "published": "2026-12",
+  "value": 1500,
+  "grade": 2
+ },
+ {
+  "id": "ecocomply-scope",
+  "text": "Что входит: применимость и регистрация, сбор данных у поставщиков, декларации.",
+  "quote": "Includes applicability and registration support, supplier emissions data collection and declarations within the agreed scope.",
+  "url": "https://ecocomply.ai/cbam-reporting",
+  "publisher": "EcoComply",
+  "published": "2026-12"
+ },
+ {
+  "id": "ecocomply-submits",
+  "text": "EcoComply может и подать декларацию: по доверенности декларанта.",
+  "quote": "We can submit it under delegation from your authorised CBAM declarant.",
+  "url": "https://ecocomply.ai/cbam-reporting",
+  "publisher": "EcoComply",
+  "published": "2026-12"
+ },
+ {
+  "id": "ecocomply-not-declarant",
+  "text": "EcoComply не выступает декларантом и непрямым таможенным представителем.",
+  "quote": "EcoComply does not act as authorised CBAM declarant or as indirect customs representative.",
+  "url": "https://ecocomply.ai/cbam-reporting",
+  "publisher": "EcoComply",
+  "published": "2026-12"
+ },
+ {
+  "id": "price-software",
+  "text": "Программы для того же дела стоят от 60 евро в месяц.",
+  "quote": "The Sustainability Cloud starts at €60 a month and CbamTrack at €79 a month",
+  "url": "https://www.greeninsider.org/cbam-software-pricing-table-q1-2027/",
+  "publisher": "Green Insider",
+  "published": "2026-12",
+  "value": 60,
+  "grade": 4
+ },
+ {
+  "id": "price-dubrink",
+  "text": "Программа Dubrink для импортёра, до 10 поставщиков и 1000 тонн: 1990 евро в год.",
+  "quote": "Up to 10 Suppliers Analytics & Forecasting * PDF & XML Reports € 1,990",
+  "url": "https://www.dubrink.com/pricing",
+  "publisher": "Dubrink",
+  "published": "2026-12",
+  "value": 1990,
+  "grade": 2
+ },
+ {
+  "id": "software-selffile",
+  "text": "С Dubrink и тремя другими программами декларацию подают сотрудники самого импортёра.",
+  "quote": "With all four, the importer's own staff submit the declaration.",
+  "url": "https://cbamguide.com/compliance/cbam-declarant-services/",
+  "publisher": "CBAM Guide",
+  "published": "2026-11"
+ },
+ {
+  "id": "price-carbonops",
+  "text": "CarbonOps готовит декларацию за 99 евро: клиент сам вводит ввоз и данные поставщиков и сам подаёт.",
+  "quote": "No procurement cycle, no discovery call. €99 per declaration, no subscription.",
+  "url": "https://climastry.com/",
+  "publisher": "CarbonOps",
+  "published": "2026-12",
+  "value": 99,
+  "grade": 2
+ },
+ {
+  "id": "software-count",
+  "text": "Программы для CBAM на 23 октября 2026 года открыто предлагают 39 поставщиков.",
+  "quote": "39 vendors publicly offer CBAM software on their own websites as of October 23, 2026",
+  "url": "https://cbamguide.com/software/",
+  "publisher": "CBAM Guide",
+  "published": "2026-11",
+  "value": 39,
+  "grade": 3
+ },
+ {
+  "id": "price-supplier",
+  "text": "MAYGREEN берёт 250 евро за поставщика за проверку данных в каждом поступившем отчёте, по значениям по умолчанию. Сбор данных у поставщика в эту цену не входит.",
+  "quote": "Professional monitoring of the recorded data for each incoming report based on 100% default values for only €250 per supplier.",
+  "url": "https://www.maygreen.com/en/cbam-facilitator/maygreen-cbam-facilitator/",
+  "publisher": "MAYGREEN",
+  "published": "2026-12",
+  "value": 250,
+  "grade": 2
+ },
+ {
+  "id": "no-consultant-rates",
+  "text": "Ни одна из 22 консультаций не публикует дневную ставку или абонемент.",
+  "quote": "No CBAM consulting day rate or retainer is published by any of the 22 firms as of October 12, 2026",
+  "url": "https://cbamguide.com/compliance/cbam-consultants/",
+  "publisher": "CBAM Guide",
+  "published": "2026-10"
+ },
+ {
+  "id": "no-declarant-fees",
+  "text": "Цену услуги декларанта не публикует ни один поставщик из обзора.",
+  "quote": "No provider in this section publishes a fee for acting as declarant or for filing a declaration",
+  "url": "https://cbamguide.com/compliance/cbam-declarant-services/",
+  "publisher": "CBAM Guide",
+  "published": "2026-11"
+ },
+ {
+  "id": "be-actual",
+  "text": "Опрос BusinessEurope в мае 2024 года: настоящие данные о выбросах сумели подать около 12% фирм.",
+  "quote": "Around 12% of companies managed to submit actual emissions data.",
+  "url": "https://www.businesseurope.eu/wp-content/uploads/2025/02/2024-05_cbam_implementation_-_businesseurope_survey_results_and_recommendations-0c7-1.pdf",
+  "publisher": "BusinessEurope",
+  "published": "2024-05",
+  "value": 0.12,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "be-collect",
+  "text": "Там же: самое трудное это собрать настоящие данные у поставщиков из стран вне ЕС.",
+  "quote": "collecting actual emissions data from suppliers/producers in third countries",
+  "url": "https://www.businesseurope.eu/wp-content/uploads/2025/02/2024-05_cbam_implementation_-_businesseurope_survey_results_and_recommendations-0c7-1.pdf",
+  "publisher": "BusinessEurope",
+  "published": "2024-05"
+ },
+ {
+  "id": "rtv-500",
+  "text": "Палата Сербии: закон затронет около 500 фирм.",
+  "quote": "u Privrednoj komori Srbije kažu da će ta regulativa pogoditi oko 500 kompanija iz naše zemlje",
+  "url": "https://www.rtv.rs/sr_lat/ekonomija/regulativa-eu-o-karbonskim-taksama-pogodice-oko-500-kompanija-iz-srbije-od-1.-januara_1639396.html",
+  "publisher": "РТВ по агентству Танюг",
+  "published": "2025-06",
+  "value": 500,
+  "grade": 3
+ },
+ {
+  "id": "rtv-fifth",
+  "text": "Это пятая часть фирм, которых палата считала экспортёрами таких товаров.",
+  "quote": "Kod nas će se regulativa odnositi na petinu kompanija koje smo prošle godine identifikovali kao izvoznice CBAM proizvoda",
+  "url": "https://www.rtv.rs/sr_lat/ekonomija/regulativa-eu-o-karbonskim-taksama-pogodice-oko-500-kompanija-iz-srbije-od-1.-januara_1639396.html",
+  "publisher": "РТВ по агентству Танюг",
+  "published": "2025-06"
+ },
+ {
+  "id": "biznis-2000",
+  "text": "Палата: прямо или через цепочки поставок затронуты от 500 до 2000 фирм.",
+  "quote": "prema procenama PKS, CBAM-u je direktno ili kroz lance vrednosti izloženo oko 500 do 2.000 kompanija",
+  "url": "https://biznis.rs/vesti/srbija/u-susret-cbam-u-bez-zelene-industrijske-politike/",
+  "publisher": "Biznis.rs",
+  "published": "2026-07",
+  "value": 2000,
+  "grade": 3
+ },
+ {
+  "id": "bloomberg-3500",
+  "text": "Другое число со ссылкой на палату: около 3500 фирм подлежат платежам. Способ счёта не показан.",
+  "quote": "U Srbiji posluje oko 3.500 kompanija koje podležu CBAM taksama",
+  "url": "https://rs.bloombergadria.com/green/esg/118358/eu-umanjuje-cbam-racun-za-srpske-izvoznike/news",
+  "publisher": "Bloomberg Adria",
+  "published": "2026-12",
+  "value": 3500,
+  "grade": 4
+ },
+ {
+  "id": "pluton-producers",
+  "text": "Оценка перевозчика: прямо касается от нескольких сотен до около 1000 производителей.",
+  "quote": "sada radi o nekoliko stotina do najviše oko 1.000 domaćih proizvođača koji izvoze obuhvaćene proizvode",
+  "url": "https://plutonlogistics.com/logistika/evropska-zelena-pravila-menjaju-lance-snabdevanja-sta-ceka-srpske-izvoznike-i-logisticare/",
+  "publisher": "Pluton Logistics",
+  "published": "2026-11",
+  "value": 1000,
+  "grade": 4
+ },
+ {
+  "id": "pks-93",
+  "text": "Программа палаты и ЕБРР: 93 фирмы получили помощь с данными и отчётами CBAM.",
+  "quote": "93 izvozno orijentisane kompanije iz Srbije dobile konkretnu podršku",
+  "url": "https://www.tanjug.rs/ekonomija/srbija/261981/privredna-komora-srbije-zavrsila-pilot-program-posvecen-cbam-93-kompanije-dobile-podrsku-za-pripremu/vest",
+  "publisher": "Танюг",
+  "published": "2026-06",
+  "value": 93,
+  "grade": 2
+ },
+ {
+  "id": "rs-consultants",
+  "text": "В Сербии уже много консультантов, фирмы заказывают им отчёты.",
+  "quote": "postoji dosta konsultanata na domaćem tržištu",
+  "url": "https://www.bizsrbija.rs/vesti/kako-srpska-privreda-uci-da-zivi-s-evropskim-porezom-na-ugljenik",
+  "publisher": "BizSrbija",
+  "published": "2026-04"
+ },
+ {
+  "id": "ec-template",
+  "text": "Комиссия 18 декабря 2026 года выложила бесплатный шаблон отчёта завода с расчётами и проверками.",
+  "quote": "CBAM operator emissions report template 18 December 2026",
+  "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-legislation-and-guidance_en",
+  "publisher": "Европейская комиссия",
+  "published": "2026-12"
+ },
+ {
+  "id": "rate-try",
+  "text": "Курс НБУ на 23.12.2026: лира 0,8769 гривны.",
+  "quote": "\"rate\":0.8769,\"cc\":\"TRY\"",
+  "url": "https://bank.gov.ua/NBUStatService/v1/statdirectory/exchange?date=20261223&json",
+  "publisher": "Национальный банк Украины",
+  "published": "2026-12",
+  "value": 0.8769,
+  "grade": 1
+ },
+ {
+  "id": "rate-uah",
+  "text": "Курс НБУ на 23.12.2026: евро 48,3037 гривны.",
+  "quote": "\"rate\":48.3037,\"cc\":\"EUR\"",
+  "url": "https://bank.gov.ua/NBUStatService/v1/statdirectory/exchange?date=20261223&json",
+  "publisher": "Национальный банк Украины",
+  "published": "2026-12",
+  "value": 48.3037,
+  "grade": 1
+ },
+ {
+  "id": "rate-usd-uah",
+  "text": "Курс НБУ на 23.12.2026: доллар 45,1318 гривны.",
+  "quote": "\"rate\":45.1318,\"cc\":\"USD\"",
+  "url": "https://bank.gov.ua/NBUStatService/v1/statdirectory/exchange?date=20261223&json",
+  "publisher": "Национальный банк Украины",
+  "published": "2026-12",
+  "value": 45.1318,
+  "grade": 1
+ },
+ {
+  "id": "price-casem",
+  "text": "Турция: консультация по CBAM в 2026 году от 75 000 до 200 000 лир.",
+  "quote": "danışmanlığı ücretleri 2026 itibarıyla 75.000 TL ile 200.000 TL arasında değişmektedir",
+  "url": "https://www.casem.com.tr/skdm-ve-cbam-danismanligi/",
+  "publisher": "CASEM",
+  "published": "2026-12",
+  "value": 75000,
+  "grade": 2
+ },
+ {
+  "id": "price-eem",
+  "text": "Украина: подготовка отчёта от 60 тысяч гривен с НДС.",
+  "quote": "Стартовий бюджет підготовки звіту від 60 тис. грн (у т.ч. ПДВ)",
+  "url": "https://cbam.com.ua/",
+  "publisher": "EEM",
+  "published": "2026-12",
+  "value": 60000,
+  "grade": 2,
+  "scale": 1000
+ },
+ {
+  "id": "price-passport",
+  "text": "Ответ на запрос покупателя для заводов Азии: 999 долларов.",
+  "quote": "US$999 per submission",
+  "url": "https://carbonpassport.ai/",
+  "publisher": "Carbon Passport",
+  "published": "2026-12",
+  "value": 999,
+  "grade": 2
+ },
+ {
+  "id": "verify-cost",
+  "text": "Проверяющий берёт по рыночным оценкам от 5000 до 50 000 евро за площадку; Комиссия цен не публикует.",
+  "quote": "market estimates putting verifier fees at €5,000 to €50,000 per production installation",
+  "url": "https://cbamguide.com/compliance/verification/",
+  "publisher": "CBAM Guide",
+  "published": "2026-11",
+  "value": 5000,
+  "grade": 4
+ },
+ {
+  "id": "verify-conflict",
+  "text": "Проверяющий не может проверять завод, которому советовал по плану мониторинга или отчёту.",
+  "quote": "a verifier may not verify an installation for which it advised on the monitoring plan or the emissions report",
+  "url": "https://cbamguide.com/compliance/verification/",
+  "publisher": "CBAM Guide",
+  "published": "2026-11"
+ },
+ {
+  "id": "verify-count",
+  "text": "Аккредитованных проверяющих на 24 ноября 2026 года одиннадцать.",
+  "quote": "eleven verifiers are documented as accredited as of November 24, 2026",
+  "url": "https://cbamguide.com/compliance/verification/",
+  "publisher": "CBAM Guide",
+  "published": "2026-11"
+ },
+ {
+  "id": "freelance-cbam",
+  "text": "Промышленная фирма в Германии ищет фрилансера заполнять шаблоны CBAM; ставка не названа.",
+  "quote": "Erstellung und Qualitaetssicherung der offiziellen EU-CBAM-Reporting-Templates",
+  "url": "https://www.freelancermap.de/projekt/carbon-accounting-analyst-sustainability-data-architect-cbam-reporting-m-w-d",
+  "publisher": "freelancermap",
+  "published": "2026-10"
+ },
+ {
+  "id": "broker-whitelabel",
+  "text": "CBAMable даёт таможенным брокерам рабочее место под их именем, от 229 фунтов.",
+  "quote": "White-label workspace for customs brokers serving EU and UK importers",
+  "url": "https://cbamguide.com/software/",
+  "publisher": "CBAM Guide",
+  "published": "2026-11"
+ },
+ {
+  "id": "dv-profile",
+  "text": "Значение по умолчанию для алюминиевых профилей из Сербии: 2,27 т CO2 на тонну. Копия приложения к Регламенту 2026/1740.",
+  "quote": "7604 10 90 Profiles 2.27",
+  "url": "https://epdlogy.com/cbam-default-values-by-country/serbia",
+  "publisher": "EPDlogy",
+  "published": "2026-12",
+  "value": 2.27,
+  "grade": 3
+ },
+ {
+  "id": "dv-flat",
+  "text": "Для горячекатаного листа из Сербии: 2,41. Копия приложения к Регламенту 2026/1740.",
+  "quote": "not clad, plated or coated 2.41",
+  "url": "https://epdlogy.com/cbam-default-values-by-country/serbia",
+  "publisher": "EPDlogy",
+  "published": "2026-12",
+  "value": 2.41,
+  "grade": 3
+ },
+ {
+  "id": "dv-cement",
+  "text": "Для серого цемента из Сербии: 1,41. Копия приложения к Регламенту 2026/1740.",
+  "quote": "2523 29 00 Grey Portland cement 1.31 0.1 1.41",
+  "url": "https://epdlogy.com/cbam-default-values-by-country/serbia",
+  "publisher": "EPDlogy",
+  "published": "2026-12",
+  "value": 1.41,
+  "grade": 3
+ },
+ {
+  "id": "markup-2026",
+  "text": "Надбавка к значениям по умолчанию: 10% за 2026 год, 20% за 2027, 30% с 2028; удобрения 1%.",
+  "quote": "These mark-ups are 10% in 2026, 20% in 2027, and 30% from 2028 onwards. A lower mark-up of 1% applies to the fertiliser sector from 2026 onwards.",
+  "url": "https://taxation-customs.ec.europa.eu/document/download/013fa763-5dce-4726-a204-69fec04d5ce2_en?filename=CBAM_Questions%20and%20Answers.pdf",
+  "publisher": "Европейская комиссия, вопросы и ответы",
+  "published": "2026-12",
+  "value": 0.1,
+  "grade": 2,
+  "scale": 0.01
+ },
+ {
+  "id": "cbam-factor",
+  "text": "Из выбросов вычитают 97,5% норматива товара в 2026 году.",
+  "quote": "97.5% in 2026 under Article 10a(1a) of Directive 2003/87/EC",
+  "url": "https://cbamguide.com/compliance/calculation/",
+  "publisher": "CBAM Guide",
+  "published": "2026-10",
+  "value": 0.975,
+  "grade": 3,
+  "scale": 0.01
+ },
+ {
+  "id": "price-q3",
+  "text": "Цена сертификата за третий квартал 2026 года: 82,32 евро за тонну CO2.",
+  "quote": "€75.36/tCO₂e for Q1, €75.28 for Q2 and €82.32 for Q3",
+  "url": "https://cbamguide.com/compliance/calculation/",
+  "publisher": "CBAM Guide",
+  "published": "2026-10",
+  "value": 82.32,
+  "grade": 2
+ },
+ {
+  "id": "bench-cement",
+  "text": "Норматив для серого цемента: 0,666.",
+  "quote": "Cement Grey Portland cement (2523 29 00) None 0.666",
+  "url": "https://cbamguide.com/compliance/calculation/",
+  "publisher": "CBAM Guide",
+  "published": "2026-10",
+  "value": 0.666,
+  "grade": 3
+ },
+ {
+  "id": "turkey-flat-cost",
+  "text": "Турецкий полуфабрикат по значениям по умолчанию обходится покупателю в 99,70 евро за тонну.",
+  "quote": "costs the EU buyer €99.70 per tonne in certificates",
+  "url": "https://cbamguide.com/exporters/operators-portal/",
+  "publisher": "CBAM Guide",
+  "published": "2026-10",
+  "value": 99.7,
+  "grade": 3
+ },
+ {
+  "id": "credi-actual",
+  "text": "Цементный завод Боснии: настоящих выбросов около 540 кг CO2 на тонну.",
+  "quote": "approximately 540 kg of CO₂ per ton of cement",
+  "url": "https://credi.ba/en/wp-content/uploads/2026/07/Energy-Transition-in-Bosnia-and-Herzegovina.pdf",
+  "publisher": "CREDI",
+  "published": "2026-07",
+  "value": 540,
+  "grade": 3
+ },
+ {
+  "id": "credi-default",
+  "text": "Там же: по значениям по умолчанию без проверки вышло бы около 1012 кг.",
+  "quote": "would result in a calculation of around 1,012 kg",
+  "url": "https://credi.ba/en/wp-content/uploads/2026/07/Energy-Transition-in-Bosnia-and-Herzegovina.pdf",
+  "publisher": "CREDI",
+  "published": "2026-07",
+  "value": 1012,
+  "grade": 3
+ },
+ {
+  "id": "credi-cost",
+  "text": "Там же: доплата с проверкой около 6–7 евро на тонну, без проверки больше 20.",
+  "quote": "around EUR 6–7 per ton of cement, whereas without verification it could exceed EUR 20 per ton",
+  "url": "https://credi.ba/en/wp-content/uploads/2026/07/Energy-Transition-in-Bosnia-and-Herzegovina.pdf",
+  "publisher": "CREDI",
+  "published": "2026-07",
+  "value": 20,
+  "grade": 3
+ },
+ {
+  "id": "credi-inhouse",
+  "text": "Там же, другая фирма, производитель металлических панелей: за три года научилась выполнять требования сама и внешних консультантов не нанимала.",
+  "quote": "the company succeeded in developing a relatively high level of internal capacity for compliance with CBAM requirements without engaging external consultants",
+  "url": "https://credi.ba/en/wp-content/uploads/2026/07/Energy-Transition-in-Bosnia-and-Herzegovina.pdf",
+  "publisher": "CREDI",
+  "published": "2026-07"
+ },
+ {
+  "id": "ec-417",
+  "text": "По предварительному соглашению правила расширят на 417 товаров, сделанных из стали и алюминия.",
+  "quote": "The extension covers a targeted selection of 417 downstream products",
+  "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2634/IP_26_2634_EN.pdf",
+  "publisher": "Европейская комиссия",
+  "published": "2026-12",
+  "value": 417,
+  "grade": 2
+ },
+ {
+  "id": "ec-417-date",
+  "text": "Расширение начнёт действовать с 1 января 2028 года.",
+  "quote": "steel and aluminum intensive downstream products with high carbon leakage risk, starting from 1 January 2028",
+  "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2634/IP_26_2634_EN.pdf",
+  "publisher": "Европейская комиссия",
+  "published": "2026-12"
+ },
+ {
+  "id": "ec-417-status",
+  "text": "Соглашение ещё не принято: Парламент и Совет должны его утвердить.",
+  "quote": "The European Parliament and the Council must now formally adopt the package before it can enter into force.",
+  "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2634/IP_26_2634_EN.pdf",
+  "publisher": "Европейская комиссия",
+  "published": "2026-12"
+ },
+ {
+  "id": "cpd-evidence",
+  "text": "Комиссия, 18 декабря 2026 года: уплаченный в своей стране платёж за выбросы вычитают только по доказательствам.",
+  "quote": "No automatic deduction — the claim must be backed by evidence",
+  "url": "https://taxation-customs.ec.europa.eu/news/cbam-conversation-carbon-price-deduction-2026-12-18_en",
+  "publisher": "Европейская комиссия",
+  "published": "2026-12"
+ },
+ {
+  "id": "cpd-act",
+  "text": "Есть Регламент 2026/2498 о пересчёте платежа, уплаченного в третьей стране.",
+  "quote": "Commission Implementing Regulation (EU) 2026/2498 on the conversion of the carbon price paid in third countries",
+  "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-legislation-and-guidance_en",
+  "publisher": "Европейская комиссия",
+  "published": "2026-12"
+ },
+ {
+  "id": "rs-tax",
+  "text": "Налог Сербии на выбросы действует с 2026 года: 4 евро за тонну CO2.",
+  "quote": "The tax applies from 1 January 2026 at €4 per tonne of CO2 equivalent",
+  "url": "https://virtu.energy/serbian-exporters-can-offset-under-5-of-cbam-bill-with-carbon-tax/",
+  "publisher": "Virtu Energy",
+  "published": "2026-12",
+  "value": 4,
+  "grade": 3
+ },
+ {
+  "id": "rs-tax-offset",
+  "text": "Зачёт этого налога покрывает меньше 5% платежа CBAM.",
+  "quote": "a credit worth less than 5% of the border charge",
+  "url": "https://virtu.energy/serbian-exporters-can-offset-under-5-of-cbam-bill-with-carbon-tax/",
+  "publisher": "Virtu Energy",
+  "published": "2026-12",
+  "value": 0.05,
+  "grade": 3,
+  "scale": 0.01
+ },
+ {
+  "id": "uk-importers",
+  "text": "Сбор Великобритании с 2027 года: заметно затронет около 10 000 фирм, ввозящих такие товары.",
+  "quote": "CBAM will have a significant impact on an estimated 10,000 businesses importing CBAM goods into the UK",
+  "url": "https://www.gov.uk/government/publications/introduction-of-carbon-border-adjustment-mechanism/carbon-border-adjustment-mechanism",
+  "publisher": "HMRC",
+  "published": "2025-11",
+  "value": 10000,
+  "grade": 3
+ },
+ {
+  "id": "rs-call-consent",
+  "text": "Сербия, статья 148 закона об электронных связях: звонить ради прямой рекламы можно только с предварительного согласия.",
+  "quote": "radi neposrednog oglašavanja, dopušteno je samo uz prethodni pristanak krajnjeg korisnika",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-elektronskim-komunikacijama.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "rs-call-user",
+  "text": "Тот же закон: пользователь это и физическое, и юридическое лицо, значит правило касается и фирм.",
+  "quote": "korisnik je fizičko ili pravno lice koje koristi ili zahteva korišćenje javno dostupne elektronske komunikacione usluge",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-elektronskim-komunikacijama.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "rs-ad-persons",
+  "text": "Старый закон о рекламе требует согласия только у физических лиц.",
+  "quote": "Za direktno oglašavanje prema fizičkim licima potrebna je njihova prethodna saglasnost.",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_oglasavanju.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "tr-b2b",
+  "text": "Турция: письма и сообщения торговцам и ремесленникам не требуют предварительного согласия.",
+  "quote": "Tacir veya esnaf olan alıcıların elektronik iletişim adreslerine gönderilen ticari elektronik iletiler için önceden onay alınması zorunlu değildir.",
+  "url": "https://www.lexpera.com.tr/mevzuat/yonetmelikler/ticari-iletisim-ve-ticari-elektronik-iletiler-hakkinda-yonetmelik",
+  "publisher": "Lexpera",
+  "published": "2026-12"
+ },
+ {
+  "id": "ua-calls",
+  "text": "Украина, правила 2025 года: фирмам без согласия звонить можно, только если они сами объявили об этом на своём сайте.",
+  "quote": "за умови інформування ними про таку можливість на своїх веб-сайтах",
+  "url": "https://www.kmu.gov.ua/storage/app/uploads/public/685/d60/b23/685d60b231332375759440.pdf",
+  "publisher": "Кабинет министров Украины",
+  "published": "2025-06"
+ },
+ {
+  "id": "ba-register",
+  "text": "Босния: регулятор принял правило о реестре «Не звони».",
+  "quote": "Savjet Regulatorne agencije za komunikacije usvojio je Pravilo o javnom elektronskom registru",
+  "url": "https://rtv-kd.com/rak-usvojeno-pravilo-o-javnom-elektronskom-registru-ne-zovi/",
+  "publisher": "RTV KD",
+  "published": "2026-09"
+ },
+ {
+  "id": "mk-b2b",
+  "text": "Северная Македония: запрет незапрошенной рекламы касается только людей, не фирм (обзор 2023 года).",
+  "quote": "This restriction applies only to unsolicited marketing communication to individuals, and not to B2B marketing.",
+  "url": "https://ceelegalmatters.com/print-issues/issue-9-10/north-macedonia-direct-marketing/",
+  "publisher": "CEE Legal Matters",
+  "published": "2023-01"
+ },
+ {
+  "id": "kpmg-ua",
+  "text": "Украина: больше 1000 фирм-экспортёров под CBAM по осторожной оценке (даты на странице нет).",
+  "quote": "понад 1000 українських компаній-експортерів",
+  "url": "https://kpmg.com/ua/uk/services/advisory/esg/cbam.html",
+  "publisher": "KPMG в Украине",
+  "published": "2026-12",
+  "value": 1000,
+  "grade": 4
+ },
+ {
+  "id": "n1-ba",
+  "text": "Босния: обучение CBAM прошли около 150 фирм.",
+  "quote": "Do sada je obuku prošlo oko 150 domaćih kompanija",
+  "url": "https://n1info.ba/vijesti/cbam-mijenja-pravila-igre-sta-nove-evropske-takse-znace-za-bh-privredu-ali-i-racune-gradjana",
+  "publisher": "N1",
+  "published": "2026-06",
+  "value": 150,
+  "grade": 4
+ },
+ {
+  "id": "de-calls",
+  "text": "Германия: звонить фирме можно хотя бы с предполагаемым согласием, письмо по электронной почте только с явным.",
+  "quote": "gegenüber einem sonstigen Marktteilnehmer ohne dessen zumindest mutmaßliche Einwilligung",
+  "url": "https://www.gesetze-im-internet.de/uwg_2004/__7.html",
+  "publisher": "Федеральное министерство юстиции Германии",
+  "published": "2026-12"
+ },
+ {
+  "id": "tr-calls-included",
+  "text": "Турция: звонки по телефону считаются такими же коммерческими электронными сообщениями.",
+  "quote": "Telefon, çağrı merkezleri, faks, otomatik arama makineleri",
+  "url": "https://www.lexpera.com.tr/mevzuat/yonetmelikler/ticari-iletisim-ve-ticari-elektronik-iletiler-hakkinda-yonetmelik",
+  "publisher": "Lexpera",
+  "published": "2026-12"
+ }
+]
