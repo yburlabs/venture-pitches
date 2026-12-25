@@ -316,7 +316,8 @@
   "publisher": "Focus Digital",
   "published": "2026-12",
   "value": 0.0684,
-  "scale": 0.01
+  "scale": 0.01,
+  "grade": 4
  },
  {
   "id": "mail-direct",
