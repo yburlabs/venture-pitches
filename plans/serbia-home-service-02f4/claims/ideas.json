@@ -279,19 +279,19 @@
  },
  {
   "id": "invoice-b2b",
-  "text": "Услуга фирме или предпринимателю вне своего торгового помещения: счёт-фактура, фискальное устройство не нужно.",
-  "quote": "Ako je promet izvršen izvan maloprodajnog objekta, a kupac je pravno lice ili preduzetnik, po članu 3 stav 3 Zakona o fiskalizaciji to nije promet na malo i izdaje se faktura",
-  "url": "https://epreduzetnik.rs/fiskalni-racun-faktura-ili-e-faktura/",
-  "publisher": "ePreduzetnik",
-  "published": "2026-10"
+  "text": "Услуга фирме или предпринимателю вне своего торгового помещения: по закону о фискализации это не розница, фискальное устройство не нужно.",
+  "quote": "Prometom na malo iz stava 1. ovog člana ne smatra se promet izvršen izvan maloprodajnog objekta ako je korisnik isporučenih dobara i pruženih usluga, odnosno dobara i usluga koje će biti isporučene ili pružene u slučaju primljenih avansa, pravno lice, odnosno obveznik poreza na prihode",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-fiskalizaciji-republike-srbije.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
  },
  {
   "id": "fiscal-person",
   "text": "Услуга частному лицу: это розница по закону о фискализации, нужен фискальный чек.",
-  "quote": "Promet dobara i usluga fizičkim licima je promet na malo po članu 3 Zakona o fiskalizaciji",
-  "url": "https://epreduzetnik.rs/fiskalni-racun-faktura-ili-e-faktura/",
-  "publisher": "ePreduzetnik",
-  "published": "2026-10"
+  "quote": "Prometom na malo iz stava 1. ovog člana smatra se svaki izvršen promet dobara i pružanje usluga fizičkim licima",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-fiskalizaciji-republike-srbije.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
  },
  {
   "id": "esir-price",
