@@ -7,9 +7,7 @@
   "publisher": "Республиканское статистическое бюро Сербии",
   "published": "2024-05",
   "value": 34140,
-  "grade": 3,
-  "critical": true,
-  "confirmed_by": "homes-ten-flats-press"
+  "grade": 3
  },
  {
   "id": "homes-ten-flats-press",
@@ -100,6 +98,16 @@
   "published": "2026-12"
  },
  {
+  "id": "load-many",
+  "text": "Та же фирма: в больших городах, например в Белграде, один управитель часто ведёт 60–70 домов. Фирма называет это плохой практикой. При 160 часах это 2,3–2,7 часа на дом.",
+  "quote": "jedan upravnik vodi čak 60 do 70 stambenih objekata",
+  "url": "https://www.upravnikzgradepozitiv.co.rs/",
+  "publisher": "Pozitiv Zgrade",
+  "published": "2026-12",
+  "value": 60,
+  "grade": 4
+ },
+ {
   "id": "market-price",
   "text": "Жильцы платят профессиональному управлению 400–700 динаров с квартиры в месяц, деньги получает организатор.",
   "quote": "Stanari za profesionalno upravljanje izdvajaju 400 do 700 dinara po stanu mesečno",
@@ -111,7 +119,7 @@
  },
  {
   "id": "start-price",
-  "text": "Прайс белградского управителя: начальная цена рынка в Белграде около 400 динаров с квартиры.",
+  "text": "Прайс белградского управителя: начальная цена рынка в Белграде около 400 динаров с квартиры. Там же сказано, что чаще всего это основной пакет: бумаги, соблюдение закона и работа с собранием.",
   "quote": "početna tržišna cena u Beogradu iznosi u proseku oko 400 dinara po stanu",
   "url": "https://upravnikzgrada.rs/upravnik-zgrade-cena/",
   "archive_url": "https://web.archive.org/web/20250519102142id_/https://upravnikzgrada.rs/upravnik-zgrade-cena/",
@@ -181,6 +189,16 @@
   "grade": 2
  },
  {
+  "id": "program-price",
+  "text": "Программа учёта без работы людей: 13 динаров с квартиры в месяц с НДС, учёт ведёт сам управитель.",
+  "quote": "Za 13 dinara po stanu mesečno koristite program i sami vodite evidenciju",
+  "url": "https://troskovi.com/upravnik-iz-redova-stanara",
+  "publisher": "Troškovi.com",
+  "published": "2026-12",
+  "value": 13,
+  "grade": 2
+ },
+ {
   "id": "forced-price",
   "text": "Наименьшая плата за принудительное управление: около 336 динаров с квартиры.",
   "quote": "to je neka cena od oko 336 dinara po stanu",
@@ -202,7 +220,7 @@
  },
  {
   "id": "management-firms",
-  "text": "Управление недвижимостью за плату: 626 фирм в Сербии. Сюда входят и торговые центры, и сдача квартир.",
+  "text": "Та же деятельность 6832, но вместе с предпринимателями: 626 фирм в Сербии. Сюда входят и торговые центры, и сдача квартир.",
   "quote": "broj registrovanih firmi veći za 96, i sada iznosi 626",
   "url": "https://biznis.rs/novac/investicije/za-samo-godinu-dana-milionsko-uvecanje-dobiti-u-delatnosti-upravljanja-nekretninama/",
   "publisher": "Biznis.rs",
@@ -212,14 +230,24 @@
  },
  {
   "id": "management-companies",
-  "text": "Та же деятельность 6832 в справочнике обществ: 360 компаний, без предпринимателей. Копия от 22.07.2026.",
+  "text": "Деятельность 6832, управление недвижимостью за плату, в справочнике обществ: 360 компаний, без предпринимателей. Сюда входят и торговые центры, и сдача квартир. Копия от 22.07.2026.",
   "quote": "Prikazano 1 - 24 od 360 kompanija",
   "url": "https://www.kompanije.co.rs/delatnost/6832",
   "publisher": "Kompanije.co.rs",
   "published": "2026-07",
   "value": 360,
   "grade": 3,
-  "archive_url": "https://web.archive.org/web/20260722203707id_/https://www.kompanije.co.rs/delatnost/6832"
+  "archive_url": "https://web.archive.org/web/20260722203707id_/https://www.kompanije.co.rs/delatnost/6832",
+  "critical": true,
+  "confirmed_by": "management-firms"
+ },
+ {
+  "id": "law-books",
+  "text": "Закон о бухгалтерском учёте не относится к жилым домам. Поэтому запись в реестр тех, кто ведёт чужие книги (статья 16), для счетов и выписок дома, по нашему чтению, не нужна.",
+  "quote": "Odredbe ovog zakona ne odnose se na budžete i korisnike budžetskih sredstava, stambene zgrade",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_racunovodstvu.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
  },
  {
   "id": "law-organizer",
