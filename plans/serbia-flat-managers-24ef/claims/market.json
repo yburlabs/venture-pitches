@@ -1,0 +1,52 @@
+[
+ {
+  "id": "firms-2024",
+  "text": "Евростат, Сербия, 2024 год: 564 действующие фирмы с деятельностью 6832, управление недвижимостью за плату. Предприниматели входят. Сюда попадают и торговые центры, и офисы, и сдача квартир. В ответе одно число: отбор по стране, деятельности, показателю и году стоит в адресе.",
+  "quote": "\"value\":{\"0\":564}",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_ovw_act?geo=RS&nace_r2=L6832&indic_sbs=ENT_NR&time=2024",
+  "publisher": "Eurostat",
+  "published": "2026-09",
+  "value": 564,
+  "grade": 3,
+  "critical": true,
+  "confirmed_by": "management-firms"
+ },
+ {
+  "id": "firms-2021",
+  "text": "Евростат, та же таблица, 2021 год: 403 фирмы. С этого года ряд идёт по новым правилам, более ранние годы с ним сравнивать нельзя.",
+  "quote": "\"value\":{\"0\":403}",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_ovw_act?geo=RS&nace_r2=L6832&indic_sbs=ENT_NR&time=2021",
+  "publisher": "Eurostat",
+  "published": "2026-09",
+  "value": 403,
+  "grade": 3
+ },
+ {
+  "id": "communities-2023",
+  "text": "Министерство строительства, март 2023 года: в Сербии больше 52 500 зарегистрированных жилищных сообществ, до закона было 15 092.",
+  "quote": "u Srbiji je bilo 15.092 registrovanih stambenih zajednica, a danas ih je više od 52.500",
+  "url": "https://www.paragraf.rs/dnevne-vesti/310323/310323-vest5.html",
+  "publisher": "Paragraf",
+  "published": "2023-03",
+  "value": 52500,
+  "grade": 4
+ },
+ {
+  "id": "new-homes",
+  "text": "Статистическое ведомство Сербии: в 2025 году достроили 36 390 квартир, это все новые квартиры, не только в домах с управителем. Даты выпуска на странице нет; пресса писала об этом числе в августе 2026 года.",
+  "quote": "Broj završenih stanova 36 390",
+  "url": "https://www.stat.gov.rs/sr-Latn/oblasti/gradjevinarstvo/stanovi",
+  "publisher": "Republički zavod za statistiku",
+  "published": "2026-08",
+  "value": 36390,
+  "grade": 3
+ },
+ {
+  "id": "interest-falls",
+  "text": "Представитель палаты: интерес к профессии управителя падает с 2022–2023 годов, потому что большинство домов выбирает управителя из жильцов.",
+  "quote": "interesovanje je počelo da opada 2022. i 2023. godine, kada je postalo vidljivo da većina zgrada ipak bira upravnike iz redova stanara",
+  "url": "https://biznis.kurir.rs/info-biz/9992653/koliko-zaradjuju-profesionalni-upravnici-zgrada",
+  "publisher": "Kurir Biznis",
+  "published": "2026-05"
+ }
+]
