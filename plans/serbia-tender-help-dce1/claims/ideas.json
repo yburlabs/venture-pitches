@@ -1,0 +1,767 @@
+[
+ {
+  "id": "bidders-2025",
+  "text": "Фирм, которые в 2025 году подали хотя бы одну заявку на Портале закупок: 11 565.",
+  "quote": "ali je tokom 2025. godine ponude podnelo njih 11.565",
+  "url": "https://www.021.rs/info/srbija/465020/istrazivanje-u-vecini-javnih-nabavki-drzavnih-preduzeca-u-srbiji-nije-bilo-konkurencije",
+  "publisher": "021.rs, по отчёту Transparentnost Srbija",
+  "published": "2026-12",
+  "value": 11565,
+  "grade": 2,
+  "critical": true,
+  "confirmed_by": "bidders-insajder"
+ },
+ {
+  "id": "bidders-insajder",
+  "text": "То же число у другого издателя. Оба пересказывают один отчёт; годовой отчёт Канцелярии по закупкам за 2025 год мы не нашли.",
+  "quote": "da je tokom 2025. godine ponudu podnelo njih 11.565",
+  "url": "https://insajder.net/prenosimo/istrazivanje-transparentnosti-srbija-ove-godine-u-srbiji-u-vecini-javnih-nabavki-drzavnih-preduzeca-nije-bilo-konkurencije",
+  "publisher": "Insajder",
+  "published": "2026-12",
+  "value": 11565,
+  "grade": 2
+ },
+ {
+  "id": "portal-accounts",
+  "text": "Учётных записей участников на Портале закупок: 41 921.",
+  "quote": "Na Portalu javnih nabavki registrovan je 41.921 ponuđač",
+  "url": "https://www.021.rs/info/srbija/465020/istrazivanje-u-vecini-javnih-nabavki-drzavnih-preduzeca-u-srbiji-nije-bilo-konkurencije",
+  "publisher": "021.rs, по отчёту Transparentnost Srbija",
+  "published": "2026-12",
+  "value": 41921,
+  "grade": 2
+ },
+ {
+  "id": "bids-per-procedure",
+  "text": "В среднем по стране 2,5 заявки на процедуру.",
+  "quote": "dok je republički prosek iznosio 2,5",
+  "url": "https://www.021.rs/info/srbija/465020/istrazivanje-u-vecini-javnih-nabavki-drzavnih-preduzeca-u-srbiji-nije-bilo-konkurencije",
+  "publisher": "021.rs, по отчёту Transparentnost Srbija",
+  "published": "2026-12",
+  "value": 2.5,
+  "grade": 2
+ },
+ {
+  "id": "apr-bidders",
+  "text": "В реестре участников Агентства реестров 19 130 записей.",
+  "quote": "26 faktoring ugovora, kao i 19.130 ponuđača u javnim postupcima",
+  "url": "https://rkp.rs/apr-u-brojkama-privredna-slika-srbije-u-2025-godini/",
+  "publisher": "RKP",
+  "published": "2026-01",
+  "value": 19130,
+  "grade": 2
+ },
+ {
+  "id": "apr-voluntary",
+  "text": "Запись в этот реестр только избавляет от двух справок; заявку можно подать и без неё.",
+  "quote": "Registar pokriva samo dva osnova za isključenje: krivična dela i poreske obaveze",
+  "url": "https://strazanabavki.rs/vodic/registar-ponudjaca",
+  "publisher": "Straža Nabavki",
+  "published": "2026-09"
+ },
+ {
+  "id": "apr-fee",
+  "text": "Запись в реестр участников стоит 4 000 динаров.",
+  "quote": "Naknada za registraciju upisa ponuđača iznosi 4.000,00 dinara",
+  "url": "https://strazanabavki.rs/vodic/registar-ponudjaca",
+  "publisher": "Straža Nabavki",
+  "published": "2026-09",
+  "value": 4000,
+  "grade": 2
+ },
+ {
+  "id": "companywall-bidders",
+  "text": "CompanyWall насчитала 47 419 участников за 2025 год. Как считали, не сказано.",
+  "quote": "zatim 47.419 tokom 2025",
+  "url": "https://biznis.rs/vesti/srbija/javne-nabavke-dostigle-65-milijardi-evra-u-2026-godini-svaka-druga-izuzeta-od-zakona/",
+  "publisher": "Biznis.rs, данные CompanyWall",
+  "published": "2026-10",
+  "value": 47419,
+  "grade": 3
+ },
+ {
+  "id": "buyers-2025",
+  "text": "Заказчиков в 2025 году: 5 354.",
+  "quote": "dok je njihov broj u 2025. porastao na 5.354",
+  "url": "https://biznis.rs/vesti/srbija/javne-nabavke-dostigle-65-milijardi-evra-u-2026-godini-svaka-druga-izuzeta-od-zakona/",
+  "publisher": "Biznis.rs, данные CompanyWall",
+  "published": "2026-10",
+  "value": 5354,
+  "grade": 3
+ },
+ {
+  "id": "lots-4m",
+  "text": "С июня по сентябрь 2026 года на Портале опубликовано 14 909 партий.",
+  "quote": "Od 1. juna do 30. septembra 2026. na Portalu javnih nabavki objavljeno je 14.909 partija",
+  "url": "https://strazanabavki.rs/vodic/trziste-javnih-nabavki",
+  "publisher": "Straža Nabavki",
+  "published": "2026-10",
+  "value": 14909,
+  "grade": 3
+ },
+ {
+  "id": "procedures-all",
+  "text": "За 2020–2026 годы на Портале 278 149 процедур.",
+  "quote": "406.642 ugovora 278.149 postupaka",
+  "url": "https://medijan.rs/",
+  "publisher": "Medijan",
+  "published": "2026-12",
+  "value": 278149,
+  "grade": 3
+ },
+ {
+  "id": "single-bid",
+  "text": "Процедур с одной заявкой в 2025 году: 47,05%.",
+  "quote": "47,05% postupaka javnih nabavki u 2025. završeno sa samo jednom ponudom",
+  "url": "https://medijan.rs/",
+  "publisher": "Medijan, по отчёту Канцелярии по закупкам",
+  "published": "2026-12",
+  "value": 0.4705,
+  "grade": 3,
+  "scale": 0.01
+ },
+ {
+  "id": "lot-median",
+  "text": "Медианная стоимость партии 2,70 млн динаров; она названа у 66% партий.",
+  "quote": "Medijana partije 2,70 mil. RSD",
+  "url": "https://strazanabavki.rs/vodic/trziste-javnih-nabavki",
+  "publisher": "Straža Nabavki",
+  "published": "2026-10",
+  "value": 2700000,
+  "grade": 3,
+  "scale": 1000000
+ },
+ {
+  "id": "deadline-median",
+  "text": "От публикации до срока подачи: медиана 12,5 дня.",
+  "quote": "Medijana roka za ponude 12,5 dana prosek 16,7 dana",
+  "url": "https://strazanabavki.rs/vodic/trziste-javnih-nabavki",
+  "publisher": "Straža Nabavki",
+  "published": "2026-10",
+  "value": 12.5,
+  "grade": 3
+ },
+ {
+  "id": "works-share",
+  "text": "Строительные работы: 10% партий.",
+  "quote": "Dobra / usluge / radovi 51% / 39% / 10%",
+  "url": "https://strazanabavki.rs/vodic/javne-nabavke-srbija",
+  "publisher": "Straža Nabavki",
+  "published": "2026-10",
+  "value": 0.1,
+  "grade": 3,
+  "scale": 0.01
+ },
+ {
+  "id": "price-scope-mid",
+  "text": "Программа TenderScope, средний пакет: 14 900 динаров в месяц без НДС.",
+  "quote": "Za firme koje redovno predaju ponude. 14.900 RSD mesečno + PDV",
+  "url": "https://tenderscope.rs/cene",
+  "publisher": "TenderScope",
+  "published": "2026-12",
+  "value": 14900,
+  "grade": 2
+ },
+ {
+  "id": "price-scope-new",
+  "text": "Тот же пакет новичок рынка отдаёт первым 20 фирмам за 9 900.",
+  "quote": "Za prvih 20 firmi: Osnovni 9.900 RSD mesečno",
+  "url": "https://tenderscope.rs/cene",
+  "publisher": "TenderScope",
+  "published": "2026-12",
+  "value": 9900,
+  "grade": 2
+ },
+ {
+  "id": "price-scope-top",
+  "text": "Старший пакет с заполнением бланков: 34 900 динаров в месяц без НДС.",
+  "quote": "Za firme kojima su javne nabavke glavni posao. 34.900 RSD mesečno + PDV",
+  "url": "https://tenderscope.rs/cene",
+  "publisher": "TenderScope",
+  "published": "2026-12",
+  "value": 34900,
+  "grade": 2
+ },
+ {
+  "id": "scope-docs",
+  "text": "В старшем пакете программа заполняет бланки данными фирмы.",
+  "quote": "Priprema ponude : obrasci iz dokumentacije popunjeni podacima vaše firme",
+  "url": "https://tenderscope.rs/cene",
+  "publisher": "TenderScope",
+  "published": "2026-12"
+ },
+ {
+  "id": "price-search",
+  "text": "Straža Nabavki, только поиск: 3 000 динаров в месяц.",
+  "quote": "Obaveštenja o nabavkama Basic 3.000 RSD mesečno",
+  "url": "https://strazanabavki.rs/",
+  "publisher": "Straža Nabavki",
+  "published": "2026-12",
+  "value": 3000,
+  "grade": 2
+ },
+ {
+  "id": "price-search-high",
+  "text": "Она же, поиск с соперниками и ценами: 5 000 динаров в месяц.",
+  "quote": "Preporučujemo Premium 5.000 RSD mesečno",
+  "url": "https://strazanabavki.rs/",
+  "publisher": "Straža Nabavki",
+  "published": "2026-12",
+  "value": 5000,
+  "grade": 2
+ },
+ {
+  "id": "price-watch-man",
+  "text": "TiP consulting, подбор закупок человеком: 3 000–9 000 динаров в месяц.",
+  "quote": "od 3.000,00 din mesečno do 9.000,00 din mesečno",
+  "url": "https://tipconsulting.rs/cenovnik/",
+  "publisher": "TiP consulting",
+  "published": "2026-12",
+  "value": 9000,
+  "grade": 2
+ },
+ {
+  "id": "price-bid",
+  "text": "TiP consulting, подготовка и подача: 7 000 динаров за заявку.",
+  "quote": "Fiksni deo – 7.000,00 dinara po podnetoj ponudi",
+  "url": "https://tipconsulting.rs/cenovnik/",
+  "publisher": "TiP consulting",
+  "published": "2026-12",
+  "value": 7000,
+  "grade": 2
+ },
+ {
+  "id": "price-win",
+  "text": "Там же доплата за победу: 0,5–5% стоимости закупки, по договорённости.",
+  "quote": "Varijabilni deo – od 0,5% do 5% od vrednosti tendera",
+  "url": "https://tipconsulting.rs/cenovnik/",
+  "publisher": "TiP consulting",
+  "published": "2026-12",
+  "value": 0.005,
+  "grade": 2,
+  "scale": 0.01
+ },
+ {
+  "id": "win-paid-later",
+  "text": "Доплату берут, когда клиенту заплатил заказчик.",
+  "quote": "se naplaćuje tek onda kad Vi naplatite posao koji ste dobili na tenderu",
+  "url": "https://tipconsulting.rs/tenderi/",
+  "publisher": "TiP consulting",
+  "published": "2026-12"
+ },
+ {
+  "id": "price-analysis",
+  "text": "Medijan, разбор одной закупки: 12 000 динаров для нового клиента, потом 24 000.",
+  "quote": "12.000 RSD prva analiza, za nove klijente",
+  "url": "https://medijan.rs/analiza-tendera",
+  "publisher": "Medijan",
+  "published": "2026-12",
+  "value": 12000,
+  "grade": 2
+ },
+ {
+  "id": "pay-invoice",
+  "text": "Соседний сервис получает оплату переводом на счёт по счёту-предложению.",
+  "quote": "Po predračunu, uplatom na račun",
+  "url": "https://medijan.rs/cenovnik",
+  "publisher": "Medijan",
+  "published": "2026-12"
+ },
+ {
+  "id": "distrust-42",
+  "text": "Не участвуют, потому что не верят в честность: 42% в 2023 году.",
+  "quote": "skočio je na 42 odsto u 2023. godini",
+  "url": "https://biznis.rs/vesti/srbija/sve-veci-broj-ponudjaca-smatra-da-tenderi-nisu-fer-i-transparentni/",
+  "publisher": "Biznis.rs, опрос NALED",
+  "published": "2024-02",
+  "value": 0.42,
+  "grade": 3,
+  "scale": 0.01
+ },
+ {
+  "id": "distrust-30",
+  "text": "Опрос 2021–2022 годов среди тех, кто три года не участвовал: 30% не верят в честность.",
+  "quote": "Ne verujemo da će postupak JN biti fer 30%",
+  "url": "https://naled.rs/htdocs/Files/15174/Ex-ante-i-Ex-post-analiza-u-oblasti-javnih-nabavki.pdf",
+  "publisher": "NALED",
+  "published": "2024-06",
+  "value": 0.3,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "not-eligible",
+  "text": "Там же: 41% не участвовали, потому что не выполняют условий.",
+  "quote": "Ne ispunjavamo uslove za učešće 41%",
+  "url": "https://naled.rs/htdocs/Files/15174/Ex-ante-i-Ex-post-analiza-u-oblasti-javnih-nabavki.pdf",
+  "publisher": "NALED",
+  "published": "2024-06",
+  "value": 0.41,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "survey-41",
+  "text": "Опрос 2018 года: 41 фирма, 19 никогда не участвовали, 22 не подавали последний год. Действующих участников в нём нет.",
+  "quote": "od kojih 19 nije učestvovalo u postupcima javne nabavke u prošlosti, a 22 je učestvovalo",
+  "url": "https://eupodrska.ujn.gov.rs/wp-content/uploads/2018/07/Konkurencija_analiza-i-preporuke_062018_SRB.pdf",
+  "publisher": "Проект ЕС для Канцелярии по закупкам",
+  "published": "2018-06"
+ },
+ {
+  "id": "survey-help",
+  "text": "В том же опросе помощь для участия нужна 12%.",
+  "quote": "12% ocenjuje da bi im bila potrebna pomoć za učešće u postupcima javnih nabavki",
+  "url": "https://eupodrska.ujn.gov.rs/wp-content/uploads/2018/07/Konkurencija_analiza-i-preporuke_062018_SRB.pdf",
+  "publisher": "Проект ЕС для Канцелярии по закупкам",
+  "published": "2018-06",
+  "value": 0.12,
+  "grade": 6,
+  "scale": 0.01
+ },
+ {
+  "id": "hours-bid",
+  "text": "Цифровые малые фирмы Европы тратят на заявку в среднем 42 часа. Это часы самой фирмы, а не консультанта.",
+  "quote": "On average, each bid requires 42 hours of staff time",
+  "url": "https://www.aboutamazon.eu/news/empowering-small-business/modernising-public-procurement-could-drive-1-8-million-new-jobs-for-europes-digital-smes",
+  "publisher": "Amazon",
+  "published": "2025-12",
+  "value": 42,
+  "grade": 5
+ },
+ {
+  "id": "ai-saving",
+  "text": "Производители программ обещают на черновике заявки экономию 50–80% времени. Это их слова, не замер.",
+  "quote": "Proizvođači takvih alata navode uštede vremena od 50 do 80 odsto na izradi nacrta",
+  "url": "https://www.paragraf.rs/dnevne-vesti/060726/060726-vest14.html",
+  "publisher": "Paragraf",
+  "published": "2026-07",
+  "value": 0.5,
+  "grade": 6,
+  "scale": 0.01
+ },
+ {
+  "id": "referrals",
+  "text": "У 57% консультантов не меньше 60% новых заказов приходит по рекомендациям. Опрос не про Сербию и не про новичков.",
+  "quote": "57% get at least 60% of new business from referrals",
+  "url": "https://defrostmail.com/blog/how-service-firms-get-clients",
+  "publisher": "Defrost, по опросу Consulting Success",
+  "published": "2026-11",
+  "value": 0.57,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "law-complaint",
+  "text": "Закон о закупках, статья 211: жалобу подаёт участник, у которого был интерес в договоре.",
+  "quote": "Zahtev za zaštitu prava može da podnese privredni subjekt, kandidat, odnosno ponuđač koji je imao ili ima interes",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-javnim-nabavkama.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-proxy",
+  "text": "Закон об административной процедуре, статья 49: представителем может быть любой дееспособный, кроме того, кто занимается незаконной юридической помощью.",
+  "quote": "Punomoćnik može biti svako ko je potpuno poslovno sposoban, izuzev lica koje se bavi nadripisarstvom",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-opstem-upravnom-postupku.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-nadri",
+  "text": "Уголовный кодекс, статья 342: юридическая помощь за плату без права на неё наказывается штрафом или тюрьмой до двух лет.",
+  "quote": "Ko se neovlašćeno i uz naknadu bavi pružanjem pravne pomoći, kazniće se novčanom kaznom ili zatvorom do dve godine",
+  "url": "https://www.paragraf.rs/propisi/krivicni-zakonik-2019.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-advokat",
+  "text": "Закон об адвокатуре, статья 3: составление требований, жалоб и других обращений входит в юридическую помощь.",
+  "quote": "sastavljanje tužbi, zahteva, predloga, molbi, pravnih lekova, predstavki i drugih podnesaka",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_advokaturi.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-collusion",
+  "text": "Уголовный кодекс, статья 228: сговор с другими участниками закупки, от шести месяцев до пяти лет тюрьмы.",
+  "quote": "ili se protivno zakonu dogovara sa ostalim ponuđačima",
+  "url": "https://www.paragraf.rs/propisi/krivicni-zakonik-2019.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-competition",
+  "text": "Закон о защите конкуренции, статья 10: запрещены и молчаливые договорённости между участниками рынка.",
+  "quote": "izričiti ili prećutni dogovori, usaglašene prakse",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_zastiti_konkurencije.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-contract",
+  "text": "Закон об обязательствах, статья 10: стороны свободно договариваются в пределах закона. Запрета платы только за победу мы не нашли.",
+  "quote": "Strane u obligacionim odnosima su slobodne, u granicama prinudnih propisa, javnog poretka i dobrih običaja",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_obligacionim_odnosima.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "portal-own",
+  "text": "Правила Портала: каждый работает только под своей записью и не передаёт пароль.",
+  "quote": "Корисник Портала чува своју лозинку и не прослеђује је трећим лицима",
+  "url": "https://www.ujn.gov.rs/wp-content/uploads/2021/02/Uputstvo-za-koriscenje-Portala-javnih-nabavki-93_2020-372.pdf",
+  "publisher": "Канцелярия по закупкам",
+  "published": "2021-02"
+ },
+ {
+  "id": "no-signature",
+  "text": "Электронную заявку не подписывают и не заверяют печатью. Инструкция одного заказчика, 2026 год.",
+  "quote": "Niti jedan deo elektronske ponude / prijave ne potpisuje se, nije potreban pečat",
+  "url": "https://presevo.rs/wp-content/uploads/2026/02/Uputstvo-ponudacima-kako-da-sacine-ponudu-JN-02-2026-1.pdf",
+  "publisher": "Община Прешево",
+  "published": "2026-02"
+ },
+ {
+  "id": "visit-sale",
+  "text": "Одна продажа на 80–125 визитов без приглашения. Оценка одного практика для договоров об уходе за территорией, США, 2000 год. Как считали, не сказано.",
+  "quote": "It takes 80 to 125 cold property visits to result in one",
+  "url": "https://archive.lib.msu.edu/tic/wetrt/page/2000nov31-40.pdf",
+  "publisher": "Landscape Management, архив MSU",
+  "published": "2000-11",
+  "value": 80,
+  "grade": 6
+ },
+ {
+  "id": "visits-day",
+  "text": "Выездной продавец в среднем делает 5,1 визита в день; данные программы за январь–июль 2025 года.",
+  "quote": "The average outside sales rep makes 5.1 visits per day",
+  "url": "https://repmove.app/what-is-outside-sales/",
+  "publisher": "RepMove",
+  "published": "2025-08",
+  "value": 5.1,
+  "grade": 4
+ },
+ {
+  "id": "churn-small",
+  "text": "Малые клиенты агентств: за месяц остаётся 87,9%, уходит 12,1%.",
+  "quote": "Small Business (Under $10M) 87.9% 21.3% 8.3 months",
+  "url": "https://firstpagesage.com/seo-blog/average-customer-retention-rate-for-marketing-agencies/",
+  "publisher": "First Page Sage",
+  "published": "2026-10",
+  "value": 0.879,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "law-visit",
+  "text": "Статья 63 закона о рекламе: согласие заранее не нужно, если предложение делают предпринимателю по его делу.",
+  "quote": "ne odnosi se na oglašavanje prema licima koja obavljaju profesionalnu ili poslovnu delatnost, u vezi sa tom delatnošću",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_oglasavanju.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "rs-call-consent",
+  "text": "Сербия, статья 148 закона об электронных связях: звонить ради прямой рекламы можно только с предварительного согласия.",
+  "quote": "radi neposrednog oglašavanja, dopušteno je samo uz prethodni pristanak krajnjeg korisnika",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-elektronskim-komunikacijama.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "pay-ips",
+  "text": "Мгновенные платежи Народного банка Сербии: оплата в динарах по счёту и на месте у продавца.",
+  "quote": "инфраструктура IPS НБС система омогућава реализацију инстант плаћања на продајном месту трговца, као и услугу преузимања података о рачуну односно фактури",
+  "url": "https://www.nbs.rs/sr_RS/ciljevi-i-funkcije/platni-sistem/nbs-operator/ips-nbs/",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12"
+ },
+ {
+  "id": "rs-base",
+  "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 57172,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "hosting-price",
+  "text": "Малый сервер: от 4 долларов в месяц.",
+  "quote": "Droplets Starting at $4 /month",
+  "url": "https://www.digitalocean.com/pricing",
+  "publisher": "DigitalOcean",
+  "published": "2026-12",
+  "value": 4,
+  "grade": 2
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "mail-consent",
+  "text": "Сербия: звонки и электронные письма ради прямой рекламы только с предварительного согласия.",
+  "quote": "elektronske pošte ili drugih vrsta elektronskih poruka, radi neposrednog oglašavanja, dopušteno je samo uz prethodni pristanak krajnjeg korisnika",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-elektronskim-komunikacijama.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "site-pages",
+  "text": "У сайта, где в поиске 10–50 страниц, 97 переходов из Google в месяц (медиана, 87 037 сайтов всех отраслей, данные Search Console). Среднее 1161: его тянут вверх немногие большие.",
+  "quote": "10-50 97 1,161 87,037",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "archive_url": "https://web.archive.org/web/20260811140852/https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 97,
+  "grade": 4
+ },
+ {
+  "id": "new-site-visits",
+  "text": "У сайта с весом ссылок 0–10, как у нового, медиана 9 переходов из Google в месяц.",
+  "quote": "Domain Rating Median traffic Mean traffic Websites in sample 0-10 9 225 165,663",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 9,
+  "grade": 4
+ },
+ {
+  "id": "google-visit",
+  "text": "Из посетителей из поиска Google заявку оставляют 1,9% (сайты 221 клиента агентства, 12 отраслей). Заявка здесь это контакт, который маркетинг признал подходящим.",
+  "quote": "Google organic 1.9% 13.6% 2.6 1.0x 3m 20s",
+  "url": "https://firstpagesage.com/seo-blog/conversion-rate-benchmarks/",
+  "publisher": "First Page Sage",
+  "published": "2026-11",
+  "value": 0.019,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "google-close",
+  "text": "Там же, те же сайты: из этих заявок клиентами становятся 13,6%. Вместе это 2,6 клиента на 1000 посетителей.",
+  "quote": "Google organic 1.9% 13.6% 2.6 1.0x 3m 20s",
+  "url": "https://firstpagesage.com/seo-blog/conversion-rate-benchmarks/",
+  "publisher": "First Page Sage",
+  "published": "2026-11",
+  "value": 0.136,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "churn-care",
+  "text": "У подписок с выручкой 100–250 долларов с клиента медианный отток 5,0% в месяц.",
+  "quote": "$100-$250 5.0% 4.6% 3.0%",
+  "url": "https://chartmogul.com/benchmarks/",
+  "publisher": "ChartMogul",
+  "published": "2026-11",
+  "value": 0.05,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "naled-bids-4y",
+  "text": "Опрос NALED, конец 2024 года: участники за четыре года были в среднем в 32 процедурах. Это процедуры, а не партии, со слов самих фирм.",
+  "quote": "Ponuđači su u protekle četiri godine učestvovali u 32 postupaka u proseku",
+  "url": "https://naled.rs/htdocs/Files/18195/Javne-nabavke-Istrazivanje-2024.pdf",
+  "publisher": "NALED",
+  "published": "2025-08",
+  "value": 32,
+  "grade": 3
+ },
+ {
+  "id": "naled-bids-range",
+  "text": "Там же: половина участников называет от 6 до 150 участий за четыре года. Долю тех, у кого больше 150, отчёт даёт только графиком на стр. 34.",
+  "quote": "navodi da je imala između 6 i 150 učestvovanja u javnim nabavkama u poslednje četiri godine",
+  "url": "https://naled.rs/htdocs/Files/18195/Javne-nabavke-Istrazivanje-2024.pdf",
+  "publisher": "NALED",
+  "published": "2025-08"
+ },
+ {
+  "id": "naled-staff-2021",
+  "text": "Опрос NALED 2021 года, все опрошенные фирмы: у 82% нет человека по закупкам (график на стр. 4). Отдельно по частым участникам этого нет.",
+  "quote": "Osoba za javne nabavke 82",
+  "url": "https://naled.rs/htdocs/Files/07771/Istrazivanje-opste-populacije-ponudjaca-i-narucilaca-u-postupcima-javnih-nabavki-u-Srbiji.pdf",
+  "publisher": "NALED",
+  "published": "2021-06",
+  "value": 0.82,
+  "grade": 6,
+  "scale": 0.01
+ },
+ {
+  "id": "naled-success-2021",
+  "text": "Опрос NALED 2021 года: из 68 процедур за три года участники назвали успешными 47. Что значит «успешно», не сказано.",
+  "quote": "Od prosečno 68 javnih nabavki u kojima su ponuđači učestvovali u prethodne tri godine, prosečno 47 je bilo uspešno",
+  "url": "https://naled.rs/htdocs/Files/07771/Istrazivanje-opste-populacije-ponudjaca-i-narucilaca-u-postupcima-javnih-nabavki-u-Srbiji.pdf",
+  "publisher": "NALED",
+  "published": "2021-06",
+  "value": 47,
+  "grade": 6
+ },
+ {
+  "id": "se-win-share",
+  "text": "Швеция, закупки 2025 года: 4 из 10 заявок дают договор, малые фирмы выигрывают почти так же часто, как большие. Счёт по заявкам, про партии не сказано.",
+  "quote": "4 av 10 anbud leder till avtal. Små företag vinner i stort sett lika ofta som stora.",
+  "url": "https://www.upphandlingsmyndigheten.se/nyheter/2026/farre-anbud-per-upphandling-2025/",
+  "publisher": "Upphandlingsmyndigheten",
+  "published": "2026-11",
+  "value": 0.4,
+  "grade": 5,
+  "scale": 0.1
+ },
+ {
+  "id": "se-lot-size",
+  "text": "Швеция: договоры больших фирм, вероятно, заметно дороже договоров меньших фирм. Это предположение авторов отчёта, не замер.",
+  "quote": "De avtal som tilldelas stora företag kan antas ha betydligt högre genomsnittligt värde än de avtal som tilldelas mindre företag.",
+  "url": "https://www.upphandlingsmyndigheten.se/globalassets/dokument/publikationer/rapport-om-utvecklingen-pa-upphandlingsomradet-2025.pdf",
+  "publisher": "Upphandlingsmyndigheten",
+  "published": "2026-11"
+ },
+ {
+  "id": "ro-win-fee",
+  "text": "Румыния: доплата за победу при заявке до 1 000 000 леев 1%, не меньше 1 000 леев.",
+  "quote": "până la 1.000.000 lei 1,00% (minimum 1.000 lei)",
+  "url": "https://achizitiipublice.expert/tarife/",
+  "publisher": "Consultant SEAP (LAZARUS GROUP GLOBAL)",
+  "published": "2026-12",
+  "value": 0.01,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "ro-win-base",
+  "text": "Там же: доплату считают от своей доли в выигравшей заявке, без НДС.",
+  "quote": "Se calculează pe cota dumneavoastră din valoarea ofertei câștigătoare, fără TVA, nu pe valoarea estimată.",
+  "url": "https://achizitiipublice.expert/tarife/",
+  "publisher": "Consultant SEAP (LAZARUS GROUP GLOBAL)",
+  "published": "2026-12"
+ },
+ {
+  "id": "ro-win-paid",
+  "text": "Там же: счёт выставляют в день приглашения подписать договор, срок оплаты 10 рабочих дней.",
+  "quote": "Îl facturăm la data invitației la semnare, cu plata în 10 zile lucrătoare.",
+  "url": "https://achizitiipublice.expert/tarife/",
+  "publisher": "Consultant SEAP (LAZARUS GROUP GLOBAL)",
+  "published": "2026-12"
+ },
+ {
+  "id": "ro-win-goods",
+  "text": "Там же: для поставки товаров без сметы доплата умножается на 0,6, но не меньше 1 000 леев.",
+  "quote": "comisionul de succes × 0,60, cu minimul de 1.000 lei aplicat după coeficient",
+  "url": "https://achizitiipublice.expert/tarife/",
+  "publisher": "Consultant SEAP (LAZARUS GROUP GLOBAL)",
+  "published": "2026-12",
+  "value": 0.6,
+  "grade": 5
+ },
+ {
+  "id": "ro-doc-fee",
+  "text": "Там же: постоянная часть за документы при партии до 150 000 леев 4 000 леев.",
+  "quote": "Onorariu de documentație (marginal) 4.000 lei sub 150.000 lei",
+  "url": "https://achizitiipublice.expert/tarife/",
+  "publisher": "Consultant SEAP (LAZARUS GROUP GLOBAL)",
+  "published": "2026-12",
+  "value": 4000,
+  "grade": 5
+ },
+ {
+  "id": "ro-win-practice",
+  "text": "Румыния, другая фирма: консультанты обычно берут либо твёрдую цену за процедуру, либо процент от выигранного договора. Обычную ставку она не называет.",
+  "quote": "Firmele de consultanță în achiziții publice practică de regulă fie tarife fixe pe procedură, fie procent din valoarea contractului câștigat.",
+  "url": "https://infomedpro.ro/2026/01/10/cum-poti-castiga-contracte-cu-statul/",
+  "archive_url": "https://web.archive.org/web/20260611100417/https://infomedpro.ro/2026/01/10/cum-poti-castiga-contracte-cu-statul/",
+  "publisher": "InfomedPro",
+  "published": "2026-01"
+ },
+ {
+  "id": "ron-rate",
+  "text": "Курс на 23.12.2026: 1 румынский лей это 22,0089 динара.",
+  "quote": "RON 946 Румунија 1 22,0089",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 22.0089,
+  "grade": 1
+ },
+ {
+  "id": "law-pay-45",
+  "text": "Заказчик из публичного сектора платит фирме не позже чем через 45 дней.",
+  "quote": "ne može se predvideti rok za izmirenje novčanih obaveza duži od 45 dana, u slučaju kada je u tom ugovornom odnosu javni sektor dužnik",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_rokovima_izmirenja_novcanih_obaveza_u_komercijalnim_transakcijama.html",
+  "publisher": "Paragraf, закон о сроках расчётов",
+  "published": "2026-12"
+ },
+ {
+  "id": "lots-novat",
+  "text": "Стоимости партий это оценки заказчика без НДС, а не цены договоров.",
+  "quote": "Vrednosti su bez PDV-a, kako ih objavljuje naručilac.",
+  "url": "https://strazanabavki.rs/vodic/trziste-javnih-nabavki",
+  "publisher": "Straža Nabavki",
+  "published": "2026-10"
+ },
+ {
+  "id": "goods-median",
+  "text": "Медианная партия товаров 2,50 млн динаров.",
+  "quote": "Dobra 7.619 83,3 2,50 mil.",
+  "url": "https://strazanabavki.rs/vodic/trziste-javnih-nabavki",
+  "publisher": "Straža Nabavki",
+  "published": "2026-10",
+  "value": 2500000,
+  "grade": 3,
+  "scale": 1000000
+ },
+ {
+  "id": "works-median",
+  "text": "Партий строительных работ за четыре месяца 1 408, медиана 7,59 млн динаров.",
+  "quote": "Radovi 1.408 74,0 7,59 mil.",
+  "url": "https://strazanabavki.rs/vodic/trziste-javnih-nabavki",
+  "publisher": "Straža Nabavki",
+  "published": "2026-10",
+  "value": 7590000,
+  "grade": 3,
+  "scale": 1000000
+ }
+]
