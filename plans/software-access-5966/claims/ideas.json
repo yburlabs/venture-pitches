@@ -1,0 +1,715 @@
+[
+ {
+  "id": "rs-base",
+  "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 57172,
+  "grade": 2
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "hosting-price",
+  "text": "Малый сервер: от 4 долларов в месяц.",
+  "quote": "Droplets Starting at $4 /month",
+  "url": "https://www.digitalocean.com/pricing",
+  "publisher": "DigitalOcean",
+  "published": "2026-12",
+  "value": 4,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "rate-usd",
+  "text": "Курс на 23.12.2026: 1 доллар это 110,3209 динара.",
+  "quote": "USD 840 САД 1 110,3209",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 110.3209,
+  "grade": 1
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "paypal-rs",
+  "text": "PayPal по своей документации работает в Сербии: получать и выводить деньги можно.",
+  "quote": "Serbia Send, receive, and withdraw RS",
+  "url": "https://developer.paypal.com/docs/payouts/standard/reference/country-feature/",
+  "publisher": "PayPal",
+  "published": "2026-12"
+ },
+ {
+  "id": "paypal-fee",
+  "text": "Комиссия PayPal за платёж от покупателя вне Европы: 5,39% (плюс фиксированная часть).",
+  "quote": "PayPal charges 5.39 percent to receive payments from buyers outside Europe",
+  "url": "https://alidropship.com/ai-dropshipping-in-serbia/",
+  "publisher": "AliDropship",
+  "published": "2026-09",
+  "value": 0.0539,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "paypal-law",
+  "text": "Нацбанк Сербии: по закону о валютных операциях резидент может получать платежи из-за границы за товары и услуги через эмитента электронных денег.",
+  "quote": "rezidenti mogu obavljati platni promet sa inostranstvom i preko izdavaoca elektronskog novca radi plaćanja i naplate po osnovu elektronske kupoprodaje robe i usluga",
+  "url": "https://www.nbs.rs/sr/scripts/showcontent/index.html?id=9879&konverzija=no",
+  "publisher": "Народный банк Сербии",
+  "published": "2016-07",
+  "why_old": "Разъяснение действующей статьи 32 закона, более нового ответа банка не нашли."
+ },
+ {
+  "id": "insurance-us",
+  "text": "Страховка ответственности подготовителя отчётов в США: в среднем 34 доллара в месяц.",
+  "quote": "costs an average of $34 per month",
+  "url": "https://www.insureon.com/finance-accounting-business-insurance/tax-preparers/cost",
+  "publisher": "Insureon",
+  "published": "2026-08",
+  "value": 34,
+  "grade": 5,
+  "archive_url": "https://web.archive.org/web/20260816033942id_/https://www.insureon.com/finance-accounting-business-insurance/tax-preparers/cost"
+ },
+ {
+  "id": "insurance-rs",
+  "text": "Сербский посредник: пример полиса профессиональной ответственности с покрытием только в Сербии и Европе, без США.",
+  "quote": "Teritorijalno pokriće: Srbija i Evropa",
+  "url": "https://vib.rs/osiguranje-od-profesionalne-odgovornosti-vodic/",
+  "publisher": "VIB",
+  "published": "2026-12"
+ },
+ {
+  "id": "seo-visit",
+  "text": "На сайте бухгалтерской фирмы заявку оставляют 2,6–2,7% посетителей из поиска.",
+  "quote": "Organic search visitors from SEO convert at about 2.6% to 2.7%",
+  "url": "https://www.progeektech.com/post/realistic-website-conversion-rate-accounting-firm-2026",
+  "publisher": "ProGeekTech",
+  "published": "2026-08",
+  "value": 0.026,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "seo-close-services",
+  "text": "У фирм профессиональных услуг для бизнеса покупают 10,15% заявок из поиска (от заявки до оплаты, 2026 год).",
+  "quote": "B2B professional services 22.28% 10.15% 5.56% 1.59% 1.55%",
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.1015,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "directory-close",
+  "text": "Из заявок с каталогов, которые шлют запрос нескольким исполнителям, покупают 3,31%.",
+  "quote": "Directories and lead aggregators (Angi, Avvo, Clutch) 33.71% 9.82% 3.31%",
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.0331,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "call-construction",
+  "text": "Холодные звонки в стройке и недвижимости: 11 228 наборов, дозвонились в 11,5%, встречу назначили в 0,36% наборов. Продавали разное, не подсчёты.",
+  "quote": "Real estate and construction 11,228 11.5% 0.36% 5.5%",
+  "url": "https://salessourcers.com/research/cold-calling-benchmark/",
+  "publisher": "SalesSourcers",
+  "published": "2026-12",
+  "value": 0.0036,
+  "scale": 0.01,
+  "grade": 3
+ },
+ {
+  "id": "mail-direct",
+  "text": "Из адресатов холодных писем купили 0,006%, один из 17 788.",
+  "quote": "Became a paying customer 7 0.006% 17,788",
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "value": 6e-05,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "upwork-hire",
+  "text": "Из откликов на Upwork наймом кончаются 3–7%.",
+  "quote": "an Upwork proposal-to-hire rate of 3–7% is structurally normal",
+  "url": "https://wf.gigradar.io/blog/win-rate-calculator",
+  "publisher": "GigRadar",
+  "published": "2026-06",
+  "value": 0.03,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "churn-software",
+  "text": "У подписок с выручкой 25–100 долларов с клиента медианный отток 7,1% в месяц.",
+  "quote": "$25-$100 7.1% 7.0% 5.7%",
+  "url": "https://chartmogul.com/benchmarks/",
+  "publisher": "ChartMogul",
+  "published": "2026-11",
+  "value": 0.071,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "edtech-us",
+  "text": "Поставщиков программ для обучения в США в списке RevenueBase 2273. Это фирмы всех размеров, не только те, кто продаёт вузам.",
+  "quote": "The United States edtech companies directory lists 2,273 companies",
+  "url": "https://revenuebase.ai/companies/edtech-companies/united-states",
+  "publisher": "RevenueBase",
+  "published": "2026-11",
+  "value": 2273,
+  "grade": 3,
+  "critical": true,
+  "confirmed_by": "edtech-us-2"
+ },
+ {
+  "id": "edtech-us-2",
+  "text": "Другой список таких же фирм США, BounceWatch: 2489.",
+  "quote": "BounceWatch lists 2,489 EdTech companies in United States.",
+  "url": "https://bouncewatch.com/edtech-companies-in-united-states",
+  "publisher": "BounceWatch",
+  "published": "2026-12",
+  "value": 2489,
+  "grade": 3
+ },
+ {
+  "id": "ada-2027",
+  "text": "Срок для штатов и местных властей с населением от 50 000 перенесён с 24 апреля 2026 на 26 апреля 2027 года. Это касается и их вузов.",
+  "quote": "The compliance date for State and local government entities with a total population of 50,000 or more is extended from April 24, 2026, to April 26, 2027.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-20/html/2026-07663.htm",
+  "publisher": "U.S. Department of Justice, Federal Register",
+  "published": "2026-04"
+ },
+ {
+  "id": "ada-2028",
+  "text": "Срок для меньших властей и особых округов перенесён на 26 апреля 2028 года.",
+  "quote": "The compliance date for public entities with a total population of less than 50,000, or any special district government, is extended from April 26, 2027, to April 26, 2028.",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-20/html/2026-07663.htm",
+  "publisher": "U.S. Department of Justice, Federal Register",
+  "published": "2026-04"
+ },
+ {
+  "id": "ada-vendor",
+  "text": "Министерство юстиции США: власти и вузы отвечают и за то, что делает для них подрядчик.",
+  "quote": "Your public entity needs to make sure that any content or mobile apps a vendor or contractor provides or posts on its behalf complies with WCAG 2.1 Level AA.",
+  "url": "https://www.ada.gov/resources/web-rule-first-steps/",
+  "publisher": "U.S. Department of Justice",
+  "published": "2026-12"
+ },
+ {
+  "id": "rfp-vpat",
+  "text": "В тендерах вузов из выборки в 50 документов отчёт о доступности просили 64%.",
+  "quote": "Among Higher Ed buyers, 73% required WCAG 2.1 or higher, and 64% requested a VPAT.",
+  "url": "https://neocoast.com/post/before-the-features-what-50-edtech-rfps-reveal-about-compliance",
+  "publisher": "NeoCoast",
+  "published": "2026-11",
+  "value": 0.64,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "no-report",
+  "text": "У 186 поставщиков одного вуза упоминание отчёта нашли только у 35, это 19%.",
+  "quote": "a reference to VPAT information was only detected for 35—about 1 in 5 (19%)",
+  "url": "https://webaim.org/blog/if-you-have-to-ask-is-it-accessible/",
+  "publisher": "WebAIM",
+  "published": "2026-08",
+  "value": 0.19,
+  "grade": 3,
+  "scale": 0.01
+ },
+ {
+  "id": "top40-report",
+  "text": "Среди 40 самых распространённых программ отчёт опубликован у 90%: крупным мы не нужны.",
+  "quote": "Ninety percent of the Top 40 have a publicly available Voluntary Product Accessibility Template (VPAT), 75% reference SOC 2 compliance",
+  "url": "https://www.tmcnet.com/usubmit/2026/09/29/10453461.htm",
+  "publisher": "Instructure",
+  "published": "2026-09"
+ },
+ {
+  "id": "hecvat-12",
+  "text": "Опросник вузов HECVAT 4 спрашивает, обновлялся ли отчёт за последние 12 месяцев.",
+  "quote": "Has a current VPAT or ACR been created or updated within the past 12 months?",
+  "url": "https://www.saltycloud.com/blog/hecvat-vs-vpat/",
+  "publisher": "SaltyCloud",
+  "published": "2026-06"
+ },
+ {
+  "id": "reports-old",
+  "text": "Из 69 публичных отчётов 61% старше 12 месяцев: большинство не обновляет каждый год.",
+  "quote": "61% of the reports are older than the 12 months the HECVAT asks about.",
+  "url": "https://acrdesk.com/research/state-of-the-vpat-2026/",
+  "publisher": "ACR Desk",
+  "published": "2026-12",
+  "value": 0.61,
+  "grade": 3,
+  "scale": 0.01
+ },
+ {
+  "id": "reports-outside",
+  "text": "Проверял кто-то со стороны: 26 отчётов из 69, 38%.",
+  "quote": "An outside tester: 26 reports, 38%.",
+  "url": "https://acrdesk.com/research/state-of-the-vpat-2026/",
+  "publisher": "ACR Desk",
+  "published": "2026-12",
+  "value": 0.38,
+  "grade": 3,
+  "scale": 0.01
+ },
+ {
+  "id": "reports-inhouse",
+  "text": "Проверяли сами: 8 отчётов, 12%.",
+  "quote": "In-house: 8 reports, 12%.",
+  "url": "https://acrdesk.com/research/state-of-the-vpat-2026/",
+  "publisher": "ACR Desk",
+  "published": "2026-12",
+  "value": 0.12,
+  "grade": 3,
+  "scale": 0.01
+ },
+ {
+  "id": "reports-silent",
+  "text": "Не сказано, кто проверял: 27 отчётов, 39%.",
+  "quote": "Doesn’t say: 27 reports, 39%.",
+  "url": "https://acrdesk.com/research/state-of-the-vpat-2026/",
+  "publisher": "ACR Desk",
+  "published": "2026-12",
+  "value": 0.39,
+  "grade": 3,
+  "scale": 0.01
+ },
+ {
+  "id": "outside-60",
+  "text": "Из 60 вузов ни один не требует внешнюю проверку для каждой покупки, 14 пишут, что предпочитают её или больше ей верят.",
+  "quote": "None of the 60 asks for that on every purchase, and 14 say in writing that they prefer it, recommend it or trust it more.",
+  "url": "https://acrdesk.com/university-vpat-requirements/",
+  "publisher": "ACR Desk",
+  "published": "2026-12",
+  "value": 14,
+  "grade": 3
+ },
+ {
+  "id": "age-60",
+  "text": "Из 60 вузов предел возраста отчёта пишут 24.",
+  "quote": "24 of the 60 publish an age limit.",
+  "url": "https://acrdesk.com/university-vpat-requirements/",
+  "publisher": "ACR Desk",
+  "published": "2026-12",
+  "value": 24,
+  "grade": 3
+ },
+ {
+  "id": "no-third-party",
+  "text": "Закона, который требует внешнего проверяющего, нет.",
+  "quote": "No law or rule requires a third party to fill in a VPAT.",
+  "url": "https://harboraccessibility.com/blog/does-a-vpat-have-to-come-from-a-third-party/",
+  "publisher": "Harbor Accessibility",
+  "published": "2026-09"
+ },
+ {
+  "id": "price-acr",
+  "text": "ACR Desk: отчёт с ручной проверкой до 15 экранов стоит 1490 долларов и готов за 5 рабочих дней.",
+  "quote": "ACR, WCAG edition $1,490 5 business days Up to 15 screens or key flows tested",
+  "url": "https://acrdesk.com/pricing/",
+  "publisher": "ACR Desk",
+  "published": "2026-12",
+  "value": 1490,
+  "grade": 2
+ },
+ {
+  "id": "price-acr-508",
+  "text": "ACR Desk: редакция для Section 508, ЕС или всех сразу стоит 1990 долларов.",
+  "quote": "ACR, Section 508, EU or INT edition $1,990 5 business days",
+  "url": "https://acrdesk.com/pricing/",
+  "publisher": "ACR Desk",
+  "published": "2026-12",
+  "value": 1990,
+  "grade": 2
+ },
+ {
+  "id": "price-care",
+  "text": "ACR Desk: уход за отчётом 199 долларов в месяц после первого отчёта. Раз в месяц автоматическая проверка, до двух обновлений в год, минимум три месяца.",
+  "quote": "ACR Care $199 a month After your first report A monthly automated check",
+  "url": "https://acrdesk.com/pricing/",
+  "publisher": "ACR Desk",
+  "published": "2026-12",
+  "value": 199,
+  "grade": 2
+ },
+ {
+  "id": "price-software",
+  "text": "Самый дешёвый отчёт, 749 долларов, делает программа без ручной проверки.",
+  "quote": "The cheapest price we found, $749, comes from software, and its seller says so",
+  "url": "https://acrdesk.com/pricing/",
+  "publisher": "ACR Desk",
+  "published": "2026-12",
+  "value": 749,
+  "grade": 4
+ },
+ {
+  "id": "price-harbor",
+  "text": "Harbor, сертифицированный проверяющий: 1600 долларов за пять экранов.",
+  "quote": "Focused $1,600 Up to 5 unique screens",
+  "url": "https://harboraccessibility.com/pricing/",
+  "publisher": "Harbor Accessibility",
+  "published": "2026-12",
+  "value": 1600,
+  "grade": 2
+ },
+ {
+  "id": "price-accessible",
+  "text": "accessible.org: большинство проверок стоят 1250–2750 долларов.",
+  "quote": "Most accessibility audits cost between $1,250 and $2,750.",
+  "url": "https://accessible.org/pricing/",
+  "publisher": "Accessible.org",
+  "published": "2026-12",
+  "value": 1250,
+  "grade": 2
+ },
+ {
+  "id": "price-350",
+  "text": "accessible.org: сам документ после платной проверки 350 долларов. Проверка в эту цену не входит.",
+  "quote": "$350 for WCAG edition VPAT + audit cost",
+  "url": "https://accessible.org/pricing/",
+  "publisher": "Accessible.org",
+  "published": "2026-12",
+  "value": 350,
+  "grade": 2
+ },
+ {
+  "id": "price-testpros",
+  "text": "TestPros: отчёт обычно стоит 3000–10 000 долларов.",
+  "quote": "A VPAT typically costs $3,000 to $10,000.",
+  "url": "https://testpros.com/services/accessibility/vpat/",
+  "publisher": "TestPros",
+  "published": "2026-12",
+  "value": 3000,
+  "grade": 2
+ },
+ {
+  "id": "price-fiverr",
+  "text": "Fiverr: отчёт у исполнителя с высшим знаком от 295 евро, у других от 25.",
+  "quote": "I will create wcag vpat report ada section 508 compliance 4.8 ( 23 ) From €295",
+  "url": "https://www.fiverr.com/gigs/vpat",
+  "publisher": "Fiverr",
+  "published": "2026-12",
+  "value": 295,
+  "grade": 2
+ },
+ {
+  "id": "price-review",
+  "text": "Fiverr: разбор чужого отчёта от 123 евро.",
+  "quote": "I will review section 508 vpats and accessibility conformance reports From €123",
+  "url": "https://www.fiverr.com/gigs/vpat",
+  "publisher": "Fiverr",
+  "published": "2026-12",
+  "value": 123,
+  "grade": 2
+ },
+ {
+  "id": "price-retest",
+  "text": "Skynet: повторная проверка стоит половину первой.",
+  "quote": "Re-audit services are available at 50% of the cost of the audit packages you’ve purchased.",
+  "url": "https://www.skynettechnologies.com/website-accessibility-audit",
+  "publisher": "Skynet Technologies",
+  "published": "2026-12",
+  "value": 0.5,
+  "grade": 2,
+  "scale": 0.01
+ },
+ {
+  "id": "price-fix",
+  "text": "accessible.org: исправление кода 750–4500 долларов.",
+  "quote": "Our developers will make advanced code level fixes to your digital asset. $750 – $4,500",
+  "url": "https://accessible.org/pricing/",
+  "publisher": "Accessible.org",
+  "published": "2026-12",
+  "value": 750,
+  "grade": 2
+ },
+ {
+  "id": "shop-core",
+  "text": "AccessoraX: исправление темы магазина 899 долларов, автор называет этот пакет подходящим большинству магазинов.",
+  "quote": "$899 5 to 7 business days Best for most Shopify stores",
+  "url": "https://accessorax.com/",
+  "publisher": "AccessoraX",
+  "published": "2026-12",
+  "value": 899,
+  "grade": 2
+ },
+ {
+  "id": "shop-full",
+  "text": "AccessoraX: полный пакет 1350 долларов.",
+  "quote": "$1,350 7 to 10 business days",
+  "url": "https://accessorax.com/",
+  "publisher": "AccessoraX",
+  "published": "2026-12",
+  "value": 1350,
+  "grade": 2
+ },
+ {
+  "id": "shop-care",
+  "text": "AccessoraX: уход после исправления от 299 долларов в месяц.",
+  "quote": "Optional after remediation From $299 /month",
+  "url": "https://accessorax.com/",
+  "publisher": "AccessoraX",
+  "published": "2026-12",
+  "value": 299,
+  "grade": 2
+ },
+ {
+  "id": "widget-retail",
+  "text": "Среди фирм с виджетом accessiBe торговых 2521, 5,29%. Это весь мир и один виджет; США около 80% всех фирм с ним.",
+  "quote": "Retail 2,521 ( 5.29 %)",
+  "url": "https://technologychecker.io/technology/accessibe",
+  "publisher": "TechnologyChecker",
+  "published": "2026-10",
+  "value": 2521,
+  "grade": 3
+ },
+ {
+  "id": "widget-us",
+  "text": "Фирм с виджетом accessiBe в США 43 624.",
+  "quote": "43,624 of the 54,808 are in the United States",
+  "url": "https://technologychecker.io/technology/accessibe",
+  "publisher": "TechnologyChecker",
+  "published": "2026-10",
+  "value": 43624,
+  "grade": 3
+ },
+ {
+  "id": "widget-suits",
+  "text": "За первое полугодие 2026 года 496 исков (24,25%) подали против сайтов с виджетом.",
+  "quote": "496 lawsuits (24.25%) targeted websites that already had a widget or overlay installed",
+  "url": "https://www.ecomback.com/ada-website-lawsuits-recap-report/2026-mid-year-ada-website-lawsuit-report",
+  "publisher": "EcomBack",
+  "published": "2026-07",
+  "value": 496,
+  "grade": 3
+ },
+ {
+  "id": "ftc-refund",
+  "text": "Покупатели виджета accessiBe могут просить возврат до 17 марта 2027 года.",
+  "quote": "The deadline for eligible businesses to file a claim is March 17, 2027.",
+  "url": "https://www.lflegal.com/2025/01/ftc-accessibe-million-dollar-fine/",
+  "publisher": "Law Office of Lainey Feingold",
+  "published": "2026-12"
+ },
+ {
+  "id": "de-shops",
+  "text": "Магазинов на Shopify в Германии 109 013. Сколько из них с десятью и больше сотрудниками, неизвестно: меньшие продавцы услуг под закон не попадают.",
+  "quote": "There are 109,013 live Shopify stores in Germany.",
+  "url": "https://storeleads.app/reports/shopify/DE/top-stores",
+  "publisher": "Store Leads",
+  "published": "2026-12",
+  "value": 109013,
+  "grade": 3
+ },
+ {
+  "id": "de-price",
+  "text": "barrierefix: проверка и исправление магазина от 999 евро.",
+  "quote": "ab 999 € Festpreis netto zzgl. USt.",
+  "url": "https://www.barrierefix.de/de/bfsg-onlineshop",
+  "publisher": "barrierefix",
+  "published": "2026-12",
+  "value": 999,
+  "grade": 2
+ },
+ {
+  "id": "de-care",
+  "text": "barrierefix: уход от 149 евро в месяц.",
+  "quote": "ab 149 € pro Monat netto zzgl. USt., monatlich kündbar",
+  "url": "https://www.barrierefix.de/de/bfsg-onlineshop",
+  "publisher": "barrierefix",
+  "published": "2026-12",
+  "value": 149,
+  "grade": 2
+ },
+ {
+  "id": "de-price-2",
+  "text": "CodeFormers: такая же работа 2199 евро.",
+  "quote": "kosten bei CodeFormers 2.199 EUR zzgl. USt. als einmaliges Paket",
+  "url": "https://codeformers.it/de/kosten/bfsg-onlineshop/",
+  "publisher": "CodeFormers",
+  "published": "2026-11",
+  "value": 2199,
+  "grade": 2
+ },
+ {
+  "id": "hours-screen",
+  "text": "Расчёт часов: ручная проверка одного шаблона 1,5 часа. Автор называет это плановым допущением, не замером.",
+  "quote": "Manual testing of 5 distinct templates (1.5 hours each)7.5",
+  "url": "https://dev.to/chille87/how-to-price-an-accessibility-audit-scope-hours-and-quotes-1jch",
+  "publisher": "AccessGuard, DEV Community",
+  "published": "2026-12",
+  "value": 1.5,
+  "grade": 6
+ },
+ {
+  "id": "hours-retest",
+  "text": "Там же: повторная проверка после исправлений около 4 часов.",
+  "quote": "Quote a retest after fixes separately, at about 4 hours.",
+  "url": "https://dev.to/chille87/how-to-price-an-accessibility-audit-scope-hours-and-quotes-1jch",
+  "publisher": "AccessGuard, DEV Community",
+  "published": "2026-12",
+  "value": 4,
+  "grade": 6
+ },
+ {
+  "id": "hours-range",
+  "text": "Проверка 10 страниц занимает от 15 часов у простого сайта до 60 у сложной программы.",
+  "quote": "might take 15 hours, while 10 pages of a dynamic single-page app can take 60.",
+  "url": "https://beancount.io/blog/2026/09/14/web-accessibility-audit-vpat-consultancy-bookkeeping-pricing-remediation-guide",
+  "publisher": "Beancount.io",
+  "published": "2026-09",
+  "value": 60,
+  "grade": 6
+ },
+ {
+  "id": "cert-free",
+  "text": "Экзамен Trusted Tester министерства внутренней безопасности США бесплатный.",
+  "quote": "The DHS Trusted Tester certification is a free credential",
+  "url": "https://accessibilitybase.com/become-dhs-trusted-tester/",
+  "publisher": "Accessibility Base",
+  "published": "2026-06"
+ },
+ {
+  "id": "cert-hours",
+  "text": "На подготовку к нему нужно 30–40 часов.",
+  "quote": "Plan for roughly 30 to 40 hours of focused study",
+  "url": "https://accessibilitybase.com/become-dhs-trusted-tester/",
+  "publisher": "Accessibility Base",
+  "published": "2026-06",
+  "value": 40,
+  "grade": 6
+ },
+ {
+  "id": "cert-open",
+  "text": "Обучение и экзамен открыты всем, у кого есть доступ к порталу, гражданство США не нужно.",
+  "quote": "The public training and certification are open to anyone who can access the portal.",
+  "url": "https://accessibilitybase.com/become-dhs-trusted-tester/",
+  "publisher": "Accessibility Base",
+  "published": "2026-06"
+ },
+ {
+  "id": "cert-was",
+  "text": "Экзамен WAS стоит 530 долларов без членства.",
+  "quote": "WAS from $530 to $430",
+  "url": "https://ratedwithai.com/blog/iaap-accessibility-certification-guide-2026",
+  "publisher": "RatedWithAI",
+  "published": "2026-02",
+  "value": 530,
+  "grade": 4
+ },
+ {
+  "id": "rival-cert",
+  "text": "У ACR Desk проверяет человек с двумя сертификатами: CPWA и Trusted Tester.",
+  "quote": "A CPWA, who is also a DHS Trusted Tester.",
+  "url": "https://acrdesk.com/about/",
+  "publisher": "ACR Desk",
+  "published": "2026-12"
+ },
+ {
+  "id": "seller-liable",
+  "text": "Подавая отчёт, поставщик фактически ручается, что он верный и полный.",
+  "quote": "the seller is essentially warranting that the ACR is accurate and complete",
+  "url": "https://accessible.org/vpat-legal-document/",
+  "publisher": "Accessible.org",
+  "published": "2026-12"
+ },
+ {
+  "id": "rival-liability",
+  "text": "ACR Desk отвечает по договору не больше, чем ему заплатили.",
+  "quote": "Our total liability under any engagement is limited to the amount you paid us for that engagement.",
+  "url": "https://acrdesk.com/terms/",
+  "publisher": "ACR Desk",
+  "published": "2026-12"
+ },
+ {
+  "id": "vpat-errors",
+  "text": "В старой проверке отчётов ошибочными оказались 19,6% записей.",
+  "quote": "19.6 percent had errors",
+  "url": "https://digitalcommons.wku.edu/dlts_fac_pub/23",
+  "publisher": "Western Kentucky University",
+  "published": "2015-01",
+  "value": 0.196,
+  "grade": 3,
+  "scale": 0.01,
+  "why_old": "Более нового замера ошибок в отчётах не нашли."
+ },
+ {
+  "id": "wiki-vpat",
+  "text": "Статью о таком отчёте в английской Википедии в ноябре 2026 года открыли 453 раза. Это косвенный признак, не число запросов.",
+  "quote": "\"timestamp\":\"2026110100\",\"access\":\"all-access\",\"agent\":\"user\",\"views\":453",
+  "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Voluntary_Product_Accessibility_Template/monthly/2025120100/2026120100",
+  "publisher": "Wikimedia Foundation",
+  "published": "2026-12",
+  "value": 453,
+  "grade": 3
+ },
+ {
+  "id": "wiki-vpat-march",
+  "text": "В марте 2026 года, до переноса срока, её открыли 1306 раз.",
+  "quote": "\"timestamp\":\"2026030100\",\"access\":\"all-access\",\"agent\":\"user\",\"views\":1306",
+  "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Voluntary_Product_Accessibility_Template/monthly/2025120100/2026120100",
+  "publisher": "Wikimedia Foundation",
+  "published": "2026-12",
+  "value": 1306,
+  "grade": 3
+ },
+ {
+  "id": "upwork-list",
+  "text": "Набор вакансий Upwork за 72 дня: в таблице ставок только навыки с 200 и больше заказами. Доступности среди них нет.",
+  "quote": "Skills with rates 1,025 (each with at least 200 jobs in the window)",
+  "url": "https://github.com/droopboop/upwork-jobs-data",
+  "publisher": "droopboop",
+  "published": "2026-11",
+  "value": 200,
+  "grade": 4
+ }
+]
