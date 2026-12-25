@@ -1,0 +1,78 @@
+[
+ {
+  "id": "ec-18000",
+  "text": "С 2026 года под CBAM, по ожиданию Комиссии, попадают 18 000 импортёров ЕС: те, кто ввозит больше 50 т в год.",
+  "quote": "among the 18 000 importers expected to be in the scope of CBAM as of 2026",
+  "value": 18000,
+  "url": "https://publications.europa.eu/resource/cellar/05f0b7f5-da86-11f0-8da2-01aa75ed71a1.0001.02/DOC_1",
+  "publisher": "European Commission",
+  "published": "2025-12",
+  "grade": 2,
+  "critical": true,
+  "confirmed_by": "pulse-12000"
+ },
+ {
+  "id": "se-importers-384",
+  "text": "В Швеции в 2024 году больше 50 т товаров CBAM ввезли 384 импортёра.",
+  "quote": "importerades under 2024 av de sammanlagt 384 importörer som hade en ackumulerad importmängd över 50 ton under året",
+  "value": 384,
+  "url": "https://www.naturvardsverket.se/49075f/contentassets/67c7d28e35294c528ba81067f77ed51f/delredovisning-11-utveckling-och-utvidning-av-cbam-2025-10-02.pdf",
+  "publisher": "Naturvårdsverket",
+  "published": "2025-10",
+  "grade": 2
+ },
+ {
+  "id": "se-gdp-share",
+  "text": "На Швецию приходится 3,2% ВВП ЕС (данные Евростата за 2025 год).",
+  "quote": "It accounts for 3.2% of the EU's total GDP.",
+  "value": 0.032,
+  "scale": 0.01,
+  "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/sweden_en",
+  "publisher": "European Union",
+  "published": "2026-12",
+  "grade": 3
+ },
+ {
+  "id": "se-external-help",
+  "text": "Опрос фирм из шведского регистра CBAM, март 2026 года: внешних специалистов в большой или очень большой мере привлекли 20%.",
+  "quote": "43 % har använt sig av utbildning eller nyanställning men endast 20 % har anlitat extern kompetens.",
+  "value": 0.2,
+  "scale": 0.01,
+  "url": "https://www.naturvardsverket.se/49d290/contentassets/0cb33c2e5c904408b7b8bc048ddcfec2/rapport-cbam-i-praktiken-foretagens-erfarenheter-och-behov-av-myndighetsstod-260529.pdf",
+  "publisher": "Oxford Research",
+  "published": "2026-06",
+  "grade": 5
+ },
+ {
+  "id": "ec-downstream-7500",
+  "text": "Предложение Комиссии добавить 180 кодов товаров из стали и алюминия: по её оценке, появится около 7500 новых импортёров.",
+  "quote": "with downstream prodcuts will results in around 7500new importers.",
+  "value": 7500,
+  "url": "https://publications.europa.eu/resource/cellar/a837cf93-db4d-11f0-8da2-01aa75ed71a1.0001.02/DOC_1",
+  "publisher": "European Commission",
+  "published": "2025-12",
+  "grade": 4
+ },
+ {
+  "id": "steel-imports-2026",
+  "text": "Ввоз плоского и длинного стального проката в ЕС за январь–октябрь 2026 года упал на 22,7% к тому же периоду 2025 года.",
+  "quote": "EU imports of flat and long steel products fell by 22.7 percent year on year in the first ten months of 2026",
+  "value": 0.227,
+  "scale": 0.01,
+  "url": "https://www.steelorbis.com/steel-news/latest-news/steelorbis-year-end-review-eu-steel-sector-struggles-to-find-its-path-between-climate-policies-and-protectionism-1500145.htm",
+  "publisher": "SteelOrbis",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "ec-actual-95",
+  "text": "В III квартале 2025 года 95% импортёров, ввозящих больше 50 т в год, сообщали фактические выбросы, а не значения по умолчанию.",
+  "quote": "95% of all importers importing over 50 tonnes of CBAM goods annually have been reporting actual embedded emissions in Q3 2025",
+  "value": 0.95,
+  "scale": 0.01,
+  "url": "https://publications.europa.eu/resource/cellar/05f0b7f5-da86-11f0-8da2-01aa75ed71a1.0001.02/DOC_1",
+  "publisher": "European Commission",
+  "published": "2025-12",
+  "grade": 2
+ }
+]
