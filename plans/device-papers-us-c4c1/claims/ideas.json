@@ -142,15 +142,25 @@
  },
  {
   "id": "register-2025",
-  "text": "В 2025 году FDA допустило по процедуре 510(k) 465 приборов, у чьих кодов в названии или описании кода есть программа или связь (97 кодов, перечислены в запросе).",
-  "quote": "\"limit\": 1, \"total\": 465",
-  "url": "https://api.fda.gov/device/510k.json?search=decision_date:[20250101+TO+20251231]+AND+product_code:(BTO+OR+BTR+OR+DQK+OR+DRG+OR+DSA+OR+DXG+OR+DXH+OR+IZL+OR+JAK+OR+JAQ+OR+KPS+OR+LLZ+OR+MLO+OR+MQB+OR+MSX+OR+MUE+OR+MUH+OR+NAY+OR+NEZ+OR+NTK+OR+OAS+OR+OEB+OR+OLT+OR+OLX+OR+OLZ+OR+OMB+OR+OOI+OR+OXO+OR+OZW+OR+PEA+OR+PHC+OR+PIF+OR+PJA+OR+PNN+OR+PNR+OR+POK+OR+POM+OR+PSY+OR+PYT+OR+PZO+OR+PZZ+OR+QAQ+OR+QAS+OR+QBJ+OR+QBS+OR+QDA+OR+QDQ+OR+QEP+OR+QFG+OR+QFM+OR+QFT+OR+QHA+OR+QHH+OR+QIH+OR+QJI+OR+QJU+OR+QKB+OR+QKQ+OR+QME+OR+QNM+OR+QNP+OR+QOG+OR+QPN+OR+QQC+OR+QQE+OR+QQI+OR+QQU+OR+QRA+OR+QRX+OR+QSM+OR+QTZ+OR+QVA+OR+QWO+OR+QYA+OR+QYE+OR+QYX+OR+QZA+OR+QZB+OR+SAF+OR+SAO+OR+SAQ+OR+SCR+OR+SCV+OR+SCW+OR+SDD+OR+SDY+OR+SEA+OR+SEE+OR+SEM+OR+SEZ+OR+SFE+OR+SFH+OR+SFR+OR+SFV+OR+SGB+OR+SGJ+OR+SGN)&limit=1",
+  "text": "В 2025 году FDA допустило по процедуре 510(k) 442 прибора, у чьих кодов в названии или описании кода есть программа или связь (87 кодов, перечислены в запросе; коды, где слово значит другое, убраны).",
+  "quote": "\"limit\": 1, \"total\": 442",
+  "url": "https://api.fda.gov/device/510k.json?search=decision_date:[20250101+TO+20251231]+AND+product_code:(DQK+OR+DRG+OR+DXG+OR+DXH+OR+IZL+OR+JAK+OR+JAQ+OR+KPS+OR+LLZ+OR+MLO+OR+MQB+OR+MSX+OR+MUE+OR+MUH+OR+NAY+OR+NEZ+OR+OAS+OR+OEB+OR+OLT+OR+OLX+OR+OLZ+OR+OMB+OR+OOI+OR+OXO+OR+OZW+OR+PEA+OR+PHC+OR+PJA+OR+PNN+OR+POK+OR+POM+OR+PSY+OR+PYT+OR+PZO+OR+PZZ+OR+QAQ+OR+QAS+OR+QBJ+OR+QBS+OR+QDA+OR+QDQ+OR+QFG+OR+QFM+OR+QFT+OR+QHA+OR+QHH+OR+QIH+OR+QJI+OR+QJU+OR+QKB+OR+QKQ+OR+QME+OR+QNM+OR+QNP+OR+QOG+OR+QPN+OR+QQC+OR+QQE+OR+QQI+OR+QQU+OR+QRA+OR+QRX+OR+QSM+OR+QTZ+OR+QVA+OR+QWO+OR+QYE+OR+QYX+OR+QZA+OR+QZB+OR+SAF+OR+SAO+OR+SAQ+OR+SCR+OR+SCV+OR+SCW+OR+SDD+OR+SDY+OR+SEE+OR+SEM+OR+SEZ+OR+SFE+OR+SFH+OR+SFR+OR+SFV+OR+SGB+OR+SGJ)&limit=1",
   "publisher": "FDA, openFDA",
   "published": "2026-12",
-  "value": 465,
+  "value": 442,
   "grade": 1,
   "critical": true,
   "confirmed_by": "software-share"
+ },
+ {
+  "id": "register-2026",
+  "text": "С 1 января по 13 декабря 2026 года допусков с теми же 87 кодами 390.",
+  "quote": "\"limit\": 1, \"total\": 390",
+  "url": "https://api.fda.gov/device/510k.json?search=decision_date:[20260101+TO+20261213]+AND+product_code:(DQK+OR+DRG+OR+DXG+OR+DXH+OR+IZL+OR+JAK+OR+JAQ+OR+KPS+OR+LLZ+OR+MLO+OR+MQB+OR+MSX+OR+MUE+OR+MUH+OR+NAY+OR+NEZ+OR+OAS+OR+OEB+OR+OLT+OR+OLX+OR+OLZ+OR+OMB+OR+OOI+OR+OXO+OR+OZW+OR+PEA+OR+PHC+OR+PJA+OR+PNN+OR+POK+OR+POM+OR+PSY+OR+PYT+OR+PZO+OR+PZZ+OR+QAQ+OR+QAS+OR+QBJ+OR+QBS+OR+QDA+OR+QDQ+OR+QFG+OR+QFM+OR+QFT+OR+QHA+OR+QHH+OR+QIH+OR+QJI+OR+QJU+OR+QKB+OR+QKQ+OR+QME+OR+QNM+OR+QNP+OR+QOG+OR+QPN+OR+QQC+OR+QQE+OR+QQI+OR+QQU+OR+QRA+OR+QRX+OR+QSM+OR+QTZ+OR+QVA+OR+QWO+OR+QYE+OR+QYX+OR+QZA+OR+QZB+OR+SAF+OR+SAO+OR+SAQ+OR+SCR+OR+SCV+OR+SCW+OR+SDD+OR+SDY+OR+SEE+OR+SEM+OR+SEZ+OR+SFE+OR+SFH+OR+SFR+OR+SFV+OR+SGB+OR+SGJ)&limit=1",
+  "publisher": "FDA, openFDA",
+  "published": "2026-12",
+  "value": 390,
+  "grade": 1
  },
  {
   "id": "register-all",
@@ -209,6 +219,14 @@
   "id": "fda-test-owner",
   "text": "За испытания защиты, в том числе на взлом, отвечает производитель.",
   "quote": "Cybersecurity testing, including security requirements testing, vulnerability assessment, and penetration testing, is the responsibility of the medical device manufacturer.",
+  "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/cybersecurity-medical-devices-frequently-asked-questions-faqs",
+  "publisher": "FDA",
+  "published": "2026-12"
+ },
+ {
+  "id": "fda-monitor",
+  "text": "В заявке на прибор со связью нужен план, как следить за уязвимостями после допуска (раздел 524B).",
+  "quote": "Submit a plan to monitor, identify, and address, as appropriate, in a reasonable time, postmarket cybersecurity vulnerabilities and exploits",
   "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/cybersecurity-medical-devices-frequently-asked-questions-faqs",
   "publisher": "FDA",
   "published": "2026-12"
@@ -277,7 +295,7 @@
  },
  {
   "id": "check-price",
-  "text": "Проверка документов по IEC 62304 специалистом: от 1500 евро.",
+  "text": "TrustedTraceMed: проверка документов по IEC 62304 от 1500 евро. Опыта заявок в FDA страница не называет.",
   "quote": "A review of your software life cycle documentation is part of the gap analysis, from €1,500 depending on scope.",
   "url": "https://trustedtracemed.com/services/iec-62304-consulting.html",
   "publisher": "TrustedTraceMed",
@@ -287,7 +305,7 @@
  },
  {
   "id": "check-hour",
-  "text": "Дальнейшая поддержка специалиста: 50 евро в час.",
+  "text": "TrustedTraceMed: дальнейшая поддержка 50 евро в час.",
   "quote": "ongoing support is €50 per hour",
   "url": "https://trustedtracemed.com/services/iec-62304-consulting.html",
   "publisher": "TrustedTraceMed",
@@ -303,6 +321,54 @@
   "publisher": "Blackthorn AI",
   "published": "2026-12",
   "value": 5000,
+  "grade": 2
+ },
+ {
+  "id": "check-scope",
+  "text": "TrustedTraceMed называет свои рынки: ЕС, Великобритания и Юго-Восточная Азия. США в списке нет.",
+  "quote": "Regulatory and quality consulting for medical device software (SaMD) — EU, UK and Southeast Asia.",
+  "url": "https://trustedtracemed.com/services/iec-62304-consulting.html",
+  "publisher": "TrustedTraceMed",
+  "published": "2026-12"
+ },
+ {
+  "id": "check-fda-hour",
+  "text": "Одиночный консультант по заявкам 510(k) берёт 150–300 долларов в час.",
+  "quote": "Solo consultants: $15k–$40k (often hourly, $150–$300/hour)",
+  "url": "https://cruxi.ai/pages/regulatory/fda-510k-consultant.html",
+  "publisher": "Cruxi",
+  "published": "2026-04",
+  "value": 150,
+  "grade": 4
+ },
+ {
+  "id": "check-fda-senior",
+  "text": "Medical Device Academy, фирма по заявкам 510(k): старший консультант 275 долларов в час.",
+  "quote": "$275/hour - Sr. Regulatory Consultants",
+  "url": "https://medicaldeviceacademy.com/wp-content/uploads/Description-of-Consulting-Services-Standard-Pricing-Sheet-4-22-2024-1.pdf",
+  "publisher": "Medical Device Academy",
+  "published": "2024-04",
+  "value": 275,
+  "grade": 3
+ },
+ {
+  "id": "check-security",
+  "text": "ADB: проверка документов о защите по разделу 524B 3495 долларов.",
+  "quote": "The $3,495 assessment reviews SBOM completeness, threat modeling, security risk assessment, vulnerability management planning, and premarket documentation readiness.",
+  "url": "https://adbccro.com/blog/how-much-does-fda-consulting-cost",
+  "publisher": "ADB Consulting & CRO",
+  "published": "2026-12",
+  "value": 3495,
+  "grade": 2
+ },
+ {
+  "id": "check-security-who",
+  "text": "ADB сама готовит заявки 510(k), от 24 500 долларов.",
+  "quote": "full-service 510(k) preparation starts at $24,500",
+  "url": "https://adbccro.com/blog/how-much-does-fda-consulting-cost",
+  "publisher": "ADB Consulting & CRO",
+  "published": "2026-12",
+  "value": 24500,
   "grade": 2
  },
  {
@@ -485,6 +551,17 @@
   "grade": 2
  },
  {
+  "id": "referral-ten",
+  "text": "DSecured платит 10% от заказа тому, кто привёл клиента на испытание.",
+  "quote": "As a standard partner, you receive 10% commission on the net order value.",
+  "url": "https://www.dsecured.com/en/referral-program",
+  "publisher": "DSecured",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
   "id": "track-price",
   "text": "Слежение за уязвимостями после допуска, программа Threat Detective: 249 долларов в месяц за прибор.",
   "quote": "$ 249 /month per device",
@@ -502,6 +579,46 @@
   "publisher": "MedCrypt",
   "published": "2026-12",
   "value": 35000,
+  "grade": 2
+ },
+ {
+  "id": "track-service",
+  "text": "CyberMed: слежение за защитой прибора после допуска силами специалистов от 2500 долларов в месяц.",
+  "quote": "Post-market cybersecurity monitoring starts at $2,500 per month.",
+  "url": "https://cybermed.ai/pricing",
+  "publisher": "CyberMed",
+  "published": "2026-12",
+  "value": 2500,
+  "grade": 2
+ },
+ {
+  "id": "track-advisor",
+  "text": "Blue Goat: советник по защите прибора, доступный каждую неделю, от 5000 долларов в месяц.",
+  "quote": "Starting at $5,000 a month",
+  "url": "https://bluegoatcyber.com/services",
+  "publisher": "Blue Goat Cyber",
+  "published": "2026-12",
+  "value": 5000,
+  "grade": 2
+ },
+ {
+  "id": "sbomly-month",
+  "text": "SBOMly: постоянная проверка компонентов для команды 29 долларов в месяц.",
+  "quote": "Pro Continuous scanning for your team $29 /month",
+  "url": "https://www.sbomly.com/",
+  "publisher": "SBOMly",
+  "published": "2026-12",
+  "value": 29,
+  "grade": 2
+ },
+ {
+  "id": "sbomly-release",
+  "text": "SBOMly: перечень компонентов и оценка уязвимостей к заявке от 750 долларов за выпуск.",
+  "quote": "For device teams with a submission due from $750 per release",
+  "url": "https://www.sbomly.com/",
+  "publisher": "SBOMly",
+  "published": "2026-12",
+  "value": 750,
   "grade": 2
  },
  {
