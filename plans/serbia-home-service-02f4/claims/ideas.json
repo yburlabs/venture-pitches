@@ -130,13 +130,13 @@
  },
  {
   "id": "nis-firms-second",
-  "text": "То же число предпринимателей Ниша в другом издании по анализу организации ENECA.",
-  "quote": "Niš je 2024. godine imao 12.211 preduzetnika i 3.964 privredna društva",
-  "url": "https://mediareform.rs/nis-ima-vise-od-12-000-preduzetnika-da-li-ih-sistem-dovoljno-dobro-cuje/",
-  "publisher": "Media & Reform centar",
-  "published": "2026-11",
-  "value": 12211,
-  "grade": 2
+  "text": "Ниш: около 13 000 зарегистрированных предпринимателей, местное телевидение, округлённо.",
+  "quote": "korist u budućnosti imati oko 13.000 registrovanih preduzetnika u Nišu",
+  "url": "https://tvzonaplus.rs/nis-ulaze-u-mikro-mala-i-srednja-preduzeca-javni-poziv-od-1-aprila-za-opremu-softver-i-startape/",
+  "publisher": "TV Zona Plus",
+  "published": "2026-03",
+  "value": 13000,
+  "grade": 3
  },
  {
   "id": "it-nis-package",
@@ -179,23 +179,23 @@
   "grade": 2
  },
  {
-  "id": "it-belgrade-high",
-  "text": "Белградская фирма: обслуживание от 15 000 динаров в месяц, цены без НДС.",
-  "quote": "Mesečno IT održavanje od 15.000 RSD mesečno",
-  "url": "https://www.nbgteam.rs/cenovnik-it-usluga.html",
-  "publisher": "NBG Team",
-  "published": "2026-12",
-  "value": 15000,
+  "id": "it-sabac-price",
+  "text": "Шабац: пакет для фирмы 16 000 динаров в месяц с НДС, выезд раз в неделю и до 8 часов техника.",
+  "quote": "ADVANCED PAKET 16.000,00 rsd sa PDV-om Maksimalno 1 nedeljni izlazak na teren, pon – pet , u radnom vremenu od 9h – 17h Maksimalnio ukupno 8 radnih sati tehničara na terenu na mesečnom nivou",
+  "url": "https://titiracunari.rs/mesecni-paketi-za-firme/",
+  "publisher": "Titi Računari",
+  "published": "2025-11",
+  "value": 16000,
   "grade": 2
  },
  {
   "id": "msp-churn",
-  "text": "США: фирмы ИТ-обслуживания сохраняют 91% клиентов за год, теряют 9%.",
-  "quote": "Managed Service Providers 11.1 years 91% 9%",
-  "url": "https://firstpagesage.com/seo-blog/customer-retention-rates-by-industry/",
-  "publisher": "First Page Sage",
-  "published": "2026-11",
-  "value": 0.09,
+  "text": "ИТ-услуги, медиана по отчёту CustomerGauge: за год остаются 88% клиентов, уходят 12%.",
+  "quote": "IT Services 88% 12% Managed service stickiness + disruption fear",
+  "url": "https://customergauge.com/blog/average-customer-retention-rate-by-industry",
+  "publisher": "CustomerGauge",
+  "published": "2026-06",
+  "value": 0.12,
   "scale": 0.01,
   "grade": 5
  },
@@ -322,16 +322,6 @@
   "grade": 2
  },
  {
-  "id": "platform-fee-high",
-  "text": "Другая площадка: верхний тариф мастера 2 999 динаров в месяц.",
-  "quote": "Premium+ 2.999 RSD / mes",
-  "url": "https://majstor-hub.rs/",
-  "publisher": "Majstor Hub",
-  "published": "2026-12",
-  "value": 2999,
-  "grade": 2
- },
- {
   "id": "platform-credits",
   "text": "На третьей площадке мастера покупают контакт заказчика за кредиты.",
   "quote": "Majstor čiju ponudu prihvatite i najviše 5 majstora koji kreditima kupe vaš kontakt",
@@ -349,12 +339,12 @@
  },
  {
   "id": "car-registration",
-  "text": "Регистрация небольшой или средней легковой машины в Сербии: около 25 000–60 000 динаров в год.",
-  "quote": "Registracija auta u Srbiji u 2026. godini najčešće košta oko 25.000 do 60.000 RSD",
-  "url": "https://troskovizivota.rs/koliko-kosta-registracija-auta/",
-  "publisher": "Troškovi života",
-  "published": "2026-07",
-  "value": 25000,
+  "text": "Регистрация семейной машины (1,9 л, 88 кВт, 8 лет) со страховкой и техосмотром: 37 000–40 000 динаров.",
+  "quote": "Konačan iznos za ovakvo vozilo je između 37.000 i 40.000 dinara.",
+  "url": "https://www.pink.rs/drustvo/812123/koliko-ce-kostati-registracija-vozila-po-novim-cenama-mup-a-ovo-je-racunica-po-godistu-i-kubikazi",
+  "publisher": "Pink",
+  "published": "2026-09",
+  "value": 37000,
   "grade": 4
  },
  {
@@ -389,12 +379,12 @@
  },
  {
   "id": "apartment-price",
-  "text": "Ниш: уборка квартиры фирмой от 900 динаров за час.",
-  "quote": "Cena od 900 RSD/Sat uključuje: Dolazak na adresu bilo gde u Nišu",
-  "url": "https://www.proficlean.rs/ciscenje-stanova-lokala-zgrada-nis-2/",
-  "publisher": "ProfiClean",
+  "text": "Ниш: уборка квартиры фирмой по абонементу, 700 динаров за час.",
+  "quote": "Cena čišćenja po satu je 700 dinara 4 x mesečno po 4 sata 10.400 RSD",
+  "url": "https://perfektnociscenje.rs/",
+  "publisher": "Perfektno čišćenje",
   "published": "2026-12",
-  "value": 900,
+  "value": 700,
   "grade": 2
  },
  {
