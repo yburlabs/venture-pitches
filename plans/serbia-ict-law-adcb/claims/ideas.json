@@ -1,0 +1,480 @@
+[
+ {
+  "id": "law-deadline",
+  "text": "Закон 91/2025, статья 55: акт об оценке риска принять за 18 месяцев со дня вступления закона в силу. Закон действует с 31.10.2025, значит, до 30.04.2027.",
+  "quote": "dužni su da donesu akt iz člana 11. stav 1. ovog zakona u roku od 18 meseci od dana stupanja na snagu ovog zakona",
+  "value": 18,
+  "url": "https://www.paragraf.rs/propisi/zakon-o-informacionoj-bezbednosti-2025.html",
+  "publisher": "Paragraf, текст закона 91/2025",
+  "published": "2025-10",
+  "grade": 1
+ },
+ {
+  "id": "law-review",
+  "text": "Статья 11: оценку риска пересматривают хотя бы раз в год.",
+  "quote": "Akt o proceni rizika revidira se najmanje jednom godišnje.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-informacionoj-bezbednosti-2025.html",
+  "publisher": "Paragraf, текст закона 91/2025",
+  "published": "2025-10"
+ },
+ {
+  "id": "law-check",
+  "text": "Статья 12: оператор сам или с внешними экспертами проверяет меры хотя бы раз в год и пишет отчёт. Лицензию для эксперта закон не называет.",
+  "quote": "samostalno ili uz angažovanje spoljnih eksperata, vrši proveru iz prethodnog stava najmanje jednom godišnje i da o tome sačini izveštaj",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-informacionoj-bezbednosti-2025.html",
+  "publisher": "Paragraf, текст закона 91/2025",
+  "published": "2025-10"
+ },
+ {
+  "id": "law-answer",
+  "text": "Статья 10: за безопасность системы отвечает оператор, а не консультант.",
+  "quote": "Operator IKT sistema od posebnog značaja odgovara za bezbednost IKT sistema i preduzimanje mera zaštite IKT sistema.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-informacionoj-bezbednosti-2025.html",
+  "publisher": "Paragraf, текст закона 91/2025",
+  "published": "2025-10"
+ },
+ {
+  "id": "law-fine",
+  "text": "Статья 51: штраф оператору важной системы от 50 000 до 1 000 000 динаров.",
+  "quote": "Novčanom kaznom u iznosu od 50.000,00 do 1.000.000,00 dinara kazniće se za prekršaj pravno lice koje je operator važnog IKT sistema",
+  "value": 1000000,
+  "url": "https://www.paragraf.rs/propisi/zakon-o-informacionoj-bezbednosti-2025.html",
+  "publisher": "Paragraf, текст закона 91/2025",
+  "published": "2025-10",
+  "grade": 1
+ },
+ {
+  "id": "decree-50",
+  "text": "Указ 129/2026, статья 5: оператор важной системы в областях закона это тот, у кого в среднем больше 50 работников (или доход выше 8 млн евро, или активы выше 4 млн).",
+  "quote": "има просечан број запослених већи од 50, или",
+  "value": 50,
+  "url": "https://www.bdb.rs/static/pdf/propisi/uredba-kriterijumi-operatori-ikt-sistema-129-2026.pdf",
+  "publisher": "Službeni glasnik RS 129/2026, копия на bdb.rs",
+  "published": "2026-12",
+  "grade": 1
+ },
+ {
+  "id": "decree-250",
+  "text": "Указ 129/2026, статья 4: приоритетный оператор, если работников в среднем больше 250.",
+  "quote": "има просечан број запослених већи од 250; или",
+  "value": 250,
+  "url": "https://www.bdb.rs/static/pdf/propisi/uredba-kriterijumi-operatori-ikt-sistema-129-2026.pdf",
+  "publisher": "Službeni glasnik RS 129/2026, копия на bdb.rs",
+  "published": "2026-12",
+  "grade": 1
+ },
+ {
+  "id": "decree-small",
+  "text": "Указ 129/2026, статья 7: кто работает в области из статьи 5 закона (энергетика, транспорт, банки, здравоохранение, вода и другие) и не проходит как приоритетный, считается важным. Предел величины здесь не назван.",
+  "quote": "не испуњава секторске критеријуме за одређивање оператора приоритетног ИКТ система сматра се да испуњава секторске критеријуме за одређивање оператора важног ИКТ система",
+  "url": "https://www.bdb.rs/static/pdf/propisi/uredba-kriterijumi-operatori-ikt-sistema-129-2026.pdf",
+  "publisher": "Službeni glasnik RS 129/2026, копия на bdb.rs",
+  "published": "2026-12"
+ },
+ {
+  "id": "medium-firms",
+  "text": "В Сербии в 2024 году 2967 средних фирм. Это все отрасли по данным статистики, а не число операторов по закону.",
+  "quote": "2.967 srednjih (2,6%) i 674 velikih preduzeća (0,6%)",
+  "value": 2967,
+  "url": "https://www.nedeljnik.rs/manje-od-1-firmi-stvara-pola-nove-vrednosti-u-srpskoj-ekonomiji/",
+  "publisher": "Nedeljnik, по данным Republički zavod za statistiku",
+  "published": "2025-08",
+  "grade": 2,
+  "critical": true,
+  "confirmed_by": "medium-firms-2"
+ },
+ {
+  "id": "medium-firms-2",
+  "text": "Годом раньше, в 2023-м, средних фирм было 2953.",
+  "quote": "a 2023. godine 2 953, što predstavlja povećanje od 5,5 odsto",
+  "value": 2953,
+  "url": "https://virtuelni-inkubator.rs/aktuelnosti/porastao-broj-preduzetnika-najmanji-rast-srednjih-preduzeca/",
+  "publisher": "Virtuelni inkubator, по данным статистики",
+  "published": "2025-09",
+  "grade": 2
+ },
+ {
+  "id": "health-959",
+  "text": "В регистре 959 действующих учреждений здравоохранения, из них 695 частных (июль 2024).",
+  "quote": "U Srbiji je trenutno registrovano 959 aktivnih zdravstvenih ustanova",
+  "value": 959,
+  "url": "https://nova.rs/vesti/drustvo/ekspanzija-privatnog-zdravstva-u-srbiji-samo-trecina-ustanova-u-drzavnom-vlasnistvu-neophodna-promena-sistema-drzava-i-privatnici-da-se-udruze/",
+  "publisher": "Nova.rs, по данным регистра",
+  "published": "2024-07",
+  "grade": 2
+ },
+ {
+  "id": "health-pharmacy",
+  "text": "Из частных учреждений здравоохранения 70% это аптеки.",
+  "quote": "Najzastupljenije su apotekarske ustanove koje čine 70% ukupnog broja privatnih zdravstvenih ustanova",
+  "value": 0.7,
+  "scale": 0.01,
+  "url": "https://forbes.n1info.rs/novac/gradjani-sve-vise-koriste-privatne-zdravstvene-ustanove-najveci-udvostrucili-prihode/",
+  "publisher": "Forbes Srbija",
+  "published": "2025-03",
+  "grade": 2
+ },
+ {
+  "id": "act-price",
+  "text": "Рыночная вилка портала для фирмы 50–250 человек: акт с оценкой риска 1200–2800 евро, 2–4 недели.",
+  "quote": "1.200 – 2.800 EUR",
+  "value": 1200,
+  "url": "https://iktbezbednost.rs/cena-izrade-akta-o-bezbednosti-ikt/",
+  "publisher": "IKT Bezbednost",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "act-days",
+  "text": "Там же фазы работы по дням: 1–2, 3–5, 5–7, 5–7 и 1–2, вместе 15–23 рабочих дня; оценка риска из них 5–7.",
+  "quote": "Izrada Akta o proceni rizika (5–7 dana)",
+  "value": 5,
+  "url": "https://iktbezbednost.rs/cena-izrade-akta-o-bezbednosti-ikt/",
+  "publisher": "IKT Bezbednost",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "no-licence",
+  "text": "Лицензии для акта закон не требует; годовую проверку можно отдать внешнему эксперту.",
+  "quote": "Zakon ne traži posebnu licencu za izradu akta i dozvoljava da godišnju proveru vršite samostalno ili uz angažovanje spoljnih eksperata (član 12).",
+  "url": "https://iktbezbednost.rs/konsultant-za-informacionu-bezbednost/",
+  "publisher": "IKT Bezbednost",
+  "published": "2026-12"
+ },
+ {
+  "id": "client-asks",
+  "text": "Клиентам советуют просить у консультанта договор о неразглашении.",
+  "quote": "ugovor o čuvanju poverljivih podataka o vašem sistemu",
+  "url": "https://iktbezbednost.rs/konsultant-za-informacionu-bezbednost/",
+  "publisher": "IKT Bezbednost",
+  "published": "2026-12"
+ },
+ {
+  "id": "client-asks-2",
+  "text": "Там же советуют спросить о похожих проектах, методике 63/2026 и часах на месте.",
+  "quote": "Ko konkretno radi na našem projektu i koliko sati na terenu je predviđeno?",
+  "url": "https://iktbezbednost.rs/konsultant-za-informacionu-bezbednost/",
+  "publisher": "IKT Bezbednost",
+  "published": "2026-12"
+ },
+ {
+  "id": "portal-offers",
+  "text": "Портал бесплатно передаёт заявку экспертам, фирма получает до трёх предложений.",
+  "quote": "Dobijate do 3 ponude direktno od njih.",
+  "value": 3,
+  "url": "https://iktbezbednost.rs/konsultant-za-informacionu-bezbednost/",
+  "publisher": "IKT Bezbednost",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "instant-price",
+  "text": "InstantAkt, черновик акта с пакетом документов: 250 000 динаров без НДС.",
+  "quote": "Cena osnovnog paketa 250.000 RSD",
+  "value": 250000,
+  "url": "https://www.bdb.rs/instantakt/cene",
+  "publisher": "BDB",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "instant-time",
+  "text": "InstantAkt для консультантов: искусственный интеллект пишет черновик до 20 минут, оценку для клиента делает консультант.",
+  "quote": "alat samo prvi nacrt dokumenta, koji inače pišete od nule, pripremi za vas",
+  "url": "https://www.bdb.rs/instantakt/za-konsultante",
+  "publisher": "BDB",
+  "published": "2026-12"
+ },
+ {
+  "id": "instant-discount",
+  "text": "Тот же продавец даёт 15% скидки на полную услугу при договоре на 3 года: повтор уже продают.",
+  "quote": "odobravamo 15% popusta za ugovor na 3 godine",
+  "value": 0.15,
+  "scale": 0.01,
+  "url": "https://www.bdb.rs/faq",
+  "publisher": "BDB",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "draft-impartial",
+  "text": "Проект указа об акте и проверке, ещё не принят: при внутренней проверке оператор обязан обеспечить беспристрастность проверяющих.",
+  "quote": "operator mora da obezbedi nepristrasnost lica koja je sprovode",
+  "url": "https://zib.rs/vesti/nacrt-uredbe-akt-o-bezbednosti/",
+  "publisher": "ZIB.rs",
+  "published": "2026-12"
+ },
+ {
+  "id": "draft-inspect",
+  "text": "Там же, пояснение издания к проекту: обоснование меры, которую не применяют, нельзя написать без осмотра систем.",
+  "quote": "To se ne može napisati bez uvida u stvarno stanje sistema.",
+  "url": "https://zib.rs/vesti/nacrt-uredbe-akt-o-bezbednosti/",
+  "publisher": "ZIB.rs",
+  "published": "2026-12"
+ },
+ {
+  "id": "office-delay",
+  "text": "Предложение от 16 декабря 2026 года отложить начало работы ведомства по информационной безопасности до 1 октября 2027 года; сроков операторов оно не меняет.",
+  "quote": "Predlog ne menja rokove za operatore iz čl. 25. i 55.",
+  "url": "https://law-firm.rs/sr/novi-zakon-o-informacionoj-bezbednosti-srbija/",
+  "publisher": "Law-firm.rs",
+  "published": "2026-12"
+ },
+ {
+  "id": "copied-acts",
+  "text": "По старому закону многие фирмы взяли готовый образец акта и сменили в нём название и дату. Слова продавца услуг, числа нет.",
+  "quote": "veliki broj firmi preuzeo navedeni dokument i izvršio izmene u vidu naziva kompanije i datuma donošenja",
+  "url": "https://www.secitsecurity.com/vaznost-donosenja-akta-o-bezbednosti-ikt-sistema/",
+  "publisher": "SECIT Security",
+  "published": "2026-12"
+ },
+ {
+  "id": "ciso-price",
+  "text": "Подписка с программой и названным руководителем безопасности: от 690 евро в месяц.",
+  "quote": "pretplata od 690 €/mes",
+  "value": 690,
+  "url": "https://pdt.rs/koliko-kosta-iso-27001/",
+  "publisher": "PDT",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "dpo-price",
+  "text": "Внешняя помощь по защите личных данных для фирмы 50–100 человек: 12 000 динаров в месяц.",
+  "quote": "12.000 RSD +PDV mesečno od 50 do 100 zaposlenih",
+  "value": 12000,
+  "url": "https://extracare.rs/posebne-funkcionalnosti/",
+  "publisher": "Extracare",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "dpo-price-2",
+  "text": "Внешний ответственный за личные данные: от 150 евро в месяц.",
+  "quote": "DPO-as-a-Service od 150 €/mes",
+  "value": 150,
+  "url": "https://pdt.rs/paket-it-sektor/",
+  "publisher": "PDT",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "hour-rate",
+  "text": "Час консультанта в Сербии: 3500 динаров.",
+  "quote": "obračunate na osnovu cene 1 radnog časa u iznosu od 3.500 rsd",
+  "value": 3500,
+  "url": "https://www.omnialegis.rs/Cenovnik-cene-konsultantskih-usluga/",
+  "publisher": "Omnia Legis",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "seminar-price",
+  "text": "Семинар об оценке риска по новому закону: 24 700 динаров онлайн.",
+  "quote": "CENA KOTIZACIJE (ONLINE) 24.700 RSD + PDV",
+  "value": 24700,
+  "url": "https://actamedia.rs/donosenje-akta-o-proceni-rizika-ikt-sistema-od-posebnog-znacaja/",
+  "publisher": "Acta Media",
+  "published": "2026-11",
+  "grade": 2
+ },
+ {
+  "id": "check-days",
+  "text": "Норма ISO 27006 для первого аудита фирмы 46–65 человек: 10 дней.",
+  "quote": "46–65 10 2676–3450 23",
+  "value": 10,
+  "url": "https://auditreporter.io/blog/iso-27006-audit-duration-iso-27001-audit-days",
+  "publisher": "AuditReporter",
+  "published": "2026-12",
+  "grade": 5
+ },
+ {
+  "id": "check-third",
+  "text": "Там же: ежегодный надзорный аудит занимает около трети времени первого.",
+  "quote": "approximately one third of the adjusted initial audit time per year",
+  "url": "https://auditreporter.io/blog/iso-27006-audit-duration-iso-27001-audit-days",
+  "publisher": "AuditReporter",
+  "published": "2026-12"
+ },
+ {
+  "id": "visit-legal",
+  "text": "Из 10 000 посетителей сайта юридических услуг клиентами становятся 18,3. Расчёт Octo по данным First Page Sage, клиентская база американская.",
+  "quote": "Legal services 32% 35% 48% 46% 18.3",
+  "value": 0.00183,
+  "scale": 0.0001,
+  "url": "https://www.octoagency.io/blog/b2b-website-conversion-rate/",
+  "publisher": "Octo Agency, по First Page Sage",
+  "published": "2026-11",
+  "grade": 5
+ },
+ {
+  "id": "visit-it",
+  "text": "Там же для ИТ-услуг по договору: 2 клиента на 10 000 посетителей.",
+  "quote": "IT and managed services 19% 38% 41% 46% 2.0",
+  "value": 0.0002,
+  "scale": 0.0001,
+  "url": "https://www.octoagency.io/blog/b2b-website-conversion-rate/",
+  "publisher": "Octo Agency, по First Page Sage",
+  "published": "2026-11",
+  "grade": 5
+ },
+ {
+  "id": "lead-legal",
+  "text": "Юридические услуги, доли четырёх шагов от заявки до продажи: 32, 35, 48 и 46%, вместе 2,47%.",
+  "quote": "Legal Services 32% 35% 48% 46%",
+  "value": 0.32,
+  "scale": 0.01,
+  "url": "https://firstpagesage.com/seo-blog/sales-funnel-conversion-rate-benchmarks/",
+  "publisher": "First Page Sage",
+  "published": "2026-08",
+  "grade": 5
+ },
+ {
+  "id": "lead-it",
+  "text": "ИТ-услуги по договору: 19, 38, 41 и 46%, вместе 1,36%.",
+  "quote": "IT & Managed Services 19% 38% 41% 46%",
+  "value": 0.19,
+  "scale": 0.01,
+  "url": "https://firstpagesage.com/seo-blog/sales-funnel-conversion-rate-benchmarks/",
+  "publisher": "First Page Sage",
+  "published": "2026-08",
+  "grade": 5
+ },
+ {
+  "id": "mail-response",
+  "text": "На бумажные письма по подобранному списку отвечают 2,9% адресатов (США).",
+  "quote": "Targeted Prospect List 2.90%",
+  "value": 0.029,
+  "scale": 0.01,
+  "url": "https://focus-digital.co/direct-mail-response-rates-by-industry/",
+  "publisher": "Focus Digital",
+  "published": "2026-10",
+  "grade": 5
+ },
+ {
+  "id": "referral-close",
+  "text": "По рекомендации у фирм профессиональных услуг покупают 22,28% заявок.",
+  "quote": "B2B professional services 22.28% 10.15% 5.56% 1.59% 1.55%",
+  "value": 0.2228,
+  "scale": 0.01,
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "grade": 5
+ },
+ {
+  "id": "mail-consent",
+  "text": "Сербия: звонки и электронные письма ради прямой рекламы только с предварительного согласия.",
+  "quote": "elektronske pošte ili drugih vrsta elektronskih poruka, radi neposrednog oglašavanja, dopušteno je samo uz prethodni pristanak krajnjeg korisnika",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-elektronskim-komunikacijama.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "keep-year",
+  "text": "Фирмы профессиональных услуг удерживают за год 73% клиентов.",
+  "quote": "Professional Services 73% 27%",
+  "value": 0.73,
+  "scale": 0.01,
+  "url": "https://customergauge.com/blog/average-customer-retention-rate-by-industry",
+  "publisher": "CustomerGauge",
+  "published": "2026-06",
+  "grade": 5
+ },
+ {
+  "id": "gdpr-outside",
+  "text": "Перед сроком GDPR внешнюю фирму наняли 27,8% опрошенных, 62,9% делали всё сами (США, больше 300 руководителей).",
+  "quote": "27.8% hired third party service firms to assist them with achieving compliance",
+  "value": 0.278,
+  "scale": 0.01,
+  "url": "https://www.invicti.com/blog/web-security/gdpr-compliance-2018-survey-results",
+  "publisher": "Invicti",
+  "published": "2018-04",
+  "grade": 5
+ },
+ {
+  "id": "nis2-late",
+  "text": "Через полтора года после срока NIS2 полностью готовыми себя считают 16% обязанных организаций (опрос продавца, 670 руководителей).",
+  "quote": "just 16% of organisations required to comply with the directive consider themselves fully compliant",
+  "value": 0.16,
+  "scale": 0.01,
+  "url": "https://technologyreseller.uk/only-16-of-firms-nis2-compliant-as-msp-demand-surges-for-regulatory-support-research-reveals/",
+  "publisher": "Technology Reseller, опрос CyberSmart",
+  "published": "2026-04",
+  "grade": 5
+ },
+ {
+  "id": "pay-late",
+  "text": "Фирмы в Сербии ждали оплаты в среднем 50 дней сверх срока (2016 год, новее не нашли).",
+  "quote": "da čekaju još 50 dana na naplatu",
+  "value": 50,
+  "url": "https://www.koreni.rs/izvrsitelji-gaze-narod-a-miluju-firme/",
+  "publisher": "Koreni",
+  "published": "2017-05",
+  "grade": 3
+ },
+ {
+  "id": "course-price",
+  "text": "Курс ведущего аудитора ISO 27001: 980 евро и НДС при ранней записи.",
+  "quote": "980 EUR + PDV po polazniku",
+  "value": 980,
+  "url": "https://consalta.ba/en/event/iso-27001-lead-auditor-oktobar-2026/",
+  "publisher": "Consalta",
+  "published": "2026-10",
+  "grade": 2
+ },
+ {
+  "id": "site-pages",
+  "text": "У сайта, где в поиске 10–50 страниц, 97 переходов из Google в месяц (медиана всех отраслей).",
+  "quote": "10-50 97 1,161 87,037",
+  "value": 97,
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "grade": 4,
+  "archive_url": "https://web.archive.org/web/20260811140852/https://ahrefs.com/blog/average-organic-traffic-benchmarks/"
+ },
+ {
+  "id": "rs-base",
+  "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 57172,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ }
+]
