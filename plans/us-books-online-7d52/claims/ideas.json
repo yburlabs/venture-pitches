@@ -690,11 +690,11 @@
  },
  {
   "id": "bark-countries",
-  "text": "Bark называет десять стран, где можно брать заказы: Британия, Ирландия, США, Канада, Австралия, Новая Зеландия, Сингапур, ЮАР, Франция, Германия. Сербии среди них нет.",
-  "quote": "South Africa help.bark.com/hc/en-za 🇫🇷 France help.bark.com/hc/fr-fr 🇩🇪 Germany help.bark.com/hc/de-de Bark is always expanding",
-  "url": "https://help.bark.com/hc/en-us/articles/29257214319132-Which-countries-and-regions-does-Bark-operate-in",
+  "text": "При регистрации исполнителя Bark даёт выбрать одну из десяти стран: Британия, США, Канада, Ирландия, ЮАР, Австралия, Новая Зеландия, Сингапур, Франция, Германия. Сербии среди них нет.",
+  "quote": "Choose country United Kingdom United States Canada Ireland South Africa Australia New Zealand Singapore France Deutschland Continue",
+  "url": "https://www.bark.com/en/us/sellers/create/",
   "publisher": "Bark",
-  "published": "2026-07"
+  "published": "2026-12"
  },
  {
   "id": "xero-partner",
