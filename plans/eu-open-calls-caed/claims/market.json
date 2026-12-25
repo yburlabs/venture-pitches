@@ -1,0 +1,532 @@
+[
+ {
+  "id": "hub-2025",
+  "text": "В 2025 году каталог Cascade Funding Hub опубликовал 230 вызовов, где проекты раздают деньги фирмам. Сюда входят все программы ЕС, не только Horizon Europe.",
+  "quote": "230 open calls were published on Cascade Funding Hub",
+  "value": 230,
+  "url": "https://cascadefunding.eu/cascade-funding-wrapped-2025/",
+  "archive_url": "https://web.archive.org/web/20260417052758id_/https://cascadefunding.eu/cascade-funding-wrapped-2025/",
+  "publisher": "Sploro (Cascade Funding Hub)",
+  "published": "2025-12",
+  "grade": 3,
+  "critical": true,
+  "confirmed_by": "kerc-open"
+ },
+ {
+  "id": "hub-2024",
+  "text": "В 2024 году тот же каталог опубликовал больше 260 вызовов.",
+  "quote": "over 260 Open Calls were published on our Cascade Funding Hub search engine",
+  "value": 260,
+  "url": "https://cascadefunding.eu/cascade-funding-wrapped-2024/",
+  "publisher": "Sploro (Cascade Funding Hub)",
+  "published": "2024-12",
+  "grade": 3
+ },
+ {
+  "id": "kerc-open",
+  "text": "На портале ЕС 23 декабря 2025 года были открыты 114 вызовов Horizon Europe с раздачей денег третьим лицам. Счёт по программному доступу самого портала.",
+  "quote": "개가 현재 공모 진행 중 (Open), 12개가 진행 예정(Forthcoming)으로 114",
+  "value": 114,
+  "url": "https://k-erc.eu/data/file/publications_dl/56/KERC-Issue-Report-%ED%98%B8%EB%9D%BC%EC%9D%B4%EC%A6%8C-%EC%9C%A0%EB%9F%BD-Cascade-%ED%8E%80%EB%94%A9-FSTP-%EC%A0%9C%EB%8F%84.pdf",
+  "publisher": "Korea-EU Research Centre (KERC)",
+  "published": "2025-12",
+  "grade": 2
+ },
+ {
+  "id": "kerc-all",
+  "text": "Всего на портале ЕС за все годы Horizon Europe к 23 декабря 2025 года было 636 таких вызовов: 510 закрыты, 114 открыты, 12 ожидались.",
+  "quote": "총 636개 과제 중 510개 공모가 이미 마감되었으며",
+  "value": 636,
+  "url": "https://k-erc.eu/data/file/publications_dl/56/KERC-Issue-Report-%ED%98%B8%EB%9D%BC%EC%9D%B4%EC%A6%8C-%EC%9C%A0%EB%9F%BD-Cascade-%ED%8E%80%EB%94%A9-FSTP-%EC%A0%9C%EB%8F%84.pdf",
+  "publisher": "Korea-EU Research Centre (KERC)",
+  "published": "2025-12",
+  "grade": 2
+ },
+ {
+  "id": "cop1-who",
+  "text": "COP-PILOT, первый вызов: подать может одна малая фирма.",
+  "quote": "Single SME or SME-led consortium (min 2 partners; lead must be an SME)",
+  "url": "https://www.eunita.eu/open-calls/cop-pilot-oc1",
+  "publisher": "EUnita",
+  "published": "2026-02"
+ },
+ {
+  "id": "cop1-pay",
+  "text": "COP-PILOT, первый вызов: до 200 000 евро, оплачивают 100% расходов.",
+  "quote": "Up to €200,000 (100% funding)",
+  "value": 200000,
+  "url": "https://www.eunita.eu/open-calls/cop-pilot-oc1",
+  "publisher": "EUnita",
+  "published": "2026-02",
+  "grade": 3
+ },
+ {
+  "id": "cop1-where",
+  "text": "COP-PILOT, первый вызов: страны ЕС и ассоциированные страны Horizon Europe.",
+  "quote": "Where: EU Member States + Horizon Europe Associated Countries",
+  "url": "https://www.eunita.eu/open-calls/cop-pilot-oc1",
+  "publisher": "EUnita",
+  "published": "2026-02"
+ },
+ {
+  "id": "cop1-soft",
+  "text": "COP-PILOT, первый вызов: нужны готовые решения для облака, сетей и датчиков.",
+  "quote": "funded near-market Cloud-Edge-IoT solutions to pilot, integrate and validate them",
+  "url": "https://www.eunita.eu/open-calls/cop-pilot-oc1",
+  "publisher": "EUnita",
+  "published": "2026-02"
+ },
+ {
+  "id": "elias-legal",
+  "text": "ELIAS, второй вызов: заявитель должен быть юридическим лицом уже в день подачи.",
+  "quote": "Applicants, at the moment of applying, must be officially registered legal entities",
+  "url": "https://elias-ai.eu/wp-content/uploads/2026/02/2ndOpenCall-ELIAS_Guide-for-Applicants-GfA.pdf",
+  "publisher": "ELIAS",
+  "published": "2026-02"
+ },
+ {
+  "id": "elias-where",
+  "text": "ELIAS: фирмы из ассоциированных стран участвуют на тех же условиях, что и фирмы из ЕС.",
+  "quote": "The EU Associated Countries participate in Horizon Europe under the same conditions as the EU Member States",
+  "url": "https://elias-ai.eu/wp-content/uploads/2026/02/2ndOpenCall-ELIAS_Guide-for-Applicants-GfA.pdf",
+  "publisher": "ELIAS",
+  "published": "2026-02"
+ },
+ {
+  "id": "elias-soft",
+  "text": "ELIAS: среди категорий проектов есть программы и инструменты.",
+  "quote": "“Software/Tools”, “Benchmarks”",
+  "url": "https://elias-ai.eu/wp-content/uploads/2026/02/2ndOpenCall-ELIAS_Guide-for-Applicants-GfA.pdf",
+  "publisher": "ELIAS",
+  "published": "2026-02"
+ },
+ {
+  "id": "elias-pay",
+  "text": "ELIAS: твёрдая сумма до 60 000 евро, доплаты от фирмы вызов не просит. Из неё вычитают стоимость регистрации договора в Италии.",
+  "quote": "The selected grantees will receive a fixed lump sum of up to €60,000",
+  "value": 60000,
+  "url": "https://elias-ai.eu/wp-content/uploads/2026/02/2ndOpenCall-ELIAS_Guide-for-Applicants-GfA.pdf",
+  "publisher": "ELIAS",
+  "published": "2026-02",
+  "grade": 2
+ },
+ {
+  "id": "auto-legal",
+  "text": "AUTOASSESS, второй вызов: подать может одно юридическое лицо, стартап или малая фирма.",
+  "quote": "Single legal entities, either startups or SMEs.",
+  "url": "https://autoassess.eu/wp-content/uploads/2026/02/AUTOASSESS-OC2-Annex-1-Guide-for-Applicants-v1.0.pdf",
+  "archive_url": "https://web.archive.org/web/20260313132358id_/https://autoassess.eu/wp-content/uploads/2026/02/AUTOASSESS-OC2-Annex-1-Guide-for-Applicants-v1.0.pdf",
+  "publisher": "AUTOASSESS",
+  "published": "2026-02"
+ },
+ {
+  "id": "auto-where",
+  "text": "AUTOASSESS: пускают фирмы из ассоциированных стран Horizon Europe.",
+  "quote": "Horizon Europe Associated countries eligible for funding",
+  "url": "https://autoassess.eu/wp-content/uploads/2026/02/AUTOASSESS-OC2-Annex-1-Guide-for-Applicants-v1.0.pdf",
+  "archive_url": "https://web.archive.org/web/20260313132358id_/https://autoassess.eu/wp-content/uploads/2026/02/AUTOASSESS-OC2-Annex-1-Guide-for-Applicants-v1.0.pdf",
+  "publisher": "AUTOASSESS",
+  "published": "2026-02"
+ },
+ {
+  "id": "auto-soft",
+  "text": "AUTOASSESS: одна из семи задач это программа, экран управления для дронов.",
+  "quote": "Graphical User Interface for UAS",
+  "url": "https://autoassess.eu/wp-content/uploads/2026/02/AUTOASSESS-OC2-Annex-1-Guide-for-Applicants-v1.0.pdf",
+  "archive_url": "https://web.archive.org/web/20260313132358id_/https://autoassess.eu/wp-content/uploads/2026/02/AUTOASSESS-OC2-Annex-1-Guide-for-Applicants-v1.0.pdf",
+  "publisher": "AUTOASSESS",
+  "published": "2026-02"
+ },
+ {
+  "id": "auto-100",
+  "text": "AUTOASSESS: стартапам оплачивают 100% расходов.",
+  "quote": "Startups are funded at 100%",
+  "value": 1,
+  "scale": 0.01,
+  "url": "https://autoassess.eu/wp-content/uploads/2026/02/AUTOASSESS-OC2-Annex-1-Guide-for-Applicants-v1.0.pdf",
+  "archive_url": "https://web.archive.org/web/20260313132358id_/https://autoassess.eu/wp-content/uploads/2026/02/AUTOASSESS-OC2-Annex-1-Guide-for-Applicants-v1.0.pdf",
+  "publisher": "AUTOASSESS",
+  "published": "2026-02",
+  "grade": 2
+ },
+ {
+  "id": "auto-70",
+  "text": "AUTOASSESS: остальным малым фирмам оплачивают 70% расходов.",
+  "quote": "SMEs are funded at 70%",
+  "value": 0.7,
+  "scale": 0.01,
+  "url": "https://autoassess.eu/wp-content/uploads/2026/02/AUTOASSESS-OC2-Annex-1-Guide-for-Applicants-v1.0.pdf",
+  "archive_url": "https://web.archive.org/web/20260313132358id_/https://autoassess.eu/wp-content/uploads/2026/02/AUTOASSESS-OC2-Annex-1-Guide-for-Applicants-v1.0.pdf",
+  "publisher": "AUTOASSESS",
+  "published": "2026-02",
+  "grade": 2
+ },
+ {
+  "id": "auto-pay",
+  "text": "AUTOASSESS: до 150 000 евро на проект.",
+  "quote": "Up to €150,000 (Startups 100% / SMEs 70%)",
+  "value": 150000,
+  "url": "https://www.eunita.eu/open-calls/autoassess-oc2",
+  "publisher": "EUnita",
+  "published": "2026-02",
+  "grade": 3
+ },
+ {
+  "id": "odeon-legal",
+  "text": "ODEON: фирма должна быть зарегистрирована как юридическое лицо до последнего дня вызова, 9 июля 2026 года.",
+  "quote": "registered as a legal entity before the end date of this open call",
+  "url": "https://ats-public-files-production.s3.eu-central-1.amazonaws.com/round/69b806738d7e7aa2eecc32a3/40a7c6ce-b712-46e9-b188-f14851189ea9-ODEON_Open_Call_Terms_and_Conditions.docx.pdf",
+  "publisher": "ODEON",
+  "published": "2026-04"
+ },
+ {
+  "id": "odeon-one",
+  "text": "ODEON: пускают только одиночные фирмы.",
+  "quote": "only single entities (not consortia)",
+  "url": "https://ats-public-files-production.s3.eu-central-1.amazonaws.com/round/69b806738d7e7aa2eecc32a3/40a7c6ce-b712-46e9-b188-f14851189ea9-ODEON_Open_Call_Terms_and_Conditions.docx.pdf",
+  "publisher": "ODEON",
+  "published": "2026-04"
+ },
+ {
+  "id": "odeon-where",
+  "text": "ODEON: страны ЕС и ассоциированные страны Horizon Europe.",
+  "quote": "legally established in any EU Member States or Horizon Europe Associated countries",
+  "url": "https://ats-public-files-production.s3.eu-central-1.amazonaws.com/round/69b806738d7e7aa2eecc32a3/40a7c6ce-b712-46e9-b188-f14851189ea9-ODEON_Open_Call_Terms_and_Conditions.docx.pdf",
+  "publisher": "ODEON",
+  "published": "2026-04"
+ },
+ {
+  "id": "odeon-pay",
+  "text": "ODEON: до 60 000 евро на проект.",
+  "quote": "The maximum grant amount is up to EUR 60,000 per project",
+  "value": 60000,
+  "url": "https://ats-public-files-production.s3.eu-central-1.amazonaws.com/round/69b806738d7e7aa2eecc32a3/40a7c6ce-b712-46e9-b188-f14851189ea9-ODEON_Open_Call_Terms_and_Conditions.docx.pdf",
+  "publisher": "ODEON",
+  "published": "2026-04",
+  "grade": 2
+ },
+ {
+  "id": "odeon-100",
+  "text": "ODEON: оплачивают 100% бюджета.",
+  "quote": "The funding rate is 100% of the budget included in your application form",
+  "value": 1,
+  "scale": 0.01,
+  "url": "https://ats-public-files-production.s3.eu-central-1.amazonaws.com/round/69b806738d7e7aa2eecc32a3/40a7c6ce-b712-46e9-b188-f14851189ea9-ODEON_Open_Call_Terms_and_Conditions.docx.pdf",
+  "publisher": "ODEON",
+  "published": "2026-04",
+  "grade": 2
+ },
+ {
+  "id": "odeon-soft",
+  "text": "ODEON: нужны сервисы на данных и ИИ для энергетики.",
+  "quote": "Applicants must propose data and intelligence-driven energy services and applications",
+  "url": "https://ats-public-files-production.s3.eu-central-1.amazonaws.com/round/69b806738d7e7aa2eecc32a3/40a7c6ce-b712-46e9-b188-f14851189ea9-ODEON_Open_Call_Terms_and_Conditions.docx.pdf",
+  "publisher": "ODEON",
+  "published": "2026-04"
+ },
+ {
+  "id": "aid2-one",
+  "text": "AID4SME, второй вызов: подать может одна фирма или пара.",
+  "quote": "accepting applications from single or consortia of up to 2 eligible applicants",
+  "url": "https://aid4sme.eu/wp-content/uploads/2026/06/AID4SME_OC2_Annex-1_Guidelines-For-Applicants_v1.1.pdf",
+  "archive_url": "https://web.archive.org/web/20260722223632id_/https://aid4sme.eu/wp-content/uploads/2026/06/AID4SME_OC2_Annex-1_Guidelines-For-Applicants_v1.1.pdf",
+  "publisher": "AID4SME",
+  "published": "2026-06"
+ },
+ {
+  "id": "aid2-legal",
+  "text": "AID4SME, второй вызов: заявитель это юридическое лицо из ЕС или ассоциированной страны.",
+  "quote": "Open Call are legal entities from",
+  "url": "https://aid4sme.eu/wp-content/uploads/2026/06/AID4SME_OC2_Annex-1_Guidelines-For-Applicants_v1.1.pdf",
+  "archive_url": "https://web.archive.org/web/20260722223632id_/https://aid4sme.eu/wp-content/uploads/2026/06/AID4SME_OC2_Annex-1_Guidelines-For-Applicants_v1.1.pdf",
+  "publisher": "AID4SME",
+  "published": "2026-06"
+ },
+ {
+  "id": "aid2-where",
+  "text": "AID4SME, второй вызов: ассоциированные страны Horizon Europe допущены.",
+  "quote": "Horizon Europe associated countries (those that have signed an agreement",
+  "url": "https://aid4sme.eu/wp-content/uploads/2026/06/AID4SME_OC2_Annex-1_Guidelines-For-Applicants_v1.1.pdf",
+  "archive_url": "https://web.archive.org/web/20260722223632id_/https://aid4sme.eu/wp-content/uploads/2026/06/AID4SME_OC2_Annex-1_Guidelines-For-Applicants_v1.1.pdf",
+  "publisher": "AID4SME",
+  "published": "2026-06"
+ },
+ {
+  "id": "aid2-pay",
+  "text": "AID4SME, второй вызов: до 200 000 евро.",
+  "quote": "maximum contribution of up to EUR 200 000.00",
+  "value": 200000,
+  "url": "https://aid4sme.eu/wp-content/uploads/2026/06/AID4SME_OC2_Annex-1_Guidelines-For-Applicants_v1.1.pdf",
+  "archive_url": "https://web.archive.org/web/20260722223632id_/https://aid4sme.eu/wp-content/uploads/2026/06/AID4SME_OC2_Annex-1_Guidelines-For-Applicants_v1.1.pdf",
+  "publisher": "AID4SME",
+  "published": "2026-06",
+  "grade": 2
+ },
+ {
+  "id": "aid2-70",
+  "text": "AID4SME, второй вызов: оплачивают 70% расходов.",
+  "quote": "Each application will apply for 70% funding of its eligible total project costs",
+  "value": 0.7,
+  "scale": 0.01,
+  "url": "https://aid4sme.eu/wp-content/uploads/2026/06/AID4SME_OC2_Annex-1_Guidelines-For-Applicants_v1.1.pdf",
+  "archive_url": "https://web.archive.org/web/20260722223632id_/https://aid4sme.eu/wp-content/uploads/2026/06/AID4SME_OC2_Annex-1_Guidelines-For-Applicants_v1.1.pdf",
+  "publisher": "AID4SME",
+  "published": "2026-06",
+  "grade": 2
+ },
+ {
+  "id": "aid2-soft",
+  "text": "AID4SME, второй вызов: нужны решения на ИИ и данных для промышленности.",
+  "quote": "It funds SMEs and start-ups to develop, test and validate combined AI and data solutions",
+  "url": "https://www.eunita.eu/open-calls/aid4sme-oc2",
+  "publisher": "EUnita",
+  "published": "2026-05"
+ },
+ {
+  "id": "cosmic-one",
+  "text": "COSMIC, второй вызов: берут только отдельные малые фирмы.",
+  "quote": "We are looking for individual SMEs",
+  "url": "https://ats-public-files-production.s3.eu-central-1.amazonaws.com/round/69dcf7378d7e7a6fe93fe9cc/254f9b21-f61d-4b4b-a36d-7055426b402a-COSMIC_OC2_GuideforApplicants_20260518.pdf",
+  "publisher": "COSMIC",
+  "published": "2026-05"
+ },
+ {
+  "id": "cosmic-serbia",
+  "text": "COSMIC, второй вызов: Сербия названа в списке стран.",
+  "quote": "North Macedonia, Norway, Serbia, Türkiye, Tunisia, Ukraine",
+  "url": "https://ats-public-files-production.s3.eu-central-1.amazonaws.com/round/69dcf7378d7e7a6fe93fe9cc/254f9b21-f61d-4b4b-a36d-7055426b402a-COSMIC_OC2_GuideforApplicants_20260518.pdf",
+  "publisher": "COSMIC",
+  "published": "2026-05"
+ },
+ {
+  "id": "cosmic-ai",
+  "text": "COSMIC, второй вызов: ИИ для правки текста заявки разрешён.",
+  "quote": "The use of AI tools to improve clarity and structure is permitted, provided the content remains accurate and fact-based.",
+  "url": "https://ats-public-files-production.s3.eu-central-1.amazonaws.com/round/69dcf7378d7e7a6fe93fe9cc/254f9b21-f61d-4b4b-a36d-7055426b402a-COSMIC_OC2_GuideforApplicants_20260518.pdf",
+  "publisher": "COSMIC",
+  "published": "2026-05"
+ },
+ {
+  "id": "cosmic-soft",
+  "text": "COSMIC, второй вызов: заявка может быть только о программе.",
+  "quote": "Your proposal can focus solely on software, AI, or digital solutions",
+  "url": "https://ats-public-files-production.s3.eu-central-1.amazonaws.com/round/69dcf7378d7e7a6fe93fe9cc/46601873-3a0b-47a3-a03f-1da449b82c07-COSMIC_OC2_FAQ_v2_20260703.pdf",
+  "publisher": "COSMIC",
+  "published": "2026-07"
+ },
+ {
+  "id": "cosmic-own",
+  "text": "COSMIC, второй вызов: не меньше 30% бюджета фирма платит сама, то есть оплачивают до 70%.",
+  "quote": "Each applicant must demonstrate the ability to provide at least 30% of the total project budget through self-financing",
+  "value": 0.3,
+  "scale": 0.01,
+  "url": "https://ats-public-files-production.s3.eu-central-1.amazonaws.com/round/69dcf7378d7e7a6fe93fe9cc/254f9b21-f61d-4b4b-a36d-7055426b402a-COSMIC_OC2_GuideforApplicants_20260518.pdf",
+  "publisher": "COSMIC",
+  "published": "2026-05",
+  "grade": 2
+ },
+ {
+  "id": "cosmic-pay",
+  "text": "COSMIC, второй вызов: до 150 000 евро на фирму.",
+  "quote": "Up to €150,000 per SME (70% for for-profits",
+  "value": 150000,
+  "url": "https://www.eunita.eu/open-calls/cosmic-oc2",
+  "publisher": "EUnita",
+  "published": "2026-05",
+  "grade": 3
+ },
+ {
+  "id": "cosmic-apps",
+  "text": "COSMIC: 359 заявок на первый вызов и 403 на второй.",
+  "quote": "359 applications were submitted to the first Open Call and 403 to the second",
+  "value": 359,
+  "url": "https://cosmic-horizon.eu/opencalls",
+  "publisher": "COSMIC",
+  "published": "2026-08",
+  "grade": 2
+ },
+ {
+  "id": "cosmic-apps2",
+  "text": "COSMIC: на второй вызов пришли 403 заявки.",
+  "quote": "359 applications were submitted to the first Open Call and 403 to the second",
+  "value": 403,
+  "url": "https://cosmic-horizon.eu/opencalls",
+  "publisher": "COSMIC",
+  "published": "2026-08",
+  "grade": 2
+ },
+ {
+  "id": "cosmic-wins",
+  "text": "COSMIC: в первом вызове выбрали 15 фирм.",
+  "quote": "Meet the 15 innovators selected through the first Open Call",
+  "value": 15,
+  "url": "https://cosmic-horizon.eu/opencalls",
+  "publisher": "COSMIC",
+  "published": "2026-08",
+  "grade": 2
+ },
+ {
+  "id": "cosmic-first",
+  "text": "COSMIC, первый вызов: подавать могли только отдельные малые фирмы и стартапы.",
+  "quote": "Individual SMEs or startups registered in EU Member States or Horizon Europe Associated Countries",
+  "url": "https://cosmic-horizon.eu/open-call-1",
+  "publisher": "COSMIC",
+  "published": "2025-06"
+ },
+ {
+  "id": "cosmic-max",
+  "text": "COSMIC, второй вызов: выберут не больше 13 проектов.",
+  "quote": "Up to 13 projects will be selected",
+  "value": 13,
+  "url": "https://cosmic-horizon.eu/open-call-2",
+  "publisher": "COSMIC",
+  "published": "2026-05",
+  "grade": 2
+ },
+ {
+  "id": "nostr-person",
+  "text": "NOSTRADAMUS, первый вызов: физические лица не допущены, заявку отклоняют сразу.",
+  "quote": "or natural persons are not eligible and will be automatically rejected",
+  "url": "https://nostradamus-project.eu/wp-content/uploads/2026/10/Nostradamus-OC1-Annex-1-Guidelines-for-Applicants-v_1.1.pdf",
+  "archive_url": "https://web.archive.org/web/20261007100008id_/https://nostradamus-project.eu/wp-content/uploads/2026/10/Nostradamus-OC1-Annex-1-Guidelines-for-Applicants-v_1.1.pdf",
+  "publisher": "NOSTRADAMUS",
+  "published": "2026-10"
+ },
+ {
+  "id": "nostr-where",
+  "text": "NOSTRADAMUS: ассоциированные страны Horizon Europe допущены.",
+  "quote": "Horizon Europe associated countries (those that have signed an agreement with the EU",
+  "url": "https://nostradamus-project.eu/wp-content/uploads/2026/10/Nostradamus-OC1-Annex-1-Guidelines-for-Applicants-v_1.1.pdf",
+  "archive_url": "https://web.archive.org/web/20261007100008id_/https://nostradamus-project.eu/wp-content/uploads/2026/10/Nostradamus-OC1-Annex-1-Guidelines-for-Applicants-v_1.1.pdf",
+  "publisher": "NOSTRADAMUS",
+  "published": "2026-10"
+ },
+ {
+  "id": "nostr-soft",
+  "text": "NOSTRADAMUS, первый вызов: нужны цифровые приложения для решений на ферме.",
+  "quote": "the project envisions the integration of digital applications for farm decision-making",
+  "url": "https://nostradamus-project.eu/wp-content/uploads/2026/10/Nostradamus-OC1-Annex-1-Guidelines-for-Applicants-v_1.1.pdf",
+  "archive_url": "https://web.archive.org/web/20261007100008id_/https://nostradamus-project.eu/wp-content/uploads/2026/10/Nostradamus-OC1-Annex-1-Guidelines-for-Applicants-v_1.1.pdf",
+  "publisher": "NOSTRADAMUS",
+  "published": "2026-10"
+ },
+ {
+  "id": "nostr-pay",
+  "text": "NOSTRADAMUS: до 50 000 евро на проект.",
+  "quote": "maximum contribution of 50.000€ per project",
+  "value": 50000,
+  "url": "https://nostradamus-project.eu/wp-content/uploads/2026/10/Nostradamus-OC1-Annex-1-Guidelines-for-Applicants-v_1.1.pdf",
+  "archive_url": "https://web.archive.org/web/20261007100008id_/https://nostradamus-project.eu/wp-content/uploads/2026/10/Nostradamus-OC1-Annex-1-Guidelines-for-Applicants-v_1.1.pdf",
+  "publisher": "NOSTRADAMUS",
+  "published": "2026-10",
+  "grade": 2
+ },
+ {
+  "id": "nostr-one",
+  "text": "NOSTRADAMUS: подать можно одному или с одним партнёром.",
+  "quote": "Alone, or with one partner",
+  "url": "https://www.eunita.eu/open-calls/nostradamus-open-call-1",
+  "publisher": "EUnita",
+  "published": "2026-10"
+ },
+ {
+  "id": "nostr-100",
+  "text": "NOSTRADAMUS: оплачивают 100%, своих денег не просят.",
+  "quote": "100%, no co-financing",
+  "value": 1,
+  "scale": 0.01,
+  "url": "https://www.eunita.eu/open-calls/nostradamus-open-call-1",
+  "publisher": "EUnita",
+  "published": "2026-10",
+  "grade": 3
+ },
+ {
+  "id": "amaltea-soft",
+  "text": "AMALTEA, второй вызов: за программу дают до 100 000 евро, за технику до 200 000.",
+  "quote": "not exceeding 100.000 Euros for software solutions",
+  "value": 100000,
+  "url": "https://ats-public-files-production.s3.eu-central-1.amazonaws.com/round/6a87c9b98d7e7a2066f811ff/dfdee9e9-e1f0-42bf-b0b9-2b608ae582b9-AMALTEA_2OC_Guide_for_Applicants_V2.pdf",
+  "publisher": "AMALTEA",
+  "published": "2026-11",
+  "grade": 2
+ },
+ {
+  "id": "agro-soft",
+  "text": "AGROBOOST, первый вызов: чужие программные модули принимают в виде узлов ROS2.",
+  "quote": "Third-party software modules must be packaged as ROS2 nodes",
+  "url": "https://agro-boost.eu/docs/oc1-faq/",
+  "publisher": "AGROBOOST",
+  "published": "2026-11"
+ },
+ {
+  "id": "enf-max",
+  "text": "ENFIELD: грант на заявку не больше 60 000 евро.",
+  "quote": "The total grant per proposal may not exceed €60.000.",
+  "value": 60000,
+  "url": "https://enfield-project.eu/wp-content/uploads/2025/09/oc1-2025-TIS-01_Guidelines-for-Applicants.pdf",
+  "publisher": "ENFIELD",
+  "published": "2025-09",
+  "grade": 2
+ },
+ {
+  "id": "enf-70",
+  "text": "ENFIELD: частной фирме платят 70% расходов.",
+  "quote": "will be calculated as 70% of the eligible cost",
+  "value": 0.7,
+  "scale": 0.01,
+  "url": "https://enfield-project.eu/wp-content/uploads/2025/09/oc1-2025-TIS-01_Guidelines-for-Applicants.pdf",
+  "publisher": "ENFIELD",
+  "published": "2025-09",
+  "grade": 2
+ },
+ {
+  "id": "nlnet-ban",
+  "text": "NLnet с октября 2026 года запрещает ИИ для кода, дизайна и документации.",
+  "quote": "It is not allowed to use generative AI for producing artefacts of any kind, including code, design, and documentation.",
+  "url": "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
+  "publisher": "NLnet Foundation",
+  "published": "2026-10"
+ },
+ {
+  "id": "rs-person",
+  "text": "В Сербии предприниматель (preduzetnik) это физическое лицо, а не юридическое.",
+  "quote": "Preduzetnik je poslovno sposobno fizičko lice koje obavlja delatnost u cilju ostvarivanja prihoda",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_privrednim_drustvima.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "he-end",
+  "text": "Horizon Europe действует до 2027 года.",
+  "quote": "Research and innovation funding programme until 2027.",
+  "url": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en",
+  "publisher": "European Commission",
+  "published": "2026-12"
+ },
+ {
+  "id": "he-next",
+  "text": "Комиссия предложила программу на 2028–2034 годы с бюджетом 175 млрд евро. Она не принята.",
+  "quote": "With a proposed € 175 billion budget",
+  "value": 175,
+  "url": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en",
+  "publisher": "European Commission",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "he-agree",
+  "text": "Согласие по следующей программе ждут к концу 2027 года.",
+  "quote": "A final agreement is expected by the end of 2027.",
+  "url": "https://luxinnovation.lu/news/new-horizon-europe-plan-nearly-doubles-funding",
+  "publisher": "Luxinnovation",
+  "published": "2025-07"
+ },
+ {
+  "id": "he-double",
+  "text": "Предложенный бюджет почти вдвое больше нынешнего.",
+  "quote": "nearly doubling the €95.5 billion allocated to the",
+  "url": "https://luxinnovation.lu/news/new-horizon-europe-plan-nearly-doubles-funding",
+  "publisher": "Luxinnovation",
+  "published": "2025-07"
+ }
+]
