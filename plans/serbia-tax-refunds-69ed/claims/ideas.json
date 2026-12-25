@@ -1,0 +1,743 @@
+[
+ {
+  "id": "carriers-3495",
+  "text": "Июльская ревизия плана разрешений 2026 года охватила 3495 перевозчиков Сербии; годом раньше 3189.",
+  "quote": "njome je obuhvaćeno 3.495 domaćih prevoznika (što je porast u odnosu na prošlogodišnju julsku reviziju kada je bilo obuhvaćeno 3.189 prevoznika)",
+  "url": "https://office-ivanovic.rs/ministarstvo-utvrdilo-julsku-reviziju-plana-raspodele-dozvola-2026-godinu/",
+  "publisher": "Office Ivanović, по данным министерства",
+  "published": "2026-07",
+  "value": 3495,
+  "grade": 2,
+  "critical": true,
+  "confirmed_by": "carriers-2939"
+ },
+ {
+  "id": "carriers-2939",
+  "text": "В распределении разрешений на 2025 год участвовали 2939 перевозчиков.",
+  "quote": "U raspodeli za 2025. godinu učestvovalo je 2.939 prevoznika",
+  "url": "https://pumedtrans.com/wp-content/uploads/2025/03/MT-REVIJA-44-WEB.pdf",
+  "publisher": "Међународни транспорт, MT Revija",
+  "published": "2025-02",
+  "value": 2939,
+  "grade": 2
+ },
+ {
+  "id": "vehicles-20658",
+  "text": "У этих перевозчиков в 2025 году 20 658 машин.",
+  "quote": "Ukupan broj motornih vozila u 2025. godini je 20.658 vozila.",
+  "url": "https://pumedtrans.com/wp-content/uploads/2025/03/MT-REVIJA-44-WEB.pdf",
+  "publisher": "Међународни транспорт, MT Revija",
+  "published": "2025-02",
+  "value": 20658,
+  "grade": 2
+ },
+ {
+  "id": "fleet-plans",
+  "text": "В личном плане разрешений каждого перевозчика, который публикует министерство, есть его парк на 10 июня 2026 года.",
+  "quote": "Vozni park na dan 10.6.2026. godine, kojim su podnosioci zahteva učestvovali na aprilskoj reviziji",
+  "url": "https://plutonlogistics.com/drumski-transport/mgsi-utvrdjena-julska-revizija-godisnjeg-plana-raspodele-za-2026/",
+  "publisher": "Pluton Logistics",
+  "published": "2026-07"
+ },
+ {
+  "id": "carriers-micro",
+  "text": "Во всех автоперевозках Сербии, не только международных, перевозчиков с одним или двумя грузовиками больше 2000. Как считали, не сказано.",
+  "quote": "Takvih prevoznika ima više od 2.000.",
+  "url": "https://logisticsmarket.rs/drumski-transport-industrija-koja-se-brani-ali-se-ne-menja/",
+  "publisher": "Logistics Market",
+  "published": "2026-02",
+  "value": 2000,
+  "grade": 6
+ },
+ {
+  "id": "closures",
+  "text": "В 2025 году из реестра вычеркнули 1207 фирм и предпринимателей с деятельностью «перевозка грузов дорогой», внутренние перевозки тоже.",
+  "quote": "tokom 2025. godine iz registra obrisano ukupno 1.207 privrednih subjekata koji su bili registrovani za delatnost drumskog prevoza tereta",
+  "url": "https://plutonlogistics.com/drumski-transport/u-ovoj-godini-ugaseno-vise-od-300-prevoznickih-firmi-u-srbiji/",
+  "publisher": "Pluton Logistics",
+  "published": "2026-06",
+  "value": 1207,
+  "grade": 2
+ },
+ {
+  "id": "openings",
+  "text": "В том же виде деятельности открыли 1782 новые фирмы.",
+  "quote": "osnovano je ukupno 1.782 novih subjekata u sektoru drumskog prevoza tereta",
+  "url": "https://plutonlogistics.com/drumski-transport/u-ovoj-godini-ugaseno-vise-od-300-prevoznickih-firmi-u-srbiji/",
+  "publisher": "Pluton Logistics",
+  "published": "2026-06",
+  "value": 1782,
+  "grade": 2
+ },
+ {
+  "id": "km-month",
+  "text": "Сербский грузовик в международных рейсах чаще всего проходит до 9000 км в месяц. Слова представителя отрасли.",
+  "quote": "Dok evropski kamion mesečno pređe 15.000 kilometara, naš najčešće do 9.000 kilometara.",
+  "url": "https://forbes.n1info.rs/biznis/propisi/zasto-je-srpski-vozac-kamiona-deportovan-iz-nemacke-od-26-januara-staje-drumski-uvoz-i-izvoz/",
+  "publisher": "Forbes Srbija",
+  "published": "2026-01",
+  "value": 9000,
+  "grade": 6
+ },
+ {
+  "id": "toll-hu",
+  "text": "Плата за километр автодороги Венгрии с 1 января 2025 года для EURO 6: 224,1 форинта с НДС в верхнем классе таблицы.",
+  "quote": "EURO 6 201,93 224,1 10,98 154,69 161,99 4,72",
+  "url": "https://pumedtrans.com/wp-content/uploads/2025/03/MT-REVIJA-44-WEB.pdf",
+  "publisher": "Међународни транспорт, MT Revija",
+  "published": "2025-02",
+  "value": 224.1,
+  "grade": 2
+ },
+ {
+  "id": "hu-vat",
+  "text": "Плата за дороги Венгрии включает 27% НДС.",
+  "quote": "az ezen szereplő összeg, amely a felhasznált útdíjakat jelöli, tartalmazza a 27 százalékos áfát",
+  "url": "https://www.utdij.hu/hogy-jelenik-meg-az-afa-az-utdijban/",
+  "publisher": "utdij.hu",
+  "published": "2013-09",
+  "value": 0.27,
+  "grade": 6,
+  "scale": 0.01
+ },
+ {
+  "id": "eur-huf",
+  "text": "Курс 24.12.2026: 1 евро это 365,58 форинта.",
+  "quote": "\"base\":\"EUR\",\"date\":\"2026-12-24\",\"rates\":{\"HUF\":365.58}",
+  "url": "https://api.frankfurter.dev/v1/2026-12-24?base=EUR&symbols=HUF",
+  "publisher": "Frankfurter, курсы ЕЦБ",
+  "published": "2026-12",
+  "value": 365.58,
+  "grade": 1
+ },
+ {
+  "id": "toll-at",
+  "text": "Плата за километр в Австрии в 2026 году: 0,5724 евро без НДС, обычный тариф.",
+  "quote": "standart tarife: €0,5724/km + KDV",
+  "url": "https://www.kamyonum.com.tr/haber/Avrupa-da-TIR-Yol-Ucretleri-2026-Kamyonlar-Hangi-Ulkede-Kilometrede-Ne-Oduyor/46927",
+  "publisher": "Kamyonum",
+  "published": "2026-08",
+  "value": 0.5724,
+  "grade": 2
+ },
+ {
+  "id": "at-vat",
+  "text": "В эту плату не входит НДС Австрии 20%.",
+  "quote": "Buradaki rakamın %20 Avusturya KDV’si hariç olduğunu özellikle belirtmek gerekiyor",
+  "url": "https://www.kamyonum.com.tr/haber/Avrupa-da-TIR-Yol-Ucretleri-2026-Kamyonlar-Hangi-Ulkede-Kilometrede-Ne-Oduyor/46927",
+  "publisher": "Kamyonum",
+  "published": "2026-08",
+  "value": 0.2,
+  "grade": 2,
+  "scale": 0.01
+ },
+ {
+  "id": "de-toll",
+  "text": "Плата за дороги Германии НДС не облагается, в Нидерландах ставка ноль.",
+  "quote": "W holenderskim systemie opłat stawka podatku od opłat drogowych wynosi zero procent, a niemieckie myto jest nieopodatkowane",
+  "url": "https://uslugi.zmpd.pl/zwrot-vat-z-zagranicy-2025-termin-30-wrzesnia/",
+  "publisher": "ZMPD",
+  "published": "2026-09"
+ },
+ {
+  "id": "de-fuel",
+  "text": "Германия не возвращает фирмам из стран вне ЕС НДС с топлива, кроме перепроданного.",
+  "quote": "Von der Vergütung ausgeschlossen sind bei Unternehmern, die nicht im Gemeinschaftsgebiet ansässig sind, die Vorsteuerbeträge, die auf den Bezug von Kraftstoffen entfallen, soweit diese nicht weitergeliefert werden",
+  "url": "https://www.buzer.de/18_UStG.htm",
+  "archive_url": "https://web.archive.org/web/20260315023913id_/https://www.buzer.de/18_UStG.htm",
+  "publisher": "buzer.de, закон Германии об НДС, § 18",
+  "published": "2026-12"
+ },
+ {
+  "id": "at-fuel",
+  "text": "Австрия не возвращает фирмам из стран вне ЕС НДС с топлива.",
+  "quote": "Vorsteuerbeträge, die auf den Bezug von Kraftstoffen entfallen, sind von der Vorsteuer für alle Fahrzeugtypen ausgeschlossen.",
+  "url": "https://www.tpa-group.at/news/vorsteuerrueckerstattung-2025-fuer-drittlaender-am-1-juli-ist-es-zu-spaet/",
+  "publisher": "TPA",
+  "published": "2026-05"
+ },
+ {
+  "id": "at-proxy",
+  "text": "В Австрии представитель не нужен, но могут потребовать адрес для писем внутри страны.",
+  "quote": "Der Drittlandsunternehmer benötigt keinen Fiskalvertreter oder sonstigen Parteienvertreter, aber es kann die Namhaftmachung eines (inländischen) Zustellbevollmächtigten verlangt werden.",
+  "url": "https://www.tpa-group.at/news/vorsteuerrueckerstattung-2025-fuer-drittlaender-am-1-juli-ist-es-zu-spaet/",
+  "publisher": "TPA",
+  "published": "2026-05"
+ },
+ {
+  "id": "at-originals",
+  "text": "К заявке в Австрии прилагают оригиналы счетов.",
+  "quote": "Originalrechnungen sind beizulegen",
+  "url": "https://www.tpa-group.at/news/vorsteuerrueckerstattung-2025-fuer-drittlaender-am-1-juli-ist-es-zu-spaet/",
+  "publisher": "TPA",
+  "published": "2026-05"
+ },
+ {
+  "id": "at-deadline",
+  "text": "Срок заявки за 2025 год в Австрии: 30 июня 2026 года.",
+  "quote": "Der Antrag für das Kalenderjahr 2025 muss spätestens am 30. Juni 2026 bei der österreichischen Finanzverwaltung einlangen.",
+  "url": "https://www.tpa-group.at/news/vorsteuerrueckerstattung-2025-fuer-drittlaender-am-1-juli-ist-es-zu-spaet/",
+  "publisher": "TPA",
+  "published": "2026-05"
+ },
+ {
+  "id": "hu-proxy",
+  "text": "В Венгрии фирму из страны вне ЕС вправе представлять иностранный человек или фирма.",
+  "quote": "a harmadik országos adóalanyt meghatalmazottként külföldi természetes személy, jogi személy vagy egyéb szervezet, például ügynök is képviselheti",
+  "url": "https://nav.gov.hu/ado/afa/Az_elismert_harmadik_20200807",
+  "publisher": "NAV, налоговая служба Венгрии",
+  "published": "2020-08"
+ },
+ {
+  "id": "hu-serbia",
+  "text": "Венгрия возвращает НДС фирмам из Сербии.",
+  "quote": "Svájc, Liechtenstein, Norvégia, Szerbia, Törökország és az Egyesült Királyság",
+  "url": "https://pkf.hu/2025/07/28/kulfoldon-megfizetett-afa-visszaigenylese/",
+  "publisher": "PKF",
+  "published": "2025-07"
+ },
+ {
+  "id": "hr-serbia",
+  "text": "Хорватия возвращает НДС фирмам из Сербии в полном объёме с 8 октября 2015 года.",
+  "quote": "uzajamnost potvrđena u punom opsegu od 8. listopada 2015",
+  "url": "https://porezna-uprava.gov.hr/Misljenja/Detaljno/2145",
+  "publisher": "Porezna uprava, Хорватия",
+  "published": "2016-01"
+ },
+ {
+  "id": "hr-proxy",
+  "text": "В Хорватии представитель должен быть местным налогоплательщиком.",
+  "quote": "proxy has to be a domestic taxable person",
+  "url": "https://taxation-customs.ec.europa.eu/document/download/fccae327-682c-47c9-b72e-6949cefecd2d_en?filename=hr_en.pdf",
+  "publisher": "Европейская комиссия, ответы Хорватии",
+  "published": "2015-11"
+ },
+ {
+  "id": "ro-proxy",
+  "text": "В Румынии заявку подаёт местный налоговый представитель (обзор 2017 года).",
+  "quote": "It has to be submitted by the Romanian tax representative designated",
+  "url": "https://cms.law/media/international/files/publications/guides/cms-guide-vat-refund",
+  "publisher": "CMS",
+  "published": "2017-01"
+ },
+ {
+  "id": "me-proxy",
+  "text": "В Черногории к заявке прилагают доверенность на назначенного налогового представителя (обзор 2017 года).",
+  "quote": "PoA for appointed Tax representative.",
+  "url": "https://cms.law/media/international/files/publications/guides/cms-guide-vat-refund",
+  "publisher": "CMS",
+  "published": "2017-01"
+ },
+ {
+  "id": "de-advice",
+  "text": "В Германии помогать с налогами как делом вправе только те, кому это разрешено законом.",
+  "quote": "Die Hilfeleistung in Steuersachen darf geschäftsmäßig nur von Personen und Vereinigungen ausgeübt werden, die hierzu befugt sind.",
+  "url": "https://www.gesetze-im-internet.de/stberg/__2.html",
+  "archive_url": "https://web.archive.org/web/20261115135348id_/https://www.gesetze-im-internet.de/stberg/__2.html",
+  "publisher": "Bundesministerium der Justiz",
+  "published": "2026-12"
+ },
+ {
+  "id": "si-months",
+  "text": "Словения сообщает решение в течение восьми месяцев после заявки.",
+  "quote": "The applicant will be notified on TA decision within 8 months from the receipt of the application",
+  "url": "https://cms.law/media/international/files/publications/guides/cms-guide-vat-refund",
+  "publisher": "CMS",
+  "published": "2017-01",
+  "value": 8,
+  "grade": 6
+ },
+ {
+  "id": "de-delay",
+  "text": "Германия на 19 июня 2024 года не разобрала 8133 из 39 123 заявок польских фирм, поданных в 2023 году.",
+  "quote": "Niemcy nie rozpatrzyli na dzień 19 czerwca 2024 jeszcze 8.133 z 39.123 wniosków złożonych w 2023",
+  "url": "https://www.trucks-machines.pl/samochody-ciezarowe/rynek/3360-aby-kasa-nie-zostawala-za-granica",
+  "publisher": "Trucks & Machines",
+  "published": "2024-10"
+ },
+ {
+  "id": "doc-speed",
+  "text": "Польское бюро пишет, что с программой один человек разбирает 200–300 документов в час.",
+  "quote": "Przeszkolony pracownik jest w stanie przetworzyć około 200-300 dokumentów zakupowych w ciągu godziny",
+  "url": "https://www.trucks-machines.pl/samochody-ciezarowe/rynek/3360-aby-kasa-nie-zostawala-za-granica",
+  "publisher": "Trucks & Machines",
+  "published": "2024-10",
+  "value": 200,
+  "grade": 6
+ },
+ {
+  "id": "pl-months",
+  "text": "Польская служба возврата называет до четырёх месяцев на решение и перевод прямо на счёт клиента.",
+  "quote": "urząd wydaje decyzje w ciągu 4 miesięcy od wpłynięcia wniosku i przelewa środki bezpośrednio na konto klienta",
+  "url": "https://vat-ref.pl/oferta/",
+  "publisher": "VAT-REF",
+  "published": "2026-12",
+  "value": 4,
+  "grade": 5
+ },
+ {
+  "id": "rs-proxy",
+  "text": "В Сербии налоговым представителем может быть любой резидент, человек или фирма.",
+  "quote": "punomoćnik poreskog obveznika je fizičko odnosno pravno lice – rezident Republike",
+  "url": "https://advokatvukovic.rs/odgovornost-poreskog-punomocnika/",
+  "publisher": "Адвокатская контора, Белград",
+  "published": "2021-06"
+ },
+ {
+  "id": "rs-min",
+  "text": "Наименьший возврат НДС иностранной фирме в Сербии: 200 евро.",
+  "quote": "The minimum amount for a VAT refund in Serbia is EUR 200",
+  "url": "https://kpmg.com/rs/en/insights/tax-alerts/2025/03/vat-refund-for-2024-to-foreign-taxpayers.html",
+  "publisher": "KPMG",
+  "published": "2025-03",
+  "value": 200,
+  "grade": 2
+ },
+ {
+  "id": "excise-now",
+  "text": "Возврат акциза в Сербии сейчас: 18,51 динара за литр.",
+  "quote": "Aktuelan iznos refakcije 18,51 RSD/L",
+  "url": "https://akciza.rs/",
+  "publisher": "Akciza.rs",
+  "published": "2026-12",
+  "value": 18.51,
+  "grade": 2
+ },
+ {
+  "id": "excise-top",
+  "text": "В феврале и марте 2026 года возвращали 37,02 динара за литр.",
+  "quote": "15.02.2026. 12.03.2026. 74,04 37,02",
+  "url": "https://akciza.rs/iznosi.html",
+  "publisher": "Akciza.rs",
+  "published": "2026-12",
+  "value": 37.02,
+  "grade": 2
+ },
+ {
+  "id": "excise-law",
+  "text": "Часть акциза на топливо возвращают тем, кто возит людей и грузы по закону о перевозках.",
+  "quote": "ostvaruje lice koje obavlja delatnost prevoza putnika i tereta u skladu sa propisima kojima se uređuje drumski prevoz putnika i tereta",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_akcizama.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "excise-5years",
+  "text": "Акциз можно вернуть за покупки топлива за последние пять лет.",
+  "quote": "Zahtev možete podneti za nabavke goriva iz poslednjih 5 godina.",
+  "url": "https://akciza.rs/",
+  "publisher": "Akciza.rs",
+  "published": "2026-12",
+  "value": 5,
+  "grade": 2
+ },
+ {
+  "id": "excise-agency",
+  "text": "Агентство по возврату акциза берёт плату только после выплаты клиенту. Размер платы не называет.",
+  "quote": "Radimo isključivo na bazi uspeha – naknadu naplaćujemo tek kada vi primite uplatu.",
+  "url": "https://akciza.rs/",
+  "publisher": "Akciza.rs",
+  "published": "2026-12"
+ },
+ {
+  "id": "excise-pay",
+  "text": "Акциз: решение за 30 дней, выплата за 15 дней после него.",
+  "quote": "Poreska uprava će doneti rešenje u roku od 30 dana, dok se isplata vrši u roku od 15 dana od dostavljanja rešenja Upravi za trezor.",
+  "url": "https://www.paragraf.rs/dnevne-vesti/180825/180825-vest10.html",
+  "publisher": "Paragraf",
+  "published": "2025-08",
+  "value": 30,
+  "grade": 2
+ },
+ {
+  "id": "fee-zwrot",
+  "text": "Польская служба возврата НДС берёт 5% возвращённого.",
+  "quote": "Za świadczone przez nas usługi pobieramy prowizję w wysokości 5 % liczoną od kwoty zwrotu podatku Vat.",
+  "url": "https://zwrotvat.net/cennik.html",
+  "publisher": "ZwrotVAT",
+  "published": "2026-12",
+  "value": 0.05,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "fee-e100",
+  "text": "Топливная карта E100 берёт 5% возвращённого по большинству стран, в том числе в Австрии; наименьшая сумма 50 евро. Страница для Украины.",
+  "quote": "сума сплаченого ПДВ не менше за 50 EUR. Комісія E100 5%",
+  "url": "https://e100.eu/ua/vat",
+  "publisher": "E100",
+  "published": "2026-12",
+  "value": 0.05,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "fee-e100-high",
+  "text": "Та же карта берёт 15% в Болгарии и 10% в Италии.",
+  "quote": "за 100 BGN (50 EUR). Комісія E100 15%",
+  "url": "https://e100.eu/ua/vat",
+  "publisher": "E100",
+  "published": "2026-12",
+  "value": 0.15,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "fee-range",
+  "text": "Другая польская служба берёт от 0,5% до 5%.",
+  "quote": "Pobieramy prowizję od 0,5% do 5% odzyskanej kwoty VAT.",
+  "url": "https://vat-ref.pl/oferta/",
+  "publisher": "VAT-REF",
+  "published": "2026-12",
+  "value": 0.05,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "fee-min",
+  "text": "Её наименьший счёт: 40 евро.",
+  "quote": "Minimalna wartość naszej faktury to 40 euro netto.",
+  "url": "https://vat-ref.pl/oferta/",
+  "publisher": "VAT-REF",
+  "published": "2026-12",
+  "value": 40,
+  "grade": 5
+ },
+ {
+  "id": "fee-mk",
+  "text": "Служба в Северной Македонии называла 5–10% возвращённого.",
+  "quote": "провизија од 5-10 % од ВРАТЕНИОТ ИЗНОС",
+  "url": "https://linguisticsystems.eu/en/vat-refund/",
+  "publisher": "Linguistic Systems",
+  "published": "2018-01",
+  "value": 0.1,
+  "grade": 6,
+  "scale": 0.01
+ },
+ {
+  "id": "fee-balance",
+  "text": "Болгарская бухгалтерия берёт с транспортных фирм за регулярный возврат НДС от 5 до 7% возвращённого.",
+  "quote": "комисионната може да варира от 5 до 7% от реално възстановената сума по ДДС-то",
+  "url": "https://www.balancebg.com/schetovodstvo-na-mejdunarodna-transportna-firma/",
+  "publisher": "Balance, Болгария",
+  "published": "2026-12",
+  "value": 0.07,
+  "grade": 5,
+  "scale": 0.01,
+  "archive_url": "https://web.archive.org/web/20260607051030id_/https://www.balancebg.com/schetovodstvo-na-mejdunarodna-transportna-firma/"
+ },
+ {
+  "id": "fee-vm",
+  "text": "Другая болгарская служба берёт 7% при сумме от 601 до 5000 евро и плату за каждый документ.",
+  "quote": "Такса за възстановено ДДС: 7 % от възстановената сума",
+  "url": "https://vm-kompania.com/%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8/%D0%B2%D1%8A%D0%B7%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D1%8F%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%B4%D0%B4%D1%81-%D0%BE%D1%82-%D0%B5%D1%81/",
+  "publisher": "В и М Компания, Болгария",
+  "published": "2024-11",
+  "value": 0.07,
+  "grade": 5,
+  "scale": 0.01,
+  "archive_url": "https://web.archive.org/web/20250912184616id_/https://vm-kompania.com/%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8/%D0%B2%D1%8A%D0%B7%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D1%8F%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%B4%D0%B4%D1%81-%D0%BE%D1%82-%D0%B5%D1%81/"
+ },
+ {
+  "id": "fee-kernovi",
+  "text": "Ещё одна болгарская служба берёт 5% возвращённого, но не меньше 300 левов.",
+  "quote": "5% от възстановената сума но не по-малко от 300 лв.",
+  "url": "https://kernovi.bg/princeps/bg/vatrecovery",
+  "publisher": "Принцепс, Болгария",
+  "published": "2026-12",
+  "value": 0.05,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "fee-aica",
+  "text": "Четвёртая болгарская служба берёт от 5% запрошенной суммы.",
+  "quote": "от 5% от исканата сума",
+  "url": "https://aica.bg/vuzstanovqvane-na-dds-ot-es/",
+  "publisher": "АИКА Консултинг, Болгария",
+  "published": "2025-10",
+  "value": 0.05,
+  "grade": 5,
+  "scale": 0.01,
+  "archive_url": "https://web.archive.org/web/20260512190007id_/https://aica.bg/vuzstanovqvane-na-dds-ot-es/"
+ },
+ {
+  "id": "fee-ro",
+  "text": "Служба в Румынии брала 6% с сумм больше 2000 евро.",
+  "quote": "Comisionul este de : a) 6 % FARA T.V.A.",
+  "url": "https://recuperaretvaextern.com/servicii-oferite",
+  "publisher": "Recuperare TVA Extern, Румыния",
+  "published": "2017-05",
+  "value": 0.06,
+  "grade": 5,
+  "scale": 0.01,
+  "archive_url": "https://web.archive.org/web/20251007085146id_/https://recuperaretvaextern.com/servicii-oferite"
+ },
+ {
+  "id": "fee-ec-pl",
+  "text": "Опрос Комиссии: из 21 польской фирмы 19% платили помощнику 5–10% заявки, 24% платили 10–15%, 19% платили 20–25%. Фирмы всех отраслей, данные 2016 года.",
+  "quote": "The same share of businesses stated that they pay approximately 20% to 25%, and 24% responded that they pay 10% to 15% of the claimed value",
+  "url": "https://taxation-customs.ec.europa.eu/system/files/2019-06/vat_refunds_final_report_rev1.pdf",
+  "publisher": "Европейская комиссия, PwC",
+  "published": "2019-02",
+  "value": 0.15,
+  "grade": 6,
+  "scale": 0.01,
+  "archive_url": "https://web.archive.org/web/2023id_/https://taxation-customs.ec.europa.eu/system/files/2019-06/vat_refunds_final_report_rev1.pdf"
+ },
+ {
+  "id": "ec-burden",
+  "text": "По оценке Комиссии, при старой бумажной процедуре около 53% крупных фирм ЕС не просили возврат, хотя имели право: слишком хлопотно. Это оценка 2004 года или раньше, не опрос и не о фирмах вне ЕС.",
+  "quote": "approximately 53% of large businesses had not requested refunds despite being eligible on the grounds of the system being too burdensome",
+  "url": "https://taxation-customs.ec.europa.eu/system/files/2019-06/vat_refunds_final_report_rev1.pdf",
+  "publisher": "Европейская комиссия, PwC",
+  "published": "2019-02",
+  "value": 0.53,
+  "grade": 6,
+  "scale": 0.01,
+  "archive_url": "https://web.archive.org/web/2023id_/https://taxation-customs.ec.europa.eu/system/files/2019-06/vat_refunds_final_report_rev1.pdf"
+ },
+ {
+  "id": "ec-agent",
+  "text": "Помощника нанимали 29% фирм ЕС, которые подавали на возврат.",
+  "quote": "Of the 304 businesses surveyed that made a VAT refund claim in the last three years, only 29% claimed that they employed an external VAT refunds agent",
+  "url": "https://taxation-customs.ec.europa.eu/system/files/2019-06/vat_refunds_final_report_rev1.pdf",
+  "publisher": "Европейская комиссия, PwC",
+  "published": "2019-02",
+  "value": 0.29,
+  "grade": 6,
+  "scale": 0.01,
+  "archive_url": "https://web.archive.org/web/2023id_/https://taxation-customs.ec.europa.eu/system/files/2019-06/vat_refunds_final_report_rev1.pdf"
+ },
+ {
+  "id": "ec-reject",
+  "text": "Отказы: 3,1% заявок помощников, 6% всех заявок по данным налоговых служб ЕС.",
+  "quote": "At 3.1%, the rejection rate for claims prepared by agents is approximately 50% less than the rejection rate of 6% reported by tax administrations.",
+  "url": "https://taxation-customs.ec.europa.eu/system/files/2019-06/vat_refunds_final_report_rev1.pdf",
+  "publisher": "Европейская комиссия, PwC",
+  "published": "2019-02",
+  "value": 0.06,
+  "grade": 6,
+  "scale": 0.01,
+  "archive_url": "https://web.archive.org/web/2023id_/https://taxation-customs.ec.europa.eu/system/files/2019-06/vat_refunds_final_report_rev1.pdf"
+ },
+ {
+  "id": "ec-hours",
+  "text": "На одну заявку уходит от двух до пяти часов.",
+  "quote": "Most businesses surveyed estimated that they take two to five hours to prepare and submit claims.",
+  "url": "https://taxation-customs.ec.europa.eu/system/files/2019-06/vat_refunds_final_report_rev1.pdf",
+  "publisher": "Европейская комиссия, PwC",
+  "published": "2019-02",
+  "archive_url": "https://web.archive.org/web/2023id_/https://taxation-customs.ec.europa.eu/system/files/2019-06/vat_refunds_final_report_rev1.pdf"
+ },
+ {
+  "id": "ec-claim",
+  "text": "Средняя заявка у помощников: 2400 евро.",
+  "quote": "The average value of a claim submitted by the VAT refund agents surveyed was EUR 2,400",
+  "url": "https://taxation-customs.ec.europa.eu/system/files/2019-06/vat_refunds_final_report_rev1.pdf",
+  "publisher": "Европейская комиссия, PwC",
+  "published": "2019-02",
+  "value": 2400,
+  "grade": 6,
+  "archive_url": "https://web.archive.org/web/2023id_/https://taxation-customs.ec.europa.eu/system/files/2019-06/vat_refunds_final_report_rev1.pdf"
+ },
+ {
+  "id": "helper-loyal",
+  "text": "Региональный помощник пишет, что 60% его клиентов с ним больше пяти лет.",
+  "quote": "Od ukupnog broja naših klijenata, čak njih 60% su klijenti duže od 5 godina.",
+  "url": "https://www.refundacijapdv.com/reference/",
+  "publisher": "Cash Back",
+  "published": "2026-12",
+  "value": 0.6,
+  "grade": 6,
+  "scale": 0.01
+ },
+ {
+  "id": "helper-after",
+  "text": "Тот же помощник берёт плату только после возврата.",
+  "quote": "naknadu za svoju uslugu naplaćujemo tek nakon izvršenog povrata",
+  "url": "https://www.logistika.ba/en/povrat-pdv-a-iz-inostranstva-kako-do-novca-na-koji-i-ne-racunate/",
+  "publisher": "Logistika.ba",
+  "published": "2022-11"
+ },
+ {
+  "id": "card-eurowag",
+  "text": "Топливная карта Eurowag в Сербии обещает вернуть НДС и акциз без бумаг.",
+  "quote": "Automatski povratite PDV i akcize na gorivo, bez papiroloških ili ručnih procesa.",
+  "url": "https://www.eurowag.com/rs/usluge/povracaj-poreza",
+  "publisher": "Eurowag",
+  "published": "2026-12"
+ },
+ {
+  "id": "card-dkv",
+  "text": "Топливная карта DKV зачисляет иностранный НДС прямо в свой счёт клиенту.",
+  "quote": "Porez na dodatu vrednost u inostranstvu se upisuje odmah na istu fakturu kompanije DKV nakon prijema svih dokumenata.",
+  "url": "https://www.dkv-mobility.com/rs/sr/tax-refund/solutions/vat",
+  "publisher": "DKV",
+  "published": "2026-12"
+ },
+ {
+  "id": "assoc-offer",
+  "text": "Фирма Enput, агент Eurowag, предлагает возврат НДС из большинства стран Европы членам объединения перевозчиков Сербии Srbijatransport.",
+  "quote": "nudimo uslugu povraćaja PDV-a iz većine Evropskih zemalja",
+  "url": "http://www.srbijatransport.rs/images/ponuda/enput.pdf",
+  "publisher": "Srbijatransport",
+  "published": "2024-06"
+ },
+ {
+  "id": "rs-base",
+  "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 57172,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "hour-rate",
+  "text": "Час консультанта в Сербии: 3500 динаров.",
+  "quote": "obračunate na osnovu cene 1 radnog časa u iznosu od 3.500 rsd",
+  "value": 3500,
+  "url": "https://www.omnialegis.rs/Cenovnik-cene-konsultantskih-usluga/",
+  "publisher": "Omnia Legis",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "keep-year",
+  "text": "Фирмы профессиональных услуг удерживают за год 73% клиентов.",
+  "quote": "Professional Services 73% 27%",
+  "value": 0.73,
+  "scale": 0.01,
+  "url": "https://customergauge.com/blog/average-customer-retention-rate-by-industry",
+  "publisher": "CustomerGauge",
+  "published": "2026-06",
+  "grade": 5
+ },
+ {
+  "id": "referral-close",
+  "text": "По рекомендации у фирм профессиональных услуг покупают 22,28% заявок.",
+  "quote": "B2B professional services 22.28% 10.15% 5.56% 1.59% 1.55%",
+  "value": 0.2228,
+  "scale": 0.01,
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "grade": 5
+ },
+ {
+  "id": "pay-late",
+  "text": "Фирмы в Сербии ждали оплаты в среднем 50 дней сверх срока (2016 год, новее не нашли).",
+  "quote": "da čekaju još 50 dana na naplatu",
+  "value": 50,
+  "url": "https://www.koreni.rs/izvrsitelji-gaze-narod-a-miluju-firme/",
+  "publisher": "Koreni",
+  "published": "2017-05",
+  "grade": 3
+ },
+ {
+  "id": "mail-response",
+  "text": "На бумажные письма по подобранному списку отвечают 2,9% адресатов (США).",
+  "quote": "Targeted Prospect List 2.90%",
+  "value": 0.029,
+  "scale": 0.01,
+  "url": "https://focus-digital.co/direct-mail-response-rates-by-industry/",
+  "publisher": "Focus Digital",
+  "published": "2026-10",
+  "grade": 5
+ },
+ {
+  "id": "visit-legal",
+  "text": "Из 10 000 посетителей сайта юридических услуг клиентами становятся 18,3. Расчёт Octo по данным First Page Sage, клиентская база американская.",
+  "quote": "Legal services 32% 35% 48% 46% 18.3",
+  "value": 0.00183,
+  "scale": 0.0001,
+  "url": "https://www.octoagency.io/blog/b2b-website-conversion-rate/",
+  "publisher": "Octo Agency, по First Page Sage",
+  "published": "2026-11",
+  "grade": 5
+ },
+ {
+  "id": "site-pages",
+  "text": "У сайта, где в поиске 10–50 страниц, 97 переходов из Google в месяц (медиана всех отраслей).",
+  "quote": "10-50 97 1,161 87,037",
+  "value": 97,
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "grade": 4,
+  "archive_url": "https://web.archive.org/web/20260811140852/https://ahrefs.com/blog/average-organic-traffic-benchmarks/"
+ },
+ {
+  "id": "visit-sale",
+  "text": "Одна продажа на 80–125 визитов без приглашения. Оценка одного практика для договоров об уходе за территорией, США, 2000 год. Как считали, не сказано.",
+  "quote": "It takes 80 to 125 cold property visits to result in one",
+  "url": "https://archive.lib.msu.edu/tic/wetrt/page/2000nov31-40.pdf",
+  "publisher": "Landscape Management, архив MSU",
+  "published": "2000-11",
+  "value": 80,
+  "grade": 6
+ },
+ {
+  "id": "visits-day",
+  "text": "Выездной продавец в среднем делает 5,1 визита в день; данные программы за январь–июль 2025 года.",
+  "quote": "The average outside sales rep makes 5.1 visits per day",
+  "url": "https://repmove.app/what-is-outside-sales/",
+  "publisher": "RepMove",
+  "published": "2025-08",
+  "value": 5.1,
+  "grade": 4
+ },
+ {
+  "id": "law-visit",
+  "text": "Статья 63 закона о рекламе: согласие заранее не нужно, если предложение делают предпринимателю по его делу.",
+  "quote": "ne odnosi se na oglašavanje prema licima koja obavljaju profesionalnu ili poslovnu delatnost, u vezi sa tom delatnošću",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_oglasavanju.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "partner-active",
+  "text": "Из партнёров по рекомендациям хотя бы одну заявку приносят 30–50%.",
+  "quote": "Referral partners 30%–50% Lower friction to first activity (submitting a lead vs. closing a deal)",
+  "url": "https://www.unifyr.com/atlas/activation-rate",
+  "publisher": "Unifyr",
+  "published": "2026-12",
+  "value": 0.3,
+  "grade": 4,
+  "scale": 0.01
+ }
+]
