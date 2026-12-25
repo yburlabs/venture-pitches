@@ -218,22 +218,22 @@
  },
  {
   "id": "price-page",
-  "text": "Восемь публикаций в месяц в одной сети, ответы на комментарии и сообщения: 150 евро в месяц.",
-  "quote": "Starter, jedna mreža 8 objava mesečno, bez Reels-a, osnovna grafika, odgovaranje na komentare i poruke 150€ mesečno",
-  "url": "https://webkraft.rs/vodjenje-drustvenih-mreza/",
-  "publisher": "WebKraft",
+  "text": "Восемь публикаций и четыре истории в месяц в Facebook и Instagram, ответы на комментарии и сообщения: от 150 евро в месяц.",
+  "quote": "U planu od 150 € mesečno dobijate 8 objava i 4 storija mesečno, uz odgovore na komentare i poruke i mesečni izveštaj",
+  "url": "https://www.fidesdesign.com/vodjenje-drustvenih-mreza/",
+  "publisher": "Fides Design",
   "published": "2026-12",
   "value": 150,
   "grade": 2
  },
  {
   "id": "price-map",
-  "text": "Карточка на карте Google: 120 евро за настройку и 60 евро в месяц за ведение.",
-  "quote": "Radimo optimizaciju profila za 120€ jednokratno i vođenje za 60€ mesečno",
-  "url": "https://webkraft.rs/google-business-profile/",
-  "publisher": "WebKraft",
+  "text": "Карточка на карте Google: 100 евро за настройку и 50 евро в месяц за ведение.",
+  "quote": "Postavljanje 100 evra, vođenje 50 evra mesečno",
+  "url": "https://www.duckfamilyteam.online/usluge/google-business-profil",
+  "publisher": "Duck Family Team",
   "published": "2026-12",
-  "value": 60,
+  "value": 50,
   "grade": 2
  },
  {
@@ -268,13 +268,13 @@
  },
  {
   "id": "price-ads",
-  "text": "Ведение объявлений: 120–350 евро в месяц. Деньги на показы клиент платит сверх того, от 150 евро.",
-  "quote": "Mesečni budžet za reklame: minimum 150€, preporučeno 300 do 1.500€ Upravljanje kampanjom: 120 do 350€/mesečno",
-  "url": "https://webkraft.rs/blog/koliko-kosta-digitalni-marketing-2026/",
-  "publisher": "WebKraft",
-  "published": "2026-12",
-  "value": 120,
-  "grade": 2
+  "text": "Реклама местной фирмы в Google, оценка агентства: ведение 100–300 евро в месяц, деньги на показы ещё 150–500 евро, вместе 300–800.",
+  "quote": "Za lokalnu firmu obično se kreće od 150 do 500 evra mesečno, zavisno od cene klika u Vašoj industriji. Naknada za upravljanje, ono što plaćate agenciji da postavi i optimizuje kampanje. Obično od 100 do 300 evra mesečno",
+  "url": "https://www.beeglantee.rs/blog/koliko-kosta-digitalni-marketing-za-lokalnu-firmu",
+  "publisher": "Beeglantee",
+  "published": "2026-09",
+  "value": 100,
+  "grade": 4
  },
  {
   "id": "photo-price",
@@ -385,10 +385,10 @@
  },
  {
   "id": "access-editor",
-  "text": "Страница остаётся у клиента, исполнителя добавляют редактором.",
-  "quote": "Nalozi ostaju na vašem mejlu i telefonu, mi smo dodati kao urednik",
-  "url": "https://webkraft.rs/vodjenje-drustvenih-mreza/",
-  "publisher": "WebKraft",
+  "text": "Рекламные аккаунты и Meta Business оформляют на фирму клиента, агентству дают доступ.",
+  "quote": "Google Ads, Meta Business i Analytics moraju glasiti na vašu firmu, a agencija da ima pristup",
+  "url": "https://www.fidelisaveda.com/usluge/digitalni-marketing",
+  "publisher": "Fidelisa Veda",
   "published": "2026-12"
  },
  {
