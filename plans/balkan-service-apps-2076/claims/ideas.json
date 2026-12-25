@@ -1,0 +1,790 @@
+[
+ {
+  "id": "rs-base",
+  "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 57172,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "hosting-price",
+  "text": "Малый сервер: от 4 долларов в месяц.",
+  "quote": "Droplets Starting at $4 /month",
+  "url": "https://www.digitalocean.com/pricing",
+  "publisher": "DigitalOcean",
+  "published": "2026-12",
+  "value": 4,
+  "grade": 2
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "new-site-visits",
+  "text": "У сайта с весом ссылок 0–10, как у нового, медиана 9 переходов из Google в месяц.",
+  "quote": "Domain Rating Median traffic Mean traffic Websites in sample 0-10 9 225 165,663",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 9,
+  "grade": 4
+ },
+ {
+  "id": "site-pages",
+  "text": "У сайта, где в поиске 10–50 страниц, 97 переходов из Google в месяц (медиана, 87 037 сайтов всех отраслей, данные Search Console). Среднее 1161: его тянут вверх немногие большие.",
+  "quote": "10-50 97 1,161 87,037",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "archive_url": "https://web.archive.org/web/20260811140852/https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 97,
+  "grade": 4
+ },
+ {
+  "id": "visit-sale",
+  "text": "Одна продажа на 80–125 визитов без приглашения. Оценка одного практика для договоров об уходе за территорией, США, 2000 год. Как считали, не сказано.",
+  "quote": "It takes 80 to 125 cold property visits to result in one",
+  "url": "https://archive.lib.msu.edu/tic/wetrt/page/2000nov31-40.pdf",
+  "publisher": "Landscape Management, архив MSU",
+  "published": "2000-11",
+  "value": 80,
+  "grade": 6
+ },
+ {
+  "id": "visits-day",
+  "text": "Выездной продавец в среднем делает 5,1 визита в день; данные программы за январь–июль 2025 года.",
+  "quote": "The average outside sales rep makes 5.1 visits per day",
+  "url": "https://repmove.app/what-is-outside-sales/",
+  "publisher": "RepMove",
+  "published": "2025-08",
+  "value": 5.1,
+  "grade": 4
+ },
+ {
+  "id": "law-visit",
+  "text": "Статья 63 закона о рекламе: согласие заранее не нужно, если предложение делают предпринимателю по его делу.",
+  "quote": "ne odnosi se na oglašavanje prema licima koja obavljaju profesionalnu ili poslovnu delatnost, u vezi sa tom delatnošću",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_oglasavanju.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "mail-consent",
+  "text": "Сербия: звонки и электронные письма ради прямой рекламы только с предварительного согласия.",
+  "quote": "elektronske pošte ili drugih vrsta elektronskih poruka, radi neposrednog oglašavanja, dopušteno je samo uz prethodni pristanak krajnjeg korisnika",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-elektronskim-komunikacijama.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "few-reviews",
+  "text": "Опрос потребителей в США: 47% не пойдут к фирме, у которой меньше 20 отзывов.",
+  "quote": "47% of consumers won’t use a business with fewer than 20 reviews",
+  "url": "https://www.brightlocal.com/research/local-consumer-review-survey/",
+  "publisher": "BrightLocal",
+  "published": "2026-02",
+  "value": 0.47,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "ads-cvr",
+  "text": "Поисковая реклама, США: из кликов по услугам для бизнеса заявкой кончаются 4,85%.",
+  "quote": "Beauty & Personal Care 10.35% Business Services 4.85%",
+  "url": "https://localiq.com/blog/search-advertising-benchmarks/",
+  "publisher": "LocaliQ",
+  "published": "2026-06",
+  "value": 0.0485,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "ads-close",
+  "text": "США, услуги для дома: из заявок с Google в заказ переходят 25–45%.",
+  "quote": "Close rate 10 % - 25 % 25 % - 45 %",
+  "url": "https://watsonco.marketing/blog/2026/07/facebook-ads-cost-home-services/",
+  "publisher": "Watson & Co",
+  "published": "2026-07",
+  "value": 0.25,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "ads-ctr",
+  "text": "Поисковая реклама, США: по услугам для бизнеса на объявление нажимают в 6,10% показов.",
+  "quote": "Beauty & Personal Care 6.75% Business Services 6.10%",
+  "url": "https://localiq.com/blog/search-advertising-benchmarks/",
+  "publisher": "LocaliQ",
+  "published": "2026-06",
+  "value": 0.061,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "ads-cpc-rs",
+  "text": "Цена клика в поиске Google в Сербии: от 19 до 180 динаров.",
+  "quote": "U Srbiji, prosečan CPC se kreće od 19 do 180 dinara po kliku",
+  "url": "https://monetiseads.com/blog/sta-je-google-ads-vodic",
+  "publisher": "Monetise Ads",
+  "published": "2026-05",
+  "value": 180,
+  "grade": 4
+ },
+ {
+  "id": "churn-software",
+  "text": "У подписок с выручкой 25–100 долларов с клиента медианный отток 7,1% в месяц.",
+  "quote": "$25-$100 7.1% 7.0% 5.7%",
+  "url": "https://chartmogul.com/benchmarks/",
+  "publisher": "ChartMogul",
+  "published": "2026-11",
+  "value": 0.071,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "paddle-fee",
+  "text": "Комиссия Paddle: 5% и 50 центов с платежа.",
+  "quote": "5% + 50¢ per Checkout transaction",
+  "url": "https://www.paddle.com/pricing",
+  "publisher": "Paddle",
+  "published": "2026-12",
+  "value": 0.05,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "paddle-countries",
+  "text": "Paddle работает с продавцами программ из любой страны, кроме перечисленных; Сербии в списке нет.",
+  "quote": "Paddle works with software businesses anywhere in the world with the exception of the unsupported countries listed below.",
+  "url": "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+  "archive_url": "https://web.archive.org/web/20260610005908id_/https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle",
+  "publisher": "Paddle",
+  "published": "2026-12"
+ },
+ {
+  "id": "pay-ips",
+  "text": "Мгновенные платежи Народного банка Сербии: оплата в динарах по счёту и на месте у продавца.",
+  "quote": "инфраструктура IPS НБС система омогућава реализацију инстант плаћања на продајном месту трговца, као и услугу преузимања података о рачуну односно фактури",
+  "url": "https://www.nbs.rs/sr_RS/ciljevi-i-funkcije/platni-sistem/nbs-operator/ips-nbs/",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12"
+ },
+ {
+  "id": "invoice-b2b",
+  "text": "Услуга фирме или предпринимателю вне своего торгового помещения: по закону о фискализации это не розница, фискальное устройство не нужно.",
+  "quote": "Prometom na malo iz stava 1. ovog člana ne smatra se promet izvršen izvan maloprodajnog objekta ako je korisnik isporučenih dobara i pruženih usluga, odnosno dobara i usluga koje će biti isporučene ili pružene u slučaju primljenih avansa, pravno lice, odnosno obveznik poreza na prihode",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-fiskalizaciji-republike-srbije.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "vat-place",
+  "text": "Закон Сербии: услуга для плательщика налога облагается там, где находится получатель.",
+  "quote": "Ako se promet usluga vrši poreskom obvezniku, mestom prometa usluga smatra se mesto u kojem primalac usluga ima sedište",
+  "url": "https://odredba.com/zakon/zakon-o-porezu-na-dodatu-vrednost/clan-12/",
+  "publisher": "Odredba (закон Сербии)",
+  "published": "2026-12"
+ },
+ {
+  "id": "vat-limit",
+  "text": "Оборот с местом за пределами Сербии не входит в порог НДС.",
+  "quote": "promet čije je mesto prometa van Srbije se ne uračunava u prag",
+  "url": "https://feruvi.rs/blog/pdv-usluge-strane-firme-srbija",
+  "publisher": "Feruvi",
+  "published": "2026-12"
+ },
+ {
+  "id": "firms-rs-cars-small",
+  "text": "Автосервисов Сербии (NACE G452) с 2–9 работниками в 2024 году: 4 120.",
+  "quote": "\"value\":{\"0\":4120},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?format=JSON&geo=RS&nace_r2=G452&indic_sbs=ENT_NR&time=2024&size_emp=2-9",
+  "publisher": "Eurostat",
+  "published": "2026-09",
+  "value": 4120,
+  "grade": 2,
+  "critical": true,
+  "confirmed_by": "firms-rs-politika"
+ },
+ {
+  "id": "firms-rs-politika",
+  "text": "По неофициальным данным союза в прессе, автосервисов в Сербии 3 000–4 000, в союзе около 800.",
+  "quote": "ima oko 3.000 do 4.000 auto-servisa, dok je članstvo u udruženju prijavilo oko 800 radionica",
+  "url": "https://www.politika.rs/sr/clanak/680691/guzve-u-servisima-jer-nema-dovoljno-auto-mehanicara",
+  "publisher": "Politika",
+  "published": "2025-06",
+  "value": 4000,
+  "grade": 6
+ },
+ {
+  "id": "firms-rs-cars",
+  "text": "Всего автосервисов в Сербии в 2024 году: 6 335.",
+  "quote": "\"value\":{\"0\":6335},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_ovw_act?format=JSON&geo=RS&nace_r2=G452&indic_sbs=ENT_NR&time=2024",
+  "publisher": "Eurostat",
+  "published": "2026-09",
+  "value": 6335,
+  "grade": 2
+ },
+ {
+  "id": "firms-hr-cars",
+  "text": "Всего автосервисов в Хорватии в 2024 году: 5 330.",
+  "quote": "\"value\":{\"0\":5330},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_ovw_act?format=JSON&geo=HR&nace_r2=G452&indic_sbs=ENT_NR&time=2024",
+  "publisher": "Eurostat",
+  "published": "2026-09",
+  "value": 5330,
+  "grade": 2
+ },
+ {
+  "id": "firms-ba-cars",
+  "text": "Всего автосервисов в Боснии и Герцеговине в 2024 году: 3 568.",
+  "quote": "\"value\":{\"0\":3568},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_ovw_act?format=JSON&geo=BA&nace_r2=G452&indic_sbs=ENT_NR&time=2024",
+  "publisher": "Eurostat",
+  "published": "2026-09",
+  "value": 3568,
+  "grade": 2
+ },
+ {
+  "id": "firms-rs-install",
+  "text": "Монтажных фирм (F43.2: электрика, водопровод, отопление, климат) в Сербии с 2–9 работниками: 2 238.",
+  "quote": "\"value\":{\"0\":2238},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?format=JSON&geo=RS&nace_r2=F432&indic_sbs=ENT_NR&time=2024&size_emp=2-9",
+  "publisher": "Eurostat",
+  "published": "2026-09",
+  "value": 2238,
+  "grade": 2
+ },
+ {
+  "id": "firms-rs-appliances",
+  "text": "Фирм ремонта бытовых и личных вещей (S952) в Сербии с 2–9 работниками: 823.",
+  "quote": "\"value\":{\"0\":823},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?format=JSON&geo=RS&nace_r2=S952&indic_sbs=ENT_NR&time=2024&size_emp=2-9",
+  "publisher": "Eurostat",
+  "published": "2026-09",
+  "value": 823,
+  "grade": 2
+ },
+ {
+  "id": "firms-rs-computers",
+  "text": "Фирм ремонта компьютеров и связи (S951) в Сербии с 2–9 работниками: 424.",
+  "quote": "\"value\":{\"0\":424},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?format=JSON&geo=RS&nace_r2=S951&indic_sbs=ENT_NR&time=2024&size_emp=2-9",
+  "publisher": "Eurostat",
+  "published": "2026-09",
+  "value": 424,
+  "grade": 2
+ },
+ {
+  "id": "firms-rs-plumbing",
+  "text": "Фирм водопровода, отопления и климата (F4322) в Сербии всего: 1 551.",
+  "quote": "\"value\":{\"0\":1551},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_ovw_act?format=JSON&geo=RS&nace_r2=F4322&indic_sbs=ENT_NR&time=2024",
+  "publisher": "Eurostat",
+  "published": "2026-09",
+  "value": 1551,
+  "grade": 2
+ },
+ {
+  "id": "firms-hr-plumbing",
+  "text": "Фирм водопровода, отопления и климата (F4322) в Хорватии всего: 4 314.",
+  "quote": "\"value\":{\"0\":4314},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_ovw_act?format=JSON&geo=HR&nace_r2=F4322&indic_sbs=ENT_NR&time=2024",
+  "publisher": "Eurostat",
+  "published": "2026-09",
+  "value": 4314,
+  "grade": 2
+ },
+ {
+  "id": "firms-ba-plumbing",
+  "text": "Фирм водопровода, отопления и климата (F4322) в Боснии всего: 759.",
+  "quote": "\"value\":{\"0\":759},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_ovw_act?format=JSON&geo=BA&nace_r2=F4322&indic_sbs=ENT_NR&time=2024",
+  "publisher": "Eurostat",
+  "published": "2026-09",
+  "value": 759,
+  "grade": 2
+ },
+ {
+  "id": "uas-members",
+  "text": "В союзе автосервисов Сербии почти 800 членов.",
+  "quote": "zajednicu koja broji gotovo 800 članova",
+  "url": "https://autoservisisrbije.rs/ponosni-na-proslost-usmereni-na-buducnost-10-godina-zajedno/",
+  "publisher": "Udruženje autoservisa Srbije",
+  "published": "2026-12",
+  "value": 800,
+  "grade": 2
+ },
+ {
+  "id": "uas-fee",
+  "text": "Взнос в союз автосервисов: 1 200 динаров в месяц.",
+  "quote": "Vaša mesečna pretplata iznosi 1200 RSD",
+  "url": "https://autoservisisrbije.rs/online-pristupnica/",
+  "publisher": "Udruženje autoservisa Srbije",
+  "published": "2026-12",
+  "value": 1200,
+  "grade": 2
+ },
+ {
+  "id": "car-ac-people",
+  "text": "Кондиционеры обслуживают около 15 000 человек, обучение им нужно.",
+  "quote": "obuku treba da prođe oko 15.000 ljudi koji se bave servisiranjem klima",
+  "url": "https://novaekonomija.rs/vesti-iz-zemlje/servirsere-auto-klima-osam-godina-niko-nije-obavestio-da-moraju-da-imaju-sertifikate",
+  "publisher": "Nova ekonomija",
+  "published": "2024-04",
+  "value": 15000,
+  "grade": 6
+ },
+ {
+  "id": "car-ac-registered",
+  "text": "В апреле 2024 года в реестре министерства меньше 80 мастеров по кондиционерам машин и ни одного автосервиса.",
+  "quote": "registrovano je manje od 80 servisera vozila i ni jedan autoservis",
+  "url": "https://novaekonomija.rs/vesti-iz-zemlje/servirsere-auto-klima-osam-godina-niko-nije-obavestio-da-moraju-da-imaju-sertifikate",
+  "publisher": "Nova ekonomija",
+  "published": "2024-04",
+  "value": 80,
+  "grade": 4
+ },
+ {
+  "id": "training-center",
+  "text": "Учебный центр в Кач готовит мастеров климата и холода к сертификату.",
+  "quote": "NAMENJENA SERVISNIM TEHNIČARIMA RASHLADNIH I KLIMA UREĐAJA - SERTIFIKAT B",
+  "url": "https://goodakademija.rs/Sertifikat-B.html",
+  "publisher": "Good Energy Akademija",
+  "published": "2026-12"
+ },
+ {
+  "id": "price-mojeservis",
+  "text": "MojEServis: от 1 990 динаров в месяц.",
+  "quote": "Počnite već od 1.990 RSD mesečno",
+  "url": "https://www.mojeservis.rs/",
+  "publisher": "MojEServis",
+  "published": "2026-12",
+  "value": 1990,
+  "grade": 2
+ },
+ {
+  "id": "price-mojeservis-top",
+  "text": "MojEServis: старший тариф 5 990 динаров в месяц.",
+  "quote": "5.990 RSD / mesečno",
+  "url": "https://www.mojeservis.rs/",
+  "publisher": "MojEServis",
+  "published": "2026-12",
+  "value": 5990,
+  "grade": 2
+ },
+ {
+  "id": "price-servisnalog",
+  "text": "ServisNalog: один тариф 3 000 динаров в месяц с НДС.",
+  "quote": "3.000 RSD mesečno, PDV uključen",
+  "url": "https://servisnalog.rs/",
+  "publisher": "ServisNalog",
+  "published": "2026-12",
+  "value": 3000,
+  "grade": 2
+ },
+ {
+  "id": "price-servido",
+  "text": "Servido: платный тариф 2 400 динаров в месяц.",
+  "quote": "2.400 RSD / mesečno ili 2.160 RSD uz uplatu na 12+ meseci",
+  "url": "https://servido.rs/",
+  "publisher": "Servido",
+  "published": "2026-12",
+  "value": 2400,
+  "grade": 2
+ },
+ {
+  "id": "free-servido",
+  "text": "У Servido есть бесплатный тариф без срока: до 50 нарядов или 20 клиентов.",
+  "quote": "Neograničeno (do 50 radnih naloga ili 20 klijenata)",
+  "url": "https://servido.rs/",
+  "publisher": "Servido",
+  "published": "2026-12",
+  "value": 50,
+  "grade": 2
+ },
+ {
+  "id": "price-autotek",
+  "text": "AutoTEK ставит программу и учит бесплатно.",
+  "quote": "INSTALACIJA I OBUKA SE NE NAPLAĆUJU",
+  "url": "http://www.autotek.rs/",
+  "publisher": "AutoTEK",
+  "published": "2026-12"
+ },
+ {
+  "id": "hour-price",
+  "text": "Внедрение программы у сербского поставщика: 20 евро за час.",
+  "quote": "Implementacija (član 13 OUP-a) radni sat 20,00",
+  "url": "https://ms.rs/cenovnik/",
+  "publisher": "ATR Milenijum",
+  "published": "2026-08",
+  "value": 20,
+  "grade": 2
+ },
+ {
+  "id": "custom-build",
+  "text": "Простая программа на заказ в Сербии: 2 800–5 000 евро.",
+  "quote": "Jednostavnija interna aplikacija (2.800–5.000 €)",
+  "url": "https://adspire.rs/cena-izrade-softvera-po-meri",
+  "publisher": "Adspire",
+  "published": "2026-12",
+  "value": 2800,
+  "grade": 2
+ },
+ {
+  "id": "custom-upkeep",
+  "text": "Сопровождение программы на заказ: от 55 до 210 евро в месяц.",
+  "quote": "Mesečno održavanje je opciono i kreće se od 55 do 210 € mesečno",
+  "url": "https://adspire.rs/cena-izrade-softvera-po-meri",
+  "publisher": "Adspire",
+  "published": "2026-12",
+  "value": 55,
+  "grade": 2
+ },
+ {
+  "id": "price-wepar",
+  "text": "Wepar (Хорватия): 20 и 40 евро в месяц за фирму плюс НДС.",
+  "quote": "Starter plan počinje od 20 € + PDV mjesečno za do 10 tehničara i 100 naloga. Pro plan je 40 € + PDV mjesečno bez ograničenja",
+  "url": "https://wepar.hr/klima",
+  "publisher": "Wepar",
+  "published": "2026-12",
+  "value": 40,
+  "grade": 2
+ },
+ {
+  "id": "price-mondo",
+  "text": "Mondo Acqua: 19, 49 и от 99 евро в месяц без НДС.",
+  "quote": "Starter 19 €, Tim 49 € i Tvrtka od 99 € mjesečno, bez PDV-a.",
+  "url": "https://www.mondo-acqua.hr/o-nama",
+  "publisher": "Mondo Acqua",
+  "published": "2026-12",
+  "value": 19,
+  "grade": 2
+ },
+ {
+  "id": "price-serwizz",
+  "text": "Serwizz: 40 евро в месяц за пользователя.",
+  "quote": "Cijena iznosi 40 € mjesečno po korisniku.",
+  "url": "https://www.getserwizz.com/hr/znacajke/radni-zahtjevi",
+  "publisher": "Serwizz",
+  "published": "2026-12",
+  "value": 40,
+  "grade": 2
+ },
+ {
+  "id": "price-terminda",
+  "text": "Terminda: младший тариф 1 190 динаров в месяц.",
+  "quote": "Osnovni paket 1.190,00 RSD / mesečno",
+  "url": "https://terminda.com/cenovnik",
+  "publisher": "Terminda",
+  "published": "2026-12",
+  "value": 1190,
+  "grade": 2
+ },
+ {
+  "id": "price-terminda-top",
+  "text": "Terminda: старший тариф 7 690 динаров в месяц.",
+  "quote": "Pro paket 7.690,00 RSD / mesečno",
+  "url": "https://terminda.com/cenovnik",
+  "publisher": "Terminda",
+  "published": "2026-12",
+  "value": 7690,
+  "grade": 2
+ },
+ {
+  "id": "price-esalon",
+  "text": "eSalon: 1 200 динаров в месяц за работника.",
+  "quote": "1.200 RSD (oko 10 €) mesečno po zaposlenom",
+  "url": "https://esalon.rs/about",
+  "publisher": "eSalon",
+  "published": "2026-12",
+  "value": 1200,
+  "grade": 2
+ },
+ {
+  "id": "cloudfsm-on-request",
+  "text": "CloudFSM не публикует цену: она зависит от пакета и числа пользователей.",
+  "quote": "Cijena ovisi o paketu i broju korisnika; pošaljite broj servisera i dobit ćete ponudu.",
+  "url": "https://smb.cloudfsm.com/blog/softver-za-servis-vatrogasnih-aparata-2026",
+  "publisher": "CloudFSM",
+  "published": "2026-12"
+ },
+ {
+  "id": "click-rs-it",
+  "text": "Клик по рекламе в поиске Сербии, веб и ИТ-услуги: 0,40–1,50 евро.",
+  "quote": "web dizajn i IT usluge 0.40–1.50€",
+  "url": "https://www.featherstudio.rs/blog/google-ads-cena-srbija-2026",
+  "publisher": "Feather Studio",
+  "published": "2026-12",
+  "value": 1.5,
+  "grade": 6
+ },
+ {
+  "id": "click-hr-saas",
+  "text": "Клик в Хорватии, программы для бизнеса: 1,50–5,00 евро.",
+  "quote": "B2B SaaS / tech 1,50 – 5,00 €",
+  "url": "https://lampo-inspire.com/blog/koliko-kosta-google-ads-hrvatska-2026",
+  "publisher": "Lampo Inspire",
+  "published": "2026-12",
+  "value": 1.5,
+  "grade": 6
+ },
+ {
+  "id": "click-me-it",
+  "text": "Клик в Черногории, ИТ-услуги: 0,40–1,50 евро.",
+  "quote": "IT services 0.40–1.50 EUR",
+  "url": "https://leovacdigital.me/en/blog/how-much-does-google-ads-cost-in-montenegro",
+  "publisher": "Leovac Digital",
+  "published": "2026-03",
+  "value": 1.5,
+  "grade": 6
+ },
+ {
+  "id": "click-ba",
+  "text": "Клик в Боснии: в основном 0,20–1,50 марки.",
+  "quote": "kreće se uglavnom od 0,20 KM do 1,50 KM",
+  "url": "https://www.izradasajtovapro.com/bs/usluge/google-oglasavanje.html",
+  "publisher": "Izrada sajtova Pro",
+  "published": "2026-12",
+  "value": 1.5,
+  "grade": 6
+ },
+ {
+  "id": "trial-free",
+  "text": "Пример ChartMogul и Userpilot: бесплатная проба даёт 3,6 платящих на 1 000 посетителей.",
+  "quote": "Standard free trial products produce 45 signups and 3.6 paying customers",
+  "url": "https://userpilot.com/blog/saas-average-conversion-rate/",
+  "publisher": "Userpilot",
+  "published": "2026-01",
+  "value": 3.6,
+  "grade": 5
+ },
+ {
+  "id": "trial-card",
+  "text": "Там же: проба с картой даёт 10,5 платящих на 1 000 посетителей.",
+  "quote": "Credit card required trials produce 35 signups and 10.5 paying customers.",
+  "url": "https://userpilot.com/blog/saas-average-conversion-rate/",
+  "publisher": "Userpilot",
+  "published": "2026-01",
+  "value": 10.5,
+  "grade": 5
+ },
+ {
+  "id": "churn-median",
+  "text": "RetentionCheck: медианный отток программ по подписке около 4,8% в месяц.",
+  "quote": "The SaaS median monthly churn rate sits around 4.8%",
+  "url": "https://retentioncheck.com/churn-benchmarks",
+  "publisher": "RetentionCheck",
+  "published": "2026-12",
+  "value": 0.048,
+  "grade": 6,
+  "scale": 0.01
+ },
+ {
+  "id": "churn-smb",
+  "text": "RetentionCheck: программы для малого бизнеса теряют 4,5% клиентов в месяц.",
+  "quote": "SMB SaaS 4.5 % monthly",
+  "url": "https://retentioncheck.com/churn-benchmarks",
+  "publisher": "RetentionCheck",
+  "published": "2026-12",
+  "value": 0.045,
+  "grade": 6,
+  "scale": 0.01
+ },
+ {
+  "id": "churn-vertical",
+  "text": "Churnrate: отраслевые программы для малых фирм теряют 4–6% в месяц.",
+  "quote": "Monthly Churn 4-6%",
+  "url": "https://www.churnrate.io/blog/saas-churn-rate-benchmarks-2026",
+  "publisher": "ChurnRate",
+  "published": "2026-12",
+  "value": 0.06,
+  "grade": 6,
+  "scale": 0.01
+ },
+ {
+  "id": "use-erp-rs",
+  "text": "ERP у фирм с 10–49 работниками в 2025 году, Сербия: 16,20%.",
+  "quote": "\"value\":{\"0\":16.20},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_iip?format=JSON&geo=RS&size_emp=10-49&nace_r2=C10-S951_X_K&unit=PC_ENT&time=2025&indic_is=E_ERP1",
+  "publisher": "Eurostat",
+  "published": "2026-02",
+  "value": 0.162,
+  "grade": 2,
+  "scale": 0.01
+ },
+ {
+  "id": "use-erp-hr",
+  "text": "ERP у фирм с 10–49 работниками в 2025 году, Хорватия: 15,11%.",
+  "quote": "\"value\":{\"0\":15.11},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_iip?format=JSON&geo=HR&size_emp=10-49&nace_r2=C10-S951_X_K&unit=PC_ENT&time=2025&indic_is=E_ERP1",
+  "publisher": "Eurostat",
+  "published": "2026-02",
+  "value": 0.1511,
+  "grade": 2,
+  "scale": 0.01
+ },
+ {
+  "id": "use-erp-ba",
+  "text": "ERP у фирм с 10–49 работниками в 2025 году, Босния: 21,37%.",
+  "quote": "\"value\":{\"0\":21.37},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_iip?format=JSON&geo=BA&size_emp=10-49&nace_r2=C10-S951_X_K&unit=PC_ENT&time=2025&indic_is=E_ERP1",
+  "publisher": "Eurostat",
+  "published": "2026-02",
+  "value": 0.2137,
+  "grade": 2,
+  "scale": 0.01
+ },
+ {
+  "id": "law-fire-rs",
+  "text": "Сербия: огнетушители каждые полгода проверяет фирма с разрешением.",
+  "quote": "mobilnih uređaja za gašenje požara mora se kontrolisati na svakih šest meseci od strane ovlašćenog pravnog lica",
+  "url": "https://www.mup.gov.rs/wps/wcm/connect/fa432bfb-8136-4f05-a45f-5739d1b1b8d2/LAT_Zakon+o+zastiti+od+pozara.pdf?MOD=AJPERES&CVID=mtqLwPU",
+  "publisher": "МВД Сербии",
+  "published": "2018-12"
+ },
+ {
+  "id": "law-lift-rs",
+  "text": "Сербия: у лифта есть журнал обслуживания, его записи сверяет орган проверки.",
+  "quote": "da li su u knjigu održavanja lifta upisane sve promene nastale od poslednjeg redovnog pregleda",
+  "url": "https://www.paragraf.rs/propisi/pravilnik_o_pregledima_liftova_u_upotrebi.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-freon-hr",
+  "text": "Хорватия: уполномоченный мастер ведёт журнал хладагентов и хранит его пять лет.",
+  "quote": "ovlašteni serviser vodi očevidnik. (8) Očevidnik se čuva pet godina.",
+  "url": "https://www.zakon.hr/c/podzakonski-propis/49456/nn-83-2021-%2821.7.2021.%29%2C-uredba-o-tvarima-koje-ostecuju-ozonski-sloj-i-fluoriranim-staklenickim-plinovima",
+  "publisher": "Zakon.hr",
+  "published": "2021-07"
+ },
+ {
+  "id": "law-eracun-hr",
+  "text": "Хорватия: с 1 января 2027 года электронный счёт выдают и фирмы вне НДС.",
+  "quote": "Od 1. siječnja 2027. godine obveza izdavanja i fiskalizacije izdavanja eRačuna širi se i na porezne obveznike izvan sustava PDV-a.",
+  "url": "https://porezna.gov.hr/fiskalizacija/bezgotovinski-racuni/eracun",
+  "publisher": "Porezna uprava",
+  "published": "2026-12"
+ },
+ {
+  "id": "vat-hr",
+  "text": "Хорватия: НДС за подписку на программу начисляет покупатель.",
+  "quote": "Primjer za provjeru je pretplata na poslovni softver ili internetsko oglašavanje.",
+  "url": "https://rifk.hr/znanje/pdv-i-pdv-id/",
+  "publisher": "RIFK",
+  "published": "2026-12"
+ },
+ {
+  "id": "vat-ba",
+  "text": "Босния: за услугу из-за границы получатель платит 17% НДС, и вне системы НДС тоже.",
+  "quote": "Stopa: 17% na vrijednost usluge. Najčešće pogođeno: softverske pretplate",
+  "url": "https://mojobrt.ba/blog/pdv-usluge-iz-inostranstva-obrt-nije-u-pdv-sistemu",
+  "publisher": "MojObrt",
+  "published": "2026-05",
+  "value": 0.17,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "lemon-closed",
+  "text": "Lemon Squeezy с 16 ноября 2026 года не берёт новых продавцов.",
+  "quote": "Lemon Squeezy closed new store sign-ups on Nov 16, 2026 and will stop processing payments on Mar 31, 2027",
+  "url": "https://founderpayouts.com/guides/paddle-alternatives/",
+  "publisher": "Founder Payouts",
+  "published": "2026-12"
+ },
+ {
+  "id": "pd-rs-contract",
+  "text": "Сербия: обработка чужих данных требует письменного договора с обработчиком.",
+  "quote": "Obrada od strane obrađivača mora biti uređena ugovorom ili drugim pravno obavezujućim aktom",
+  "url": "https://lexarhiva.rs/propisi/zakon-o-zastiti-podataka-o-licnosti-87-2018/iv/1/clan-45",
+  "publisher": "Lex Arhiva",
+  "published": "2018-11"
+ },
+ {
+  "id": "pd-rs-storage",
+  "text": "Сербия: страны конвенции Совета Европы считаются достаточно защищающими данные.",
+  "quote": "obezbeđen u državama i međunarodnim organizacijama koje su članice Konvencije Saveta Evrope",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_zastiti_podataka_o_licnosti.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "pd-eu-contract",
+  "text": "ЕС: обработку поручают по договору (GDPR, статья 28).",
+  "quote": "Processing by a processor shall be governed by a contract or other legal act under Union or Member State law",
+  "url": "https://gdpr-info.eu/art-28-gdpr/",
+  "publisher": "GDPR-info",
+  "published": "2016-05"
+ },
+ {
+  "id": "pd-eu-representative",
+  "text": "ЕС: тому, кто подпадает под статью 3(2) и не имеет учреждения в ЕС, нужен представитель.",
+  "quote": "Where Article 3 (2) applies, the controller or the processor shall designate in writing a representative in the Union.",
+  "url": "https://gdpr-info.eu/art-27-gdpr/",
+  "publisher": "GDPR-info",
+  "published": "2016-05"
+ },
+ {
+  "id": "pd-eu-adequacy",
+  "text": "Список стран с достаточной защитой по решению ЕС; Сербии в нём нет.",
+  "quote": "The European Commission has so far recognised: Andorra , Argentina , Brazil , Canada (commercial organisations), Faroe Islands , Guernsey , Israel , Isle of Man , Japan , Jersey , New Zealand , Republic of Korea , Switzerland , the United Kingdom",
+  "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en",
+  "publisher": "European Commission",
+  "published": "2026-12"
+ },
+ {
+  "id": "ai-build",
+  "text": "Опрос Retool: 35% уже заменили хотя бы одну покупную программу своей.",
+  "quote": "35% of them have already replaced at least one SaaS tool with a custom build, and 78% expect to build more",
+  "url": "https://retool.com/blog/ai-build-vs-buy-report-2026",
+  "publisher": "Retool",
+  "published": "2026-02",
+  "value": 0.35,
+  "grade": 5,
+  "scale": 0.01
+ }
+]
