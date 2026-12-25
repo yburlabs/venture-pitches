@@ -216,18 +216,36 @@ def screen(row, use=(0,)):
 
 
 PACES = 20  # the paces tried, from the whole one down; a finer step changes nothing but the time
+DECIDED = {"contacts_month"}  # a decision of the plan, not a fact, so nothing has to prove it
 
 
-def best(p, row):
-    """The idea with the channels that make it strongest, any one of those counted or several side by side, and at its best pace.
+def paces(row):
+    """The idea with every set of its channels, any one of them or several side by side, at every pace: [(channels, inputs)].
 
     How many people to contact is a decision of the plan: the founder may do less than the row says, never more.
     """
     some = range(1 + len(row.get("more") or []))
-    n = row["numbers"]
     sets = [c for k in range(1, len(some) + 1) for c in itertools.combinations(some, k)]
     slower = lambda a, k: {**a, "channels": [{**c, "contacts_month": c["contacts_month"] * k} for c in a["channels"]]}
-    return max((slower(screen(row, c), k / PACES) for c in sets for k in range(PACES, 0, -1)), key=lambda a: strength(p, a, float(n["customers"]), float(n["hours_team"])))
+    return [(c, slower(screen(row, c), k / PACES)) for c in sets for k in range(PACES, 0, -1)]
+
+
+def fact_grades(row, use, grade):
+    """The grade of every number of a quick row by its flat name; a number without a fact is an opinion, 6, and a zero has nothing to prove."""
+    of = lambda facts, k, n: None if not n.get(k) else grade(facts[k]) if k in facts else 6
+    out = {k: of(row.get("facts") or {}, k, row["numbers"]) for k in model.OWN}
+    for i, c in enumerate(use):
+        x = row if c == 0 else row["more"][c - 1]
+        facts, n = x.get("facts") or {}, x["numbers"] if c == 0 else x
+        out.update({f"{i}:{'step:' if k == 'conversion' else ''}{k}": of(facts, k, n) for k in model.CHANNEL if k not in DECIDED})
+    return out
+
+
+def best(p, row, grade=None):
+    """(channels, inputs) that make the idea strongest; with `grade` it is compared after the correction for the sources."""
+    n = row["numbers"]
+    fair = lambda c, a: model.corrected(a, fact_grades(row, c, grade), p.m) if grade else a
+    return max(paces(row), key=lambda t: strength(p, fair(*t), float(n["customers"]), float(n["hours_team"])))
 
 
 def strength(p, a, customers=None, hours=None):
@@ -241,7 +259,7 @@ def ranked(rows, by):
 
 
 def idea_strength(p):
-    return lambda x: strength(p, best(p, x), float(x["numbers"]["customers"]), float(x["numbers"]["hours_team"]))
+    return lambda x: strength(p, best(p, x)[1], float(x["numbers"]["customers"]), float(x["numbers"]["hours_team"]))
 
 
 def check_variety(p, rows):
@@ -294,6 +312,12 @@ def check_idea(p):
     if len(kinds) != p.m["inner_circle"] or len(row.get("more") or []) != p.m["inner_circle"] - 1:
         p.err(f"idea.chosen: у выбранной идеи посчитай {p.m['inner_circle']} разных канала: главный в numbers, остальные в more")
         return
+    if "facts" not in row:
+        p.err("idea.chosen: у выбранной идеи нужны facts: оценка источника и факт для её чисел, без факта число считается мнением")
+    for c in (row, *row["more"]):
+        check_facts(p, f"longlist {row['title']}", c.get("facts") or {}, "claim")
+    if p.errors:
+        return
     if p.value("idea.customers_claim", d["customers_claim"]) != row["numbers"]["customers"]:
         p.err("idea: customers в longlist должно равняться числу факта customers_claim")
     if not p.claims.get(d["customers_claim"], {}).get("critical"):
@@ -301,6 +325,17 @@ def check_idea(p):
     top, first = ranked(rows, idea_strength(p))[0]
     if idea_strength(p)(row) < top:
         p.err(f"idea.chosen: идея «{first['title']}» сильнее (NPV {pitch.num(top[1])}). Возьми её или напиши в out, почему она не годится")
+
+
+def check_facts(p, where, facts, proof):
+    """What stands behind the quick numbers: the grade of each and its `proof`, a claim of the plan or a page."""
+    for k, x in facts.items():
+        if k not in model.INPUTS or k in DECIDED:
+            p.err(f"{where}: facts.{k}: такого числа нет или это решение плана")
+        elif not isinstance(x, dict) or x.get("grade") not in range(1, 7) or not x.get(proof):
+            p.err(f"{where}: facts.{k}: нужны grade от 1 до 6 и {proof}")
+        elif proof == "claim" and "grade" not in p.claims.get(x["claim"], {}):
+            p.err(f"{where}: facts.{k}: нет факта с числом {x['claim']}")
 
 
 def check_income(p, where, n):
@@ -385,16 +420,19 @@ def channel_spec(p, ch, i=0):
 
 
 def spec(p):
-    """Every number of the plan. What no scope has worked out yet comes from the longlist and has no grade."""
-    row = best(p, chosen(p)) if not used_channels(p) else screen(chosen(p))
-    out = {k: {"value": row[k]} for k in model.OWN}
+    """Every number of the plan. What no scope has worked out yet comes from the longlist with the facts named there."""
+    row, by = chosen(p), lambda x: path_grade(p, x)
+    use, a = best(p, row, by) if not used_channels(p) else ((), screen(row))
+    grades = fact_grades(row, use, by)
+    out = {k: {"value": a[k], "grade": grades[k]} for k in model.OWN}
     if p.get("assumptions.json"):
         out = {k: {**x, "grade": grade(p, x)} for k, x in p.get("assumptions.json").items()}
     for i, ch in enumerate(used_channels(p)):
         out.update(channel_spec(p, ch, i))
     if not used_channels(p):
-        for i, quick in enumerate(row["channels"]):
-            out.update({f"{i}:{'step:' if k == 'conversion' else ''}{k}": {"value": v} for k, v in quick.items()})
+        for i, quick in enumerate(a["channels"]):
+            names = {k: f"{i}:{'step:' if k == 'conversion' else ''}{k}" for k in quick}
+            out.update({names[k]: {"value": v, "grade": grades.get(names[k])} for k, v in quick.items()})
     return out
 
 
@@ -441,7 +479,8 @@ def missing(p, s):
     """The numbers whose weak source the decision hangs on, with the scope that has to find a better one."""
     fails = lambda proven, customers: model.fails(numbers(p, proven), p.m, customers, own_hours(p))
     weak = {k: x["grade"] for k, x in spec(p).items() if x.get("grade") and x["grade"] > 1}
-    who = lambda k: f"{'go-to-market' if ':' in k else 'finance'}: {label(p, k)} (источник {weak[k]} из 6)"
+    scope = lambda k: ("go-to-market" if used_channels(p) else "ideas") if ":" in k else ("finance" if p.get("assumptions.json") else "ideas")  # whoever wrote the number last
+    who = lambda k: f"{scope(k)}: {label(p, k)} (источник {weak[k]} из 6)"
     out = ["market: число клиентов, доля доступных и вторая оценка"] if fails(weak, s["low"]) else []
     costs = [k for k in weak if k in model.APART or k != "churn" and model.direction(k) > 0]
     gains = [k for k in weak if k not in costs]
@@ -1007,7 +1046,7 @@ def rank(p):
         return print("В numbers у идей не хватает чисел (в старых списках их не было, допиши): " + ", ".join(sorted(lost)))
     line = lambda s: f"{'держится' if s[0] else '   нет  '}  NPV {pitch.num(s[1]):>9}"
     for s, x in ranked(rows, idea_strength(p)):
-        why = "; ".join(model.fails(best(p, x), p.m, float(x["numbers"]["customers"]), float(x["numbers"]["hours_team"])))
+        why = "; ".join(model.fails(best(p, x)[1], p.m, float(x["numbers"]["customers"]), float(x["numbers"]["hours_team"])))
         print(f"{line(s)}  {x['title']}" + (f": {why}" if why else ""))
     for x in (x for x in rows if x.get("out")):
         print(f"отложена  {x['title']}: {x['out']}")
@@ -1025,12 +1064,64 @@ def areas(name, rows):
             p.err(f"{x.get('title')}: нужны title, source, why (откуда числа) и numbers: {', '.join(lost) or 'все есть'}")
         else:
             check_income(p, x["title"], {k: x["numbers"].get(k, 0) for k in model.INPUTS})
+            for c in (x, *(x.get("more") or [])):
+                check_facts(p, x["title"], c.get("facts") or {}, "url")
     if len(rows) < p.m["areas_per_round"]:
         p.err(f"нужно не меньше {p.m['areas_per_round']} областей, есть {len(rows)}")
     if p.errors:
         return p.errors, False
-    out = [(s, x, model.fails(best(p, x), p.m, float(x["numbers"]["customers"]), float(x["numbers"]["hours_team"]))) for s, x in ranked(rows, idea_strength(p))]
-    return [f"{'держится' if s[0] else '   нет  '}  NPV {pitch.num(s[1]):>9}  {x['title']}" + (f": {'; '.join(why)}" if why else "") for s, x, why in out], True
+    by = lambda x: x["grade"]
+    out = []
+    for x in rows:
+        n = x["numbers"]
+        limits = float(n["customers"]), float(n["hours_team"])
+        use, a = best(p, x, by)
+        g = fact_grades(x, use, by)
+        hoped = best(p, x)
+        hard, soft = model.fails(hoped[1], p.m, *limits), model.fails(model.corrected(a, g, p.m), p.m, *limits)
+        npv = strength(p, model.corrected(a, g, p.m))[1]
+        if soft and not hard:  # what is worth proving is seen at the pace the guess hopes for
+            (use, a), g = hoped, fact_grades(x, hoped[0], by)
+            soft = model.fails(model.corrected(a, g, p.m), p.m, *limits)
+        name = lambda k: k.split(":")[-1] + (f" (канал {use[int(k[0])] + 1})" if ":" in k else "")
+        worth = lambda grades: strength(p, model.corrected(a, grades, p.m))[1]
+        income = [k for k in g if g[k] and model.gain(k)]  # corrected once, by the worst of them, so they are weighed together
+        weight = lambda k: worth({**g, **dict.fromkeys(income if k in income else [k], 1)})
+        weak = sorted((k for k, v in g.items() if v and v > 1), key=lambda k: (-weight(k), -g[k]))
+        state = 2 if not soft else 1 if not hard else 0
+        why = "; ".join(hard) if hard else "с поправкой на источники: " + "; ".join(soft) + ". Источник искать в таком порядке: " + ", ".join(f"{name(k)} {g[k]}" for k in weak) if soft else ""
+        out.append(((state, npv), x["title"], why))
+    word = ("   нет     ", "не доказано", " держится  ")
+    return [f"{word[s[0]]}  NPV с поправкой {pitch.num(s[1]):>9}  {t}" + (f": {why}" if why else "") for s, t, why in sorted(out, reverse=True)], True
+
+
+def through(name, costs):
+    """The same reverse statement through every channel the plans have measured: what one client must bring, by the corrected funnel."""
+    m, rows = {**RULES, **MANDATES[name]}, []
+    base = {**dict.fromkeys(model.OWN, 0), "fixed_cost": costs, "ramp_months": 1}
+    for d in all_plans():
+        q = Plan(d)
+        for ch in q.get("gtm.json").get("channels") or []:
+            s = {**{k: {"value": v} for k, v in base.items()}, **channel_spec(q, ch)}
+            a, g = model.collapse({k: float(x["value"]) for k, x in s.items()}, m["horizon_months"]), {k: x.get("grade") for k, x in s.items()}
+
+            def ok(k):
+                some = ({**a, **k, "channels": [{**c, "contacts_month": c["contacts_month"] * i / PACES} for c in a["channels"]]} for i in range(PACES, 0, -4))
+                return any(not model.fails(model.corrected(x, g, m), m, None, own_hours(q)) for x in some)
+
+            def least(form):
+                lo, hi = 0.0, 100.0 * (m["max_ask"] + m.get("min_profit_year", 0) + 12 * costs)
+                if not ok(form(hi)):
+                    return None
+                for _ in range(30):
+                    mid = (lo + hi) / 2
+                    lo, hi = (lo, mid) if ok(form(mid)) else (mid, hi)
+                return hi
+            rows.append((least(lambda v: {"price": v, "stay": 1, "churn": 0.05}), least(lambda v: {"price_once": v}), a["channels"][0]["conversion"], ch["name"], q.dir.name))
+    say = lambda v: "не проходит" if v is None else f"от {pitch.num(round(v))} {m['currency']}"
+    out = [f"- {n} ({plan}), одна продажа на {pitch.num(round(1 / c)) if c else '∞'} контактов: в месяц {say(month)}, один раз {say(once)}"
+           for month, once, c, n, plan in sorted(rows, key=lambda r: (r[0] is None, r[0] or 0))]
+    return "\n".join(["Через каналы, которые посчитаны в прошлых планах, один клиент должен приносить после затрат на него (5% уходит в месяц, с поправкой на источники, работа на клиента не считается):", *(out or ["- таких планов ещё нет"])])
 
 
 def main(args):
@@ -1080,6 +1171,7 @@ def main(args):
         return 1 if problems or p.errors else 0
     if cmd == "need" and len(paths) == 2 and paths[0] in MANDATES:
         print(bounds(paths[0], float(paths[1])))
+        print(through(paths[0], float(paths[1])))
         return 0
     if cmd == "areas" and len(paths) == 2 and paths[0] in MANDATES:
         lines, good = areas(paths[0], json.loads(pathlib.Path(paths[1]).read_text()))

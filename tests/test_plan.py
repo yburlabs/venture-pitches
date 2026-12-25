@@ -295,6 +295,44 @@ class PlanTest(unittest.TestCase):
         self.assertFalse(plan.areas("start", [{**rows[0], "source": "магия"}, *rows[1:]])[1])
         self.assertFalse(plan.areas("start", [{**rows[0], "numbers": {}}, *rows[1:]])[1])
 
+    def test_an_area_on_guesses_is_not_proven(self):
+        rows = [{**fixture.row(f"Область {i}", "демография", "x", 1, conversion=0.015), "why": "прикидка"} for i in range(10)]
+        facts = {k: {"grade": 1, "url": "https://stats.example"} for k in rows[0]["numbers"] if k not in ("customers", "hours_team", "contacts_month")}
+        rows[4]["facts"] = facts
+        lines, good = plan.areas("start", rows)
+        self.assertTrue(good)
+        self.assertIn("держится", lines[0])
+        self.assertIn("Область 4", lines[0])
+        self.assertIn("не доказано", lines[1])
+        self.assertIn("conversion (канал 1) 6", lines[1])
+        first = lines[1].split("порядке: ")[1]
+        self.assertTrue(first.startswith(("price", "conversion", "audience", "stay", "churn")), first)  # the income weighs most
+        once = [{**x, "numbers": {**x["numbers"], "price_once": 400, "price": 0, "stay": 0, "churn": 0}} for x in rows]
+        self.assertIn("держится", plan.areas("start", once)[0][0])  # no monthly pay is not a guess about it
+        for bad in ({"conversion": {"grade": 3}}, {"conversion": {"grade": 7, "url": "x"}}, {"contacts_month": {"grade": 1, "url": "x"}}):
+            self.assertFalse(plan.areas("start", [{**rows[0], "facts": bad}, *rows[1:]])[1])
+
+    def test_a_guess_does_not_pass_the_first_stage(self):
+        idea = lambda d: d["longlist.json"]["ideas"][0]
+        self.broken("нужны facts", lambda d: idea(d).pop("facts"), stages=UPTO["idea"])
+        self.broken("нет факта", lambda d: idea(d)["facts"]["price"].update(claim="nothing"), stages=UPTO["idea"])
+
+        def near(d, **more):
+            for x in d["longlist.json"]["ideas"]:
+                x["numbers"]["conversion"] = 0.015
+            for k in more:
+                idea(d)["facts"].pop(k)
+        self.decides("go", "idea", near)
+        g = self.decides("unproven", "idea", lambda d: near(d, conversion=1), "источников")
+        self.assertEqual([x.split(":")[0] for x in g["missing"]], ["ideas"] * len(g["missing"]))
+
+    def test_the_reverse_statement_goes_through_measured_channels(self):
+        with unittest.mock.patch.object(plan, "all_plans", lambda: [make(stages=UPTO["market"]).dir]):
+            text = plan.through("start", 40)
+        self.assertIn("Партнёры касс", text)
+        with unittest.mock.patch.object(plan, "all_plans", lambda: []):
+            self.assertIn("ещё нет", plan.through("start", 40))
+
     # market and channel
 
     def test_the_smaller_estimate_decides(self):

@@ -39,6 +39,7 @@ def longlist(k):
     sources, patterns = RULES["opportunity_sources"]["value"], RULES["business_patterns"]["value"]
     rows = [row(f"Идея {i}", sources[i // 5], patterns[i], k, price=(10 + i // 5) * k) for i in range(35)]
     rows[0] = row("Учёт запасов", sources[0], "Subscription", k)
+    rows[0]["facts"] = {x: {"grade": 3, "claim": "waste"} for x in rows[0]["numbers"] if x not in ("customers", "hours_team", "contacts_month")}
     other = {"audience": 30000, "contacts_month": 200, "conversion": 0.0001, "cost_contact": 3 * k, "hours_contact": 0.2, "apart": "другие люди"}
     rows[0]["more"] = [{"channel": x, **other} for x in ("Trade Shows", "Search Engine Optimization")]
     return rows
