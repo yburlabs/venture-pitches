@@ -1,0 +1,147 @@
+[
+ {
+  "id": "seo-close-services",
+  "text": "У фирм профессиональных услуг для бизнеса покупают 10,15% заявок из поиска (от заявки до оплаты, 2026 год).",
+  "quote": "B2B professional services 22.28% 10.15% 5.56% 1.59% 1.55%",
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.1015,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "seo-close-2012",
+  "text": "Откуда 14,6% из идеи: отчёт HubSpot по опросу января 2012 года, больше 150 фирм всех отраслей.",
+  "quote": "SEO leads have a 14.6% close rate, while outbound sourced leads have a 1.7% close rate.",
+  "url": "https://blog.hubspot.com/Portals/249/docs/ebooks/the_2012_state_of_inbound_marketing.pdf",
+  "publisher": "HubSpot",
+  "published": "2012-01",
+  "value": 0.146,
+  "grade": 6,
+  "scale": 0.01,
+  "why_old": "Нужен, чтобы показать возраст числа 14,6%."
+ },
+ {
+  "id": "referral-close",
+  "text": "Там же: по рекомендации у фирм профессиональных услуг покупают 22,28% заявок.",
+  "quote": "B2B professional services 22.28% 10.15% 5.56% 1.59% 1.55%",
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.2228,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "paid-close",
+  "text": "Там же: из платного поиска у фирм профессиональных услуг покупают 5,56% заявок.",
+  "quote": "B2B professional services 22.28% 10.15% 5.56% 1.59% 1.55%",
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.0556,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "paid-lead-cost",
+  "text": "Заявка бухгалтерской фирме из платной рекламы и мероприятий стоит от 500 до 2000 долларов.",
+  "quote": "content and SEO $200-$800, paid and events $500-$2,000",
+  "url": "https://www.webtonic.io/blog/tax-accounting-marketing-attribution-statistics",
+  "publisher": "Webtonic",
+  "published": "2026-10",
+  "value": 500,
+  "grade": 4
+ },
+ {
+  "id": "directory-close",
+  "text": "Из заявок с каталогов, которые шлют запрос нескольким исполнителям, покупают 3,31%.",
+  "quote": "Directories and lead aggregators (Angi, Avvo, Clutch) 33.71% 9.82% 3.31%",
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.0331,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "guide-form",
+  "text": "cbamguide.com передаёт заявку одной-трём консультациям.",
+  "quote": "We pass your request to one to three consultancies that have done it for companies like yours.",
+  "url": "https://cbamguide.com/cbam-help/consultant/",
+  "publisher": "CBAM Guide",
+  "published": "2026-12"
+ },
+ {
+  "id": "guide-fee",
+  "text": "Нанятый по такой заявке исполнитель может платить cbamguide.com за рекомендацию. Размер не назван.",
+  "quote": "that provider may pay cbamguide.com a referral fee",
+  "url": "https://cbamguide.com/cbam-help/consultant/",
+  "publisher": "CBAM Guide",
+  "published": "2026-12"
+ },
+ {
+  "id": "customs-firms",
+  "text": "Союз таможенных представителей CONFIAD: около 20 000 фирм таможенных услуг (запись реестра 2020 года).",
+  "quote": "CONFIAD embodies 20000 companies (mainly Small and Medium size Enterprises) providing customs services",
+  "url": "https://www.lobbyfacts.eu/datacard/confiad---conf%C3%A9d%C3%A9ration-internationale-des-agents-en-douane?rid=900179622923-45&sid=117645",
+  "publisher": "LobbyFacts, реестр прозрачности ЕС",
+  "published": "2020-04",
+  "value": 20000,
+  "grade": 6,
+  "why_old": "Более новой оценки числа фирм не нашли."
+ },
+ {
+  "id": "fr-b2b-mail",
+  "text": "Франция: писать фирме по электронной почте без согласия можно по законному интересу, если тема связана с работой адресата; отказаться он может.",
+  "quote": "La prospection à l’égard de professionnels peut être fondée sur l’intérêt légitime de l’organisme lorsque l'objet de la sollicitation est en rapport avec la profession de la personne démarchée",
+  "url": "https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique",
+  "publisher": "CNIL",
+  "published": "2026-12"
+ },
+ {
+  "id": "mail-services",
+  "text": "Холодные письма фирмам услуг: положительно отвечают 1,5–3,0%.",
+  "quote": "Professional Services: Open 17-24%, Reply 2.4-4.6%, Positive Reply 1.5-3.0%",
+  "url": "https://b2bdataindex.com/research/cold-email-benchmarks-2026/",
+  "publisher": "B2B Data Index",
+  "published": "2026-07",
+  "value": 0.015,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "mail-industry",
+  "text": "Холодные письма промышленным фирмам: положительно отвечают 1,3–2,6%.",
+  "quote": "Manufacturing: Open 16-22%, Reply 2.1-4.1%, Positive Reply 1.3-2.6%",
+  "url": "https://b2bdataindex.com/research/cold-email-benchmarks-2026/",
+  "publisher": "B2B Data Index",
+  "published": "2026-07",
+  "value": 0.013,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "mail-meeting",
+  "text": "Из положительных ответов на холодное письмо до назначенной встречи доходят в среднем 10–15%.",
+  "quote": "positive reply to booked meeting averages 10 to 15 percent with good teams above 20",
+  "url": "https://theoutboundgame.com/cold-email-benchmarks/",
+  "publisher": "The Outbound Game",
+  "published": "2026-07",
+  "value": 0.1,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "partner-active",
+  "text": "Из партнёров по рекомендациям хотя бы одну заявку приносят 30–50%.",
+  "quote": "Referral partners 30%–50% Lower friction to first activity (submitting a lead vs. closing a deal)",
+  "url": "https://www.unifyr.com/atlas/activation-rate",
+  "publisher": "Unifyr",
+  "published": "2026-12",
+  "value": 0.3,
+  "grade": 4,
+  "scale": 0.01
+ }
+]
