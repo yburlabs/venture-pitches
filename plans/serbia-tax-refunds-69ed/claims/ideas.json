@@ -32,8 +32,16 @@
   "grade": 2
  },
  {
+  "id": "fleet-plans",
+  "text": "В личном плане разрешений каждого перевозчика, который публикует министерство, есть его парк на 10 июня 2026 года.",
+  "quote": "Vozni park na dan 10.6.2026. godine, kojim su podnosioci zahteva učestvovali na aprilskoj reviziji",
+  "url": "https://plutonlogistics.com/drumski-transport/mgsi-utvrdjena-julska-revizija-godisnjeg-plana-raspodele-za-2026/",
+  "publisher": "Pluton Logistics",
+  "published": "2026-07"
+ },
+ {
   "id": "carriers-micro",
-  "text": "Перевозчиков с одним или двумя грузовиками больше 2000. Как считали, не сказано.",
+  "text": "Во всех автоперевозках Сербии, не только международных, перевозчиков с одним или двумя грузовиками больше 2000. Как считали, не сказано.",
   "quote": "Takvih prevoznika ima više od 2.000.",
   "url": "https://logisticsmarket.rs/drumski-transport-industrija-koja-se-brani-ali-se-ne-menja/",
   "publisher": "Logistics Market",
@@ -314,6 +322,16 @@
   "published": "2026-12"
  },
  {
+  "id": "excise-5years",
+  "text": "Акциз можно вернуть за покупки топлива за последние пять лет.",
+  "quote": "Zahtev možete podneti za nabavke goriva iz poslednjih 5 godina.",
+  "url": "https://akciza.rs/",
+  "publisher": "Akciza.rs",
+  "published": "2026-12",
+  "value": 5,
+  "grade": 2
+ },
+ {
   "id": "excise-agency",
   "text": "Агентство по возврату акциза берёт плату только после выплаты клиенту. Размер платы не называет.",
   "quote": "Radimo isključivo na bazi uspeha – naknadu naplaćujemo tek kada vi primite uplatu.",
@@ -344,12 +362,23 @@
  },
  {
   "id": "fee-e100",
-  "text": "Топливная карта E100 берёт 5% возвращённого, наименьшая сумма 50 евро. Страница для Украины.",
+  "text": "Топливная карта E100 берёт 5% возвращённого по большинству стран, в том числе в Австрии; наименьшая сумма 50 евро. Страница для Украины.",
   "quote": "сума сплаченого ПДВ не менше за 50 EUR. Комісія E100 5%",
   "url": "https://e100.eu/ua/vat",
   "publisher": "E100",
   "published": "2026-12",
   "value": 0.05,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "fee-e100-high",
+  "text": "Та же карта берёт 15% в Болгарии и 10% в Италии.",
+  "quote": "за 100 BGN (50 EUR). Комісія E100 15%",
+  "url": "https://e100.eu/ua/vat",
+  "publisher": "E100",
+  "published": "2026-12",
+  "value": 0.15,
   "grade": 5,
   "scale": 0.01
  },
@@ -386,8 +415,79 @@
   "scale": 0.01
  },
  {
+  "id": "fee-balance",
+  "text": "Болгарская бухгалтерия берёт с транспортных фирм за регулярный возврат НДС от 5 до 7% возвращённого.",
+  "quote": "комисионната може да варира от 5 до 7% от реално възстановената сума по ДДС-то",
+  "url": "https://www.balancebg.com/schetovodstvo-na-mejdunarodna-transportna-firma/",
+  "publisher": "Balance, Болгария",
+  "published": "2026-12",
+  "value": 0.07,
+  "grade": 5,
+  "scale": 0.01,
+  "archive_url": "https://web.archive.org/web/20260607051030id_/https://www.balancebg.com/schetovodstvo-na-mejdunarodna-transportna-firma/"
+ },
+ {
+  "id": "fee-vm",
+  "text": "Другая болгарская служба берёт 7% при сумме от 601 до 5000 евро и плату за каждый документ.",
+  "quote": "Такса за възстановено ДДС: 7 % от възстановената сума",
+  "url": "https://vm-kompania.com/%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8/%D0%B2%D1%8A%D0%B7%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D1%8F%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%B4%D0%B4%D1%81-%D0%BE%D1%82-%D0%B5%D1%81/",
+  "publisher": "В и М Компания, Болгария",
+  "published": "2024-11",
+  "value": 0.07,
+  "grade": 5,
+  "scale": 0.01,
+  "archive_url": "https://web.archive.org/web/20250912184616id_/https://vm-kompania.com/%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8/%D0%B2%D1%8A%D0%B7%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D1%8F%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%B4%D0%B4%D1%81-%D0%BE%D1%82-%D0%B5%D1%81/"
+ },
+ {
+  "id": "fee-kernovi",
+  "text": "Ещё одна болгарская служба берёт 5% возвращённого, но не меньше 300 левов.",
+  "quote": "5% от възстановената сума но не по-малко от 300 лв.",
+  "url": "https://kernovi.bg/princeps/bg/vatrecovery",
+  "publisher": "Принцепс, Болгария",
+  "published": "2026-12",
+  "value": 0.05,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "fee-aica",
+  "text": "Четвёртая болгарская служба берёт от 5% запрошенной суммы.",
+  "quote": "от 5% от исканата сума",
+  "url": "https://aica.bg/vuzstanovqvane-na-dds-ot-es/",
+  "publisher": "АИКА Консултинг, Болгария",
+  "published": "2025-10",
+  "value": 0.05,
+  "grade": 5,
+  "scale": 0.01,
+  "archive_url": "https://web.archive.org/web/20260512190007id_/https://aica.bg/vuzstanovqvane-na-dds-ot-es/"
+ },
+ {
+  "id": "fee-ro",
+  "text": "Служба в Румынии брала 6% с сумм больше 2000 евро.",
+  "quote": "Comisionul este de : a) 6 % FARA T.V.A.",
+  "url": "https://recuperaretvaextern.com/servicii-oferite",
+  "publisher": "Recuperare TVA Extern, Румыния",
+  "published": "2017-05",
+  "value": 0.06,
+  "grade": 5,
+  "scale": 0.01,
+  "archive_url": "https://web.archive.org/web/20251007085146id_/https://recuperaretvaextern.com/servicii-oferite"
+ },
+ {
+  "id": "fee-ec-pl",
+  "text": "Опрос Комиссии: из 21 польской фирмы 19% платили помощнику 5–10% заявки, 24% платили 10–15%, 19% платили 20–25%. Фирмы всех отраслей, данные 2016 года.",
+  "quote": "The same share of businesses stated that they pay approximately 20% to 25%, and 24% responded that they pay 10% to 15% of the claimed value",
+  "url": "https://taxation-customs.ec.europa.eu/system/files/2019-06/vat_refunds_final_report_rev1.pdf",
+  "publisher": "Европейская комиссия, PwC",
+  "published": "2019-02",
+  "value": 0.15,
+  "grade": 6,
+  "scale": 0.01,
+  "archive_url": "https://web.archive.org/web/2023id_/https://taxation-customs.ec.europa.eu/system/files/2019-06/vat_refunds_final_report_rev1.pdf"
+ },
+ {
   "id": "ec-burden",
-  "text": "53% крупных фирм ЕС не просили возврат, хотя имели право: слишком хлопотно. Опрос до 2019 года.",
+  "text": "По оценке Комиссии, при старой бумажной процедуре около 53% крупных фирм ЕС не просили возврат, хотя имели право: слишком хлопотно. Это оценка 2004 года или раньше, не опрос и не о фирмах вне ЕС.",
   "quote": "approximately 53% of large businesses had not requested refunds despite being eligible on the grounds of the system being too burdensome",
   "url": "https://taxation-customs.ec.europa.eu/system/files/2019-06/vat_refunds_final_report_rev1.pdf",
   "publisher": "Европейская комиссия, PwC",
@@ -478,7 +578,7 @@
  },
  {
   "id": "assoc-offer",
-  "text": "Деловое объединение перевозчиков Сербии само предлагает возврат НДС из большинства стран Европы.",
+  "text": "Фирма Enput, агент Eurowag, предлагает возврат НДС из большинства стран Европы членам объединения перевозчиков Сербии Srbijatransport.",
   "quote": "nudimo uslugu povraćaja PDV-a iz većine Evropskih zemalja",
   "url": "http://www.srbijatransport.rs/images/ponuda/enput.pdf",
   "publisher": "Srbijatransport",
