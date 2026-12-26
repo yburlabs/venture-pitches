@@ -24,6 +24,7 @@ OWN = {  # name: (what it is, direction in which it gets worse); money is in the
     "repeat": ("разовых заказов, которые тот же клиент делает после каждого заказа", -1),
     "back_months": ("за сколько месяцев приходят рекомендации и повторные заказы", 1),
 }
+HIRE = {"hour_cost": ("деньги за час нанятого человека, со взносами", 1)}  # only where the budget lets hire
 RESOURCES = ("hours_month",)  # what the business has, not a guess about the world: nothing has to prove it, and no limit when it is left out
 CHANNEL = {
     "audience": ("сколько людей или фирм есть в канале за весь срок плана", -1),
@@ -33,22 +34,32 @@ CHANNEL = {
     "cost_client": ("деньги за одну продажу: комиссия, подключение", 1),
     "hours_contact": ("часов своей работы на один контакт", 1),
 }
-INPUTS = {**OWN, **CHANNEL}
+INPUTS = {**OWN, **HIRE, **CHANNEL}
 SHARES = {"stay", "churn", "conversion", "referral", "repeat"}
 APART = {"referral", "repeat"}  # they add to the income instead of being a factor of all of it, so each has its own correction
 
 
+def own(values):
+    """The names of the numbers that are not of a channel: the cost of an hour is among them only where people are hired."""
+    return [*OWN, *(k for k in HIRE if k in values)]
+
+
 def ltv(a, months, rate_year):
-    """What one new client leaves over the horizon, discounted, before the price of finding him."""
+    """What one new client leaves over the horizon, discounted, before the price of finding him.
+
+    Where people are hired, every hour costs money here and in the price of finding him, own hours too: they run out,
+    and each next client is served by somebody who is paid.
+    """
+    hour = a.get("hour_cost", 0)
     keep = (1 - a["churn"]) / (1 + rate_year) ** (1 / 12)
     kept = months if keep == 1 else (1 - keep**months) / (1 - keep)
     r = (1 + rate_year) ** (1 / 12)
     orders = sum(x / r**t for t, x in enumerate(echo(a["repeat"], lag(a), months))) if a["repeat"] else 1
-    return (a["price_once"] - a["cost_once"]) * orders + a["stay"] * (a["price"] - a["variable_cost"]) * kept
+    return (a["price_once"] - a["cost_once"] - a["hours_once"] * hour) * orders + a["stay"] * (a["price"] - a["variable_cost"] - a["hours_client"] * hour) * kept
 
 
-def cac(ch):
-    return ch["cost_contact"] / ch["conversion"] + ch["cost_client"] if ch["conversion"] else None
+def cac(ch, hour=0):
+    return (ch["cost_contact"] + ch["hours_contact"] * hour) / ch["conversion"] + ch["cost_client"] if ch["conversion"] else None
 
 
 def lag(a):
@@ -68,16 +79,17 @@ def simulate(a, months):
 
     `hours_month` is the constraint of the business, and the rest is subordinated to it: the clients it has are served
     first, then repeat orders and those who were recommended, and the hours that are left go to the channels in their
-    order. Work that finds no free hour is turned away.
+    order. Work that finds no free hour is turned away. With `hour_cost` nothing is turned away: people are hired for the
+    hours over the own ones, and those hours are paid.
     """
-    wait = round(a["launch_months"])
+    wait, hour, mine = round(a["launch_months"]), a.get("hour_cost"), a.get("hours_month", math.inf)
     left, clients, total, out = [ch["audience"] for ch in a["channels"]], 0.0, -a["launch_cost"], []
     n, came, orders = lag(a), [], []  # by month: new clients, and one-time orders of new and old ones
     per_client = a["hours_once"] + a["stay"] * a["hours_client"]
     for t in range(1, months + 1):
         pace, spent = min(1.0, max(0, t - wait) / max(1.0, a["ramp_months"])), 0.0
         clients *= 1 - a["churn"]
-        free, busy = a.get("hours_month", math.inf) - clients * a["hours_client"], False
+        free, busy = math.inf if hour is not None else mine - clients * a["hours_client"], False
         hours = clients * a["hours_client"]
 
         def taken(amount, each):
@@ -100,6 +112,8 @@ def simulate(a, months):
         orders.append(new + again)
         clients += new * a["stay"]
         flow = clients * (a["price"] - a["variable_cost"]) + (new + again) * (a["price_once"] - a["cost_once"]) - spent - (a["fixed_cost"] if t > wait else a["launch_monthly"])
+        if hour is not None and hours > mine:
+            flow, busy = flow - (hours - mine) * hour, True
         total += flow
         out.append({"new": new, "clients": clients, "flow": flow, "total": total, "hours": hours, "busy": busy})
     return out
@@ -108,7 +122,8 @@ def simulate(a, months):
 def total_by_cohorts(a, months):
     """The second calculation, sharing no code with simulate(): a calendar of hours says how large every monthly cohort is, and the money is summed over the life of each."""
     margin, keep, n = a["price"] - a["variable_cost"], 1 - a["churn"], lag(a)
-    wait, limit = round(a["launch_months"]), a.get("hours_month", math.inf)
+    wait, mine = round(a["launch_months"]), a.get("hours_month", math.inf)
+    limit, hired = math.inf if "hour_cost" in a else mine, 0.0
     cohorts, orders, reached = [0.0] * months, [0.0] * months, [[0.0] * months for _ in a["channels"]]
     for t in range(months):
         spent = a["hours_client"] * sum(cohorts[s] * a["stay"] * keep ** (t - s) for s in range(t))
@@ -127,8 +142,9 @@ def total_by_cohorts(a, months):
             orders[t] += done * sold
             if whose is not None:
                 reached[whose][t] = done
+        hired += max(0.0, spent - mine)
     lives = [months - t for t in range(months)]
-    total = -a["launch_cost"] - a["launch_monthly"] * min(wait, months) - a["fixed_cost"] * max(0, months - wait)
+    total = -a["launch_cost"] - hired * a.get("hour_cost", 0) - a["launch_monthly"] * min(wait, months) - a["fixed_cost"] * max(0, months - wait)
     total += (a["price_once"] - a["cost_once"]) * sum(orders)
     total += a["stay"] * margin * sum(size * (life if keep == 1 else (1 - keep**life) / (1 - keep)) for size, life in zip(cohorts, lives))
     return total - sum(sum(r) * (ch["cost_contact"] + ch["conversion"] * ch["cost_client"]) for r, ch in zip(reached, a["channels"]))
@@ -157,7 +173,7 @@ def planned(a):
 def fails(a, m, customers=None):
     """Every reason why these numbers do not make a business within the mandate. Nothing left: the numbers hold."""
     out = short(a, m, customers)
-    if out and "hours_month" in a and not short({k: v for k, v in a.items() if k != "hours_month"}, m, customers):
+    if out and "hours_month" in a and "hour_cost" not in a and not short({k: v for k, v in a.items() if k != "hours_month"}, m, customers):
         return ["своих часов не хватает на столько клиентов, сколько нужно: " + "; ".join(out)]
     return out
 
@@ -167,7 +183,8 @@ def short(a, m, customers=None):
     path, value, full = simulate(a, months), ltv(a, months, rate), simulate(planned(a), months)
     if value <= 0:
         return ["клиент приносит меньше, чем стоит"]
-    if any(cac(ch) is None or value < m["min_ltv_cac"] * cac(ch) for ch in a["channels"]):
+    price = [cac(ch, a.get("hour_cost", 0)) for ch in a["channels"]]
+    if any(x is None or value < m["min_ltv_cac"] * x for x in price):
         out.append(f"доход с клиента меньше {m['min_ltv_cac']} цен привлечения")
     if money_needed(a, path) > m["max_ask"]:
         out.append("нужно больше денег, чем есть")
@@ -197,14 +214,14 @@ def quantile(values, q):
 def scaled(a, key, k):
     """The same plan with one number k times as large; a number of the channels changes in all of them."""
     top = 1.0 if key in SHARES else math.inf
-    if key in OWN:
+    if key not in CHANNEL:
         return {**a, key: min(top, a[key] * k)}
     return {**a, "channels": [{**ch, key: min(top, ch[key] * k)} for ch in a["channels"]]}
 
 
 def switching(a, key, holds):
     """How many times this number has to get worse for the plan to stop passing while the others stay; None: it never does."""
-    base = [a[key]] if key in OWN else [ch[key] for ch in a["channels"]]
+    base = [a[key]] if key not in CHANNEL else [ch[key] for ch in a["channels"]]
     good, bad = 1.0, 0.0 if INPUTS[key][1] < 0 else 1000.0
     if not any(base) or not holds(a) or holds(scaled(a, key, bad)):
         return None
@@ -216,13 +233,14 @@ def switching(a, key, holds):
 
 def a_size(a, months):
     """The order of the money that moves, so the tolerance fits a dollar and a billion alike."""
-    client = a["price_once"] + a["cost_once"] + months * (a["price"] + a["variable_cost"])
-    return a["launch_cost"] + months * (a["launch_monthly"] + a["fixed_cost"] + sum(ch["contacts_month"] * (ch["cost_contact"] + ch["conversion"] * (ch["cost_client"] + client)) for ch in a["channels"])) or 1.0
+    hour = a.get("hour_cost", 0)
+    client = a["price_once"] + a["cost_once"] + a["hours_once"] * hour + months * (a["price"] + a["variable_cost"] + a["hours_client"] * hour)
+    return a["launch_cost"] + months * (a["launch_monthly"] + a["fixed_cost"] + sum(ch["contacts_month"] * (ch["cost_contact"] + ch["hours_contact"] * hour + ch["conversion"] * (ch["cost_client"] + client)) for ch in a["channels"])) or 1.0
 
 
 def collapse(values, horizon):
     """From the flat numbers of a plan (`0:step:name` is a step of the first channel) to the inputs of the model."""
-    a, channels = {k: values[k] for k in (*OWN, *RESOURCES) if k in OWN or k in values}, {}
+    a, channels = {k: values[k] for k in (*own(values), *RESOURCES) if k in OWN or k in values}, {}
     for k, v in values.items():
         if ":" in k:
             i, name = k.split(":", 1)
@@ -249,7 +267,7 @@ def corrected(a, grades, m):
     grade of the price, and what is left of the correction by the number of buyers.
     """
     share = lambda k: m["grade_correction"][grades[k] - 1] if grades.get(k) else 0
-    out = {k: v * (1 + share(k)) if INPUTS[k][1] > 0 and k != "churn" else v for k, v in a.items() if k in OWN}
+    out = {k: v * (1 + share(k)) if INPUTS[k][1] > 0 and k != "churn" else v for k, v in a.items() if k in OWN or k in HIRE}
     out.update({k: a[k] for k in RESOURCES if k in a})
     if share("launch_months"):
         out["launch_months"] = math.ceil(out["launch_months"] - 1e-9)  # a month that has begun is paid
@@ -305,7 +323,7 @@ def build(spec, m, customers=None):
     r = lambda x, n=6: None if x is None else float(f"{x:.{n}g}")
     value, worth, money = ltv(base, months, rate), npv(base, months, rate, path), quantile(needs, m["funding_confidence"])
     contacts, won = sum(ch["contacts_month"] for ch in base["channels"]), sum(ch["contacts_month"] * ch["conversion"] for ch in base["channels"])
-    price_of_client = sum(ch["contacts_month"] * (ch["cost_contact"] + ch["conversion"] * ch["cost_client"]) for ch in base["channels"]) / won if won else None
+    price_of_client = sum(ch["contacts_month"] * (ch["cost_contact"] + ch["hours_contact"] * base.get("hour_cost", 0) + ch["conversion"] * ch["cost_client"]) for ch in base["channels"]) / won if won else None
     return {
         "margin": r(base["price"] - base["variable_cost"]),
         "margin_once": r(base["price_once"] - base["cost_once"]),
@@ -327,7 +345,7 @@ def build(spec, m, customers=None):
         "clients_all": r(sum(x["new"] for x in path)),
         "clients_end": r(path[-1]["clients"]),
         "hours_most": r(max(x["hours"] for x in path)),
-        "hours_full_month": next((t for t, x in enumerate(path, 1) if x["busy"]), None),  # from here on work is turned away
+        "hours_full_month": next((t for t, x in enumerate(path, 1) if x["busy"]), None),  # from here on work is turned away, or people are hired for it
         "path": {q: [r(quantile([p[t] for p in paths], x)) for t in range(months)] for q, x in (("p10", 0.1), ("p50", 0.5), ("p90", 0.9))},
-        "switching": {k: r(switching(base, k, lambda a: not fails(a, m, customers))) for k in INPUTS},
+        "switching": {k: r(switching(base, k, lambda a: not fails(a, m, customers))) for k in (*own(base), *CHANNEL)},
     }

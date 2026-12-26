@@ -303,6 +303,33 @@ class PlanTest(unittest.TestCase):
             last = now
         self.assertEqual(sum(x["new"] for x in model.simulate({**a, "hours_month": 0}, 60)), 0)
 
+    def test_people_are_hired_for_the_hours_over_the_own_ones(self):
+        a = quick(audience=1e9, churn=0.1, hours_client=2, hours_once=5, hours_month=100)
+        a["channels"][0]["hours_contact"] = 0.5
+        free = model.simulate({k: v for k, v in a.items() if k != "hours_month"}, 60)
+        hire = model.simulate({**a, "hour_cost": 11}, 60)
+        self.assertEqual([x["clients"] for x in hire], [x["clients"] for x in free])  # nobody is turned away
+        for x, y in zip(hire, free):  # and only the hours over the own ones are paid
+            self.assertAlmostEqual(y["flow"] - x["flow"], 11 * max(0, y["hours"] - 100))
+        self.assertEqual(model.simulate({**a, "hour_cost": 11, "hours_month": 1e12}, 60), free)
+        self.assertGreater(model.ltv(a, 60, 0.5), model.ltv({**a, "hour_cost": 11}, 60, 0.5))  # each next client is served by a paid one
+        self.assertAlmostEqual(model.cac(a["channels"][0], 11) - model.cac(a["channels"][0]), 0.5 * 11 / a["channels"][0]["conversion"])
+
+    def test_two_calculations_agree_when_people_are_hired(self):
+        for referral, repeat, hours, once, client, contact in ((0, 0, 40, 5, 2, 0.1), (0.4, 0, 60, 0, 3, 0.5), (0.5, 0.6, 30, 8, 0, 0), (0.9, 0.9, 10, 20, 1, 1), (0, 0, 0, 1, 1, 1)):
+            b = quick(referral=referral, repeat=repeat, back_months=7, hours_month=hours, hours_once=once, hours_client=client, audience=7000, launch_months=3, ramp_months=9)
+            b["channels"][0]["hours_contact"], b["hour_cost"] = contact, 13
+            self.assertLess(abs(model.simulate(b, 60)[-1]["total"] - model.total_by_cohorts(b, 60)), 1e-9 * model.a_size(b, 60), (referral, repeat, hours))
+
+    def test_a_budget_that_hires_asks_what_an_hour_costs(self):
+        with unittest.mock.patch.dict(plan.MANDATES, start={**plan.MANDATES["start"], "hire": "hour_cost_support"}):
+            n = lambda d: d["longlist.json"]["ideas"]
+            put = lambda d, v=11: [x["numbers"].update(hour_cost=v) for x in n(d)] + [n(d)[0]["facts"].update(hour_cost={"grade": 3, "claim": "waste"})]
+            self.broken("hour_cost", lambda d: None, stages=UPTO["idea"])
+            self.decides("go", "idea", put)
+            self.decides("kill", "idea", lambda d: put(d, 500))
+        self.broken("hour_cost", lambda d: d["longlist.json"]["ideas"][0]["numbers"].update(hour_cost=11), stages=UPTO["idea"])
+
     def test_the_first_channel_gets_the_hours_first(self):
         a = quick(audience=1e9, hours_month=30)
         one = {**a["channels"][0], "hours_contact": 0.3, "conversion": 0.03}
@@ -768,9 +795,9 @@ def real(x):
     return [sum(flows[i:i + 3]) for i in range(0, 12, 3)] if "quarters" in x else sum(flows)
 
 
-def quick(**change):
+def quick(hours_month=120, **change):
     """The quick numbers of the example idea as the inputs of the model."""
-    return plan.screen(fixture.row("x", "y", "z", 1, **change))
+    return plan.screen(fixture.row("x", "y", "z", 1, hours_team=hours_month, **change))
 
 
 if __name__ == "__main__":

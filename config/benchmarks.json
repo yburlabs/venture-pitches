@@ -39,5 +39,45 @@
     "weak": "дешёвая работа; ответ ещё не продажа",
     "published": "2025-11",
     "url": "https://econ.cuhk.edu.hk/wp-content/uploads/2026/01/Paper_RuoxuanWu.pdf"
+  },
+  "hour_cost_support": {
+    "value": 11.2,
+    "input": "hour_cost",
+    "what": "евро за отработанный час нанятого человека в Сербии, вместе со взносами работодателя; отпуск и праздники уже внутри",
+    "who": "Евростат, lc_lci_lev, 2025 год, административные и вспомогательные услуги, раздел N: колл-центры, помощники, уборка, охрана",
+    "use": "звонки, поддержка, ввод данных, выезды без особой квалификации. Команда смешанная: среднее по часам",
+    "weak": "фирмы от 10 работников и средняя зарплата раздела; найм, простой и рабочее место отдельно, в fixed_cost",
+    "published": "2026-04",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lc_lci_lev?format=JSON&geo=RS&unit=EUR&lcstruct=D1_D4_MD5&nace_r2=N&time=2025"
+  },
+  "hour_cost_sales": {
+    "value": 10.8,
+    "input": "hour_cost",
+    "what": "евро за отработанный час нанятого человека в Сербии, вместе со взносами работодателя; отпуск и праздники уже внутри",
+    "who": "Евростат, lc_lci_lev, 2025 год, торговля, раздел G",
+    "use": "работники торговли и склада. Команда смешанная: среднее по часам",
+    "weak": "фирмы от 10 работников и средняя зарплата раздела; найм, простой и рабочее место отдельно, в fixed_cost",
+    "published": "2026-04",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lc_lci_lev?format=JSON&geo=RS&unit=EUR&lcstruct=D1_D4_MD5&nace_r2=G&time=2025"
+  },
+  "hour_cost_professional": {
+    "value": 18.2,
+    "input": "hour_cost",
+    "what": "евро за отработанный час нанятого человека в Сербии, вместе со взносами работодателя; отпуск и праздники уже внутри",
+    "who": "Евростат, lc_lci_lev, 2025 год, профессиональные и технические услуги, раздел M: бухгалтеры, юристы, инженеры, маркетологи",
+    "use": "работа специалиста, кроме программистов. Команда смешанная: среднее по часам",
+    "weak": "фирмы от 10 работников и средняя зарплата раздела; найм, простой и рабочее место отдельно, в fixed_cost",
+    "published": "2026-04",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lc_lci_lev?format=JSON&geo=RS&unit=EUR&lcstruct=D1_D4_MD5&nace_r2=M&time=2025"
+  },
+  "hour_cost_it": {
+    "value": 28.2,
+    "input": "hour_cost",
+    "what": "евро за отработанный час нанятого человека в Сербии, вместе со взносами работодателя; отпуск и праздники уже внутри",
+    "who": "Евростат, lc_lci_lev, 2025 год, информация и связь, раздел J",
+    "use": "программисты, аналитики, администраторы. Команда смешанная: среднее по часам",
+    "weak": "фирмы от 10 работников и средняя зарплата раздела; найм, простой и рабочее место отдельно, в fixed_cost",
+    "published": "2026-04",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lc_lci_lev?format=JSON&geo=RS&unit=EUR&lcstruct=D1_D4_MD5&nace_r2=J&time=2025"
   }
 }

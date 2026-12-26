@@ -40,6 +40,7 @@ HOME = pathlib.Path(__file__).resolve().parent.parent
 ROOT = pathlib.Path(os.environ.get("PLANS_ROOT") or HOME)
 RULES = {k: x["value"] for k, x in json.loads((HOME / "config/rules.json").read_text()).items()}  # each names its source there
 # One file per budget. A plan names its own, so a new budget never changes an old decision.
+BENCHMARKS = json.loads((HOME / "config/benchmarks.json").read_text())
 MANDATES = {f.stem: json.loads(f.read_text()) for f in (HOME / "config/mandates").glob("*.json")}
 STAGES = {  # the cheap checks that can stop an idea come first
     "idea": ["idea.json", "longlist.json", "claims/ideas.json"],
@@ -210,10 +211,19 @@ def chosen(p):
 QUICK = ("customers", "hours_team", "fixed_cost", "launch_cost", "launch_monthly", "launch_months", "ramp_months", "audience", "contacts_month", "conversion", "cost_contact", "hours_contact", "hours_once", "hours_client")
 
 
+def hired(p):
+    """The numbers that a plan needs besides the usual ones when its budget lets hire: what an hour of a person costs."""
+    return tuple(model.HIRE) if p.m.get("hire") else ()
+
+
+def inputs(p):
+    return {*model.OWN, *hired(p), *model.CHANNEL}
+
+
 def screen(row, use=(0,)):
     """The quick numbers of an idea as the inputs of the model: `use` names its channels, 0 is the main one and 1, 2 are those in `more`."""
     n, all_channels = row["numbers"], [row["numbers"], *(row.get("more") or [])]
-    return {**{k: float(n.get(k, 0)) for k in model.OWN}, "hours_month": float(n["hours_team"]), "channels": [{k: float(all_channels[i].get(k, 0)) for k in model.CHANNEL} for i in use]}
+    return {**{k: float(n.get(k, 0)) for k in model.own(n)}, "hours_month": float(n["hours_team"]), "channels": [{k: float(all_channels[i].get(k, 0)) for k in model.CHANNEL} for i in use]}
 
 
 DECIDED = {"contacts_month"}  # a decision of the plan, not a fact, so nothing has to prove it
@@ -231,7 +241,7 @@ def ways(row):
 def fact_grades(row, use, grade):
     """The grade of every number of a quick row by its flat name; a number without a fact is an opinion, 6, and a zero has nothing to prove."""
     of = lambda facts, k, n: None if not n.get(k) else grade(facts[k]) if k in facts else 6
-    out = {k: of(row.get("facts") or {}, k, row["numbers"]) for k in model.OWN}
+    out = {k: of(row.get("facts") or {}, k, row["numbers"]) for k in model.own(row["numbers"])}
     for i, c in enumerate(use):
         x = row if c == 0 else row["more"][c - 1]
         facts, n = x.get("facts") or {}, x["numbers"] if c == 0 else x
@@ -286,8 +296,8 @@ def check_idea(p):
         w = f"longlist {x.get('title')}"
         p.need(w, x, "title", "client", "pays_now", "numbers")
         n = x.get("numbers") or {}
-        unknown = set(n) - {*QUICK, *model.INPUTS}
-        bad = [k for k in {*QUICK, *n} if not isinstance(n.get(k), (int, float)) or n[k] < 0]
+        unknown = set(n) - {*QUICK, *inputs(p)}
+        bad = [k for k in {*QUICK, *hired(p), *n} if not isinstance(n.get(k), (int, float)) or n[k] < 0]
         if unknown or bad:
             p.err(f"{w}: нужны числа от нуля: {', '.join(sorted(bad))}" if bad else f"{w}: модель не знает {', '.join(sorted(unknown))}")
         else:
@@ -422,7 +432,7 @@ def spec(p):
     row, by = chosen(p), lambda x: path_grade(p, x)
     use, a = best(p, row, by) if not used_channels(p) else ((), screen(row))
     grades = fact_grades(row, use, by)
-    out = {k: {"value": a[k], "grade": grades[k]} for k in model.OWN}
+    out = {k: {"value": a[k], "grade": grades[k]} for k in model.own(a)}
     if p.get("assumptions.json"):
         out = {k: {**x, "grade": grade(p, x)} for k, x in p.get("assumptions.json").items()}
     out["hours_month"] = own_hours(p)
@@ -669,13 +679,14 @@ def check_rivals(p):
 
 def check_finance(p):
     a = p.get("assumptions.json")
-    if set(a) != set(model.OWN):
-        p.err(f"assumptions: нужны ровно {', '.join(model.OWN)}. Числа канала программа берёт из gtm.json")
+    own = [*model.OWN, *hired(p)]
+    if set(a) != set(own):
+        p.err(f"assumptions: нужны ровно {', '.join(own)}. Числа канала программа берёт из gtm.json")
         return
-    for k in model.OWN:
+    for k in own:
         check_number(p, f"assumptions.{k}", a[k], model.INPUTS[k][1])
     if not p.errors:
-        check_income(p, "assumptions", {k: a[k]["value"] for k in model.OWN})
+        check_income(p, "assumptions", {k: a[k]["value"] for k in own})
     if p.errors:
         return
     if p.get("model.json") != build(p):
@@ -684,7 +695,7 @@ def check_finance(p):
     if len(r) != RULES["screen_risks"]:
         p.err("risks: ровно пять рисков")
     for x in r:
-        if p.need("risks", x, "name", "input", "stressed", "stop_rule", "response") and x["input"] not in model.INPUTS:
+        if p.need("risks", x, "name", "input", "stressed", "stop_rule", "response") and x["input"] not in inputs(p):
             p.err(f"risks: нет числа {x['input']}")
         p.shown("risks.name", x.get("name"), 165, 2, bold=True, names=True)
         p.shown("risks.stop_rule", x.get("stop_rule"), 268, 2)
@@ -746,9 +757,9 @@ def check_committee(p):
             p.need("committee.objections", v, "role", "text")
             p.known("committee.objections", v.get("claims"))
             if v.get("input"):
-                if v["input"] not in model.INPUTS or not isinstance(v.get("value"), (int, float)) or not v.get("claims"):
+                if v["input"] not in inputs(p) or not isinstance(v.get("value"), (int, float)) or not v.get("claims"):
                     p.err("committee: возражение с числом требует input из модели, value и факт в claims")
-                elif v.get("channel") and (v["input"] in model.OWN or v["channel"] not in p.get("gtm.json")["use"]):
+                elif v.get("channel") and (v["input"] not in model.CHANNEL or v["channel"] not in p.get("gtm.json")["use"]):
                     p.err(f"committee: channel только для числа канала, один из: {', '.join(p.get('gtm.json')['use'])}")
                 elif objected(p, v, numbers(p, raw=True)) == numbers(p, raw=True):
                     p.err(f"committee: число возражения {v['input']} не хуже, чем в плане")
@@ -768,7 +779,7 @@ def objected(p, v, a):
     """The inputs with one number of an objection in them, never a better one than already stands there."""
     k, x = v["input"], float(v["value"])
     worse = max if model.INPUTS[k][1] > 0 else min
-    if k in model.OWN:
+    if k not in model.CHANNEL:
         return {**a, k: worse(a[k], x)}
     out = []
     for ch, now in zip(used_channels(p), a["channels"]):
@@ -1051,7 +1062,7 @@ def rank(p):
     rows = p.get("longlist.json").get("ideas") or []
     if p.errors:
         return print("\n".join(p.errors + ["Сначала создай idea.json с полями mandate и month: по профилю считается ранг"]))
-    lost = {k for x in rows for k in QUICK if k not in (x.get("numbers") or {})}
+    lost = {k for x in rows for k in (*QUICK, *hired(p)) if k not in (x.get("numbers") or {})}
     if lost:
         return print("В numbers у идей не хватает чисел (в старых списках их не было, допиши): " + ", ".join(sorted(lost)))
     line = lambda s: f"{'держится' if s[0] else '   нет  '}  NPV {pitch.num(s[1]):>9}"
@@ -1069,7 +1080,7 @@ def areas(name, rows):
     p = Plan.__new__(Plan)
     p.m, p.errors = {**RULES, **MANDATES[name]}, []
     for x in rows:
-        lost = [k for k in QUICK if k not in x.get("numbers", {})]
+        lost = [k for k in (*QUICK, *hired(p)) if k not in x.get("numbers", {})]
         if not x.get("title") or not x.get("why") or x.get("source") not in p.m["opportunity_sources"] or lost:
             p.err(f"{x.get('title')}: нужны title, source, why (откуда числа) и numbers: {', '.join(lost) or 'все есть'}")
         else:
@@ -1109,11 +1120,15 @@ def through(name, costs):
     """The same reverse statement through every channel the plans have measured: what one client must bring, by the corrected funnel."""
     m, rows = {**RULES, **MANDATES[name]}, []
     base = {**dict.fromkeys(model.OWN, 0), "fixed_cost": costs, "ramp_months": 1}
+    if m.get("hire"):
+        base["hour_cost"] = BENCHMARKS[m["hire"]]["value"]
     for d in all_plans():
         q = Plan(d)
         for ch in q.get("gtm.json").get("channels") or []:
             s = {**{k: {"value": v} for k, v in base.items()}, "hours_month": own_hours(q), **channel_spec(q, ch)}
             a, g = model.collapse({k: float(x["value"]) for k, x in s.items()}, m["horizon_months"]), {k: x.get("grade") for k, x in s.items()}
+            if m.get("hire"):  # the pace of that plan was the pace of one person: here the whole channel is worked through
+                a["channels"][0]["contacts_month"] = a["channels"][0]["audience"] / m["horizon_months"]
 
             def ok(k):
                 return not model.fails(model.corrected({**a, **k}, g, m), m)
