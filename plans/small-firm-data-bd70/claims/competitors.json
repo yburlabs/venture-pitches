@@ -61,8 +61,8 @@
  },
  {
   "id": "red9-backup",
-  "text": "Red9 каждый день смотрит, есть ли копия, и сверяет цепочку копий с нужной точкой. Что копию пробуют восстановить, прямо не сказано.",
-  "quote": "your backup chain is checked against the point-in-time restore you'd actually need",
+  "text": "Red9 по умолчанию не пробует восстановить копию. Какая проверка нужна, решают с клиентом при подключении.",
+  "quote": "Do you test backups as part of managed services? Not by default. Every client is different, so during onboarding we work with you to decide what backup and restore testing fits your environment.",
   "url": "https://www.red9.com/services/managed-database-services/",
   "publisher": "Red9",
   "published": "2026-12"
@@ -79,7 +79,7 @@
  },
  {
   "id": "avp-backup",
-  "text": "AVP Consulting: разбор копий есть только в старшем тарифе.",
+  "text": "AVP Consulting: разбор копий есть только в старшем тарифе, 1830 долларов в месяц при оплате за год. В младшем, за 990, его нет.",
   "quote": "Backup strategy review — ✓",
   "url": "https://avp-consulting.pages.dev/pricing",
   "publisher": "AVP Consulting",
@@ -113,7 +113,7 @@
  },
  {
   "id": "upwork-dba-rate",
-  "text": "Upwork, администрирование баз: медиана ставки 31 доллар в час по 124 заказам. Собраны не все заказы площадки, SQL Server отдельно не выделен.",
+  "text": "Upwork, администрирование баз: медиана ставки 31 доллар в час по 67 заказам с почасовой ставкой, всего в разделе 124. Это ставка, которую предлагает заказчик. Собраны не все заказы площадки, SQL Server отдельно не выделен.",
   "quote": "subcategory,IT & Networking,Database Management & Administration,124,0.0006,67,31",
   "value": 31,
   "url": "https://raw.githubusercontent.com/droopboop/upwork-jobs-data/v2026.11/data/categories.csv",
@@ -139,22 +139,6 @@
   "url": "https://www.bls.gov/ooh/computer-and-information-technology/database-administrators.htm",
   "publisher": "U.S. Bureau of Labor Statistics",
   "published": "2026-11"
- },
- {
-  "id": "one-person",
-  "text": "Слабое место администратора-одиночки: он один. Пишет владелец консультации по SQL Server, в 2014 году.",
-  "quote": "He’s only human, and he’s only one human.",
-  "url": "https://ozar.me/2014/01/the-problems-with-remote-dba-companies-today/",
-  "publisher": "ozar.me",
-  "published": "2014-01"
- },
- {
-  "id": "big-firm",
-  "text": "Слабое место большой фирмы: на звонок отвечает тот, кто вашу базу почти не видел. Тот же автор.",
-  "quote": "the more likely you are to talk to someone who’s only seen your systems once or twice, if ever",
-  "url": "https://ozar.me/2014/01/the-problems-with-remote-dba-companies-today/",
-  "publisher": "ozar.me",
-  "published": "2014-01"
  },
  {
   "id": "closed-constantcare",
