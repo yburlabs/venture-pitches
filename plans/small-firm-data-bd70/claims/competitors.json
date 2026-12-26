@@ -1,0 +1,207 @@
+[
+ {
+  "id": "adroit-price",
+  "text": "AdroitDBA: 600 долларов в месяц за один SQL Server, если серверов до трёх. Часы в цене не названы.",
+  "quote": "1–3 Instances $600 / month per instance",
+  "value": 600,
+  "url": "https://adroitdba.com/",
+  "publisher": "AdroitDBA",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "adroit-restore",
+  "text": "AdroitDBA каждую неделю пробует восстановить копию и пишет, если не вышло.",
+  "quote": "We restore your backups every week and tell you if one fails.",
+  "url": "https://adroitdba.com/",
+  "publisher": "AdroitDBA",
+  "published": "2026-12"
+ },
+ {
+  "id": "adroit-hours",
+  "text": "AdroitDBA отвечает к следующему рабочему дню, работает в будни. Ночью не дежурит.",
+  "quote": "We respond to issues by the next business day.",
+  "url": "https://adroitdba.com/faq/",
+  "publisher": "AdroitDBA",
+  "published": "2026-12"
+ },
+ {
+  "id": "sats-night",
+  "text": "SATS за те же 750 долларов обещает поддержку круглые сутки.",
+  "quote": "Basic RDBA delivers 24x7 support",
+  "url": "https://sats.net/servicescostscontent.shtml",
+  "publisher": "SATS",
+  "published": "2026-12"
+ },
+ {
+  "id": "sats-backup",
+  "text": "SATS настраивает копии и следит за ними. О пробном восстановлении на странице нет ни слова.",
+  "quote": "Back-up process strategy: Planning, Implementation, Regular monitoring and maintenance.",
+  "url": "https://sats.net/servicescostscontent.shtml",
+  "publisher": "SATS",
+  "published": "2026-12"
+ },
+ {
+  "id": "red9-work",
+  "text": "Red9: тариф с работой администратора от 1495 долларов в месяц.",
+  "quote": "Essentials Starting at $1,495/mo.",
+  "value": 1495,
+  "url": "https://www.red9.com/services/managed-database-services/",
+  "publisher": "Red9",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "red9-night",
+  "text": "Red9 следит за сервером круглые сутки.",
+  "quote": "watching your SQL Server 24/7",
+  "url": "https://www.red9.com/services/managed-database-services/",
+  "publisher": "Red9",
+  "published": "2026-12"
+ },
+ {
+  "id": "red9-backup",
+  "text": "Red9 каждый день смотрит, есть ли копия, и сверяет цепочку копий с нужной точкой. Что копию пробуют восстановить, прямо не сказано.",
+  "quote": "your backup chain is checked against the point-in-time restore you'd actually need",
+  "url": "https://www.red9.com/services/managed-database-services/",
+  "publisher": "Red9",
+  "published": "2026-12"
+ },
+ {
+  "id": "straight-price",
+  "text": "Straight Path берёт от 6500 долларов в квартал за 10 часов. Так пишет соперник, Red9; сайт самой фирмы программе не открылся.",
+  "quote": "four quarterly tiers from $6,500 (10 hours) to $20,000 (75 hours), with a 15-minute P1 response SLA",
+  "value": 6500,
+  "url": "https://red9.com/blog/sql-server-managed-services-providers/",
+  "publisher": "Red9",
+  "published": "2026-12",
+  "grade": 5
+ },
+ {
+  "id": "avp-backup",
+  "text": "AVP Consulting: разбор копий есть только в старшем тарифе.",
+  "quote": "Backup strategy review — ✓",
+  "url": "https://avp-consulting.pages.dev/pricing",
+  "publisher": "AVP Consulting",
+  "published": "2026-12"
+ },
+ {
+  "id": "msp-server",
+  "text": "ИТ-подрядчик добавляет 150–400 долларов в месяц за каждый сервер под присмотром. Плата за работников идёт отдельно.",
+  "quote": "each managed server adds $150-$400 per month",
+  "value": 150,
+  "url": "https://usecalcpro.com/tools/managed-it-services-cost-calculator",
+  "publisher": "UseCalcPro",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "msp-night",
+  "text": "У ИТ-подрядчика круглосуточный присмотр есть в среднем тарифе, в младшем помощь только в рабочие часы.",
+  "quote": "Basic plans cap the help desk at business hours",
+  "url": "https://usecalcpro.com/tools/managed-it-services-cost-calculator",
+  "publisher": "UseCalcPro",
+  "published": "2026-12"
+ },
+ {
+  "id": "msp-rotation",
+  "text": "У ИТ-подрядчика базой занимается тот, кто на смене. Пишет продавец услуг администратора, он заинтересован.",
+  "quote": "Whoever is on rotation; SQL Server is one platform of many they cover",
+  "url": "https://www.sqldba.org/specialist-vs-msp/",
+  "publisher": "SQLDBA.org",
+  "published": "2026-12"
+ },
+ {
+  "id": "upwork-dba-rate",
+  "text": "Upwork, администрирование баз: медиана ставки 31 доллар в час по 124 заказам. Собраны не все заказы площадки, SQL Server отдельно не выделен.",
+  "quote": "subcategory,IT & Networking,Database Management & Administration,124,0.0006,67,31",
+  "value": 31,
+  "url": "https://raw.githubusercontent.com/droopboop/upwork-jobs-data/v2026.11/data/categories.csv",
+  "publisher": "flconsole",
+  "published": "2026-11",
+  "grade": 4
+ },
+ {
+  "id": "admin-wage",
+  "text": "Свой администратор в США: медиана 104 620 долларов в год до налогов, это 8718 в месяц. Взносы фирмы сверху.",
+  "quote": "The median annual wage for database administrators was $104,620 in May 2025.",
+  "value": 8718.333333,
+  "scale": 0.08333333333333333,
+  "url": "https://www.bls.gov/ooh/computer-and-information-technology/database-administrators.htm",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "published": "2026-11",
+  "grade": 2
+ },
+ {
+  "id": "admin-backup",
+  "text": "Копии и восстановление входят в обычную работу администратора. Как часто их пробуют, не сказано.",
+  "quote": "Back up and restore data to prevent data loss",
+  "url": "https://www.bls.gov/ooh/computer-and-information-technology/database-administrators.htm",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "published": "2026-11"
+ },
+ {
+  "id": "one-person",
+  "text": "Слабое место администратора-одиночки: он один. Пишет владелец консультации по SQL Server, в 2014 году.",
+  "quote": "He’s only human, and he’s only one human.",
+  "url": "https://ozar.me/2014/01/the-problems-with-remote-dba-companies-today/",
+  "publisher": "ozar.me",
+  "published": "2014-01"
+ },
+ {
+  "id": "big-firm",
+  "text": "Слабое место большой фирмы: на звонок отвечает тот, кто вашу базу почти не видел. Тот же автор.",
+  "quote": "the more likely you are to talk to someone who’s only seen your systems once or twice, if ever",
+  "url": "https://ozar.me/2014/01/the-problems-with-remote-dba-companies-today/",
+  "publisher": "ozar.me",
+  "published": "2014-01"
+ },
+ {
+  "id": "closed-constantcare",
+  "text": "SQL ConstantCare, проверка SQL Server программой с советами по почте, закрыта в 2026 году: покупали мало, выходили в ноль.",
+  "quote": "We never really got the adoption we wanted. It was good enough to break even",
+  "url": "https://www.brentozar.com/archive/2026/06/were-discontinuing-sql-constantcare-and-the-consultant-toolkit-heres-why/",
+  "publisher": "Brent Ozar Unlimited",
+  "published": "2026-06"
+ },
+ {
+  "id": "closed-staff",
+  "text": "Та же фирма в 2016 году уволила часть консультантов: срочную работу продавец не приводит.",
+  "quote": "This year, we’ve learned that a salesperson can’t really bring in more emergency room work",
+  "url": "https://www.brentozar.com/archive/2016/07/well-sucked-laying-off-half-company/",
+  "publisher": "Brent Ozar Unlimited",
+  "published": "2016-07"
+ },
+ {
+  "id": "closed-consulting",
+  "text": "В 2019 году владелец той же фирмы закрыл консультации.",
+  "quote": "I realized I had to close the consulting line of business.",
+  "url": "https://ozar.me/2019/01/refocusing-my-2019-plans-letting-go-of-consulting/",
+  "publisher": "ozar.me",
+  "published": "2019-01"
+ },
+ {
+  "id": "closed-consulting-why",
+  "text": "Причина: не хотел больше продавать своё время.",
+  "quote": "I want to get out of the trading-money-for-time business",
+  "url": "https://ozar.me/2019/01/refocusing-my-2019-plans-letting-go-of-consulting/",
+  "publisher": "ozar.me",
+  "published": "2019-01"
+ },
+ {
+  "id": "closed-ottertune",
+  "text": "OtterTune, настройка баз программой, закрылась.",
+  "quote": "OtterTune was a database tuning service start-up out of Carnegie Mellon University. The company is dead.",
+  "url": "https://ottertune.com/",
+  "publisher": "OtterTune",
+  "published": "2024-06"
+ },
+ {
+  "id": "closed-ottertune-why",
+  "text": "Основатель OtterTune винит другую компанию, но не называет её и подробностей не пишет.",
+  "quote": "I am disappointed at how a particular company treated us at the end",
+  "url": "https://www.cs.cmu.edu/~pavlo/blog/2025/01/2024-databases-retrospective.html",
+  "publisher": "Carnegie Mellon University",
+  "published": "2025-01"
+ }
+]
