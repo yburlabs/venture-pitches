@@ -859,5 +859,104 @@
   "value": 535.84,
   "scale": 0.17,
   "grade": 6
+ },
+ {
+  "id": "payroll-nobooks-8",
+  "text": "Расчёт зарплаты фирме, у которой агентство не ведёт книг: 8 евро за работника (расчёт из одной части; из двух 12).",
+  "quote": "CENE OBRAČUNA ZARADA ZA FIRME KOJIMA NE VODIMO POSLOVNE KNJIGE OBRAČUN ZARADE ZAPOSLENIH IZ JEDNOG DELA .............................................................................................................. 8 EUR PO ZAPOSLENOM",
+  "url": "https://www.poslovanje-i-knjigovodstvo.com/cene-obracuna-zarada/",
+  "publisher": "Poslovanje i knjigovodstvo",
+  "published": "2023-03",
+  "value": 8,
+  "grade": 4
+ },
+ {
+  "id": "modus-100",
+  "text": "Modus Consulting, Ниш: расчёт фирме до 100 работников 8,50 евро за работника, свыше 100 по договорённости. Идёт ли расчёт без книг, страница не говорит.",
+  "quote": "Do 100 zaposlenih – 8,50 EUR Preko 100 zaposlenih – po dogovoru",
+  "url": "https://modusconsulting.rs/cena-upit/",
+  "publisher": "Modus Consulting",
+  "published": "2026-12",
+  "value": 8.5,
+  "grade": 2
+ },
+ {
+  "id": "firms-50-99",
+  "text": "Коммерческая база компаний по Сербии: 2 820 фирм с 50–99 работниками. Метод счёта не назван.",
+  "quote": "20–49 6,745 50–99 2,820",
+  "url": "https://www.infobelpro.com/companies/serbia",
+  "publisher": "InfobelPRO",
+  "published": "2026-09",
+  "value": 2820,
+  "grade": 5
+ },
+ {
+  "id": "firms-100-199",
+  "text": "Там же: 1 371 фирма со 100–199 работниками.",
+  "quote": "2,820 100–199 1,371",
+  "url": "https://www.infobelpro.com/companies/serbia",
+  "publisher": "InfobelPRO",
+  "published": "2026-09",
+  "value": 1371,
+  "grade": 5
+ },
+ {
+  "id": "outsource-size-sdworx",
+  "text": "Опрос 2024 года в 18 странах, с Сербией: сильнее всего сами ведут расчёт зарплаты очень малые и очень крупные компании.",
+  "quote": "Overall, it is mainly very small or very large companies that are heavily involved in payroll.",
+  "url": "https://www.sdworx.com/en-en/about-sd-worx/press/nine-ten-european-companies-count-external-help-payroll",
+  "publisher": "SD Worx",
+  "published": "2024-03",
+  "grade": 4
+ },
+ {
+  "id": "outsource-size-cranet",
+  "text": "Cranet, опрос 2021–2022: чем крупнее организация, тем чаще берёт внешних поставщиков кадровых услуг (все услуги, не только расчёт).",
+  "quote": "Figure 2.1 demonstrates that the larger the organization, the more often it uses external service providers.",
+  "url": "https://bpb-us-e1.wpmucdn.com/sites.psu.edu/dist/5/136945/files/2024/06/2023-Cranet-International-Report.pdf",
+  "publisher": "Cranet",
+  "published": "2023-11",
+  "grade": 4
+ },
+ {
+  "id": "found-search",
+  "text": "Опрос больше 350 заказчиков бухгалтерских услуг в США: 17% нашли свою фирму через поиск в интернете (по рекомендации 58%, по холодному обращению 4%).",
+  "quote": "Referral (from business or person): 58% Online search (Google, Yelp, etc.): 17%",
+  "url": "https://www.cpapracticeadvisor.com/2025/10/29/what-do-businesses-actually-value-when-choosing-or-staying-with-an-accounting-firm/171881/",
+  "publisher": "CPA Practice Advisor",
+  "published": "2025-10",
+  "value": 0.17,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "sales-ramp",
+  "text": "Продавец, что сам закрывает сделки между фирмами (account executive), выходит на полную отдачу в среднем за 6,2 месяца; опрос 158 компаний, 2026.",
+  "quote": "Ramp time to full productivity 6.2 mo Highest in study history",
+  "url": "https://www.bridgegroupinc.com/research/2026-ae-models-motions-metrics",
+  "publisher": "The Bridge Group",
+  "published": "2026-06",
+  "value": 6.2,
+  "grade": 5
+ },
+ {
+  "id": "sdr-ramp",
+  "text": "У того же издателя: продавец, что только назначает встречи, выходит на полный темп за 3 месяца (2025).",
+  "quote": "Average ramp time sits at 3.0 months. This is the lowest reading since 2010.",
+  "url": "https://www.bridgegroupinc.com/hubfs/resources/TBG%202025%20Sales%20Development%20Report.pdf",
+  "publisher": "The Bridge Group",
+  "published": "2025-02",
+  "value": 3,
+  "grade": 5
+ },
+ {
+  "id": "db-payroll-tax",
+  "text": "Doing Business 2020, Сербия: на взносы и налоги с зарплаты у модельной средней компании уходит 103 часа в год (данные 2018 года). Это не часы расчёта листков.",
+  "quote": "Social security - 1.0 online 103.0",
+  "url": "https://www.doingbusiness.org/content/dam/doingBusiness/country/s/serbia/SRB.pdf",
+  "publisher": "World Bank",
+  "published": "2019-10",
+  "value": 103,
+  "grade": 6
  }
 ]
