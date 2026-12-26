@@ -1,0 +1,519 @@
+[
+ {
+  "id": "mfr-10plus",
+  "text": "Производителей с 10 и более работниками в Сербии в 2023 году: 5 098. Сюда входят и крупные, от 250 работников: по другой таблице Eurostat их 278 в 2024 году.",
+  "quote": "\"value\":{\"0\":5098},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bd_size?format=JSON&geo=RS&nace_r2=C&sizeclas=GE10&age=TOTAL&indic_sbs=ENT_NR&time=2023&lang=en",
+  "publisher": "Eurostat",
+  "published": "2026-10",
+  "value": 5098,
+  "grade": 2,
+  "critical": true,
+  "confirmed_by": "mfr-medium-rzs"
+ },
+ {
+  "id": "mfr-medium-rzs",
+  "text": "Средних производителей (50–249 работников) в Сербии 928, данные RZS за 2025 год. Проверяет порядок величины: у Eurostat их 998 в 2024 году (mfr-50-249). Малых производителей источник отдельно не называет.",
+  "quote": "kod srednjih prvo mesto zauzima prerađivačka industrija, gde posluje 928 firmi",
+  "url": "https://novaekonomija.rs/vesti-iz-zemlje/velike-firme-cine-tek-06-odsto-preduzeca-ali-stvaraju-504-odsto-bruto-dodate-vrednosti",
+  "publisher": "Nova ekonomija, по данным RZS",
+  "published": "2026-08",
+  "value": 928,
+  "grade": 2
+ },
+ {
+  "id": "mfr-10-19",
+  "text": "Производителей с 10–19 работниками в Сербии в 2024 году: 2313.",
+  "quote": "\"value\":{\"0\":2313},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?format=JSON&geo=RS&nace_r2=C&size_emp=10-19&indic_sbs=ENT_NR&time=2024&lang=en",
+  "publisher": "Eurostat",
+  "published": "2026-09",
+  "value": 2313,
+  "grade": 2
+ },
+ {
+  "id": "mfr-20-49",
+  "text": "Производителей с 20–49 работниками в Сербии в 2024 году: 1443.",
+  "quote": "\"value\":{\"0\":1443},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?format=JSON&geo=RS&nace_r2=C&size_emp=20-49&indic_sbs=ENT_NR&time=2024&lang=en",
+  "publisher": "Eurostat",
+  "published": "2026-09",
+  "value": 1443,
+  "grade": 2
+ },
+ {
+  "id": "mfr-50-249",
+  "text": "Производителей с 50–249 работниками в Сербии в 2024 году: 998.",
+  "quote": "\"value\":{\"0\":998},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?format=JSON&geo=RS&nace_r2=C&size_emp=50-249&indic_sbs=ENT_NR&time=2024&lang=en",
+  "publisher": "Eurostat",
+  "published": "2026-09",
+  "value": 998,
+  "grade": 2
+ },
+ {
+  "id": "who-10-19",
+  "text": "Оптовиков с 10–19 работниками в Сербии в 2024 году: 1372.",
+  "quote": "\"value\":{\"0\":1372},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?format=JSON&geo=RS&nace_r2=G46&size_emp=10-19&indic_sbs=ENT_NR&time=2024&lang=en",
+  "publisher": "Eurostat",
+  "published": "2026-09",
+  "value": 1372,
+  "grade": 2
+ },
+ {
+  "id": "who-20-49",
+  "text": "Оптовиков с 20–49 работниками в Сербии в 2024 году: 669.",
+  "quote": "\"value\":{\"0\":669},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?format=JSON&geo=RS&nace_r2=G46&size_emp=20-49&indic_sbs=ENT_NR&time=2024&lang=en",
+  "publisher": "Eurostat",
+  "published": "2026-09",
+  "value": 669,
+  "grade": 2
+ },
+ {
+  "id": "who-50-249",
+  "text": "Оптовиков с 50–249 работниками в Сербии в 2024 году: 246.",
+  "quote": "\"value\":{\"0\":246},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?format=JSON&geo=RS&nace_r2=G46&size_emp=50-249&indic_sbs=ENT_NR&time=2024&lang=en",
+  "publisher": "Eurostat",
+  "published": "2026-09",
+  "value": 246,
+  "grade": 2
+ },
+ {
+  "id": "who-10plus",
+  "text": "Оптовиков с 10 и более работниками в Сербии в 2023 году: 2 312, вместе с крупными.",
+  "quote": "\"value\":{\"0\":2312},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bd_size?format=JSON&geo=RS&nace_r2=G46&sizeclas=GE10&age=TOTAL&indic_sbs=ENT_NR&time=2023&lang=en",
+  "publisher": "Eurostat",
+  "published": "2026-10",
+  "value": 2312,
+  "grade": 2
+ },
+ {
+  "id": "units-mfr-rs",
+  "text": "Производственных мест (цеха и конторы фирм любого размера) в Сербии в 2024 году: 36483. Это места работы, а не фирмы.",
+  "quote": "\"value\":{\"0\":36483},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_r_nuts2021?format=JSON&geo=RS&nace_r2=C&indic_sbs=LOC_NR&time=2024&lang=en",
+  "publisher": "Eurostat",
+  "published": "2026-09",
+  "value": 36483,
+  "grade": 2
+ },
+ {
+  "id": "units-mfr-bg",
+  "text": "Производственных мест любого размера в Белградском районе в 2024 году: 8008. Это места работы, а не фирмы.",
+  "quote": "\"value\":{\"0\":8008},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_r_nuts2021?format=JSON&geo=RS11&nace_r2=C&indic_sbs=LOC_NR&time=2024&lang=en",
+  "publisher": "Eurostat",
+  "published": "2026-09",
+  "value": 8008,
+  "grade": 2
+ },
+ {
+  "id": "units-who-rs",
+  "text": "Мест оптовой торговли любого размера в Сербии в 2024 году: 26620. Это места работы, а не фирмы.",
+  "quote": "\"value\":{\"0\":26620},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_r_nuts2021?format=JSON&geo=RS&nace_r2=G46&indic_sbs=LOC_NR&time=2024&lang=en",
+  "publisher": "Eurostat",
+  "published": "2026-09",
+  "value": 26620,
+  "grade": 2
+ },
+ {
+  "id": "units-who-bg",
+  "text": "Мест оптовой торговли любого размера в Белградском районе в 2024 году: 11919. Это места работы, а не фирмы.",
+  "quote": "\"value\":{\"0\":11919},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_r_nuts2021?format=JSON&geo=RS11&nace_r2=G46&indic_sbs=LOC_NR&time=2024&lang=en",
+  "publisher": "Eurostat",
+  "published": "2026-09",
+  "value": 11919,
+  "grade": 2
+ },
+ {
+  "id": "sub-8h",
+  "text": "Подписка на программиста для малых фирм и предпринимателей в Сербии: 220 евро в месяц за 8 часов, договор на год.",
+  "quote": "€220 Plaćnjem godišnje dobijate 1 mesec besplatno Obuhvata 8 sati aktivnog rada programera mesečno",
+  "url": "https://mail.boldizart.com/pretplata-na-programera-za-preduzetnike-i-male-firme/",
+  "publisher": "Boldizart",
+  "published": "2026-12",
+  "value": 220,
+  "grade": 2
+ },
+ {
+  "id": "sub-hours",
+  "text": "В этой подписке 8 часов работы программиста в месяц.",
+  "quote": "Obuhvata 8 sati aktivnog rada programera mesečno na poslovima po vašem zahtevu",
+  "url": "https://mail.boldizart.com/pretplata-na-programera-za-preduzetnike-i-male-firme/",
+  "publisher": "Boldizart",
+  "published": "2026-12",
+  "value": 8,
+  "grade": 2
+ },
+ {
+  "id": "sub-year",
+  "text": "Договор на подписку подписывают на год.",
+  "quote": "Ugovor se potpisuje na godinu dana, a vi možete izabrati plaćanje na mesečnom ili godišnjem nivou",
+  "url": "https://mail.boldizart.com/pretplata-na-programera-za-preduzetnike-i-male-firme/",
+  "publisher": "Boldizart",
+  "published": "2026-12"
+ },
+ {
+  "id": "sub-10h",
+  "text": "Сопровождение сайта или магазина у студии: пакет Midi, 300 евро в месяц (в таблице рядом 10 часов работы).",
+  "quote": "Basic 40 € / mes Mini 150 € / mes Midi 300 € / mes",
+  "url": "https://explicit.rs/article/odrzavanje-web-sajta-i-internet-prodavnice",
+  "publisher": "Explicit",
+  "published": "2026-12",
+  "value": 300,
+  "grade": 3
+ },
+ {
+  "id": "sub-10h-two",
+  "text": "Десять часов разработки в месяц у другой студии: 35 000 динаров, около 297 евро. Отказаться можно в любой месяц.",
+  "quote": "Paket od 10 sati 35,000 RSD Podrazumeva razvoj dodatnih funkcija na mesečnom nivou",
+  "url": "https://mjvs.rs/cenovnik/",
+  "publisher": "MJVS",
+  "published": "2024-10",
+  "value": 35000,
+  "grade": 3
+ },
+ {
+  "id": "dev-salary",
+  "text": "Программист среднего уровня на полной ставке стоит фирме в Сербии 2700–3800 евро в месяц. Оценка студии, которая продаёт замену такому работнику.",
+  "quote": "Mid-level full-stack developer u Srbiji košta firmu 2.700-3.800 EUR bruto mesečno",
+  "url": "https://www.beeglantee.rs/alternativa/interni-developer",
+  "publisher": "Beeglantee",
+  "published": "2026-11",
+  "value": 2700,
+  "grade": 4
+ },
+ {
+  "id": "custom-build",
+  "text": "Простая внутренняя программа под заказ в Сербии: 2800–5000 евро.",
+  "quote": "Jednostavnija interna aplikacija (2.800–5.000 €)",
+  "url": "https://adspire.rs/cena-izrade-softvera-po-meri",
+  "publisher": "Adspire",
+  "published": "2026-12",
+  "value": 2800,
+  "grade": 2
+ },
+ {
+  "id": "custom-upkeep",
+  "text": "Сопровождение программы на заказ: от 55 до 210 евро в месяц, и оно по желанию клиента.",
+  "quote": "Mesečno održavanje je opciono i kreće se od 55 do 210 € mesečno",
+  "url": "https://adspire.rs/cena-izrade-softvera-po-meri",
+  "publisher": "Adspire",
+  "published": "2026-12",
+  "value": 55,
+  "grade": 2
+ },
+ {
+  "id": "custom-or-ready",
+  "text": "Когда программа под заказ оправдана: производство, наряды, выезды, особые прайсы. Для обычного учёта автор, который сам пишет программы, советует готовую.",
+  "quote": "Softver po meri isplati se kada specifična operativa firme (proizvodnja, nalozi, teren, posebni cenovnici) traži višemesečne skupe dorade gotovog programa",
+  "url": "https://adspire.rs/gotov-erp-crm-ili-softver-po-meri",
+  "publisher": "Adspire",
+  "published": "2026-09"
+ },
+ {
+  "id": "erp-delay",
+  "text": "Внедрение готовой ERP часто затягивается на 12–18 месяцев. Слова студии, которая продаёт свои программы.",
+  "quote": "često oduži na 12 ili 18 meseci",
+  "url": "https://adspire.rs/gotov-erp-crm-ili-softver-po-meri",
+  "publisher": "Adspire",
+  "published": "2026-09",
+  "value": 12,
+  "grade": 6
+ },
+ {
+  "id": "ready-fokus",
+  "text": "Готовая учётная программа FOKUS: 25 евро в месяц до трёх пользователей.",
+  "quote": "€25 / month Up to 3 users",
+  "url": "https://fidijaprojekt.com/solutions",
+  "publisher": "Fidija projekt",
+  "published": "2026-12",
+  "value": 25,
+  "grade": 2
+ },
+ {
+  "id": "ready-fokus-law",
+  "text": "Она сама отправляет и принимает электронные счета и накладные.",
+  "quote": "bookkeeping, invoicing, e-invoices and e-delivery notes through SEF",
+  "url": "https://fidijaprojekt.com/solutions",
+  "publisher": "Fidija projekt",
+  "published": "2026-12"
+ },
+ {
+  "id": "ready-myerp",
+  "text": "Готовая программа MyERP: 29 евро в месяц за пользователя, склад и заказы дилеров отдельными модулями.",
+  "quote": "29€ / korisniku mesečno",
+  "url": "https://myerp.rs",
+  "publisher": "MyERP",
+  "published": "2026-12",
+  "value": 29,
+  "grade": 2
+ },
+ {
+  "id": "ready-softkom",
+  "text": "Модуль производства к готовой программе: 7 евро в месяц.",
+  "quote": "Proizvodnja 2 7 € 84 €",
+  "url": "https://softkom.rs/dokumenti/cenovnik.html",
+  "publisher": "Softkom",
+  "published": "2026-12",
+  "value": 7,
+  "grade": 2
+ },
+ {
+  "id": "use-erp-rs",
+  "text": "ERP у фирм с 10–49 работниками в 2025 году, Сербия: 16,20%. Все отрасли, не только производство и опт.",
+  "quote": "\"value\":{\"0\":16.20},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_iip?format=JSON&geo=RS&size_emp=10-49&nace_r2=C10-S951_X_K&unit=PC_ENT&time=2025&indic_is=E_ERP1",
+  "publisher": "Eurostat",
+  "published": "2026-02",
+  "value": 0.162,
+  "grade": 2,
+  "scale": 0.01
+ },
+ {
+  "id": "law-receive",
+  "text": "Статья 16 закона об электронных накладных: принимать их частная фирма обязана с 1 октября 2027 года.",
+  "quote": "Obaveza subjekta privatnog sektora da u slučaju kretanja dobara primi elektronsku otpremnicu, u skladu sa ovim zakonom, primenjuje se od 1. oktobra 2027. godine.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-elektronskim-otpremnicama.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-send",
+  "text": "Та же статья: отправлять (начало фразы: «gde su pošiljalac i primalac subjekti») электронную накладную, когда обе стороны частные, обязательно с 1 октября 2027 года.",
+  "quote": "privatnog sektora, kao i obaveza prevoznika da predstavi elektronsku otpremnicu poslatu u ovim kretanjima dobara u okviru postupaka inspekcijskog nadzora u skladu sa odredbama zakona kojima se uređuje inspekcijski nadzor, u skladu sa ovim zakonom, primenjuju se od 1. oktobra 2027. godine.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-elektronskim-otpremnicama.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-visit",
+  "text": "Статья 63 закона о рекламе: согласие заранее не нужно, если предложение делают предпринимателю по его делу.",
+  "quote": "ne odnosi se na oglašavanje prema licima koja obavljaju profesionalnu ili poslovnu delatnost, u vezi sa tom delatnošću",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_oglasavanju.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "visit-sale",
+  "text": "Одна продажа на 80–125 визитов без приглашения. Оценка одного практика для договоров об уходе за территорией, США, 2000 год. Как считали, не сказано. В расчёт взята осторожная граница, 1/125.",
+  "quote": "It takes 80 to 125 cold property visits to result in one",
+  "url": "https://archive.lib.msu.edu/tic/wetrt/page/2000nov31-40.pdf",
+  "publisher": "Landscape Management, архив MSU",
+  "published": "2000-11",
+  "value": 125,
+  "grade": 6
+ },
+ {
+  "id": "field-sit",
+  "text": "Полевые визиты без приглашения, один продавец за две недели: из 19 заходов шесть разговоров с тем, кто решает, и три встречи. Пример выбрал сам продавец обучения.",
+  "quote": "19 stops → 6 sits → 3 meetings (across two weeks)",
+  "url": "https://modernsalestraining.com/blog/cold-calling/does-cold-calling-still-work/",
+  "publisher": "Modern Sales Training",
+  "published": "2026-05",
+  "value": 6,
+  "grade": 5
+ },
+ {
+  "id": "talk-meeting",
+  "text": "Уборка для бизнеса, Техас, звонки: из 2015 разговоров с тем, кто решает, назначили 129 встреч, это 6,4%.",
+  "quote": "11,193 calls produced 2,015 decision-maker conversations and 129 qualified sales appointments",
+  "url": "https://leadsatscale.com/portfolio/commercial-cleaning-b2b-appointments-case-study",
+  "publisher": "Leads at Scale",
+  "published": "2026-12",
+  "value": 129,
+  "grade": 5
+ },
+ {
+  "id": "meeting-close",
+  "text": "Фирма, которая пишет программы, Германия, май 2023 года: из 34 назначенных встреч прошли 28, подписали четыре договора. Одна фирма за месяц.",
+  "quote": "34 28 4 11.8% 14.3%",
+  "url": "https://smirnovartem.com/blog/meeting-to-close-rate",
+  "publisher": "Artem Smirnov",
+  "published": "2026-09",
+  "value": 4,
+  "grade": 5
+ },
+ {
+  "id": "visits-day",
+  "text": "Выездной продавец в среднем делает 5,1 визита в день; данные программы за январь–июль 2025 года.",
+  "quote": "The average outside sales rep makes 5.1 visits per day",
+  "url": "https://repmove.app/what-is-outside-sales/",
+  "publisher": "RepMove",
+  "published": "2025-08",
+  "value": 5.1,
+  "grade": 4
+ },
+ {
+  "id": "msp-churn",
+  "text": "ИТ-услуги по договору: за год остаются 88% клиентов, уходят 12%.",
+  "quote": "IT Services 88% 12% Managed service stickiness + disruption fear",
+  "url": "https://customergauge.com/blog/average-customer-retention-rate-by-industry",
+  "publisher": "CustomerGauge",
+  "published": "2026-06",
+  "value": 0.12,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "referral-it",
+  "text": "Немецкие программисты-одиночки: проекты по рекомендации находят 14%.",
+  "quote": "Weitere Wege zur Projektakquise sind Empfehlungen (14%), soziale Netzwerke (7%)",
+  "url": "https://www.freelancermap.de/freelancer-kompass/marktsituation",
+  "publisher": "freelancermap",
+  "published": "2026-12",
+  "value": 0.14,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "repeat-two-years",
+  "text": "За два года 42% клиентов малых фирм получили один счёт, остальные платили ещё. Отсюда срок в два года, за который возвращаются клиенты.",
+  "quote": "About 42% of clients are billed exactly once in two years; the rest are repeat business (1,917 clients, 133 businesses)",
+  "url": "https://www.billbooks.com/blog/good-at-the-work-no-clients/",
+  "publisher": "Billbooks",
+  "published": "2026-12",
+  "value": 0.42,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "odesk-repeat",
+  "text": "Биржа oDesk, административные заказы, 2015 год: повторных сделок около 20%.",
+  "quote": "there are a relatively high percentage of repeat transactions (around 20% in my sample)",
+  "url": "http://awooddoughty.com/Wood-Doughty_JMP.pdf",
+  "publisher": "Abe Wood-Doughty",
+  "published": "2018-03",
+  "value": 0.2,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "partner-active",
+  "text": "Из партнёров по рекомендациям хотя бы одну заявку приносят 30–50%.",
+  "quote": "Referral partners 30%–50% Lower friction to first activity (submitting a lead vs. closing a deal)",
+  "url": "https://www.unifyr.com/atlas/activation-rate",
+  "publisher": "Unifyr",
+  "published": "2026-12",
+  "value": 0.3,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "lead-close",
+  "text": "ИТ-услуги: из заявок по рекомендации платят 18,89%.",
+  "quote": "IT and managed services 18.89% 8.65% 4.76% 1.36% 1.26%",
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.1889,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "accountants",
+  "text": "Поставщиков бухгалтерских услуг в реестре Сербии: 5 775, октябрь 2025 года.",
+  "quote": "Evidentirano je i 5.775 pružalaca računovodstvenih usluga",
+  "url": "https://rkp.rs/apr-u-brojkama-privredna-slika-srbije-u-2025-godini/",
+  "publisher": "Pravni kutak, по данным APR",
+  "published": "2025-10",
+  "value": 5775,
+  "grade": 2
+ },
+ {
+  "id": "firms-belgrade",
+  "text": "Обществ в Белградском районе: 53 297.",
+  "quote": "(53.297 društava)",
+  "url": "https://biznis.rs/vesti/srbija/apr-privreda-srbije-u-2024-ocuvala-stabilnost-i-ostvarila-znacajan-rast/",
+  "publisher": "Biznis.rs, по данным APR",
+  "published": "2025-06",
+  "value": 53297,
+  "grade": 2
+ },
+ {
+  "id": "firms-total",
+  "text": "Обществ во всей Сербии: 112 670.",
+  "quote": "112.670 privrednih društava",
+  "url": "https://www.danas.rs/vesti/ekonomija/poslovanje-privrede-u-2024-trgovina-imala-najveci-profit-javna-preduzeca-opet-u-gubicima/",
+  "publisher": "Danas, по данным APR",
+  "published": "2025-06",
+  "value": 112670,
+  "grade": 2
+ },
+ {
+  "id": "hour-price",
+  "text": "Внедрение программы у сербского поставщика: 20 евро за час.",
+  "quote": "Implementacija (član 13 OUP-a) radni sat 20,00",
+  "url": "https://ms.rs/cenovnik/",
+  "publisher": "ATR Milenijum",
+  "published": "2026-08",
+  "value": 20,
+  "grade": 2
+ },
+ {
+  "id": "rs-contributions",
+  "text": "Взносы и налог предпринимателя с наименьшей личной зарплаты в 2027 году: 22 019 динаров в месяц.",
+  "quote": "Ukupan iznos doprinosa obračunatih na bruto zaradu iznosi 22.019,09 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 22019.09,
+  "grade": 2
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "grade": 2,
+  "scale": 0.01,
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html"
+ },
+ {
+  "id": "pay-ips",
+  "text": "Мгновенные платежи Народного банка Сербии: оплата в динарах по счёту и на месте у продавца.",
+  "quote": "инфраструктура IPS НБС система омогућава реализацију инстант плаћања на продајном месту трговца, као и услугу преузимања података о рачуну односно фактури",
+  "url": "https://www.nbs.rs/sr_RS/ciljevi-i-funkcije/platni-sistem/nbs-operator/ips-nbs/",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12"
+ }
+]
