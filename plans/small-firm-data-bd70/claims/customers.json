@@ -1,0 +1,175 @@
+[
+ {
+  "id": "paid-martin",
+  "text": "Консультант по SQL Server в США: 175 долларов в час по абонементу, меньший абонемент 10 часов в месяц. Цены всего абонемента на странице нет.",
+  "quote": "$175 /hr Ongoing senior DBA access for when your team needs backup. Three tiers. Clear SLAs. No surprises. 10 / 20 / 40 hrs per month",
+  "value": 175,
+  "url": "https://martindatastrategies.com/",
+  "publisher": "Martin Data Strategies",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "paid-martin-who",
+  "text": "Там же: он для фирм, которым нужен администратор базы, но не на полный день.",
+  "quote": "Senior SQL Server expertise for businesses that need a DBA — but don't need one full time.",
+  "url": "https://martindatastrategies.com/",
+  "publisher": "Martin Data Strategies",
+  "published": "2026-12"
+ },
+ {
+  "id": "paid-martin-size",
+  "text": "Там же: ждёт заказчиков на 100–2000 человек. С нашими фирмами совпадает только часть, от 100 до 200.",
+  "quote": "TARGET ENVIRONMENT 100–2,000 EMPLOYEES",
+  "url": "https://martindatastrategies.com/",
+  "publisher": "Martin Data Strategies",
+  "published": "2026-12"
+ },
+ {
+  "id": "paid-martin-owner",
+  "text": "Там же: базу поставил тот, кто давно ушёл, и за ней никто не следит. Слова продавца.",
+  "quote": "Your database was set up by someone who left years ago. Developers do their best. Your sysadmin keeps the lights on. But nobody is actually managing it.",
+  "url": "https://martindatastrategies.com/",
+  "publisher": "Martin Data Strategies",
+  "published": "2026-12"
+ },
+ {
+  "id": "paid-dutch",
+  "text": "Голландская фирма: пакет на 10 часов удалённого администратора за 1175 евро без НДС.",
+  "quote": "10 hours: € 1.175, € 117,50 per hour",
+  "value": 1175,
+  "url": "https://www.24x7dba.nl/pricing",
+  "publisher": "24x7DBA",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "paid-adroit",
+  "text": "Присмотр за SQL Server с копиями, пробным восстановлением и настройкой: 600 долларов в месяц за базу, если их от одной до трёх. Сколько часов входит, не сказано.",
+  "quote": "1–3 Instances $600 / month per instance Security Backups Test restores Performance tuning",
+  "value": 600,
+  "url": "https://adroitdba.com/services/",
+  "publisher": "Adroit DBA",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "paid-adroit-job",
+  "text": "Там же: базу ведут программисты или ИТ между своими делами. Слова продавца.",
+  "quote": "Your developers or IT team cover the database on top of everything else.",
+  "url": "https://adroitdba.com/services/",
+  "publisher": "Adroit DBA",
+  "published": "2026-12"
+ },
+ {
+  "id": "paid-redgate",
+  "text": "Программа присмотра Redgate Monitor: 1233 доллара за сервер в год. Цену пересказывает соперник: страница самой Redgate программам её не показывает.",
+  "quote": "Add tooling: Redgate Monitor alone is $1,233 per server per year.",
+  "value": 1233,
+  "url": "https://red9.com/blog/sql-server-dba-cost/",
+  "publisher": "Red9",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "paid-sysadmin",
+  "text": "Системный администратор в США получает 47,66 доллара в час, медиана, май 2025. Без взносов и налогов нанимателя.",
+  "quote": "2025 Median Pay $99,130 per year $47.66 per hour",
+  "value": 47.66,
+  "url": "https://www.bls.gov/ooh/computer-and-information-technology/network-and-computer-systems-administrators.htm",
+  "archive_url": "https://web.archive.org/web/20261213101023/https://www.bls.gov/ooh/computer-and-information-technology/network-and-computer-systems-administrators.htm",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "published": "2026-08",
+  "grade": 3
+ },
+ {
+  "id": "paid-hidden",
+  "text": "Базу чаще всего отдают тому, у кого другая работа, и в бюджете этой траты не видно. Мнение продавца услуг администратора.",
+  "quote": "Most common path, often the most dangerous, and it never shows up on a budget line.",
+  "url": "https://red9.com/blog/sql-server-dba-cost/",
+  "publisher": "Red9",
+  "published": "2026-12"
+ },
+ {
+  "id": "paid-upwork-hour",
+  "text": "Upwork, раздел администрирования баз: медиана ставки 31 доллар в час, 124 заказа за 72 дня. Собраны не все заказы площадки.",
+  "quote": "subcategory,IT & Networking,Database Management & Administration,124,0.0006,67,31",
+  "value": 31,
+  "url": "https://raw.githubusercontent.com/droopboop/upwork-jobs-data/v2026.11/data/categories.csv",
+  "publisher": "flconsole",
+  "published": "2026-11",
+  "grade": 4
+ },
+ {
+  "id": "seek-epicor",
+  "text": "Небольшой завод с программой Epicor на SQL Server 2019 ищет удалённого администратора на часть времени. Программу и SQL Server обновляет в феврале. Объявление на форуме, цены и числа работников в нём нет.",
+  "quote": "We’re a small manufacturer that has run Epicor on-premises for about 10 years.",
+  "url": "https://www.epiusers.help/t/seeking-remote-part-time-sql-server-dba-with-epicor-kinetic-experience/139069",
+  "publisher": "Epicor User Help Forum",
+  "published": "2026-12"
+ },
+ {
+  "id": "seek-epicor-need",
+  "text": "Там же: нужны присмотр, настройка скорости и человек для вопросов, по абонементу или пакетом часов.",
+  "quote": "Monitoring, maintenance, performance tuning, and someone to call when database questions come up, on a structure that fits a company our size (retainer, block hours, etc.).",
+  "url": "https://www.epiusers.help/t/seeking-remote-part-time-sql-server-dba-with-epicor-kinetic-experience/139069",
+  "publisher": "Epicor User Help Forum",
+  "published": "2026-12"
+ },
+ {
+  "id": "seek-epicor-refs",
+  "text": "Там же: просят рекомендации от других фирм с Epicor.",
+  "quote": "A reference or two from Epicor clients if possible",
+  "url": "https://www.epiusers.help/t/seeking-remote-part-time-sql-server-dba-with-epicor-kinetic-experience/139069",
+  "publisher": "Epicor User Help Forum",
+  "published": "2026-12"
+ },
+ {
+  "id": "seek-three",
+  "text": "Обращения начинаются с трёх событий: уволился единственный администратор; аудитор просит доказать, что копии восстанавливаются; под программой стоит SQL Server 2016 без обновлений. Слова кадрового агентства.",
+  "quote": "The only DBA gives notice. An auditor asks for proof that last quarter’s backups actually restore.",
+  "url": "https://www.kore1.com/remote-dba-services/",
+  "publisher": "KORE1",
+  "published": "2026-12"
+ },
+ {
+  "id": "seek-questions",
+  "text": "Крупный заказчик спрашивает у поставщика на сорок человек о безопасности то же, что у большой фирмы. Австралийский продавец услуг администратора.",
+  "quote": "A defence prime or a government customer asks a supplier of forty people the same supply-chain security questions it asks an enterprise.",
+  "url": "https://www.onsys.com.au/sql-server-dba-adelaide",
+  "publisher": "Onsys",
+  "published": "2026-12"
+ },
+ {
+  "id": "refuse-offshore",
+  "text": "Соперник продаёт то, чего у нас нет: к базе не входит ни один иностранный инженер.",
+  "quote": "No offshore engineer holds credentials to a client database",
+  "url": "https://www.onsys.com.au/sql-server-dba-adelaide",
+  "publisher": "Onsys",
+  "published": "2026-12"
+ },
+ {
+  "id": "refuse-vendor",
+  "text": "Производитель программы может снять её с поддержки, если менять индексы базы. Рассказы администраторов в блоге SolarWinds. Запись 2019 года. Запись 2019 года. Запись 2019 года.",
+  "quote": "only to be told by the vendor that it would void their support contract",
+  "url": "https://www.solarwinds.com/blog/lockdown-improving-sql-server-performance-for-vendor-locked-applications",
+  "publisher": "SolarWinds",
+  "published": "2019-12"
+ },
+ {
+  "id": "refuse-unaware",
+  "text": "У части покупателей программ есть один-два администратора, и SQL Server они не знают: делают по списку производителя.",
+  "quote": "those sysadmins don’t really know anything about Microsoft SQL Server",
+  "url": "https://www.brentozar.com/archive/2025/08/helping-software-vendors-talk-to-dbas/",
+  "publisher": "Brent Ozar Unlimited",
+  "published": "2025-08"
+ },
+ {
+  "id": "refuse-sats-day",
+  "text": "Соперник за те же 750 долларов в месяц даёт присмотр круглые сутки.",
+  "quote": "Basic RDBA delivers 24x7 support",
+  "url": "https://sats.net/servicescostscontent.shtml",
+  "publisher": "SATS",
+  "published": "2026-12"
+ }
+]
