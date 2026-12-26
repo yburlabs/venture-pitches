@@ -1,0 +1,509 @@
+[
+ {
+  "id": "upwork-finplan-all",
+  "text": "Все заказы подраздела Financial Planning на Upwork за 72 дня (14.09–24.11.2026): 1 019, из них 472 почасовых, около 199 в месяц. Это новые заказы из всех стран, а не фирмы.",
+  "quote": "Financial Planning,1019,0.0047,472,42",
+  "value": 1019,
+  "url": "https://raw.githubusercontent.com/droopboop/upwork-jobs-data/v2026.11/data/categories.csv",
+  "publisher": "flconsole (открытый набор на GitHub)",
+  "published": "2026-11",
+  "grade": 3
+ },
+ {
+  "id": "upwork-finplan-rate",
+  "text": "Почасовая ставка в заказах Financial Planning: медиана середины вилки 42 доллара. Это объявление, а не оплата.",
+  "quote": "subcategory,Accounting & Consulting,Financial Planning,1019,0.0047,472,42",
+  "value": 42,
+  "url": "https://raw.githubusercontent.com/droopboop/upwork-jobs-data/v2026.11/data/categories.csv",
+  "publisher": "flconsole (открытый набор на GitHub)",
+  "published": "2026-11",
+  "grade": 3
+ },
+ {
+  "id": "vibeworker-finplan",
+  "text": "Другой сборщик: за октябрь 2026 года 272 почасовых заказа Financial Planning, вилка 20–70 долларов.",
+  "quote": "Financial Planning 272 $20 $70",
+  "value": 272,
+  "url": "https://tryvibeworker.com/blog/upwork-hourly-rates-by-category",
+  "publisher": "Vibeworker",
+  "published": "2026-11",
+  "critical": true,
+  "confirmed_by": "upwork-finplan-all",
+  "grade": 3
+ },
+ {
+  "id": "skill-model",
+  "text": "Заказы с меткой Financial Modeling: медиана почасовой ставки 45 долларов.",
+  "quote": "Financial Modeling,519,7.2,195,22,45,65",
+  "url": "https://raw.githubusercontent.com/droopboop/upwork-jobs-data/v2026.11/data/rates-by-skill.csv",
+  "publisher": "flconsole (открытый набор на GitHub)",
+  "published": "2026-11"
+ },
+ {
+  "id": "skill-model-fixed",
+  "text": "Заказы с меткой Financial Modeling за 72 дня: 152 с твёрдой ценой, медиана 300 долларов.",
+  "quote": "Financial Modeling,519,7.2,195,22,45,65,152,96,300,800",
+  "url": "https://raw.githubusercontent.com/droopboop/upwork-jobs-data/v2026.11/data/rates-by-skill.csv",
+  "publisher": "flconsole (открытый набор на GitHub)",
+  "published": "2026-11"
+ },
+ {
+  "id": "skill-analysis",
+  "text": "Заказы с меткой Financial Analysis: медиана почасовой ставки 32 доллара.",
+  "quote": "Financial Analysis,880,12.2,366,18,32,50",
+  "url": "https://raw.githubusercontent.com/droopboop/upwork-jobs-data/v2026.11/data/rates-by-skill.csv",
+  "publisher": "flconsole (открытый набор на GitHub)",
+  "published": "2026-11"
+ },
+ {
+  "id": "skill-powerbi",
+  "text": "Заказы с меткой Microsoft Power BI за 72 дня: 106 почасовых, медиана 24 доллара.",
+  "quote": "Microsoft Power BI,334,4.6,106,16,24,35",
+  "url": "https://raw.githubusercontent.com/droopboop/upwork-jobs-data/v2026.11/data/rates-by-skill.csv",
+  "publisher": "flconsole (открытый набор на GitHub)",
+  "published": "2026-11"
+ },
+ {
+  "id": "upwork-long-hourly",
+  "text": "Почасовых заказов со сроком от полугода и названной ставкой: 11 771 за 30 дней, медиана 15 долларов в час (все разделы).",
+  "quote": "More than 6 months $9 $15 $25 11,771",
+  "value": 11771,
+  "url": "https://flconsole.com/research/upwork-contract-length",
+  "publisher": "flconsole",
+  "published": "2026-11",
+  "grade": 3
+ },
+ {
+  "id": "upwork-hourly-all",
+  "text": "Там же всего почасовых заказов с названной ставкой: 31 570. Значит, долгих среди них 37,3%.",
+  "quote": "31,570 jobs with a stated range",
+  "value": 31570,
+  "url": "https://flconsole.com/research/upwork-contract-length",
+  "publisher": "flconsole",
+  "published": "2026-11",
+  "grade": 3
+ },
+ {
+  "id": "upwork-long-rate",
+  "text": "Там же: заказы от полугода платят в медиане 15 долларов в час, короче трёх месяцев 20.",
+  "quote": "$15/hr median for 6+ months vs $20/hr for <3 months",
+  "value": 15,
+  "url": "https://flconsole.com/research/upwork-contract-length",
+  "publisher": "flconsole",
+  "published": "2026-11",
+  "grade": 3
+ },
+ {
+  "id": "long-part",
+  "text": "Там же: 69,8% почасовых объявлений это неполная неделя.",
+  "quote": "among hourly postings, 69.8% are part-time in H1 2026",
+  "url": "https://uphunt.io/blog/upwork-long-term-clients-2026-data",
+  "publisher": "UpHunt",
+  "published": "2026-08",
+  "value": 0.698,
+  "grade": 3,
+  "scale": 0.01
+ },
+ {
+  "id": "posts-us-only",
+  "text": "В разделе Accounting & Consulting только для США 15,8% заказов.",
+  "quote": "Accounting & Consulting: 15.8%",
+  "value": 0.158,
+  "scale": 0.01,
+  "url": "https://uphunt.io/blog/upwork-us-only-jobs-2026-data",
+  "publisher": "UpHunt",
+  "published": "2026-10",
+  "grade": 3
+ },
+ {
+  "id": "upwork-open-rate",
+  "text": "Верх почасовой вилки у клиентов из США: 51 доллар в заказах только для США и 25 в открытых для других стран. Все разделы.",
+  "quote": "$51/hour on US-only jobs vs $25/hour on open jobs from US clients",
+  "value": 25,
+  "url": "https://uphunt.io/blog/upwork-us-only-jobs-2026-data",
+  "publisher": "UpHunt",
+  "published": "2026-10",
+  "grade": 3
+ },
+ {
+  "id": "win-hourly",
+  "text": "Найм на один отклик на Upwork: 3,03% у заказов с твёрдой ценой, 1,18% у почасовых (все отрасли, исполнители с любым стажем).",
+  "quote": "Wins per proposal 3.03% 1.18%",
+  "url": "https://uphunt.io/blog/upwork-hourly-vs-fixed-price-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-09",
+  "value": 0.0118,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "hire-all",
+  "text": "Почасовые заказы всех разделов: кого-то нанимают в 23,8%.",
+  "quote": "Hire rate (at least one hire) 39.4% 23.8%",
+  "value": 0.238,
+  "scale": 0.01,
+  "url": "https://uphunt.io/blog/upwork-hourly-vs-fixed-price-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-09",
+  "grade": 4
+ },
+ {
+  "id": "applicants",
+  "text": "Почасовые заказы всех разделов: медиана 13 откликов.",
+  "quote": "Median applicants 9 13",
+  "value": 13,
+  "url": "https://uphunt.io/blog/upwork-hourly-vs-fixed-price-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-09",
+  "grade": 4
+ },
+ {
+  "id": "acct-row",
+  "text": "Accounting & Consulting: в почасовых заказах нанимают в 30,4%, медиана 11 откликов.",
+  "quote": "Accounting & Consulting 36.4% 30.4% 10 11",
+  "value": 0.304,
+  "scale": 0.01,
+  "url": "https://uphunt.io/blog/upwork-hourly-vs-fixed-price-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-09",
+  "grade": 4
+ },
+ {
+  "id": "per-hire",
+  "text": "Другой замер: в Accounting & Consulting 16 откликов на один наём.",
+  "quote": "Accounting & Consulting 6.2 16",
+  "value": 16,
+  "url": "https://uphunt.io/blog/how-many-proposals-upwork-jobs-get-2026",
+  "publisher": "UpHunt",
+  "published": "2026-09",
+  "grade": 4
+ },
+ {
+  "id": "newcomer",
+  "text": "Опыт на бирже фриланса: новичку отвечают в 3,41% заявок, опытному в 5,26%. Отношение 0,65.",
+  "quote": "callback rates increase by 54% from 3.41 percentage points, while veteran callback rates increase by only 16% from 5.26 percentage points",
+  "url": "https://econ.cuhk.edu.hk/wp-content/uploads/2026/01/Paper_RuoxuanWu.pdf",
+  "publisher": "Chinese University of Hong Kong",
+  "published": "2025-11",
+  "value": 0.0341,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "churn-small",
+  "text": "Малые клиенты агентств: за месяц остаётся 87,9%, уходит 12,1%.",
+  "quote": "Small Business (Under $10M) 87.9% 21.3% 8.3 months",
+  "url": "https://firstpagesage.com/seo-blog/average-customer-retention-rate-for-marketing-agencies/",
+  "publisher": "First Page Sage",
+  "published": "2026-10",
+  "value": 0.879,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "churn-method",
+  "text": "CRR у First Page Sage: доля клиентов начала месяца, которые платят в его конце. Это удержание за месяц.",
+  "quote": "Customer retention rate (CRR) in this report is the share of an agency’s clients at the start of a month who are still paying at the end of it",
+  "url": "https://firstpagesage.com/seo-blog/average-customer-retention-rate-for-marketing-agencies/",
+  "publisher": "First Page Sage",
+  "published": "2026-10"
+ },
+ {
+  "id": "upwork-fee",
+  "text": "Upwork берёт с исполнителя от 0 до 15% оплаты по договору.",
+  "quote": "The fee ranges from 0% to 15% per contract",
+  "url": "https://support.upwork.com/hc/en-us/articles/211062538",
+  "archive_url": "https://web.archive.org/web/20261220015547/https://support.upwork.com/hc/en-us/articles/211062538",
+  "publisher": "Upwork",
+  "published": "2026-12",
+  "value": 0.15,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "upwork-fee-fixed",
+  "text": "Комиссия Upwork берётся с дохода по договору, её доля до конца договора не меняется. Значит, она идёт и с месячных платежей.",
+  "quote": "the fee is fixed and won’t change",
+  "url": "https://support.upwork.com/hc/en-us/articles/211062538",
+  "publisher": "Upwork",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261220015547/https://support.upwork.com/hc/en-us/articles/211062538"
+ },
+ {
+  "id": "upwork-rs",
+  "text": "Upwork выводит деньги на счёт в банке Сербии: от 5 до 10 000 долларов за раз.",
+  "quote": "Serbia Minimum: $5 USD Limit: $10,000 USD",
+  "url": "https://support.upwork.com/hc/en-us/articles/211060578-What-are-the-fees-limits-and-timing-of-Direct-to-Local-Bank-payments",
+  "archive_url": "https://web.archive.org/web/20261223022119/https://support.upwork.com/hc/en-us/articles/211060578-What-are-the-fees-limits-and-timing-of-Direct-to-Local-Bank-payments",
+  "publisher": "Upwork",
+  "published": "2026-12"
+ },
+ {
+  "id": "rs-contributions",
+  "text": "Взносы и налог предпринимателя с наименьшей личной зарплаты в 2027 году: 22 019 динаров в месяц. Источник зовёт всю сумму взносами, но в неё входят 1980 динаров налога.",
+  "quote": "Ukupan iznos doprinosa obračunatih na bruto zaradu iznosi 22.019,09 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 22019.09,
+  "grade": 2
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "rate-usd",
+  "text": "Курс на 23.12.2026: 1 доллар это 110,3209 динара.",
+  "quote": "USD 840 САД 1 110,3209",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 110.3209,
+  "grade": 1
+ },
+ {
+  "id": "insurance-eo",
+  "text": "Страховка от ошибок для бухгалтеров в США: в среднем 37 долларов в месяц, покрытие 1 млн долларов, первые 1000 платит сам бухгалтер.",
+  "quote": "Errors and omissions insurance : $37 per month",
+  "url": "https://www.insureon.com/finance-accounting-business-insurance/bookkeepers/cost",
+  "publisher": "Insureon",
+  "published": "2026-12",
+  "value": 37,
+  "grade": 3,
+  "archive_url": "https://web.archive.org/web/2026id_/https://www.insureon.com/finance-accounting-business-insurance/bookkeepers/cost"
+ },
+ {
+  "id": "connects",
+  "text": "Отклик на Upwork стоит медиану 14 Connects, 2,10 доллара.",
+  "quote": "Median: 14 Connects ($2.10)",
+  "value": 2.1,
+  "url": "https://uphunt.io/blog/upwork-connects-spend-2025-data",
+  "publisher": "UpHunt",
+  "published": "2026-12",
+  "grade": 3
+ },
+ {
+  "id": "hours-cfo",
+  "text": "Внешний CFO на часть ставки: у фирм с выручкой до 1 млн долларов 8–20 часов в месяц, 1–5 млн 15–25. Блог продавца таких услуг.",
+  "quote": "Sub-$1M brands run 8-20 hours per month at $1,400-$6,000 retainers. $1M-$5M brands sit at 15-25 hours and $2,500-$7,000.",
+  "value": 20,
+  "url": "https://eightx.co/blog/average-fractional-cfo-engagement-size-by-stage",
+  "publisher": "Eightx",
+  "published": "2026-05",
+  "grade": 4
+ },
+ {
+  "id": "contract-hours",
+  "text": "Средний почасовой договор на Upwork во II квартале 2026 года: 100 часов за весь срок, все разделы.",
+  "quote": "Average Hourly Contract Length -- Reaching a record 100 hours on average",
+  "value": 100,
+  "url": "https://www.fool.com/earnings/call-transcripts/2026/08/17/upwork-upwk-q2-2026-earnings-call-transcript/",
+  "publisher": "The Motley Fool (звонок Upwork)",
+  "published": "2026-08",
+  "grade": 2
+ },
+ {
+  "id": "survey-senior",
+  "text": "Опрос 1 733 человек о работе на части ставки, все профессии; так работают сейчас 47%. У двух третей опыт больше 16 лет.",
+  "quote": "Two-thirds of respondents have more than 16 years of experience",
+  "url": "https://www.fractionaljobs.io/blog/the-2026-fractional-work-survey-what-1-733-fractional-leaders-told-us",
+  "publisher": "Fractional Jobs",
+  "published": "2026-10"
+ },
+ {
+  "id": "survey-finance",
+  "text": "Там же: финансы основная работа у 6% ответивших. Отдельных цифр по финансистам в опросе нет.",
+  "quote": "People / HR 16% Finance 6% Sales 5% Product 5%",
+  "url": "https://www.fractionaljobs.io/blog/the-2026-fractional-work-survey-what-1-733-fractional-leaders-told-us",
+  "publisher": "Fractional Jobs",
+  "published": "2026-10"
+ },
+ {
+  "id": "survey-first",
+  "text": "Там же, все профессии: первого клиента по рекомендации нашли 70%, на площадке талантов 4%.",
+  "quote": "70% found their first client this way, and 95% say referrals remain their source",
+  "value": 70,
+  "url": "https://www.fractionaljobs.io/blog/the-2026-fractional-work-survey-what-1-733-fractional-leaders-told-us",
+  "publisher": "Fractional Jobs",
+  "published": "2026-10",
+  "grade": 4
+ },
+ {
+  "id": "survey-long",
+  "text": "Там же, все профессии: две трети договоров идут полгода и дольше.",
+  "quote": "Two-thirds run six months or longer, and when they end",
+  "url": "https://www.fractionaljobs.io/blog/the-2026-fractional-work-survey-what-1-733-fractional-leaders-told-us",
+  "publisher": "Fractional Jobs",
+  "published": "2026-10"
+ },
+ {
+  "id": "sec-adviser",
+  "text": "Советы о ценных бумагах за плату делают человека инвестиционным советником по закону США.",
+  "quote": "engages in the business of advising others, either directly or through publications or writings, as to the value of securities",
+  "url": "https://www.law.cornell.edu/uscode/text/15/80b-2",
+  "publisher": "Legal Information Institute",
+  "published": "2026-12"
+ },
+ {
+  "id": "cpa-susb",
+  "text": "Фирм CPA с работниками в США в 2022 году: 50 885 (по таблицам Census SUSB).",
+  "quote": "Offices of certified public accountants 541211 50,885",
+  "url": "https://axiagrowth.com/blog/most-fragmented-industries-for-roll-ups",
+  "publisher": "Axia Growth",
+  "published": "2026-12",
+  "value": 50885,
+  "grade": 3
+ },
+ {
+  "id": "offshore-share",
+  "text": "США, 2023 год: 25% бухгалтерских фирм отдают работу исполнителям за границей, около 30% отдают её внутри страны. Опрос AICPA, больше 1100 фирм любого размера. Бухгалтеры, а не адвокаты; работа с отчётностью, а не IT. Сколько фирм делают и то и другое, не сказано.",
+  "quote": "about 30% said they outsourced domestically and 25% said they outsourced to offshore workers",
+  "value": 25,
+  "url": "https://www.journalofaccountancy.com/issues/2024/nov/offshoring-for-cpa-firms-the-hows-and-whys.html",
+  "publisher": "Journal of Accountancy (AICPA)",
+  "published": "2024-11",
+  "grade": 5
+ },
+ {
+  "id": "mail-accounting",
+  "text": "Холодные письма бухгалтерским фирмам США: 20 742 адресата, интерес у 0,35%.",
+  "quote": "Accounting, United States 20,742 60,578 0.35% 284",
+  "url": "https://newlead.io/research/cold-email-benchmarks-2026",
+  "publisher": "Newlead",
+  "published": "2026-10",
+  "value": 0.0035,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "mail-booked",
+  "text": "Там же: из ответивших лично на звонок записались 98.",
+  "quote": "8.4% of the people who replied in person went on to book a call (98 of 1,169)",
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "value": 98,
+  "grade": 4
+ },
+ {
+  "id": "mail-positive",
+  "text": "В той же рассылке на 124 513 адресатов с интересом ответили 296.",
+  "quote": "Positive reply 296 0.24% 421",
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "value": 296,
+  "grade": 4
+ },
+ {
+  "id": "mail-paid",
+  "text": "Там же: купили 4,9% записавшихся на звонок, 7 из 143.",
+  "quote": "4.9% of booked calls had become paying customers by October 6, 2026 (7 of 143), one customer per 17,788 contacts emailed",
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "value": 0.049,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "seo-visit",
+  "text": "На сайте бухгалтерской фирмы заявку оставляют 2,6–2,7% посетителей из поиска.",
+  "quote": "Organic search visitors from SEO convert at about 2.6% to 2.7%",
+  "url": "https://www.progeektech.com/post/realistic-website-conversion-rate-accounting-firm-2026",
+  "publisher": "ProGeekTech",
+  "published": "2026-08",
+  "value": 0.026,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "seo-close-services",
+  "text": "У фирм профессиональных услуг для бизнеса покупают 10,15% заявок из поиска (от заявки до оплаты, 2026 год).",
+  "quote": "B2B professional services 22.28% 10.15% 5.56% 1.59% 1.55%",
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.1015,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "site-new",
+  "text": "Там же: у сайта с весом ссылок 0–10 из 100 медиана 9 переходов в месяц (165 663 сайта).",
+  "quote": "0-10 9 225 165,663",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "archive_url": "https://web.archive.org/web/20260811140852/https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 9,
+  "grade": 4
+ },
+ {
+  "id": "qbo-us",
+  "text": "С QuickBooks Online работают 32 688 фирм в США из 42 217, которые нашла база Enlyft. База видит не всех, это нижняя оценка.",
+  "quote": "United States 32,688 77%",
+  "url": "https://enlyft.com/tech/products/quickbooks-online",
+  "publisher": "Enlyft",
+  "published": "2026-12",
+  "value": 32688,
+  "grade": 4
+ },
+ {
+  "id": "liveplan",
+  "text": "Младший тариф сервиса планирования LivePlan: 20 долларов в месяц, 15 при оплате за год.",
+  "quote": "$ 20 $ 15 /mo Paid annually",
+  "value": 20,
+  "url": "https://www.liveplan.com/pricing",
+  "publisher": "LivePlan",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "agents-bench",
+  "text": "Замер MBABench-2.0, 101 задача собрать финансовую таблицу с нуля: лучший агент прошёл 16%. Проверяли и числа, и устройство таблицы. Задачи составлены для замера, это не заказы с биржи.",
+  "quote": "the top agent achieves a pass rate of only 16% on the benchmark",
+  "url": "https://arxiv.org/abs/2610.31711",
+  "publisher": "arXiv",
+  "published": "2026-10"
+ }
+]
