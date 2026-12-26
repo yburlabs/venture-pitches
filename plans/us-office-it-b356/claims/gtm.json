@@ -297,5 +297,56 @@
   "publisher": "Upwork",
   "published": "2026-12",
   "grade": 2
+ },
+ {
+  "id": "offshore-share",
+  "text": "США, 2023 год: 25% бухгалтерских фирм отдают работу исполнителям за границей, около 30% отдают её внутри страны. Опрос AICPA, больше 1100 фирм любого размера. Бухгалтеры, а не адвокаты; работа с отчётностью, а не IT. Сколько фирм делают и то и другое, не сказано.",
+  "quote": "about 30% said they outsourced domestically and 25% said they outsourced to offshore workers",
+  "value": 25,
+  "url": "https://www.journalofaccountancy.com/issues/2024/nov/offshoring-for-cpa-firms-the-hows-and-whys.html",
+  "publisher": "Journal of Accountancy (AICPA)",
+  "published": "2024-11",
+  "grade": 5
+ },
+ {
+  "id": "offshore-2025",
+  "text": "США, 2025 год: 29% бухгалтерских фирм отдают работу за границу. Следующий опрос AICPA, 1073 фирмы, у 81% из них выручка до 5 млн долларов. 72% таких фирм работают через стороннего поставщика; откуда он сам, не сказано.",
+  "quote": "29% utilized offshoring, little changed from the last survey",
+  "value": 29,
+  "url": "https://www.incpas.org/wp-content/uploads/2025/12/2025-national-map-survey-executive-summary.pdf",
+  "publisher": "AICPA и CPA.com",
+  "published": "2025-12",
+  "grade": 5
+ },
+ {
+  "id": "offshore-large",
+  "text": "США, 2025 год: среди бухгалтерских фирм с выручкой от 10 млн долларов за границу отдают работу 74%. Таких фирм в опросе 9%.",
+  "quote": "with 74% of firms at $10 million or higher in NCF taking advantage of this strategy",
+  "value": 74,
+  "url": "https://www.incpas.org/wp-content/uploads/2025/12/2025-national-map-survey-executive-summary.pdf",
+  "publisher": "AICPA и CPA.com",
+  "published": "2025-12",
+  "grade": 5
+ },
+ {
+  "id": "clutch-offshore",
+  "text": "США, планы на 2021 год: 18% малых фирм собирались нанять исполнителя далеко за границей, 15% в соседней стране, 56% внутри США. Опрос Clutch, 500 владельцев и управляющих, любые услуги, не только IT. Намерение, а не наём; данным больше пяти лет.",
+  "quote": "Most companies (56%) weighed their options and decided to invest in onshore work in 2021. In comparison, less than 1 in 5 companies planned to nearshore (15%) or offshore (18%).",
+  "value": 18,
+  "url": "https://clutch.co/report/benefits-outsourcing-small-businesses",
+  "archive_url": "https://web.archive.org/web/20261004144105/https://clutch.co/report/benefits-outsourcing-small-businesses",
+  "publisher": "Clutch",
+  "published": "2021-01",
+  "grade": 6
+ },
+ {
+  "id": "foreign-penalty",
+  "text": "Испания, биржа фриланса Nubelo, 2012–2015 годы: иностранца нанимают на 42% реже местного с такими же данными и ценой. Не США и не IT-обслуживание, данные старые.",
+  "quote": "foreign (i.e., non-Spanish) workers are 42 percent less likely to win contracts from employers in Spain",
+  "value": 42,
+  "url": "http://arnicusc.org/wp-content/uploads/2019/05/Graham_10890_012.pdf",
+  "publisher": "MIT Press, глава Galperin и Greppi",
+  "published": "2019-05",
+  "grade": 6
  }
 ]
