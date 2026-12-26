@@ -40,13 +40,43 @@
   "grade": 1
  },
  {
-  "id": "bids-twelve",
-  "text": "Запись о закупке: исследование посетителей для London Museum за 20 000 фунтов без НДС, пришло 12 заявок.",
-  "quote": "\"measure\": \"bids\", \"value\": 12",
-  "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-068c38",
+  "id": "bids-060d55",
+  "text": "Запись о закупке: проект о данных для Sport Wales, пришло 42 заявки.",
+  "quote": "\"measure\": \"bids\", \"value\": 42",
+  "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-060d55",
   "publisher": "Find a Tender",
-  "published": "2026-06",
-  "value": 12,
+  "published": "2026-05",
+  "value": 42,
+  "grade": 1
+ },
+ {
+  "id": "bids-0789a8",
+  "text": "Запись о закупке: оценка стратегии для уполномоченного по будущим поколениям Уэльса, пришло 24 заявки.",
+  "quote": "\"measure\": \"bids\", \"value\": 24",
+  "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-0789a8",
+  "publisher": "Find a Tender",
+  "published": "2026-11",
+  "value": 24,
+  "grade": 1
+ },
+ {
+  "id": "bids-060286",
+  "text": "Запись о закупке: сайт и фирменный стиль для Climate and Culture Cymru, пришло 38 заявок.",
+  "quote": "\"measure\": \"bids\", \"value\": 38",
+  "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-060286",
+  "publisher": "Find a Tender",
+  "published": "2026-02",
+  "value": 38,
+  "grade": 1
+ },
+ {
+  "id": "bids-069eb1",
+  "text": "Запись о закупке: исследование нужд искусства для Arts Council of Wales, пришло 11 заявок.",
+  "quote": "\"measure\": \"bids\", \"value\": 11",
+  "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-069eb1",
+  "publisher": "Find a Tender",
+  "published": "2026-07",
+  "value": 11,
   "grade": 1
  },
  {
