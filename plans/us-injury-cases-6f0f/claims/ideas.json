@@ -753,5 +753,109 @@
   "published": "2026-12",
   "value": 149,
   "grade": 2
+ },
+ {
+  "id": "records-minutes-study",
+  "text": "Замер: 2,5 часа работы на каждый полученный комплект записей. Исследователи из США запросили у клиник записи участников по их разрешениям: 379 запросов, 343 ответа, 860 часов. Сюда входит и получение разрешений, это у нас делает фирма. Разбор записей не входит. Это не юридические фирмы.",
+  "quote": "On average, staff collectively spent about 2.5 h on each medical record obtained.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10264223/",
+  "archive_url": "https://web.archive.org/web/20250221115610/https://pmc.ncbi.nlm.nih.gov/articles/PMC10264223/",
+  "publisher": "JAMIA Open, Oxford University Press",
+  "published": "2023-06",
+  "value": 2.5,
+  "grade": 5
+ },
+ {
+  "id": "records-fax-study",
+  "text": "Там же: защищённый факс стоил 143 доллара в месяц, почта почти ничего.",
+  "quote": "the cost of maintaining a HIPAA-compliant electronic fax transfer account that could handle large data transfers was $143 USD per month",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10264223/",
+  "archive_url": "https://web.archive.org/web/20250221115610/https://pmc.ncbi.nlm.nih.gov/articles/PMC10264223/",
+  "publisher": "JAMIA Open, Oxford University Press",
+  "published": "2023-06",
+  "value": 143,
+  "grade": 5
+ },
+ {
+  "id": "records-minutes-arctrieval",
+  "text": "Глава продавца программы говорит: фирма тратит около 40 часов на 100 запросов, это 24 минуты на запрос. Замер не описан.",
+  "quote": "it’s roughly 40 hours of labor per a hundred requests",
+  "url": "https://rankings.io/pim/169-jared-vishney/",
+  "publisher": "Rankings.io",
+  "published": "2023-03",
+  "value": 40,
+  "grade": 6
+ },
+ {
+  "id": "records-paid-firm",
+  "text": "Фирма по травмам из Денвера до смены поставщика платила службам 50–65 долларов за запрос плюс сборы клиник. Это рассказ клиента на сайте продавца программы, фирма крупная: 30 адвокатов.",
+  "quote": "Traditional vendors charged $50–$65 per request, plus record copy fees",
+  "url": "https://arctrieval.com/case-studies-the-wilhite-law-firm/",
+  "publisher": "Arctrieval",
+  "published": "2025-07",
+  "value": 50,
+  "grade": 6
+ },
+ {
+  "id": "records-paid-year",
+  "text": "Другая фирма по травмам, из Далласа, платила службе больше 36 000 долларов в год. Сколько было запросов и входят ли сборы клиник, не сказано. Это тоже рассказ на сайте продавца.",
+  "quote": "over $36,000 a year",
+  "url": "https://arctrieval.com/wp-content/uploads/2025/04/CaseStudy_BennettInjury_Small.pdf",
+  "publisher": "Arctrieval",
+  "published": "2025-04",
+  "value": 36000,
+  "grade": 6
+ },
+ {
+  "id": "records-price-sub",
+  "text": "Программа для запросов без счёта за каждый: 155 долларов в месяц и 339 один раз. Работу делает сама фирма.",
+  "quote": "Essentials $ 155 Monthly Single User License Unlimited Request Volume No per Request Fees",
+  "url": "https://arctrieval.com/pricing/",
+  "publisher": "Arctrieval",
+  "published": "2026-12",
+  "value": 155,
+  "grade": 2
+ },
+ {
+  "id": "records-fee-chartswap",
+  "text": "Площадка ChartSwap берёт с заявителя 35–37 долларов за выдачу записей. Это плата клинике или площадке за передачу, а не цена службы, которая запрашивает и напоминает.",
+  "quote": "non-refundable charge of $35 to $37 per request for electronic delivery through ChartSwap",
+  "url": "https://nosscr.org/article/dispatches-from-camp-a-partial-win-on-medical-records-fees/",
+  "publisher": "NOSSCR",
+  "published": "2026-11",
+  "value": 37,
+  "grade": 4
+ },
+ {
+  "id": "records-share-out",
+  "text": "Записи через подрядчика постоянно получают 48% опрошенных юристов США. Опрос 2025 года, 2011 человек, все виды дел. Опрос провёл сам подрядчик. Это доля людей, а не доля запросов.",
+  "quote": "Record retrieval (48%)",
+  "url": "https://www.uslegalsupport.com/blog/2026-litigation-support-trends-survey/",
+  "publisher": "U.S. Legal Support",
+  "published": "2025-11",
+  "value": 0.48,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "firms-email",
+  "text": "В том же списке почта есть у 48,4% фирм.",
+  "quote": "15,000+ businesses (48.4%) have at least one email address",
+  "url": "https://www.spherescout.io/en-us/email-list/legal/personal-injury-lawyer/",
+  "publisher": "SphereScout",
+  "published": "2026-12",
+  "value": 0.484,
+  "scale": 0.01,
+  "grade": 3
+ },
+ {
+  "id": "post-hours",
+  "text": "Статья для сайта занимает в среднем 3 часа 20 минут. Опрос авторов.",
+  "quote": "3 hours, 20 minutes – The average time to write one",
+  "url": "https://www.orbitmedia.com/blog/blogging-statistics/",
+  "publisher": "Orbit Media",
+  "published": "2026-09",
+  "value": 3,
+  "grade": 4
  }
 ]
