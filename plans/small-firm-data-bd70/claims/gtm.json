@@ -174,16 +174,6 @@
   "grade": 2
  },
  {
-  "id": "firms-row",
-  "text": "Выгрузка одной фирмы стоит один кредит и ещё один за каждый платный столбец.",
-  "quote": "1 credit per row, plus 1 credit per row for each paid column you include",
-  "value": 1,
-  "url": "https://docs.sumble.com/web-app/data-exports",
-  "publisher": "Sumble",
-  "published": "2026-12",
-  "grade": 2
- },
- {
   "id": "mail-address",
   "text": "Проверенные адреса почты: 2000 штук за 59 долларов в месяц.",
   "quote": "2,000 Verified Emails Add-on $59 /month",
