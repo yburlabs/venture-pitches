@@ -114,23 +114,20 @@
   "grade": 3
  },
  {
-  "id": "audit-one-bid",
-  "text": "Аудит институций БиГ за 2022–2024: больше 60% договоров отданы при одной приемлемой заявке.",
-  "quote": "Preko 60% ugovora je dodijeljeno na osnovu samo jedne prihvatljive ponude.",
-  "url": "https://www.revizija.gov.ba/app/uploads/izvjestaji/Revizija_ucinka/2025_Aktivnosti_institucija_BiH_na_osiguranju_konkurencije_u_javnim_nabavkama_Revizija_ucinka_bs.pdf",
-  "publisher": "Ured za reviziju institucija BiH",
-  "published": "2025-12",
-  "value": 0.6,
-  "grade": 2,
-  "scale": 0.01
+  "id": "one-bid",
+  "text": "Доклад Еврокомиссии за 2025 год: в БиГ больше половины закупок получили только одну заявку.",
+  "quote": "Over half of tenders received only one bid",
+  "url": "https://enlargement.ec.europa.eu/document/download/5d8fc547-f8f8-456f-84e3-b38998acfafd_en?filename=bosnia-and-herzegovina-report-2025.pdf",
+  "publisher": "European Commission",
+  "published": "2025-11"
  },
  {
   "id": "audit-terms",
-  "text": "Тот же отчёт: у части институций в документации есть условия, которые мешают конкуренции.",
-  "quote": "navođenje uslova u tenderskoj dokumentaciji kod određenih institucija BiH kojima se narušava konkurencija",
-  "url": "https://www.revizija.gov.ba/app/uploads/izvjestaji/Revizija_ucinka/2025_Aktivnosti_institucija_BiH_na_osiguranju_konkurencije_u_javnim_nabavkama_Revizija_ucinka_bs.pdf",
-  "publisher": "Ured za reviziju institucija BiH",
-  "published": "2025-12"
+  "text": "Пресса об отчёте аудита институций БиГ: почти половина институций хотя бы раз нарушила равные условия и конкуренцию в документации или при оценке заявок.",
+  "quote": "Skoro polovina institucija BiH bar jednom je narušila jednak tretman ponuđača i uslove pravične i aktivne konkurencije prilikom pripreme tenderske dokumentacije (TD) ili ocjene ponuda",
+  "url": "https://inforadar.ba/sistemski-propusti-javnih-nabavki-u-bih-skoro-polovina-institucija-krsi-pravila-konkurencije/",
+  "publisher": "Inforadar",
+  "published": "2026-01"
  },
  {
   "id": "treaty-profit",
