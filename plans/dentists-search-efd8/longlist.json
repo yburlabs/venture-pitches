@@ -1,0 +1,1708 @@
+{
+ "field": "Бизнес для частных стоматологических практик США до 20 работников",
+ "ideas": [
+  {
+   "title": "Настройка и ведение ИИ-ответчика на пропущенные звонки",
+   "source": "неожиданное",
+   "pattern": "Add-on",
+   "channel": "Sales",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Чужой программе или никому: 23% звонков в рабочие часы остаются без ответа (calls-missed)",
+   "income": "249 долларов в месяц: настройка, сценарии, разбор ошибок; программу платим мы",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 119982,
+    "contacts_month": 1400,
+    "conversion": 9.849e-05,
+    "cost_contact": 0.0131,
+    "hours_contact": 0.0697,
+    "hours_once": 10,
+    "hours_client": 3,
+    "price": 233.19,
+    "stay": 1,
+    "churn": 0.071,
+    "variable_cost": 102.79,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   }
+  },
+  {
+   "title": "Клуб пациентов без страховки под ключ: тарифы, договор, запуск",
+   "source": "неожиданное",
+   "pattern": "Customer Loyalty",
+   "channel": "Sales",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Программе для клубов от 197 долларов в месяц (club-price), тарифы придумывают сами",
+   "income": "900 долларов один раз и 100 в месяц за ведение",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 119982,
+    "contacts_month": 1400,
+    "conversion": 9.849e-05,
+    "cost_contact": 0.0131,
+    "hours_contact": 0.0697,
+    "hours_once": 20,
+    "hours_client": 2,
+    "price_once": 842.85,
+    "cost_once": 153.91,
+    "price": 93.65,
+    "stay": 0.4,
+    "churn": 0.071,
+    "variable_cost": 17.35,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   }
+  },
+  {
+   "title": "Расчёт до выхода из страховой сети: сколько пациентов и денег уйдёт",
+   "source": "неожиданное",
+   "pattern": "Flat Rate",
+   "channel": "Email Marketing",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Консультанту или никому: выйти из сетей врачи собирались чаще, чем вышли (network-exit)",
+   "income": "600 долларов один раз за расчёт по отчётам практики без имён пациентов",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 47580,
+    "contacts_month": 1500,
+    "conversion": 2.433e-05,
+    "cost_contact": 0.0126,
+    "hours_contact": 0.01,
+    "hours_once": 12,
+    "hours_client": 0,
+    "price_once": 561.9,
+    "cost_once": 102.71,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   }
+  },
+  {
+   "title": "Возврат пациентов, которые давно не были, с оплатой за записавшегося",
+   "source": "неожиданное",
+   "pattern": "Performance-based Contracting",
+   "channel": "Sales",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "40 долларов за каждого вернувшегося (recall-price) или администратор звонит сам",
+   "income": "40 долларов за записавшегося, около 10 в месяц с практики; нужен договор о данных пациентов",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 593,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 70790,
+    "contacts_month": 1400,
+    "conversion": 9.849e-05,
+    "cost_contact": 0.0131,
+    "hours_contact": 0.0697,
+    "hours_once": 10,
+    "hours_client": 20,
+    "price": 374.6,
+    "stay": 1,
+    "churn": 0.071,
+    "variable_cost": 88.56,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Email Marketing",
+     "apart": "Практики, у которых в базе есть проверенный адрес почты. Им только пишем, из списка звонков их убираем",
+     "cost_client": 0,
+     "audience": 28072,
+     "contacts_month": 1500,
+     "conversion": 2.433e-05,
+     "cost_contact": 0.0126,
+     "hours_contact": 0.01
+    },
+    {
+     "channel": "Search Engine Optimization",
+     "apart": "Врачи и администраторы, которые сами ищут подрядчика в Google. Кто написал с сайта, того убираем из звонков и писем",
+     "cost_client": 0,
+     "audience": 540,
+     "contacts_month": 9,
+     "conversion": 0.002639,
+     "cost_contact": 0,
+     "hours_contact": 0.04
+    }
+   ],
+   "checked": "Клиенты: 112 213 фирм до 20 работников, перепись 2023 года (firms-small-2023). Практики с пациентами Medicaid не берём (medicaid-share, medicaid-texas, medicaid-states): списки звонков и писем меньше на 41%. Цена: 40 долларов за вернувшегося, столько же берёт другой продавец (recall-price). Около 10 вернувшихся в месяц с практики и 2 часа на каждого это прикидка (untested): замера не нашли, искали у продавцов возврата пациентов. При 20 вернувшихся всё ещё не держится, при 30 держалась бы. Каналы в more (ключ facts у них проверка не принимает, поэтому источники и оценки здесь): звонки практикам без проверенной почты (list-inboxes, 5), 1,86 набора на практику (call-attempts), одна продажа примерно на 10 150 наборов (calls-clinics, 5; call-offshore; meeting-paid), цена и время набора (call-price, 4; call-speed, 4); письма практикам с почтой, одна продажа примерно на 41 000 адресатов (mail-health, 5; mail-booked; meeting-paid), ящики (mailbox-price, 3); поиск, 9 переходов в месяц (site-new, 4; seo-visit, 5; seo-close-services, 4). Не держится: стоимость ниже нуля. Нужен договор о данных пациентов (baa-billing).",
+   "facts": {
+    "referral": {
+     "claim": "referral-firms",
+     "grade": 5
+    },
+    "back_months": {
+     "claim": "repeat-two-years",
+     "grade": 4
+    },
+    "fixed_cost": {
+     "claim": "rs-contributions",
+     "grade": 4
+    },
+    "launch_cost": {
+     "claim": "list-price",
+     "grade": 5
+    },
+    "audience": {
+     "claim": "list-inboxes",
+     "grade": 5
+    },
+    "conversion": {
+     "claim": "calls-clinics",
+     "grade": 5
+    },
+    "cost_contact": {
+     "claim": "call-price",
+     "grade": 4
+    },
+    "hours_contact": {
+     "claim": "call-speed",
+     "grade": 4
+    },
+    "price": {
+     "claim": "recall-price",
+     "grade": 6
+    },
+    "variable_cost": {
+     "claim": "paypal-fee",
+     "grade": 3
+    }
+   }
+  },
+  {
+   "title": "Ведение карточки Google под маркой студии, которая делает сайты стоматологам",
+   "source": "неожиданное",
+   "pattern": "Whitelabel",
+   "channel": "Business Development",
+   "client": "Частная практика до 20 работников, у которой уже есть своя веб-студия; счёт ей выставляет студия",
+   "pays_now": "Студии: карточка от 135 долларов в месяц (gbp-price)",
+   "income": "90 долларов в месяц с практики платит студия",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 300,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "audience": 60,
+    "contacts_month": 1,
+    "conversion": 0.2228,
+    "cost_contact": 0,
+    "hours_contact": 4,
+    "hours_once": 2,
+    "hours_client": 2,
+    "price": 84.28,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 25.64,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   }
+  },
+  {
+   "title": "Дежурный биллер на случай, если свой сотрудник ушёл или заболел",
+   "source": "неожиданное",
+   "pattern": "Guaranteed Availability",
+   "channel": "Email Marketing",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Временному сотруднику или никому",
+   "income": "150 долларов в месяц за готовность; работа отдельно; нужен договор о данных пациентов",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 593,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 28072,
+    "contacts_month": 1500,
+    "conversion": 2.433e-05,
+    "cost_contact": 0.0126,
+    "hours_contact": 0.01,
+    "hours_once": 8,
+    "hours_client": 3,
+    "price": 140.47,
+    "stay": 1,
+    "churn": 0.04,
+    "variable_cost": 45.89,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   }
+  },
+  {
+   "title": "Поток пациентов из местного поиска и карт по подписке",
+   "source": "несоответствие",
+   "pattern": "Subscription",
+   "channel": "Sales",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Агентству от 800–860 долларов в месяц (seo-price, found-price)",
+   "income": "700 евро в месяц (747 долларов); налог, PayPal и программа замера 145",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 119982,
+    "contacts_month": 1400,
+    "conversion": 9.849e-05,
+    "cost_contact": 0.0131,
+    "hours_contact": 0.0697,
+    "hours_once": 8,
+    "hours_client": 10.5,
+    "price": 700,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 165.15,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Email Marketing",
+     "apart": "Практики, у которых в базе есть проверенный адрес почты. Им только пишем, из списка звонков их убираем",
+     "cost_client": 0,
+     "audience": 47580,
+     "contacts_month": 1500,
+     "conversion": 2.433e-05,
+     "cost_contact": 0.0126,
+     "hours_contact": 0.01
+    },
+    {
+     "channel": "Search Engine Optimization",
+     "apart": "Врачи и администраторы, которые сами ищут подрядчика в Google. Кто написал с сайта, того убираем из звонков и писем",
+     "cost_client": 0,
+     "audience": 540,
+     "contacts_month": 9,
+     "conversion": 0.002639,
+     "cost_contact": 0,
+     "hours_contact": 0.04
+    }
+   ],
+   "facts": {
+    "referral": {
+     "claim": "referral-firms",
+     "grade": 5
+    },
+    "back_months": {
+     "claim": "repeat-two-years",
+     "grade": 4
+    },
+    "fixed_cost": {
+     "claim": "rs-contributions",
+     "grade": 4
+    },
+    "launch_cost": {
+     "claim": "list-price",
+     "grade": 5
+    },
+    "audience": {
+     "claim": "list-inboxes",
+     "grade": 5
+    },
+    "conversion": {
+     "claim": "calls-clinics",
+     "grade": 5
+    },
+    "cost_contact": {
+     "claim": "call-price",
+     "grade": 4
+    },
+    "hours_contact": {
+     "claim": "call-speed",
+     "grade": 4
+    },
+    "price": {
+     "claim": "seo-price",
+     "grade": 3
+    },
+    "stay": {
+     "claim": "found-price",
+     "grade": 3
+    },
+    "churn": {
+     "claim": "churn-small",
+     "grade": 4
+    },
+    "variable_cost": {
+     "claim": "paypal-fee",
+     "grade": 3
+    },
+    "hours_client": {
+     "claim": "hours-dental",
+     "grade": 4
+    }
+   },
+   "checked": "Клиенты: 112 213 фирм до 20 работников, перепись 2023 года (firms-small-2023). Цена: только поиск от 800 долларов, пакет с картами от 860 (seo-price, found-price); берём 747, немного ниже. Одна карточка стоит 135 (gbp-price). 51,5% практик тратят на рекламу и сайт меньше 500 долларов в месяц (budget-low). Часы: 6–15 в месяц у стоматологий (hours-dental), берём середину 10,5; второй источник 10–20 за 501–1000 долларов (hours-small). Каналы в more (ключ facts у них проверка не принимает, поэтому источники и оценки здесь): звонки практикам без проверенной почты (list-inboxes, 5), 1,86 набора на практику (call-attempts), одна продажа примерно на 10 150 наборов (calls-clinics, 5; call-offshore; meeting-paid), цена и время набора (call-price, 4; call-speed, 4); письма практикам с почтой, одна продажа примерно на 41 000 адресатов (mail-health, 5; mail-booked; meeting-paid), ящики (mailbox-price, 3); поиск, 9 переходов в месяц (site-new, 4; seo-visit, 5; seo-close-services, 4). Уход: 12,1% в месяц у малых клиентов агентств (churn-small). Не держится: мало прибыли. С уходом 9,1% у агентств по поиску со всеми клиентами (churn-seo) числа без поправки держались бы: NPV около 11 100, прибыль около 13 500. Оставили 12,1%: практика это малый клиент. Замера ухода у стоматологий не нашли."
+  },
+  {
+   "title": "Переговоры со страховыми о ставках за твёрдую плату",
+   "source": "несоответствие",
+   "pattern": "Flat Rate",
+   "channel": "Sales",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "4500 долларов и 499 в месяц (ppo-dentalogic), 6100 и больше (ppo-start)",
+   "income": "2500 долларов один раз, ниже цен рынка",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 119982,
+    "contacts_month": 1400,
+    "conversion": 9.849e-05,
+    "cost_contact": 0.0131,
+    "hours_contact": 0.0697,
+    "hours_once": 40,
+    "hours_client": 0,
+    "price_once": 2341.25,
+    "cost_once": 427.05,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Email Marketing",
+     "apart": "Практики, у которых в базе есть проверенный адрес почты. Им только пишем, из списка звонков их убираем",
+     "cost_client": 0,
+     "audience": 47580,
+     "contacts_month": 1500,
+     "conversion": 2.433e-05,
+     "cost_contact": 0.0126,
+     "hours_contact": 0.01
+    },
+    {
+     "channel": "Search Engine Optimization",
+     "apart": "Врачи и администраторы, которые сами ищут подрядчика в Google. Кто написал с сайта, того убираем из звонков и писем",
+     "cost_client": 0,
+     "audience": 540,
+     "contacts_month": 9,
+     "conversion": 0.002639,
+     "cost_contact": 0,
+     "hours_contact": 0.04
+    }
+   ],
+   "checked": "Клиенты: 112 213 фирм до 20 работников, перепись 2023 года (firms-small-2023). У скольких практик ставки можно поднять, не нашли. Цена: 4500 долларов и 499 в месяц (ppo-dentalogic), у других от 6100 (ppo-start). Новичок без списка поднятых ставок берёт 2500, это наша прикидка (untested). Часы: 40 на проект, замера не нашли, искали у продавцов этой услуги и в поиске (untested). Каналы в more (ключ facts у них проверка не принимает, поэтому источники и оценки здесь): звонки практикам без проверенной почты (list-inboxes, 5), 1,86 набора на практику (call-attempts), одна продажа примерно на 10 150 наборов (calls-clinics, 5; call-offshore; meeting-paid), цена и время набора (call-price, 4; call-speed, 4); письма практикам с почтой, одна продажа примерно на 41 000 адресатов (mail-health, 5; mail-booked; meeting-paid), ящики (mailbox-price, 3); поиск, 9 переходов в месяц (site-new, 4; seo-visit, 5; seo-close-services, 4). Повторных заказов ноль: это разовая работа. Не держится: мало прибыли. С ценой 6100 тоже не держится: прибыль около 11 300.",
+   "facts": {
+    "referral": {
+     "claim": "referral-firms",
+     "grade": 5
+    },
+    "back_months": {
+     "claim": "repeat-two-years",
+     "grade": 4
+    },
+    "fixed_cost": {
+     "claim": "rs-contributions",
+     "grade": 4
+    },
+    "launch_cost": {
+     "claim": "list-price",
+     "grade": 5
+    },
+    "audience": {
+     "claim": "list-inboxes",
+     "grade": 5
+    },
+    "conversion": {
+     "claim": "calls-clinics",
+     "grade": 5
+    },
+    "cost_contact": {
+     "claim": "call-price",
+     "grade": 4
+    },
+    "hours_contact": {
+     "claim": "call-speed",
+     "grade": 4
+    },
+    "price_once": {
+     "claim": "ppo-dentalogic",
+     "grade": 6
+    },
+    "cost_once": {
+     "claim": "paypal-fee",
+     "grade": 3
+    }
+   }
+  },
+  {
+   "title": "Только карточка Google и ответы на отзывы, без сайта и статей",
+   "source": "несоответствие",
+   "pattern": "No Frills",
+   "channel": "Email Marketing",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Агентству от 135 долларов в месяц за карточку (gbp-price), отзывы от 299",
+   "income": "120 долларов в месяц",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 47580,
+    "contacts_month": 1500,
+    "conversion": 2.433e-05,
+    "cost_contact": 0.0126,
+    "hours_contact": 0.01,
+    "hours_once": 3,
+    "hours_client": 2,
+    "price": 112.38,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 30.77,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   }
+  },
+  {
+   "title": "Отчёт раз в месяц: откуда пришёл каждый новый пациент",
+   "source": "несоответствие",
+   "pattern": "Leverage Customer Data",
+   "channel": "Email Marketing",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Агентству от 300 долларов в месяц за отчёты (report-price) или никому",
+   "income": "150 долларов в месяц; источники без имён пациентов",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 47580,
+    "contacts_month": 1500,
+    "conversion": 2.433e-05,
+    "cost_contact": 0.0126,
+    "hours_contact": 0.01,
+    "hours_once": 8,
+    "hours_client": 3,
+    "price": 140.47,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 50.89,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   }
+  },
+  {
+   "title": "Сайт практики в аренду вместо 8900 долларов вперёд",
+   "source": "несоответствие",
+   "pattern": "Rent Instead Of Buy",
+   "channel": "Sales",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Агентству от 8900 долларов за сайт (site-price)",
+   "income": "199 долларов в месяц, сайт остаётся у практики после двух лет",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 119982,
+    "contacts_month": 1400,
+    "conversion": 9.849e-05,
+    "cost_contact": 0.0131,
+    "hours_contact": 0.0697,
+    "hours_once": 30,
+    "hours_client": 1.5,
+    "price": 186.36,
+    "stay": 1,
+    "churn": 0.071,
+    "variable_cost": 42.25,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   }
+  },
+  {
+   "title": "Оплата за нового пациента из поиска, а не за месяц",
+   "source": "несоответствие",
+   "pattern": "Performance-based Contracting",
+   "channel": "Sales",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Агентству за месяц, без связи с числом пациентов",
+   "income": "70 долларов за нового пациента, около 6 в месяц; счёт по учёту звонков",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 119982,
+    "contacts_month": 1400,
+    "conversion": 9.849e-05,
+    "cost_contact": 0.0131,
+    "hours_contact": 0.0697,
+    "hours_once": 12,
+    "hours_client": 10.5,
+    "price": 393.33,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 131.97,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   }
+  },
+  {
+   "title": "Страховой биллинг практики на удалёнке",
+   "source": "потребность процесса",
+   "pattern": "Solution Provider",
+   "channel": "Sales",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Биллинговой фирме около 1250 долларов в месяц (bill-price)",
+   "income": "1140 долларов в месяц; налог, PayPal с пересчётом валюты и отправка счетов 274 евро; нужен договор о данных пациентов",
+   "numbers": {
+    "customers": 113495,
+    "hours_team": 160,
+    "fixed_cost": 593,
+    "launch_cost": 300,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 83419,
+    "contacts_month": 1400,
+    "conversion": 0.00013965,
+    "cost_contact": 0.025,
+    "hours_contact": 0.0667,
+    "hours_once": 15,
+    "hours_client": 34,
+    "price": 1067.61,
+    "stay": 1,
+    "churn": 0.0195,
+    "variable_cost": 273.55,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Email Marketing",
+     "apart": "Практики, у которых в базе есть проверенный адрес почты. Им только пишем, из списка звонков их убираем",
+     "cost_client": 0,
+     "audience": 30076,
+     "contacts_month": 1500,
+     "conversion": 5.62e-05,
+     "cost_contact": 0.05,
+     "hours_contact": 0.01
+    },
+    {
+     "channel": "Search Engine Optimization",
+     "apart": "Врачи и администраторы, которые сами ищут подрядчика в Google. Кто написал с сайта, того убираем из звонков и писем",
+     "cost_client": 0,
+     "audience": 540,
+     "contacts_month": 9,
+     "conversion": 0.00264,
+     "cost_contact": 0,
+     "hours_contact": 0
+    }
+   ],
+   "facts": {
+    "audience": {
+     "claim": "email-share",
+     "grade": 4
+    },
+    "price": {
+     "claim": "bill-price",
+     "grade": 3
+    },
+    "stay": {
+     "claim": "bill-price",
+     "grade": 4
+    },
+    "churn": {
+     "claim": "bill-renewal-all",
+     "grade": 6
+    },
+    "conversion": {
+     "claim": "call-health",
+     "grade": 5
+    },
+    "hours_client": {
+     "claim": "bill-hours",
+     "grade": 4
+    },
+    "cost_contact": {
+     "claim": "call-price",
+     "grade": 4
+    },
+    "hours_contact": {
+     "claim": "call-speed",
+     "grade": 4
+    },
+    "referral": {
+     "claim": "referral-firms",
+     "grade": 5
+    },
+    "back_months": {
+     "claim": "repeat-two-years",
+     "grade": 4
+    },
+    "variable_cost": {
+     "claim": "paypal-fee",
+     "grade": 4
+    },
+    "fixed_cost": {
+     "claim": "rs-contributions",
+     "grade": 4
+    }
+   },
+   "checked": "Клиенты: 113 495 фирм до 20 работников (firms-small), второй счёт 137 612 кабинетов (offices-bls). Цена: около 1250 долларов в месяц, когда страховые платят практике меньше 35 000 (bill-price), берём 1140, на 9% ниже. Часы: 30–40 в неделю на 4–5 практик (bill-hours), это около 34 в месяц на практику, а не 22 из заявки; второй источник: одна сверка выплат 8–12 часов в неделю (reconcile-hours). Каналы: звонки практикам без адреса почты, 83 419, продажа с 0,014% наборов (половина доли call-health из-за call-offshore, потом 4,9% из mail-one); письма практикам с адресом, 30 076, одна продажа на 17 788 (mail-one); поиск, 9 переходов в месяц (site-new). Уход клиентов: 1,95% в месяц, из всех клиентов биллинговой фирмы CareCloud за 2015 год остались 79% (bill-renewal-all). Держится и без поправки, и с поправкой на источники: в 160 часов входят три-четыре практики.",
+   "out": "Уже проверен в плане dentists-us-798d: тот остановлен на этапе рынка как «не доказано», с поправкой на источники нет нужной прибыли в год. Повторный поиск источников это не изменил. Последнее недоказанное число: уход клиентов (churn), оценка 6. Числа и checked строки оставлены, как в том плане до его этапа рынка."
+  },
+  {
+   "title": "Проверка страховки пациентов перед приёмом, поштучно",
+   "source": "потребность процесса",
+   "pattern": "Pay Per Use",
+   "channel": "Sales",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "4,99–8,95 доллара за полную проверку (verify-each), 260–840 в месяц (verify-price)",
+   "income": "Около 50 проверок по 7,85 доллара, 392 в месяц; нужен договор о данных пациентов",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 593,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 70790,
+    "contacts_month": 1400,
+    "conversion": 9.849e-05,
+    "cost_contact": 0.0131,
+    "hours_contact": 0.0697,
+    "hours_once": 8,
+    "hours_client": 20,
+    "price": 367.58,
+    "stay": 1,
+    "churn": 0.04,
+    "variable_cost": 87.28,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Email Marketing",
+     "apart": "Практики, у которых в базе есть проверенный адрес почты. Им только пишем, из списка звонков их убираем",
+     "cost_client": 0,
+     "audience": 28072,
+     "contacts_month": 1500,
+     "conversion": 2.433e-05,
+     "cost_contact": 0.0126,
+     "hours_contact": 0.01
+    },
+    {
+     "channel": "Search Engine Optimization",
+     "apart": "Врачи и администраторы, которые сами ищут подрядчика в Google. Кто написал с сайта, того убираем из звонков и писем",
+     "cost_client": 0,
+     "audience": 540,
+     "contacts_month": 9,
+     "conversion": 0.002639,
+     "cost_contact": 0,
+     "hours_contact": 0.04
+    }
+   ],
+   "checked": "Клиенты: 112 213 фирм до 20 работников, перепись 2023 года (firms-small-2023). Практики с пациентами Medicaid не берём (medicaid-share, medicaid-texas, medicaid-states): списки звонков и писем меньше на 41%. Цена: полная проверка 4,99–8,95 доллара (verify-each), берём 7,85. 50 проверок в месяц с практики это прикидка (untested): замера числа проверок на практику не нашли, искали у продавцов проверки и в опросах. Оплата за место на 31–75 проверок дороже, 660 долларов (verify-price), но это другой способ оплаты, цену не поднимали. Часы: 25 минут на полную проверку (verify-minutes, допущение продавца), это около 20 в месяц; звонок в страховую может ждать 45 минут и дольше (payer-hold). Каналы в more (ключ facts у них проверка не принимает, поэтому источники и оценки здесь): звонки практикам без проверенной почты (list-inboxes, 5), 1,86 набора на практику (call-attempts), одна продажа примерно на 10 150 наборов (calls-clinics, 5; call-offshore; meeting-paid), цена и время набора (call-price, 4; call-speed, 4); письма практикам с почтой, одна продажа примерно на 41 000 адресатов (mail-health, 5; mail-booked; meeting-paid), ящики (mailbox-price, 3); поиск, 9 переходов в месяц (site-new, 4; seo-visit, 5; seo-close-services, 4). Уход 4% в месяц без источника. Не держится: мало прибыли, не хватает своих часов. При уходе 1,95%, как у биллинга CareCloud (bill-renewal-all), держалась бы, но это полный биллинг, а не проверка поштучно. Нужен договор о данных пациентов (baa-billing).",
+   "facts": {
+    "referral": {
+     "claim": "referral-firms",
+     "grade": 5
+    },
+    "back_months": {
+     "claim": "repeat-two-years",
+     "grade": 4
+    },
+    "fixed_cost": {
+     "claim": "rs-contributions",
+     "grade": 4
+    },
+    "launch_cost": {
+     "claim": "list-price",
+     "grade": 5
+    },
+    "audience": {
+     "claim": "list-inboxes",
+     "grade": 5
+    },
+    "conversion": {
+     "claim": "calls-clinics",
+     "grade": 5
+    },
+    "cost_contact": {
+     "claim": "call-price",
+     "grade": 4
+    },
+    "hours_contact": {
+     "claim": "call-speed",
+     "grade": 4
+    },
+    "price": {
+     "claim": "verify-each",
+     "grade": 6
+    },
+    "variable_cost": {
+     "claim": "paypal-fee",
+     "grade": 3
+    },
+    "hours_client": {
+     "claim": "verify-minutes",
+     "grade": 6
+    }
+   }
+  },
+  {
+   "title": "Оформление врача в страховые сети",
+   "source": "потребность процесса",
+   "pattern": "Flat Rate",
+   "channel": "Sales",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "99–300 долларов за заявку, 1500–4000 за набор (cred-price)",
+   "income": "1500 долларов один раз за набор, нижняя цена рынка",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 119982,
+    "contacts_month": 1400,
+    "conversion": 9.849e-05,
+    "cost_contact": 0.0131,
+    "hours_contact": 0.0697,
+    "hours_once": 42,
+    "hours_client": 0,
+    "price_once": 1404.75,
+    "cost_once": 256.34,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Email Marketing",
+     "apart": "Практики, у которых в базе есть проверенный адрес почты. Им только пишем, из списка звонков их убираем",
+     "cost_client": 0,
+     "audience": 47580,
+     "contacts_month": 1500,
+     "conversion": 2.433e-05,
+     "cost_contact": 0.0126,
+     "hours_contact": 0.01
+    },
+    {
+     "channel": "Search Engine Optimization",
+     "apart": "Врачи и администраторы, которые сами ищут подрядчика в Google. Кто написал с сайта, того убираем из звонков и писем",
+     "cost_client": 0,
+     "audience": 540,
+     "contacts_month": 9,
+     "conversion": 0.002639,
+     "cost_contact": 0,
+     "hours_contact": 0.04
+    }
+   ],
+   "checked": "Клиенты: 112 213 фирм до 20 работников, перепись 2023 года (firms-small-2023). Услуга нужна только при новом враче или новой сети; доли таких в год не нашли. Цена: набор 1500–4000 долларов (cred-price), берём нижнюю. Часы: 25–60 на врача и шесть сетей (cred-hours), берём 42. Повторных заказов ноль: замера нет. Каналы в more (ключ facts у них проверка не принимает, поэтому источники и оценки здесь): звонки практикам без проверенной почты (list-inboxes, 5), 1,86 набора на практику (call-attempts), одна продажа примерно на 10 150 наборов (calls-clinics, 5; call-offshore; meeting-paid), цена и время набора (call-price, 4; call-speed, 4); письма практикам с почтой, одна продажа примерно на 41 000 адресатов (mail-health, 5; mail-booked; meeting-paid), ящики (mailbox-price, 3); поиск, 9 переходов в месяц (site-new, 4; seo-visit, 5; seo-close-services, 4). Не держится."
+  },
+  {
+   "title": "Сверка выплат страховых с банком каждую неделю",
+   "source": "потребность процесса",
+   "pattern": "Digitization",
+   "channel": "Email Marketing",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Своему сотруднику: 8–12 часов в неделю у одного врача (reconcile-hours)",
+   "income": "600 долларов в месяц; нужен договор о данных пациентов",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 593,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 28072,
+    "contacts_month": 1500,
+    "conversion": 2.433e-05,
+    "cost_contact": 0.0126,
+    "hours_contact": 0.01,
+    "hours_once": 12,
+    "hours_client": 40,
+    "price": 561.9,
+    "stay": 1,
+    "churn": 0.04,
+    "variable_cost": 132.71,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   }
+  },
+  {
+   "title": "Разбор старых неоплаченных счетов страховым за долю",
+   "source": "потребность процесса",
+   "pattern": "Revenue Sharing",
+   "channel": "Email Marketing",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Биллинговой фирме за долю от собранного",
+   "income": "Доля 15%, около 900 долларов с практики один раз; нужен договор о данных пациентов",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 593,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 28072,
+    "contacts_month": 1500,
+    "conversion": 2.433e-05,
+    "cost_contact": 0.0126,
+    "hours_contact": 0.01,
+    "hours_once": 30,
+    "hours_client": 0,
+    "price_once": 842.85,
+    "cost_once": 153.91,
+    "referral": 0.41,
+    "repeat": 0.58,
+    "back_months": 24
+   }
+  },
+  {
+   "title": "Доступность сайта по правилу для получателей денег HHS",
+   "source": "перемена в отрасли",
+   "pattern": "Solution Provider",
+   "channel": "Email Marketing",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Подрядчику или никому; срок для практик до 15 человек: 10 мая 2028 года (web-rule)",
+   "income": "900 долларов один раз и 60 в месяц за проверку",
+   "numbers": {
+    "customers": 45000,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 19081,
+    "contacts_month": 1500,
+    "conversion": 2.433e-05,
+    "cost_contact": 0.0126,
+    "hours_contact": 0.01,
+    "hours_once": 16,
+    "hours_client": 1,
+    "price_once": 842.85,
+    "cost_once": 153.91,
+    "price": 56.19,
+    "stay": 0.3,
+    "churn": 0.071,
+    "variable_cost": 18.52,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   }
+  },
+  {
+   "title": "Выход из страховой сети под ключ: письма пациентам, цены, страницы",
+   "source": "перемена в отрасли",
+   "pattern": "Direct Selling",
+   "channel": "Sales",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Консультанту; из каких-то сетей собирались выйти больше трети врачей (network-plan)",
+   "income": "1800 долларов один раз",
+   "numbers": {
+    "customers": 39700,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 42449,
+    "contacts_month": 1400,
+    "conversion": 9.849e-05,
+    "cost_contact": 0.0131,
+    "hours_contact": 0.0697,
+    "hours_once": 30,
+    "hours_client": 0,
+    "price_once": 1685.7,
+    "cost_once": 307.56,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   }
+  },
+  {
+   "title": "Ведение книг для стоматологов",
+   "source": "перемена в отрасли",
+   "pattern": "Layer Player",
+   "channel": "Sales",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "От 400 долларов в месяц (books-dental)",
+   "income": "370 долларов в месяц",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 119982,
+    "contacts_month": 1400,
+    "conversion": 9.849e-05,
+    "cost_contact": 0.0131,
+    "hours_contact": 0.0697,
+    "hours_once": 12,
+    "hours_client": 10,
+    "price": 346.5,
+    "stay": 1,
+    "churn": 0.04,
+    "variable_cost": 93.44,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   },
+   "out": "Уже есть в планах: us-books-online-7d52 описывает ведение книг онлайн для малых фирм США, стоматолог такой же клиент. Там же осталось не подтверждено, что у основателя есть опыт американского учёта."
+  },
+  {
+   "title": "Общая закупка расходников для независимых практик против цен сетей",
+   "source": "перемена в отрасли",
+   "pattern": "Orchestrator",
+   "channel": "Email Marketing",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Каждый поставщику сам, по цене для одного",
+   "income": "99 долларов в месяц за сравнение цен и общий заказ; товар не храним",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 47580,
+    "contacts_month": 1500,
+    "conversion": 2.433e-05,
+    "cost_contact": 0.0126,
+    "hours_contact": 0.01,
+    "hours_once": 6,
+    "hours_client": 4,
+    "price": 92.71,
+    "stay": 1,
+    "churn": 0.071,
+    "variable_cost": 17.18,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   }
+  },
+  {
+   "title": "Папка по HIPAA и анализ рисков для малой практики",
+   "source": "перемена в отрасли",
+   "pattern": "License",
+   "channel": "Search Engine Optimization",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "1500–6000 долларов специалисту (hipaa-price), готовый набор 560 (hipaa-kit), программа HHS даром",
+   "income": "450 долларов в год за набор и обновления",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 300,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 540,
+    "contacts_month": 9,
+    "conversion": 0.002639,
+    "cost_contact": 0,
+    "hours_contact": 0.04,
+    "hours_once": 2,
+    "hours_client": 0.3,
+    "price": 35.12,
+    "stay": 1,
+    "churn": 0.04,
+    "variable_cost": 7.68,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   }
+  },
+  {
+   "title": "Наём гигиенистов: страница вакансий, объявления и отбор откликов",
+   "source": "демография",
+   "pattern": "Subscription",
+   "channel": "Sales",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Площадкам вакансий; нанять гигиениста трудно 91% тех, кто ищет (hygienist-hard)",
+   "income": "299 долларов в месяц, пока ищут",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 119982,
+    "contacts_month": 1400,
+    "conversion": 9.849e-05,
+    "cost_contact": 0.0131,
+    "hours_contact": 0.0697,
+    "hours_once": 8,
+    "hours_client": 6,
+    "price": 280.01,
+    "stay": 1,
+    "churn": 0.25,
+    "variable_cost": 91.32,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   }
+  },
+  {
+   "title": "Испанская версия сайта и карточки практики",
+   "source": "демография",
+   "pattern": "Add-on",
+   "channel": "Email Marketing",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Переводчику один раз или никому",
+   "income": "600 долларов один раз и 40 в месяц за правки",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 47580,
+    "contacts_month": 1500,
+    "conversion": 2.433e-05,
+    "cost_contact": 0.0126,
+    "hours_contact": 0.01,
+    "hours_once": 12,
+    "hours_client": 0.5,
+    "price_once": 561.9,
+    "cost_once": 102.71,
+    "price": 37.46,
+    "stay": 0.4,
+    "churn": 0.071,
+    "variable_cost": 7.11,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   }
+  },
+  {
+   "title": "Открытие новой практики: сайт, карточка, страховые сети в одном заказе",
+   "source": "демография",
+   "pattern": "Integrator",
+   "channel": "Business Development",
+   "client": "Врач, который открывает свою первую частную практику в США",
+   "pays_now": "Трём разным подрядчикам: сайт 3299 долларов (start-site), страховые сети 1500–4000 (cred-price)",
+   "income": "3500 долларов один раз",
+   "numbers": {
+    "customers": 3360,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "audience": 60,
+    "contacts_month": 1,
+    "conversion": 0.2228,
+    "cost_contact": 0,
+    "hours_contact": 4,
+    "hours_once": 60,
+    "hours_client": 0,
+    "price_once": 3277.75,
+    "cost_once": 597.76,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Sales",
+     "apart": "Новые практики из платного списка, где есть телефон, но нет адреса почты. Кого познакомил партнёр, тех убираем",
+     "cost_client": 0,
+     "audience": 17963,
+     "contacts_month": 299,
+     "conversion": 9.849e-05,
+     "cost_contact": 0.0131,
+     "hours_contact": 0.0697
+    },
+    {
+     "channel": "Email Marketing",
+     "apart": "Новые практики из того же списка с адресом почты. Им только пишем",
+     "cost_client": 0,
+     "audience": 7123,
+     "contacts_month": 119,
+     "conversion": 2.433e-05,
+     "cost_contact": 0.0126,
+     "hours_contact": 0.01
+    }
+   ],
+   "checked": "Клиенты: около 280 новых практик в месяц (opened-new), это 3360 в год (opened-new-year); считает продавец списков по регистрациям. Берём один год, это осторожно: за пять лет их впятеро больше. Второй счёт: в 2023 году открылось 8227 стоматологических точек всех фирм, вместе с новыми адресами старых (census-dental-openings). Цена: 3299 долларов за сайт с карточкой (start-site) и 1500 за набор страховых сетей (cred-price), вместе 4799; берём 3500, готового пакета с ценой не нашли. Часы: 60 на заказ, из них 42 на страховые сети (cred-hours). Каналы: знакомство через партнёра, один разговор в месяц, платят 22,28% (referral-close); партнёра пока нет, число разговоров не измерено. Звонки и письма новым практикам: в месяц не больше, чем их открывается, доли те же, что в других идеях. Источники и оценки этих каналов (ключ facts в more проверка не принимает): число открытий (opened-new, 5), звонки (calls-clinics, 5; call-price, 4; call-speed, 4), письма (mail-health, 5; mailbox-price, 3). В бесплатном списке новых практик видны название, штат и специальность, поэтому в запуск заложена цена списка с контактами (list-price). Не держится: мало прибыли. С ценой 4799 без поправки держалась бы (прибыль около 13 800), с полутора разговорами партнёра в месяц тоже (прибыль около 13 700).",
+   "facts": {
+    "conversion": {
+     "claim": "referral-close",
+     "grade": 5
+    },
+    "price_once": {
+     "claim": "start-site",
+     "grade": 5
+    },
+    "cost_once": {
+     "claim": "paypal-fee",
+     "grade": 3
+    },
+    "hours_once": {
+     "claim": "cred-hours",
+     "grade": 5
+    },
+    "referral": {
+     "claim": "referral-firms",
+     "grade": 5
+    },
+    "back_months": {
+     "claim": "repeat-two-years",
+     "grade": 4
+    },
+    "fixed_cost": {
+     "claim": "rs-contributions",
+     "grade": 4
+    },
+    "launch_cost": {
+     "claim": "list-price",
+     "grade": 5
+    }
+   }
+  },
+  {
+   "title": "Показатели и сайт практики перед продажей, когда врач уходит на пенсию",
+   "source": "демография",
+   "pattern": "Flat Rate",
+   "channel": "Email Marketing",
+   "client": "Частная практика до 20 работников, владелец уходит на пенсию",
+   "pays_now": "Брокеру доля от сделки",
+   "income": "1500 долларов один раз; сделку не ведём, это дело брокера",
+   "numbers": {
+    "customers": 5000,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 2120,
+    "contacts_month": 1500,
+    "conversion": 2.433e-05,
+    "cost_contact": 0.0126,
+    "hours_contact": 0.01,
+    "hours_once": 25,
+    "hours_client": 0,
+    "price_once": 1404.75,
+    "cost_once": 256.34,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   }
+  },
+  {
+   "title": "Страницы по имплантам и протезам для пожилых пациентов",
+   "source": "демография",
+   "pattern": "Long Tail",
+   "channel": "Search Engine Optimization",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Агентству от 199 долларов в месяц за статьи (blog-price)",
+   "income": "199 долларов в месяц за четыре страницы",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 300,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 540,
+    "contacts_month": 9,
+    "conversion": 0.002639,
+    "cost_contact": 0,
+    "hours_contact": 0.04,
+    "hours_once": 4,
+    "hours_client": 5,
+    "price": 186.36,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 34.25,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   }
+  },
+  {
+   "title": "Список гигиенистов на замену по одному округу",
+   "source": "демография",
+   "pattern": "Two-sided Market",
+   "channel": "Community Building",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Кадровой площадке за смену",
+   "income": "15 долларов за найденную смену, около 4 в месяц с практики",
+   "numbers": {
+    "customers": 2000,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 300,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 540,
+    "contacts_month": 9,
+    "conversion": 0.00264,
+    "cost_contact": 0,
+    "hours_contact": 0,
+    "hours_once": 2,
+    "hours_client": 1,
+    "price": 56.19,
+    "stay": 1,
+    "churn": 0.071,
+    "variable_cost": 10.52,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   }
+  },
+  {
+   "title": "Видимость практики в ответах ИИ: замер и правки",
+   "source": "перемена восприятия",
+   "pattern": "Subscription",
+   "channel": "Sales",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Агентству вместе с SEO от 800 долларов в месяц (seo-price)",
+   "income": "299 долларов в месяц",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 119982,
+    "contacts_month": 1400,
+    "conversion": 9.849e-05,
+    "cost_contact": 0.0131,
+    "hours_contact": 0.0697,
+    "hours_once": 6,
+    "hours_client": 5,
+    "price": 280.01,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 86.32,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   }
+  },
+  {
+   "title": "Ответы на отзывы, в которых нет сведений о пациенте",
+   "source": "перемена восприятия",
+   "pattern": "Pay Per Use",
+   "channel": "Email Marketing",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Агентству от 299 долларов в месяц за отзывы (review-price)",
+   "income": "4 доллара за ответ, около 20 в месяц",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 47580,
+    "contacts_month": 1500,
+    "conversion": 2.433e-05,
+    "cost_contact": 0.0126,
+    "hours_contact": 0.01,
+    "hours_once": 2,
+    "hours_client": 1.5,
+    "price": 74.92,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 13.94,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   }
+  },
+  {
+   "title": "Курс для администратора: вести карточку Google без агентства",
+   "source": "перемена восприятия",
+   "pattern": "Self-service",
+   "channel": "Search Engine Optimization",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Никому: маркетинг ведёт администратор в 59% практик (front-desk)",
+   "income": "149 долларов один раз",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 300,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 540,
+    "contacts_month": 9,
+    "conversion": 0.002639,
+    "cost_contact": 0,
+    "hours_contact": 0.04,
+    "hours_once": 0.5,
+    "hours_client": 0,
+    "price_once": 139.54,
+    "cost_once": 25.72
+   }
+  },
+  {
+   "title": "Открытые цены на сайте и расчёт стоимости лечения",
+   "source": "перемена восприятия",
+   "pattern": "Experience Selling",
+   "channel": "Sales",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Агентству от 499 долларов в месяц за проверку страховки на сайте (checker-price)",
+   "income": "900 долларов один раз и 60 в месяц",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 119982,
+    "contacts_month": 1400,
+    "conversion": 9.849e-05,
+    "cost_contact": 0.0131,
+    "hours_contact": 0.0697,
+    "hours_once": 20,
+    "hours_client": 1,
+    "price_once": 842.85,
+    "cost_once": 153.91,
+    "price": 56.19,
+    "stay": 0.4,
+    "churn": 0.071,
+    "variable_cost": 18.52,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   }
+  },
+  {
+   "title": "Письма пациентам об остатке страхового лимита до конца года",
+   "source": "перемена восприятия",
+   "pattern": "Cross Selling",
+   "channel": "Email Marketing",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Программе рассылок или никому",
+   "income": "700 долларов раз в год; нужен договор о данных пациентов",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 593,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 28072,
+    "contacts_month": 1500,
+    "conversion": 2.433e-05,
+    "cost_contact": 0.0126,
+    "hours_contact": 0.01,
+    "hours_once": 8,
+    "hours_client": 0.8,
+    "price": 54.63,
+    "stay": 1,
+    "churn": 0.04,
+    "variable_cost": 10.24,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   }
+  },
+  {
+   "title": "Агенты готовят обжалования отказов страховых, администратор отправляет",
+   "source": "новое знание",
+   "pattern": "License",
+   "channel": "Email Marketing",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Биллинговой фирме вместе со всем биллингом",
+   "income": "199 долларов в месяц; нужен договор о данных пациентов",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 593,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 28072,
+    "contacts_month": 1500,
+    "conversion": 2.433e-05,
+    "cost_contact": 0.0126,
+    "hours_contact": 0.01,
+    "hours_once": 8,
+    "hours_client": 4,
+    "price": 186.36,
+    "stay": 1,
+    "churn": 0.071,
+    "variable_cost": 64.25,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   }
+  },
+  {
+   "title": "Карта спроса по районам: где открыть вторую практику",
+   "source": "новое знание",
+   "pattern": "Leverage Customer Data",
+   "channel": "Search Engine Optimization",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Консультанту или никому",
+   "income": "500 долларов один раз",
+   "numbers": {
+    "customers": 5000,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 300,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 540,
+    "contacts_month": 9,
+    "conversion": 0.002639,
+    "cost_contact": 0,
+    "hours_contact": 0.04,
+    "hours_once": 10,
+    "hours_client": 0,
+    "price_once": 468.25,
+    "cost_once": 85.63,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   }
+  },
+  {
+   "title": "Место в картах по сетке улиц: замер даром, правки за деньги",
+   "source": "новое знание",
+   "pattern": "Freemium",
+   "channel": "Search Engine Optimization",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Программе замера от 31 доллара в месяц (tool-price)",
+   "income": "49 долларов в месяц",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 300,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 540,
+    "contacts_month": 9,
+    "conversion": 0.002639,
+    "cost_contact": 0,
+    "hours_contact": 0.04,
+    "hours_once": 0.5,
+    "hours_client": 0.3,
+    "price": 45.89,
+    "stay": 1,
+    "churn": 0.071,
+    "variable_cost": 23.64
+   }
+  },
+  {
+   "title": "Разбор записей звонков: почему пациент не записался",
+   "source": "новое знание",
+   "pattern": "Pay Per Use",
+   "channel": "Email Marketing",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Программе разбора звонков",
+   "income": "2 доллара за звонок, около 100 в месяц; нужен договор о данных пациентов",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 593,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 28072,
+    "contacts_month": 1500,
+    "conversion": 2.433e-05,
+    "cost_contact": 0.0126,
+    "hours_contact": 0.01,
+    "hours_once": 6,
+    "hours_client": 4,
+    "price": 187.3,
+    "stay": 1,
+    "churn": 0.071,
+    "variable_cost": 54.43,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   }
+  },
+  {
+   "title": "Сайт практики за неделю: собирают агенты, проверяет человек",
+   "source": "новое знание",
+   "pattern": "Mass Customization",
+   "channel": "Sales",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Агентству от 8900 долларов за сайт (site-price)",
+   "income": "1500 долларов один раз и 60 в месяц",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 955,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "cost_client": 0,
+    "audience": 119982,
+    "contacts_month": 1400,
+    "conversion": 9.849e-05,
+    "cost_contact": 0.0131,
+    "hours_contact": 0.0697,
+    "hours_once": 25,
+    "hours_client": 1,
+    "price_once": 1404.75,
+    "cost_once": 256.34,
+    "price": 56.19,
+    "stay": 0.6,
+    "churn": 0.071,
+    "variable_cost": 18.52,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   }
+  },
+  {
+   "title": "Помощник администратора на файлах практики, без карт пациентов",
+   "source": "новое знание",
+   "pattern": "Razor And Blade",
+   "channel": "Existing Platforms",
+   "client": "Частная стоматологическая практика в США, до 20 работников; решает владелец-врач",
+   "pays_now": "Программам для администратора",
+   "income": "400 долларов за настройку и 40 в месяц",
+   "numbers": {
+    "customers": 112213,
+    "hours_team": 160,
+    "fixed_cost": 480,
+    "launch_cost": 300,
+    "launch_monthly": 126,
+    "launch_months": 1,
+    "ramp_months": 3,
+    "audience": 1200,
+    "contacts_month": 20,
+    "conversion": 0.0118,
+    "cost_contact": 1.97,
+    "hours_contact": 0.5,
+    "hours_once": 12,
+    "hours_client": 1,
+    "price_once": 374.6,
+    "cost_once": 68.56,
+    "price": 37.46,
+    "stay": 0.4,
+    "churn": 0.071,
+    "variable_cost": 22.11,
+    "referral": 0.41,
+    "repeat": 0,
+    "back_months": 24
+   }
+  }
+ ]
+}
