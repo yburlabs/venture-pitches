@@ -53,21 +53,13 @@
  },
  {
   "id": "foreign-winners",
-  "text": "Из 21 разного победителя в новых программах и сайтах иностранный один.",
-  "quote": "\"@odata.count\":1",
-  "url": "https://open.ejn.gov.ba/Suppliers?$filter=Id%20in%20(49540,50052,50178,50443,50872,51245,51541,51783,56005,56440,63314,64629,66574,70200,70458,72468,73038,73122,73731,74067,74073)%20and%20IsForeign%20eq%20true&$count=true&$top=0",
+  "text": "Из 21 разного победителя в новых программах и сайтах иностранный один, из Сербии (институт из Белграда, поставщик 56005).",
+  "quote": "\"@odata.count\":1,\"value\":[{\"Id\":56005,\"CountryEnglishName\":\"Serbia\"}",
+  "url": "https://open.ejn.gov.ba/Suppliers?$filter=Id%20in%20(49540,50052,50178,50443,50872,51245,51541,51783,56005,56440,63314,64629,66574,70200,70458,72468,73038,73122,73731,74067,74073)%20and%20IsForeign%20eq%20true&$count=true&$select=Id,CountryEnglishName",
   "publisher": "Агентство по публичным закупкам БиГ, открытые данные",
   "published": "2026-12",
   "value": 1,
   "grade": 1
- },
- {
-  "id": "foreign-country",
-  "text": "Этот один иностранный победитель из Сербии (институт из Белграда, поставщик 56005).",
-  "quote": "\"CountryEnglishName\":\"Serbia\"",
-  "url": "https://open.ejn.gov.ba/Suppliers?$filter=Id%20eq%2056005&$select=Id,CountryEnglishName",
-  "publisher": "Агентство по публичным закупкам БиГ, открытые данные",
-  "published": "2026-12"
  },
  {
   "id": "refs-econ",
