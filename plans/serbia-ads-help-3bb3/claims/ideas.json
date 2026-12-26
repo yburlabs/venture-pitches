@@ -1,0 +1,817 @@
+[
+ {
+  "id": "rs-contributions",
+  "text": "Взносы и налог предпринимателя с наименьшей личной зарплаты в 2027 году: 22 019 динаров в месяц. Источник зовёт всю сумму взносами, но в неё входят 1980 динаров налога.",
+  "quote": "Ukupan iznos doprinosa obračunatih na bruto zaradu iznosi 22.019,09 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 22019.09,
+  "grade": 2
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "hosting-price",
+  "text": "Малый сервер: от 4 долларов в месяц.",
+  "quote": "Droplets Starting at $4 /month",
+  "url": "https://www.digitalocean.com/pricing",
+  "publisher": "DigitalOcean",
+  "published": "2026-12",
+  "value": 4,
+  "grade": 2
+ },
+ {
+  "id": "rs-bank",
+  "text": "Счёт предпринимателя в банке: 250 динаров в месяц.",
+  "quote": "Mesečna naknada 250 RSD",
+  "value": 250,
+  "url": "https://www.yettelbank.rs/wp-content/uploads/2026/10/Tarifnik-za-pravna-lica-i-preduzetnike-1.10.2026.pdf",
+  "publisher": "Yettel Bank",
+  "published": "2026-10",
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "rate-usd",
+  "text": "Курс на 23.12.2026: 1 доллар это 110,3209 динара.",
+  "quote": "USD 840 САД 1 110,3209",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 110.3209,
+  "grade": 1
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "no-lump-tax",
+  "text": "Кто занят рекламой, не может платить твёрдый налог: нужны учёт и бухгалтер.",
+  "quote": "koji obavlja delatnost iz oblasti reklamiranja i istraživanja tržišta",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "vat-foreign",
+  "text": "На услуги из-за границы, включая рекламу Google, начисляют НДС 20% и тот, кто не в системе НДС.",
+  "quote": "obračunaš PDV po opštoj stopi (20% za većinu usluga)",
+  "url": "https://fakturko.io/blog/pdv-na-inostrane-usluge-kad-placate-i-kako-to-knjizite",
+  "publisher": "Fakturko",
+  "published": "2026-07",
+  "value": 0.2,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "pay-ips",
+  "text": "Мгновенные платежи Народного банка Сербии: оплата в динарах по счёту и на месте у продавца.",
+  "quote": "инфраструктура IPS НБС система омогућава реализацију инстант плаћања на продајном месту трговца, као и услугу преузимања података о рачуну односно фактури",
+  "url": "https://www.nbs.rs/sr_RS/ciljevi-i-funkcije/platni-sistem/nbs-operator/ips-nbs/",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12"
+ },
+ {
+  "id": "paypal-rs",
+  "text": "PayPal по своей документации работает в Сербии: получать и выводить деньги можно.",
+  "quote": "Serbia Send, receive, and withdraw RS",
+  "url": "https://developer.paypal.com/docs/payouts/standard/reference/country-feature/",
+  "publisher": "PayPal",
+  "published": "2026-12"
+ },
+ {
+  "id": "access-editor",
+  "text": "Рекламные аккаунты и Meta Business оформляют на фирму клиента, агентству дают доступ.",
+  "quote": "Google Ads, Meta Business i Analytics moraju glasiti na vašu firmu, a agencija da ima pristup",
+  "url": "https://www.fidelisaveda.com/usluge/digitalni-marketing",
+  "publisher": "Fidelisa Veda",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-visit",
+  "text": "Статья 63 закона о рекламе: согласие заранее не нужно, если предложение делают предпринимателю по его делу.",
+  "quote": "ne odnosi se na oglašavanje prema licima koja obavljaju profesionalnu ili poslovnu delatnost, u vezi sa tom delatnošću",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_oglasavanju.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "rs-call-consent",
+  "text": "Сербия, статья 148 закона об электронных связях: звонить ради прямой рекламы можно только с предварительного согласия.",
+  "quote": "radi neposrednog oglašavanja, dopušteno je samo uz prethodni pristanak krajnjeg korisnika",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-elektronskim-komunikacijama.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "churn-small",
+  "text": "Малые клиенты агентств: за месяц остаётся 87,9%, уходит 12,1%.",
+  "quote": "Small Business (Under $10M) 87.9% 21.3% 8.3 months",
+  "url": "https://firstpagesage.com/seo-blog/average-customer-retention-rate-for-marketing-agencies/",
+  "publisher": "First Page Sage",
+  "published": "2026-10",
+  "value": 0.879,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "partner-active",
+  "text": "Из партнёров по рекомендациям хотя бы одну заявку приносят 30–50%.",
+  "quote": "Referral partners 30%–50% Lower friction to first activity (submitting a lead vs. closing a deal)",
+  "url": "https://www.unifyr.com/atlas/activation-rate",
+  "publisher": "Unifyr",
+  "published": "2026-12",
+  "value": 0.3,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "partner-active-acc",
+  "text": "Партнёры-бухгалтеры у программ учёта: клиентов правда приводят 12–22%. Как считали, не сказано.",
+  "quote": "Average referral rate: 12-22% of accountant partners actively refer clients",
+  "url": "https://growsurf.com/examples/accounting-software-referral-programs/",
+  "publisher": "GrowSurf",
+  "published": "2026-01",
+  "value": 0.12,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "visit-sale",
+  "text": "Одна продажа на 80–125 визитов без приглашения. Оценка одного практика для договоров об уходе за территорией, США, 2000 год. Как считали, не сказано.",
+  "quote": "It takes 80 to 125 cold property visits to result in one",
+  "url": "https://archive.lib.msu.edu/tic/wetrt/page/2000nov31-40.pdf",
+  "publisher": "Landscape Management, архив MSU",
+  "published": "2000-11",
+  "value": 80,
+  "grade": 6
+ },
+ {
+  "id": "visits-day",
+  "text": "Выездной продавец в среднем делает 5,1 визита в день; данные программы за январь–июль 2025 года.",
+  "quote": "The average outside sales rep makes 5.1 visits per day",
+  "url": "https://repmove.app/what-is-outside-sales/",
+  "publisher": "RepMove",
+  "published": "2025-08",
+  "value": 5.1,
+  "grade": 4
+ },
+ {
+  "id": "site-new",
+  "text": "У сайта с весом ссылок 0–10 из 100 медиана 9 переходов в месяц (165 663 сайта).",
+  "quote": "0-10 9 225 165,663",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "archive_url": "https://web.archive.org/web/20260811140852/https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 9,
+  "grade": 4
+ },
+ {
+  "id": "google-visit",
+  "text": "Из посетителей из поиска Google заявку оставляют 1,9% (сайты 221 клиента агентства, 12 отраслей). Заявка здесь это контакт, который маркетинг признал подходящим.",
+  "quote": "Google organic 1.9% 13.6% 2.6 1.0x 3m 20s",
+  "url": "https://firstpagesage.com/seo-blog/conversion-rate-benchmarks/",
+  "publisher": "First Page Sage",
+  "published": "2026-11",
+  "value": 0.019,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "referral-firms",
+  "text": "41% новых клиентов консалтинговых фирм приходят по рекомендации. Фирмы уже работают, опрос конца 2021 года.",
+  "quote": "Referrals are by far the most effective way to pick up new clients, with 41% of new clients coming from referrals",
+  "value": 0.41,
+  "scale": 0.01,
+  "url": "https://www.consultancygrowthnetwork.com/the-results-of-the-consultancy-benchpress-survey-2022/",
+  "publisher": "Consultancy Growth Network",
+  "published": "2022-01",
+  "grade": 5
+ },
+ {
+  "id": "back-two-years",
+  "text": "За два года 42% клиентов малых фирм получили один счёт, остальные больше. 24 месяца взяты отсюда.",
+  "quote": "About 42% of clients are billed exactly once in two years",
+  "url": "https://www.billbooks.com/blog/good-at-the-work-no-clients/",
+  "publisher": "Billbooks",
+  "published": "2026-12",
+  "value": 0.42,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "white-margin",
+  "text": "Работа под чужой маркой: партнёр оставляет себе 30–60% цены клиента.",
+  "quote": "White-label and wholesale deals typically leave the reselling MSP 30-60% margin on the end-client price",
+  "value": 0.3,
+  "scale": 0.01,
+  "url": "https://elinkages.com/partner-ecosystem-guide",
+  "publisher": "eLinkages",
+  "published": "2026-03",
+  "grade": 5
+ },
+ {
+  "id": "no-site",
+  "text": "Сайта нет у 43% опрошенных микрофирм (2021).",
+  "quote": "Čak 43% anketiranih mikro preduzeća nema sajt",
+  "url": "https://www.nedeljnik.rs/da-li-je-internet-sansa-malih-i-mikro-preduzeca/",
+  "publisher": "Nedeljnik",
+  "published": "2021-04",
+  "value": 0.43,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "no-marketer",
+  "text": "У 57,5% малых и средних фирм нет работника только для маркетинга; опрос 87 фирм Сербии, осень 2020.",
+  "quote": "57,5% anketiranih MSP nema zaposlenog koji se bavi samo marketingom",
+  "url": "https://scindeks-clanci.ceon.rs/data/pdf/1820-3159/2022/1820-31592202001R.pdf",
+  "publisher": "Megatrend revija",
+  "published": "2022-03",
+  "value": 0.575,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "report-time",
+  "text": "46% агентств делают отчёт клиенту быстрее 30 минут, 73% за час.",
+  "quote": "46% create reports in under 30 minutes 73% finish in under an hour",
+  "url": "https://agencyanalytics.com/agency-benchmarks-2026",
+  "publisher": "AgencyAnalytics",
+  "published": "2026-06",
+  "value": 73,
+  "grade": 4
+ },
+ {
+  "id": "ads-close",
+  "text": "Агентства маркетинга: из заявок с рекламы в поиске клиентами становятся 4,49% (рекомендации 21,79%, поиск 10,21%, реклама в Meta 1,51%, холодные звонки 1,21%).",
+  "quote": "Marketing agencies 21.79% 10.21% 4.49% 1.51% 1.21%",
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.0449,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "seo-close",
+  "text": "Агентства маркетинга: из заявок из обычного поиска клиентами становятся 10,21%.",
+  "quote": "Marketing agencies 21.79% 10.21% 4.49% 1.51% 1.21%",
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.1021,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "referral-close",
+  "text": "Агентства маркетинга: из заявок по рекомендации клиентами становятся 21,79%.",
+  "quote": "Marketing agencies 21.79% 10.21% 4.49% 1.51% 1.21%",
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.2179,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "meta-close",
+  "text": "Агентства маркетинга: из заявок с рекламы в Meta клиентами становятся 1,51%.",
+  "quote": "Marketing agencies 21.79% 10.21% 4.49% 1.51% 1.21%",
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.0151,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "meta-qualified",
+  "text": "Реклама в Meta, все отрасли: отобранными становятся 18,93% заявок, из отобранных платят 11,93%, из всех 2,25%. Отдельно для агентств есть только доля от всех, 1,51%.",
+  "quote": "Paid social (Meta) 18.93% 11.93% 2.25%",
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.1893,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "agency-ads",
+  "text": "Платная реклама дала клиента только 4% агентств, хотя пробовали её 47%.",
+  "quote": "Paid ads brought in a client at 4% of agencies, though 47% have tried them.",
+  "url": "https://hausadvisors.com/blog/agency-lead-generation-benchmarks",
+  "publisher": "Haus Advisors",
+  "published": "2026-12",
+  "value": 0.04,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "churn-ppc",
+  "text": "Клиенты агентств по платной рекламе: в месяц уходит 8,22%, в среднем остаются 12,1 месяца. Размер клиентов не выделен.",
+  "quote": "Paid Advertising (PPC) 8.22% 64.3% 12.1 months",
+  "url": "https://focus-digital.co/average-marketing-agency-churn/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.0822,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "both-social",
+  "text": "Малые фирмы, почти все из США и Канады: рекламу в соцсетях дают 67%.",
+  "quote": "The three most-used marketing channels this year are social media ads (67%)",
+  "url": "https://localiq.com/blog/small-business-marketing-trends-report-2027/",
+  "publisher": "LocaliQ",
+  "published": "2026-12",
+  "value": 0.67,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "both-search",
+  "text": "Те же фирмы: рекламу в поиске дают 49%.",
+  "quote": "from 45% in 2025 to 49% this year",
+  "url": "https://localiq.com/blog/small-business-marketing-trends-report-2027/",
+  "publisher": "LocaliQ",
+  "published": "2026-12",
+  "value": 0.49,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "budget-small",
+  "text": "Фирмы меньше 10 человек, почти все из США и Канады: почти у 60% на весь маркетинг меньше 1000 долларов в месяц.",
+  "quote": "nearly 60% of businesses with fewer than 10 employees have a marketing budget under $1,000 a month",
+  "url": "https://localiq.com/blog/small-business-marketing-trends-report-2027/",
+  "publisher": "LocaliQ",
+  "published": "2026-12",
+  "value": 0.6,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "price-low",
+  "text": "Цена ведения Google: 12 000 динаров в месяц, Facebook и Instagram ещё 12 000. Нижняя из найденных цен полного ведения.",
+  "quote": "Vođenje Google Ads kampanje košta 12.000 din mesečno, a vođenje Facebook i Instagram oglasa isto 12.000 din mesečno.",
+  "url": "https://prowebdizajn.com/digitalni-marketing/",
+  "publisher": "Pro Web Dizajn",
+  "published": "2026-12",
+  "value": 12000,
+  "grade": 2
+ },
+ {
+  "id": "price-basic",
+  "text": "Облегчённое ведение: 2 400 динаров в месяц за площадку, около 20 евро. Одна проверка бюджета и показов в месяц и короткий отчёт.",
+  "quote": "Osnovno vođenje (2.400 RSD mesečno): mesečna provera i korekcija budžeta i ciljanja i kratak izveštaj.",
+  "url": "https://webup.rs/oglasavanje/",
+  "publisher": "WebUp",
+  "published": "2026-12",
+  "value": 2400,
+  "grade": 2
+ },
+ {
+  "id": "budget-low",
+  "text": "Та же фирма советует начинать с 23 000 динаров на показы в месяц, это около 195 евро.",
+  "quote": "Za početak od 23.000 din mesečno.",
+  "url": "https://prowebdizajn.com/digitalni-marketing/",
+  "publisher": "Pro Web Dizajn",
+  "published": "2026-12",
+  "value": 23000,
+  "grade": 2
+ },
+ {
+  "id": "budget-webup",
+  "text": "Исполнитель советует от 17 700 динаров в месяц на показы за площадку, около 150 евро.",
+  "quote": "17.700 RSD mesečno po platformi",
+  "url": "https://webup.rs/oglasavanje/",
+  "publisher": "WebUp",
+  "published": "2026-12",
+  "value": 17700,
+  "grade": 2
+ },
+ {
+  "id": "price-hundred",
+  "text": "Прайс рекламы: ведение Google от 100 евро в месяц, дороже 200 и 300.",
+  "quote": "Google Ads START 100 € BUSINESS 200 € PREMIUM 300 €",
+  "url": "https://www.reklamasajta.com/cenovnik-oglasavanja/",
+  "publisher": "Reklama Sajta",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "price-webdoktor",
+  "text": "Цена ведения Google: от 150 евро в месяц.",
+  "quote": "Naša naknada za upravljanje Google Ads kampanjom kreće se od 150€ mesečno.",
+  "url": "https://webdoktor.rs/digitalni-marketing.html",
+  "publisher": "Webdoktor",
+  "published": "2026-12",
+  "value": 150,
+  "grade": 2
+ },
+ {
+  "id": "price-naglasu",
+  "text": "Ведение Google от 299 евро в месяц, Facebook и Instagram ещё 99.",
+  "quote": "Vođenje Google oglasa, od 299 € mesečno Facebook i Instagram, još 99 € mesečno, kad ima smisla",
+  "url": "https://naglasu.rs/usluge/oglasi",
+  "publisher": "Naglasu",
+  "published": "2026-12",
+  "value": 299,
+  "grade": 2
+ },
+ {
+  "id": "budget-naglasu",
+  "text": "Показы: не меньше 200 евро в месяц.",
+  "quote": "najmanje 200 € mesečno",
+  "url": "https://naglasu.rs/usluge/oglasi",
+  "publisher": "Naglasu",
+  "published": "2026-12",
+  "value": 200,
+  "grade": 2
+ },
+ {
+  "id": "price-both",
+  "text": "Активное ведение: одна площадка 22 400 динаров в месяц, обе 37 700.",
+  "quote": "Aktivno vođenje: jedna platforma 22.400 RSD , obe 37.700 RSD mesečno",
+  "url": "https://webup.rs/oglasavanje/",
+  "publisher": "WebUp",
+  "published": "2026-12",
+  "value": 37700,
+  "grade": 2
+ },
+ {
+  "id": "price-page",
+  "text": "Страница для рекламы: 14 200 динаров один раз.",
+  "quote": "Landing strana + 14.200 RSD Posebna strana za kampanju",
+  "url": "https://webup.rs/oglasavanje/",
+  "publisher": "WebUp",
+  "published": "2026-12",
+  "value": 14200,
+  "grade": 2
+ },
+ {
+  "id": "price-setup",
+  "text": "Настройка рекламы с нуля в Сербии: 200–500 евро один раз, проверка чужой рекламы 100–300.",
+  "quote": "Account setup : 200 do 500 evra za inicijalno postavljanje kampanja, strukture i tracking-a Audit postojeće kampanje : 100 do 300 evra",
+  "url": "https://digitalcortex.rs/google-ads-cena-srbija/",
+  "publisher": "Digital Cortex",
+  "published": "2026-12",
+  "value": 200,
+  "grade": 4
+ },
+ {
+  "id": "price-audit",
+  "text": "Проверка рекламного аккаунта Google: 100 евро, создание аккаунта 50.",
+  "quote": "Google Ads audit: 100 € Kreiranje Google Ads naloga: 50 €",
+  "url": "https://www.reklamasajta.com/cenovnik-oglasavanja/",
+  "publisher": "Reklama Sajta",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "lead-cost",
+  "text": "Meta в Сербии, услуги для бизнеса: 8–15 евро за 1000 показов, 15–40 евро за отобранную заявку. Оценка агентства. Цены заявки из Google на этой странице нет.",
+  "quote": "IT / B2B usluge €8 – €15 €15 – €40 po kvalifikovanom lead-u",
+  "url": "https://happymedia.rs/blog-cena-meta-ads-kampanje",
+  "publisher": "Happy Media",
+  "published": "2026-08",
+  "value": 40,
+  "grade": 4
+ },
+ {
+  "id": "lead-build",
+  "text": "Meta в Сербии, стройка и ремонт: 7–14 евро за 1000 показов, 8–20 евро за заявку. Оценка агентства. Цены заявки из Google на этой странице нет.",
+  "quote": "Građevina / renoviranje €7 – €14 €8 – €20 po lead-u",
+  "url": "https://happymedia.rs/blog-cena-meta-ads-kampanje",
+  "publisher": "Happy Media",
+  "published": "2026-08",
+  "value": 20,
+  "grade": 4
+ },
+ {
+  "id": "lead-health",
+  "text": "Meta в Сербии, здоровье и эстетическая медицина: 6–11 евро за 1000 показов, 6–18 евро за заявку. Оценка агентства.",
+  "quote": "Zdravlje / estetska medicina €6 – €11 €6 – €18 po lead-u",
+  "url": "https://happymedia.rs/blog-cena-meta-ads-kampanje",
+  "publisher": "Happy Media",
+  "published": "2026-08",
+  "value": 18,
+  "grade": 4
+ },
+ {
+  "id": "cpc-google",
+  "text": "Google в Сербии, услуги для бизнеса: 1,5–3,5 евро за нажатие. Оценка агентства.",
+  "quote": "IT / B2B usluge €1,50 – €3,50",
+  "url": "https://happymedia.rs/blog-cena-google-ads-kampanje",
+  "publisher": "Happy Media",
+  "published": "2026-08",
+  "value": 3.5,
+  "grade": 4
+ },
+ {
+  "id": "search-cvr",
+  "text": "Реклама в поиске, услуги для бизнеса, США: заявку оставляют 4,85% нажавших.",
+  "quote": "Business Services 4.85%",
+  "url": "https://localiq.com/blog/search-advertising-benchmarks/",
+  "publisher": "LocaliQ",
+  "published": "2026-06",
+  "value": 0.0485,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "search-cvr-base",
+  "text": "Эта доля посчитана от всех заявок, не только от отобранных: заявки делят на нажатия.",
+  "quote": "The conversion rate for search advertising is determined by the number of leads you get divided by clicks.",
+  "url": "https://localiq.com/blog/search-advertising-benchmarks/",
+  "publisher": "LocaliQ",
+  "published": "2026-06"
+ },
+ {
+  "id": "lead-google-case",
+  "text": "Белград, один клиент агентства, услуги для людей: заявка из поиска Google стоила 55 евро, продажей стали 22%. Для сверки, в расчёт не входит.",
+  "quote": "Test A: 100% Google Search 18 €55 22%",
+  "url": "https://happymedia.rs/blog-google-ads-vs-facebook-ads",
+  "publisher": "Happy Media",
+  "published": "2026-04",
+  "value": 55,
+  "grade": 5
+ },
+ {
+  "id": "lead-meta-case",
+  "text": "Тот же клиент: заявка из Meta стоила 142 евро, продажей стали 14%. Для сверки, в расчёт не входит.",
+  "quote": "Test B: 100% Meta 7 €142 14%",
+  "url": "https://happymedia.rs/blog-google-ads-vs-facebook-ads",
+  "publisher": "Happy Media",
+  "published": "2026-04",
+  "value": 142,
+  "grade": 5
+ },
+ {
+  "id": "hr-price-avg",
+  "text": "Хорватия: ведение Google в среднем 180 евро в месяц.",
+  "quote": "Mjesečno vođenje Google Ads kampanja košta u prosjeku 180 €/mjesec",
+  "url": "https://www.trebam.hr/cijene/seo-optimizacija-i-internet-oglasavanje/google-oglasavanje-cijena",
+  "publisher": "Trebam.hr",
+  "published": "2026-12",
+  "value": 180,
+  "grade": 4
+ },
+ {
+  "id": "hr-price-low",
+  "text": "Хорватия: нижняя цена ведения 100 евро в месяц.",
+  "quote": "Od drugog mjeseca kampanju vodimo mjesečno: Start 100 €, Standard 160 €, Napredna 260 €",
+  "url": "https://digitalnipuls.hr/google-oglasavanje/",
+  "publisher": "Digitalni Puls",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "ba-price-low",
+  "text": "Босния: ведение от 150 марок в месяц (около 77 евро).",
+  "quote": "Kod nas počinje od 150 KM mjesečno",
+  "url": "https://vrelodigital.com/blog/",
+  "publisher": "Vrelo Digital",
+  "published": "2026-12",
+  "value": 150,
+  "grade": 2
+ },
+ {
+  "id": "ba-price-high",
+  "text": "Босния: ведение Google от 500 марок в месяц без НДС.",
+  "quote": "Upravljanje Google Ads kampanjama kod iShop.ba košta od 500 KM mjesečno",
+  "url": "https://ishop.ba/cijene/google-ads/",
+  "publisher": "iShop.ba",
+  "published": "2026-12",
+  "value": 500,
+  "grade": 2
+ },
+ {
+  "id": "me-price",
+  "text": "Черногория: агентство пишет о 200 евро в месяц за ведение. Прайса не нашли.",
+  "quote": "na šta plaćam agenciju 200 € mjesečno",
+  "url": "https://oglasavanje.me/blog/",
+  "publisher": "Oglašavanje.me",
+  "published": "2026-08",
+  "value": 200,
+  "grade": 4
+ },
+ {
+  "id": "rs-build",
+  "text": "Сербия, 2024 год: строительство и ремонт, фирм всех размеров 16 906.",
+  "quote": "\"value\":{\"0\":16906}",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?geo=RS&indic_sbs=ENT_NR&size_emp=TOTAL&nace_r2=F&time=2024",
+  "publisher": "Евростат",
+  "published": "2026-09",
+  "value": 16906,
+  "grade": 2,
+  "critical": true,
+  "confirmed_by": "rzs-build"
+ },
+ {
+  "id": "rs-clinic",
+  "text": "Сербия, 2024 год: здравоохранение, фирм всех размеров 3 283.",
+  "quote": "\"value\":{\"0\":3283}",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?geo=RS&indic_sbs=ENT_NR&size_emp=TOTAL&nace_r2=Q86&time=2024",
+  "publisher": "Евростат",
+  "published": "2026-09",
+  "value": 3283,
+  "grade": 2
+ },
+ {
+  "id": "rs-estate",
+  "text": "Сербия, 2024 год: недвижимость, фирм всех размеров 3 928.",
+  "quote": "\"value\":{\"0\":3928}",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?geo=RS&indic_sbs=ENT_NR&size_emp=TOTAL&nace_r2=L&time=2024",
+  "publisher": "Евростат",
+  "published": "2026-09",
+  "value": 3928,
+  "grade": 2
+ },
+ {
+  "id": "rs-shop",
+  "text": "Сербия, 2024 год: розница, фирм всех размеров 33 493.",
+  "quote": "\"value\":{\"0\":33493}",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?geo=RS&indic_sbs=ENT_NR&size_emp=TOTAL&nace_r2=G47&time=2024",
+  "publisher": "Евростат",
+  "published": "2026-09",
+  "value": 33493,
+  "grade": 2
+ },
+ {
+  "id": "hr-build",
+  "text": "Хорватия, 2024 год: строительство и ремонт, фирм всех размеров 33 965.",
+  "quote": "\"value\":{\"0\":33965}",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?geo=HR&indic_sbs=ENT_NR&size_emp=TOTAL&nace_r2=F&time=2024",
+  "publisher": "Евростат",
+  "published": "2026-09",
+  "value": 33965,
+  "grade": 2
+ },
+ {
+  "id": "ba-build",
+  "text": "Босния, 2024 год: строительство и ремонт, фирм всех размеров 6 509.",
+  "quote": "\"value\":{\"0\":6509}",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?geo=BA&indic_sbs=ENT_NR&size_emp=TOTAL&nace_r2=F&time=2024",
+  "publisher": "Евростат",
+  "published": "2026-09",
+  "value": 6509,
+  "grade": 2
+ },
+ {
+  "id": "me-build",
+  "text": "Черногория, 2024 год: строительство и ремонт, фирм всех размеров 6 848.",
+  "quote": "\"value\":{\"0\":6848}",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?geo=ME&indic_sbs=ENT_NR&size_emp=TOTAL&nace_r2=F&time=2024",
+  "publisher": "Евростат",
+  "published": "2026-09",
+  "value": 6848,
+  "grade": 2
+ },
+ {
+  "id": "rzs-build",
+  "text": "Сербия, 2025 год: 29 616 предпринимателей в строительстве (столбец «Србија укупно», строка «Грађевинарство»; перед ней энергия 53 и вода и отходы 396). Счёт другой: только предприниматели, без обществ, и все, кто работал в течение года.",
+  "quote": "53 396 29 616 15 168 12 782",
+  "url": "https://publikacije.stat.gov.rs/G2026/pdf/G202610138.pdf",
+  "publisher": "Статистический офис Сербии (РЗС)",
+  "published": "2026-10",
+  "value": 29616,
+  "grade": 1
+ },
+ {
+  "id": "apr-small",
+  "text": "Малых обществ в Сербии по отчётам за 2025 год: 15 656.",
+  "quote": "Mala društva (15.656)",
+  "url": "https://bif.rs/2026/06/rast-profita-privrede-u-2025-godine-javna-preduzeca-u-gubicima/",
+  "publisher": "BiF, по данным APR",
+  "published": "2026-06",
+  "value": 15656,
+  "grade": 2
+ },
+ {
+  "id": "rs-ad-firms",
+  "text": "Сербия, 2018 год: за рекламу в интернете платят 29,69% фирм с 10–49 работниками. Новее и о фирмах до 10 человек данных нет.",
+  "quote": "\"value\":{\"0\":29.69}",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_cismt?lang=en&geo=RS&indic_is=E_ADS&unit=PC_ENT&size_emp=10-49&time=2018",
+  "publisher": "Евростат",
+  "published": "2018-12",
+  "value": 0.2969,
+  "grade": 6,
+  "scale": 0.01
+ },
+ {
+  "id": "hr-ad-firms",
+  "text": "Хорватия, 2018 год: за рекламу в интернете платят 27,26% фирм с 10–49 работниками. Новее и о фирмах до 10 человек данных нет.",
+  "quote": "\"value\":{\"0\":27.26}",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_cismt?lang=en&geo=HR&indic_is=E_ADS&unit=PC_ENT&size_emp=10-49&time=2018",
+  "publisher": "Евростат",
+  "published": "2018-12",
+  "value": 0.2726,
+  "grade": 6,
+  "scale": 0.01
+ },
+ {
+  "id": "ba-ad-firms",
+  "text": "Босния, 2018 год: за рекламу в интернете платят 19,84% фирм с 10–49 работниками. Новее и о фирмах до 10 человек данных нет.",
+  "quote": "\"value\":{\"0\":19.84}",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_cismt?lang=en&geo=BA&indic_is=E_ADS&unit=PC_ENT&size_emp=10-49&time=2018",
+  "publisher": "Евростат",
+  "published": "2018-12",
+  "value": 0.1984,
+  "grade": 6,
+  "scale": 0.01
+ },
+ {
+  "id": "me-ad-firms",
+  "text": "Черногория, 2018 год: за рекламу в интернете платят 28,67% фирм с 10–49 работниками. Новее и о фирмах до 10 человек данных нет.",
+  "quote": "\"value\":{\"0\":28.67}",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_cismt?lang=en&geo=ME&indic_is=E_ADS&unit=PC_ENT&size_emp=10-49&time=2018",
+  "publisher": "Евростат",
+  "published": "2018-12",
+  "value": 0.2867,
+  "grade": 6,
+  "scale": 0.01
+ },
+ {
+  "id": "rs-ad-tools",
+  "text": "Опрос 203 предпринимателей и малых фирм Сербии: площадками для цифрового маркетинга и рекламы пользуются 14%.",
+  "quote": "убедљиво најпопуларније су друштвене мреже (38%), иза којих следе платформе за дигитални маркетинг и оглашавање (14%)",
+  "url": "https://naled.rs/en/en/htdocs/Files/17936/Snazne-i-vazne-Istrazivanje-stavova-preduzetnika-i-malih-preduzeca.pdf",
+  "publisher": "NALED",
+  "published": "2025-06",
+  "value": 0.14,
+  "grade": 3,
+  "scale": 0.01
+ },
+ {
+  "id": "rs-accountants",
+  "text": "В реестре APR 5 775 фирм и предпринимателей, которые ведут чужой учёт.",
+  "quote": "Evidentirano je i 5.775 pružalaca računovodstvenih usluga",
+  "url": "https://rkp.rs/apr-u-brojkama-privredna-slika-srbije-u-2025-godini/",
+  "publisher": "RKP, по данным APR",
+  "published": "2026-01",
+  "value": 5775,
+  "grade": 2
+ },
+ {
+  "id": "hours-small",
+  "text": "Один малый рекламный аккаунт: 5–8 часов работы в месяц. Оценка продавца программы для рекламы.",
+  "quote": "Light maintenance (one small account) 5–8",
+  "url": "https://www.get-ryze.ai/blog/ppc-management-pricing-2026",
+  "publisher": "Ryze",
+  "published": "2026-12",
+  "value": 5,
+  "grade": 5
+ },
+ {
+  "id": "hr-mail-law",
+  "text": "Хорватия, статья 50: согласие на рекламные письма и звонки не нужно, когда их получает юридическое лицо.",
+  "quote": "ne primjenjuju se na komunikaciju iz stavka 1. ovoga članka prema pravnim osobama u svrhu izravne promidžbe i prodaje",
+  "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2022_07_76_1116.html",
+  "publisher": "Narodne novine",
+  "published": "2022-07"
+ }
+]
