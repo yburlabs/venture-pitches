@@ -1,0 +1,301 @@
+[
+ {
+  "id": "law-10",
+  "text": "Адвокатских фирм США с 10–14 работниками: 6928. Census SUSB за 2023 год, строка «United States».",
+  "quote": "541110,04,6928,",
+  "value": 6928,
+  "url": "https://www2.census.gov/programs-surveys/susb/tables/2023/us_state_naics_detailedsizes_2023.txt",
+  "publisher": "Бюро переписи США (Census SUSB)",
+  "published": "2026-12",
+  "grade": 1
+ },
+ {
+  "id": "law-15",
+  "text": "Адвокатских фирм США с 15–19 работниками: 3151. Census SUSB за 2023 год, строка «United States».",
+  "quote": "541110,05,3151,",
+  "value": 3151,
+  "url": "https://www2.census.gov/programs-surveys/susb/tables/2023/us_state_naics_detailedsizes_2023.txt",
+  "publisher": "Бюро переписи США (Census SUSB)",
+  "published": "2026-12",
+  "grade": 1
+ },
+ {
+  "id": "insurance-10",
+  "text": "Страховых агентств и брокеров США с 10–14 работниками: 4364. Census SUSB за 2023 год, строка «United States».",
+  "quote": "524210,04,4364,",
+  "value": 4364,
+  "url": "https://www2.census.gov/programs-surveys/susb/tables/2023/us_state_naics_detailedsizes_2023.txt",
+  "publisher": "Бюро переписи США (Census SUSB)",
+  "published": "2026-12",
+  "grade": 1
+ },
+ {
+  "id": "insurance-15",
+  "text": "Страховых агентств и брокеров США с 15–19 работниками: 1568. Census SUSB за 2023 год, строка «United States».",
+  "quote": "524210,05,1568,",
+  "value": 1568,
+  "url": "https://www2.census.gov/programs-surveys/susb/tables/2023/us_state_naics_detailedsizes_2023.txt",
+  "publisher": "Бюро переписи США (Census SUSB)",
+  "published": "2026-12",
+  "grade": 1
+ },
+ {
+  "id": "architects-5",
+  "text": "Архитектурных бюро США с 5–9 работниками: 3639. Census SUSB за 2023 год, строка «United States».",
+  "quote": "541310,03,3639,",
+  "value": 3639,
+  "url": "https://www2.census.gov/programs-surveys/susb/tables/2023/us_state_naics_detailedsizes_2023.txt",
+  "publisher": "Бюро переписи США (Census SUSB)",
+  "published": "2026-12",
+  "grade": 1
+ },
+ {
+  "id": "architects-10",
+  "text": "Архитектурных бюро США с 10–14 работниками: 1296. Census SUSB за 2023 год, строка «United States».",
+  "quote": "541310,04,1296,",
+  "value": 1296,
+  "url": "https://www2.census.gov/programs-surveys/susb/tables/2023/us_state_naics_detailedsizes_2023.txt",
+  "publisher": "Бюро переписи США (Census SUSB)",
+  "published": "2026-12",
+  "grade": 1
+ },
+ {
+  "id": "architects-15",
+  "text": "Архитектурных бюро США с 15–19 работниками: 628. Census SUSB за 2023 год, строка «United States».",
+  "quote": ",541310,05,628,",
+  "value": 628,
+  "url": "https://www2.census.gov/programs-surveys/susb/tables/2023/us_state_naics_detailedsizes_2023.txt",
+  "publisher": "Бюро переписи США (Census SUSB)",
+  "published": "2026-12",
+  "grade": 1
+ },
+ {
+  "id": "engineers-10",
+  "text": "Инженерных бюро США с 10–14 работниками: 2943. Census SUSB за 2023 год, строка «United States».",
+  "quote": "541330,04,2943,",
+  "value": 2943,
+  "url": "https://www2.census.gov/programs-surveys/susb/tables/2023/us_state_naics_detailedsizes_2023.txt",
+  "publisher": "Бюро переписи США (Census SUSB)",
+  "published": "2026-12",
+  "grade": 1
+ },
+ {
+  "id": "engineers-15",
+  "text": "Инженерных бюро США с 15–19 работниками: 1689. Census SUSB за 2023 год, строка «United States».",
+  "quote": "541330,05,1689,",
+  "value": 1689,
+  "url": "https://www2.census.gov/programs-surveys/susb/tables/2023/us_state_naics_detailedsizes_2023.txt",
+  "publisher": "Бюро переписи США (Census SUSB)",
+  "published": "2026-12",
+  "grade": 1
+ },
+ {
+  "id": "calls-law",
+  "text": "IT-фирмы звонят адвокатским фирмам: 132 возможные сделки на 24 445 звонков, 0,54%. Встреч больше: одна на 167 звонков (последнее число той же строки). Замер одного подрядчика из США.",
+  "quote": "IT/Cyber Security/MSP,prospect industry,Law Firms & Legal Services,24445,,132",
+  "value": 132,
+  "url": "https://www.abstraktmg.com/sales-benchmarks.csv",
+  "publisher": "Abstrakt",
+  "published": "2026-10",
+  "grade": 4
+ },
+ {
+  "id": "calls-finance",
+  "text": "Там же, финансовые фирмы: 125 возможных сделок на 33 765 звонков, 0,37%. Страховые агентства отдельно не названы.",
+  "quote": "IT/Cyber Security/MSP,prospect industry,Finance,33765,,125",
+  "value": 125,
+  "url": "https://www.abstraktmg.com/sales-benchmarks.csv",
+  "publisher": "Abstrakt",
+  "published": "2026-10",
+  "grade": 4
+ },
+ {
+  "id": "calls-small",
+  "text": "Там же, конторы с 1–19 работниками из всех отраслей: 748 возможных сделок на 143 191 звонок, 0,52%.",
+  "quote": "IT/Cyber Security/MSP,employees on site,1-19,143191,,748",
+  "value": 748,
+  "url": "https://www.abstraktmg.com/sales-benchmarks.csv",
+  "publisher": "Abstrakt",
+  "published": "2026-10",
+  "grade": 4
+ },
+ {
+  "id": "calls-manager",
+  "text": "Там же, если к телефону зовут управляющего конторой: 247 возможных сделок на 33 194 звонка, 0,74%. У владельцев 209 на 62 297, 0,34%.",
+  "quote": "IT/Cyber Security/MSP,prospect title,Office Manager,33194,,247",
+  "value": 247,
+  "url": "https://www.abstraktmg.com/sales-benchmarks.csv",
+  "publisher": "Abstrakt",
+  "published": "2026-10",
+  "grade": 4
+ },
+ {
+  "id": "share-printed",
+  "text": "Abstrakt печатает доли до предложения и до оплаты только там, где они самые высокие. Для IT доли до предложения в таблице нет.",
+  "quote": "so we list them only for the verticals where they run highest",
+  "url": "https://www.abstraktmg.com/sales-benchmarks/",
+  "publisher": "Abstrakt",
+  "published": "2026-10"
+ },
+ {
+  "id": "msp-proposal",
+  "text": "Норма консультанта IT-фирм: от первой встречи до предложения доходят 25–39%, меньше 25% это тревога.",
+  "quote": "First appointment to proposal Below 25% 25-39% 40-55%",
+  "value": 0.25,
+  "scale": 0.01,
+  "url": "https://foxcrowgroup.com/insights/msp-lead-generation-guide/",
+  "publisher": "Fox & Crow",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "mail-reply",
+  "text": "Холодные письма фирмам: на 124 513 адресатов 296 ответов с интересом, 0,24%. Своя рассылка продавца писем.",
+  "quote": "Positive reply 296 0.24% 421",
+  "value": 296,
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "mail-booked",
+  "text": "Там же: 143 фирмы записались на звонок, одна на 871 адресата. Не все ответили на письмо: 98 из 143.",
+  "quote": "Company booked a call 143 0.11% 871",
+  "value": 143,
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "list-price-law",
+  "text": "Список адвокатов: 90 062 записи по 62 414 фирмам за 295 долларов.",
+  "quote": "90,062 attorney and law-firm contacts for $295",
+  "value": 295,
+  "url": "https://sales.co/lawyers-email-list",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "list-law-firms",
+  "text": "Там же: в списке 62 414 адвокатских фирм.",
+  "quote": "62,414 law practices in 48 states and DC",
+  "value": 62414,
+  "url": "https://sales.co/lawyers-email-list",
+  "publisher": "Sales.co",
+  "published": "2026-07",
+  "grade": 3
+ },
+ {
+  "id": "list-insurance",
+  "text": "Список страховых агентов: 31 928 записей с телефоном.",
+  "quote": "31,928 records carry a phone number",
+  "value": 31928,
+  "url": "https://sales.co/insurance-agents-email-list",
+  "publisher": "Sales.co",
+  "published": "2026-11",
+  "grade": 3
+ },
+ {
+  "id": "list-architects",
+  "text": "Список архитекторов: 9521 адрес.",
+  "quote": "9,521 CONTACTS Deduplicated by email address",
+  "value": 9521,
+  "url": "https://sales.co/architects-email-list",
+  "publisher": "Sales.co",
+  "published": "2026-11",
+  "grade": 3
+ },
+ {
+  "id": "sender-price",
+  "text": "Программа рассылки: 39 долларов в месяц, до 2000 адресатов и 6000 писем.",
+  "quote": "Base $39 /month Choose Base 2,000 contacts 6,000 Email sends",
+  "value": 39,
+  "url": "https://www.smartlead.ai/pricing",
+  "publisher": "Smartlead",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "mailbox-price",
+  "text": "Почтовый ящик для рассылки: 4,5 доллара в месяц.",
+  "quote": "$13/domain/year $4.5/mailbox/month",
+  "value": 4.5,
+  "url": "https://www.smartlead.ai/pricing",
+  "publisher": "Smartlead",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "domain-price",
+  "text": "Домен для рассылки: 13 долларов в год.",
+  "quote": "$13/domain/year $4.5/mailbox/month",
+  "value": 13,
+  "url": "https://www.smartlead.ai/pricing",
+  "publisher": "Smartlead",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "mail-limit",
+  "text": "С одного ящика шлют 20–49 писем в день: так ответов больше.",
+  "quote": "Sending 20–49 emails per day per email account achieves +27% higher reply rates",
+  "value": 49,
+  "url": "https://hunter.io/the-state-of-cold-email",
+  "publisher": "Hunter",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "mail-law",
+  "text": "Письма от фирмы к фирме в США закон разрешает, пока адресат не отказался.",
+  "quote": "B2B cold email is opt-out under CAN-SPAM",
+  "url": "https://ken.so/cold-email-laws",
+  "publisher": "Ken",
+  "published": "2026-10"
+ },
+ {
+  "id": "seo-close-msp",
+  "text": "У IT-фирм покупают 8,65% заявок из поиска, 4,76% заявок с платной рекламы в поиске и 18,89% заявок по рекомендации.",
+  "quote": "IT and managed services 18.89% 8.65% 4.76% 1.36% 1.26%",
+  "value": 0.0865,
+  "scale": 0.01,
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "grade": 4
+ },
+ {
+  "id": "ads-click",
+  "text": "Клик по объявлению в поиске Google для IT-фирм в США: в середине 45,15 доллара.",
+  "quote": "IT & Managed Services $45.15",
+  "value": 45.15,
+  "url": "https://www.get-ryze.ai/blog/google-ads-cost-benchmarks-by-industry-2026",
+  "publisher": "Ryze",
+  "published": "2026-10",
+  "grade": 4
+ },
+ {
+  "id": "upwork-office",
+  "text": "Заказов на Upwork с меткой Office 365: 431 за 72 дня, шесть в день, из США 45%. Большинство оплаченных разово: в середине 100 долларов за заказ.",
+  "quote": "Office 365,431,6.0,185,15,28,37,105,30,100,400,0.4524",
+  "value": 6.0,
+  "url": "https://raw.githubusercontent.com/droopboop/upwork-jobs-data/main/data/rates-by-skill.csv",
+  "publisher": "flconsole",
+  "published": "2026-11",
+  "grade": 3
+ },
+ {
+  "id": "upwork-fee",
+  "text": "Комиссия Upwork: от 0 до 15% с договора.",
+  "quote": "The fee ranges from 0% to 15% per contract",
+  "value": 0.15,
+  "scale": 0.01,
+  "url": "https://support.upwork.com/hc/en-us/articles/211062538",
+  "publisher": "Upwork",
+  "published": "2026-12",
+  "grade": 2
+ }
+]
