@@ -144,13 +144,14 @@
  },
  {
   "id": "phone-share",
-  "text": "База контактов: телефон фирмы есть у 69,84% записей, все отрасли США.",
-  "quote": "phone_2_org 69.84% Company Phone",
-  "value": 0.6984,
+  "text": "База контактов: телефон фирмы есть у 67,56% записей, все отрасли США, первый квартал 2026.",
+  "quote": "phone_2_org 67.56% Company Phone",
+  "value": 0.6756,
   "scale": 0.01,
   "url": "https://salutarydata.com/resources/data-fields-fill-rates-fill-stats/",
+  "archive_url": "https://web.archive.org/web/20260518124308id_/https://salutarydata.com/resources/data-fields-fill-rates-fill-stats/",
   "publisher": "Salutary Data",
-  "published": "2026-12",
+  "published": "2026-05",
   "grade": 4
  },
  {
