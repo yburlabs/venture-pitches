@@ -1,0 +1,535 @@
+[
+ {
+  "id": "pupils-rs",
+  "text": "Учеников основной школы в Сербии в 2025/2026 учебном году: 498 581.",
+  "quote": "498 581 redovan učenik u 1 134 redovne osnovne škole",
+  "url": "https://publikacije.stat.gov.rs/G2026/HtmlL/G20261017.html",
+  "publisher": "Республиканское статистическое бюро Сербии",
+  "published": "2026-01",
+  "critical": true,
+  "confirmed_by": "pupils-danas",
+  "value": 498581,
+  "grade": 2
+ },
+ {
+  "id": "pupils-danas",
+  "text": "Пресса повторяет то же число учеников основной школы.",
+  "quote": "U školskoj 2025/2026. godini nastavu u Srbiji pohađa 498.581 redovan učenik",
+  "url": "https://www.danas.rs/vesti/drustvo/republicki-zavod-za-statistiku-objavio-koliko-ucenika-pohadja-osnovnu-skolu-u-srbiji/",
+  "publisher": "Danas",
+  "published": "2026-01",
+  "value": 498581,
+  "grade": 3
+ },
+ {
+  "id": "price-mse",
+  "text": "Кружок программирования и электроники для детей в Белграде: 5500 динаров в месяц, занятия в классе.",
+  "quote": "Cena: 5.500 din / mesečno",
+  "url": "http://malaskolaelektronike.com/kursevi.html",
+  "publisher": "Mala škola elektronike i robotike",
+  "published": "2026-12",
+  "value": 5500,
+  "grade": 2
+ },
+ {
+  "id": "price-logiscool-online",
+  "text": "Logiscool, онлайн для Сербии: 7000 динаров в месяц (прайс 2023/2024 учебного года), плата курса девятью равными частями.",
+  "quote": "The course fee can be paid in 9 equal monthly instalments . This fee is 7 000 RSD / month (October 2023 - June 2024)",
+  "url": "https://www.logiscool.com/en-rs/locations/rs-online/courses",
+  "publisher": "Logiscool",
+  "published": "2023-10",
+  "value": 7000,
+  "grade": 2
+ },
+ {
+  "id": "price-logiscool-bg",
+  "text": "Logiscool в Белграде: 31 500 динаров за семестр из 16 занятий, до 12 детей.",
+  "quote": "31500 RSD 90 / 180 minutes per week 16 sessions / semester max. 12 participants",
+  "url": "https://www.logiscool.com/en-rs/locations/beograd/courses",
+  "publisher": "Logiscool",
+  "published": "2026-12",
+  "value": 31500,
+  "grade": 2
+ },
+ {
+  "id": "price-cg-hr",
+  "text": "Coding Giants в Хорватии: 14 онлайн-занятий раз в неделю за 325,10 евро.",
+  "quote": "14 predavanja, jednom tjedno 325,10 € 5 rata × 65,02 €",
+  "url": "https://cjenik.codinggiants.hr/",
+  "publisher": "Coding Giants",
+  "published": "2026-12",
+  "value": 325.1,
+  "grade": 2
+ },
+ {
+  "id": "price-playcode",
+  "text": "PLAYCODE, школа программирования для детей в Сербии: 180 евро за курс, 60 евро в месяц.",
+  "quote": "Cena kursa: 180 EUR (60 EUR/mesečno",
+  "url": "https://www.incentar.org/playcode-skola-programiranja-za-decu/",
+  "publisher": "InCentar",
+  "published": "2026-12",
+  "value": 60,
+  "grade": 2
+ },
+ {
+  "id": "price-mojhub",
+  "text": "Кружок программирования в Боснии: занятие в неделю, 100 марок в месяц.",
+  "quote": "1 ciklus = 3 mjeseca 100 KM/mj",
+  "url": "https://mojhub.ba/programi",
+  "publisher": "MojHub",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "free-petlja",
+  "text": "Бесплатная онлайн-программа Петли для старших классов основной и средней школы.",
+  "quote": "RasPETLJAvanje je besplatan onlajn program namenjen svim đacima starijih razreda osnovne škole i svim srednjoškolcima",
+  "url": "https://petlja.org/sr-Latn-RS/n/otvorene-prijave-za-raspetljavanje-4.0/104740",
+  "publisher": "Fondacija Petlja",
+  "published": "2025-09"
+ },
+ {
+  "id": "kodiki-conv",
+  "text": "Онлайн-школа программирования для детей, реклама в соцсетях: клиентом становятся 7–10% заявок.",
+  "quote": "7-10% конверсия из заявок в клиента",
+  "url": "https://vc.ru/id1098678/371032-keis-3244-lida-dlya-onlain-shkoly-detskogo-programmirovaniya",
+  "publisher": "vc.ru, кейс Насти Сойту",
+  "published": "2022-02",
+  "value": 0.07,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "kodiki-stay",
+  "text": "Та же школа: после первого месяца учиться дальше остаются 95%.",
+  "quote": "95% конверсия в следующий месяц обучения после 1-го",
+  "url": "https://vc.ru/id1098678/371032-keis-3244-lida-dlya-onlain-shkoly-detskogo-programmirovaniya",
+  "publisher": "vc.ru, кейс Насти Сойту",
+  "published": "2022-02",
+  "value": 0.95,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "lead-kodiki",
+  "text": "Та же школа: 590 заявок по 444 рубля.",
+  "quote": "590 заявок по 444 руб.",
+  "url": "https://vc.ru/id1098678/371032-keis-3244-lida-dlya-onlain-shkoly-detskogo-programmirovaniya",
+  "publisher": "vc.ru, кейс Насти Сойту",
+  "published": "2022-02",
+  "value": 444,
+  "grade": 5
+ },
+ {
+  "id": "lead-webnostra",
+  "text": "Школа программирования в Беларуси и Казахстане: заявка 3,17 доллара.",
+  "quote": "4,345 leads at $3.17",
+  "url": "https://webnostra.pro/en/portfolio/algoritmika/",
+  "publisher": "Webnostra",
+  "published": "2025-10",
+  "value": 3.17,
+  "grade": 5
+ },
+ {
+  "id": "lead-kiber",
+  "text": "KIBERschool: 133 заявки по 4,50 доллара.",
+  "quote": "133 leads at $4.50 with a $600 budget",
+  "url": "https://project-team24.com/en/cases/kiberschool",
+  "publisher": "Project Team24",
+  "published": "2026-12",
+  "value": 4.5,
+  "grade": 5
+ },
+ {
+  "id": "lead-balandin",
+  "text": "ИТ-школа для детей в Беларуси: 3752 заявки по 7,54 доллара в 2024 году.",
+  "quote": "3,752 leads at $7.54",
+  "url": "https://balandin.agency/cases/kids-it-school-belarus",
+  "publisher": "Balandin Agency",
+  "published": "2026-11",
+  "value": 7.54,
+  "grade": 5
+ },
+ {
+  "id": "lead-mas",
+  "text": "Algorithmics в Швейцарии: заявка 10,2 евро.",
+  "quote": "398 Leads €10.2 Average cost per lead",
+  "url": "https://masproject.agency/en/cases/algorithmics-ch",
+  "publisher": "MAS Project",
+  "published": "2026-12",
+  "value": 10.2,
+  "grade": 5
+ },
+ {
+  "id": "zooza-retention",
+  "text": "Детские занятия у клиентов Zooza: в 6–11 лет через год остаётся около 20%.",
+  "quote": "ages 6–11 drop to ~20%",
+  "url": "https://zooza.online/childrens-activity-benchmarks",
+  "publisher": "Zooza",
+  "published": "2026-06",
+  "value": 0.2,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "algorithmics-group",
+  "text": "Algorithmics: медиана группы от 4,1 ученика в Латинской Америке до 7,0 в Центральной и Восточной Европе.",
+  "quote": "Median students per group range from 4.1 in Latin America to 7.0 in Central and Eastern Europe.",
+  "url": "https://algorithmicschool.com/how-many-students-break-even-coding-franchise",
+  "publisher": "Algorithmics",
+  "published": "2026-07",
+  "value": 4.1,
+  "grade": 5
+ },
+ {
+  "id": "shifts-two",
+  "text": "Министерство просвещения Сербии: большинство школ учит в две смены.",
+  "quote": "organizuje nastavu u dve smene",
+  "url": "https://mondo.rs/Info/Drustvo/a1975148/da-li-bi-djaci-trebalo-da-idu-samo-pre-pod-ne-u-skolu.html",
+  "publisher": "Mondo",
+  "published": "2024-11"
+ },
+ {
+  "id": "shifts-weekly",
+  "text": "Школа в Осечине: смены меняются каждую неделю.",
+  "quote": "Smene se menjaju nedeljno.",
+  "url": "http://osecka.edu.rs/nastava/",
+  "publisher": "Основная школа в Осечине",
+  "published": "2026-12"
+ },
+ {
+  "id": "shifts-weekly-2",
+  "text": "Другая школа: смены меняются каждую неделю, вторая смена с 14:00.",
+  "quote": "Смене се мењају сваке недеље",
+  "url": "http://www.ossvetisavapo.edu.rs/jankov/obavestenje-za-roditelje-i-ucenike/",
+  "publisher": "Основная школа «Свети Сава»",
+  "published": "2026-12"
+ },
+ {
+  "id": "rate-usd",
+  "text": "Курс на 23.12.2026: 1 доллар это 110,3209 динара.",
+  "quote": "USD 840 САД 1 110,3209",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 110.3209,
+  "grade": 1
+ },
+ {
+  "id": "rate-rub",
+  "text": "Курс на 23.12.2026: 1 рубль это 1,3406 динара.",
+  "quote": "RUB 643 Руска Федерација 1 1,3406",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 1.3406,
+  "grade": 1
+ },
+ {
+  "id": "wspay-fee",
+  "text": "WSPay в Сербии: 380 евро в год без НДС, плюс плата за транзакции по договору.",
+  "quote": "Fiksna godišnja naknada 380,00 EUR",
+  "url": "https://wspay.rs/product/37/wspaydirect",
+  "publisher": "Monri Payments",
+  "published": "2026-12",
+  "value": 380,
+  "grade": 2
+ },
+ {
+  "id": "wspay-rs",
+  "text": "Monri WSPay в Сербии: приём карт на сербском рынке.",
+  "quote": "kartica na srpskom tržištu",
+  "url": "https://wspay.rs/product/37/wspaydirect",
+  "publisher": "Monri Payments",
+  "published": "2026-12"
+ },
+ {
+  "id": "wspay-cards",
+  "text": "Обзор: WSPay работает с банками в Сербии и принимает карты своей и других стран.",
+  "quote": "podržava domaće i strane kartice uključujući DinaCard",
+  "url": "https://reload.rs/blog/online-placanje-u-srbiji/",
+  "publisher": "Reload",
+  "published": "2026-09"
+ },
+ {
+  "id": "stripe-rs",
+  "text": "Stripe фирмам из Сербии недоступен.",
+  "quote": "firmama registrovanim u Srbiji nije dostupan",
+  "url": "https://reload.rs/blog/online-placanje-u-srbiji/",
+  "publisher": "Reload",
+  "published": "2026-09"
+ },
+ {
+  "id": "paddle-human",
+  "text": "Paddle не берёт услуги людей без связи с программой, в том числе коучинг.",
+  "quote": "Human services that are not related to a software offering",
+  "url": "https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle",
+  "publisher": "Paddle",
+  "published": "2026-12"
+ },
+ {
+  "id": "vat-rs",
+  "text": "НДС в Сербии обязателен при обороте больше 8 000 000 динаров за 12 месяцев.",
+  "quote": "pređe 8.000.000 dinara",
+  "url": "https://www.taxadvisorserbia.com/pdv-obveznik",
+  "publisher": "Tax Advisor Serbia",
+  "published": "2026-12",
+  "value": 8000000,
+  "grade": 3
+ },
+ {
+  "id": "vat-eu-online",
+  "text": "BDO: с 2025 года онлайн-курсы в ЕС облагают НДС страны получателя.",
+  "quote": "VAT on virtual events (e.g., cultural, artistic, sporting, scientific, entertainment or similar events) and online courses in the EU will be taxed at the applicable VAT rate in the member state of the recipient",
+  "url": "https://www.bdo.global/en-gb/insights/tax/indirect-tax/european-union-new-vat-rules-for-virtual-events-in-2025",
+  "publisher": "BDO",
+  "published": "2024-12"
+ },
+ {
+  "id": "vat-eu-oss",
+  "text": "Crowe: продавец не из ЕС может отчитываться через Non-Union OSS.",
+  "quote": "UK and other non-EU suppliers of virtual events can use the Non-Union OSS mechanism",
+  "url": "https://www.crowe.com/uk/insights/new-vat-rules-for-virtual-events",
+  "publisher": "Crowe",
+  "published": "2024-12"
+ },
+ {
+  "id": "vat-hr",
+  "text": "Налоговая Хорватии называет общую ставку НДС 25% (пример с ввозом товаров).",
+  "quote": "Kupac plaća PDV pri uvozu po stopi od 25%",
+  "url": "https://porezna-uprava.gov.hr/hr/pdvoss/4693",
+  "publisher": "Porezna uprava",
+  "published": "2026-12",
+  "value": 0.25,
+  "grade": 2,
+  "scale": 0.01
+ },
+ {
+  "id": "vat-ba",
+  "text": "Обзор: в Боснии 17% НДС на цифровые услуги из-за границы.",
+  "quote": "Digital and electronic services 17% Applies to non-resident suppliers",
+  "url": "https://lappa.org/guides/vat/bosnia-and-herzegovina-vat-compliance-and-registration-guide/",
+  "publisher": "Lappa",
+  "published": "2026-07",
+  "value": 0.17,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "vat-me",
+  "text": "Обзор: в Черногории 21% НДС на электронные услуги, регистрация с первой продажи через налогового представителя.",
+  "quote": "Electronically supplied services to Montenegrin consumers are taxed at 21%, and non-resident B2C providers must register from the first sale through a tax representative",
+  "url": "https://trykintsugi.com/sales-tax-guides/europe/montenegro",
+  "publisher": "Kintsugi",
+  "published": "2026-10",
+  "value": 0.21,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "gdpr-rep",
+  "text": "GDPR, статья 27: фирма не из ЕС, которая продаёт людям в ЕС, назначает представителя; исключение для разовой обработки.",
+  "quote": "the controller or the processor shall designate in writing a representative in the Union",
+  "url": "https://gdpr-info.eu/art-27-gdpr/",
+  "publisher": "GDPR-info",
+  "published": "2026-12"
+ },
+ {
+  "id": "data-hr-16",
+  "text": "Хорватия: в услугах информационного общества ребёнок сам даёт согласие с 16 лет.",
+  "quote": "obrada osobnih podataka djeteta zakonita je ako dijete ima najmanje 16 godina",
+  "url": "https://www.zakon.hr/z/1023/zakon-o-provedbi-opce-uredbe-o-zastiti-podataka",
+  "publisher": "Zakon.hr",
+  "published": "2026-12"
+ },
+ {
+  "id": "primary-schools",
+  "text": "Обычных основных школ в Сербии 1134.",
+  "quote": "498 581 redovan učenik u 1 134 redovne osnovne škole",
+  "url": "https://publikacije.stat.gov.rs/G2026/HtmlL/G20261017.html",
+  "publisher": "Республиканское статистическое бюро Сербии",
+  "published": "2026-01",
+  "value": 1134,
+  "grade": 2
+ },
+ {
+  "id": "lead-referred",
+  "text": "Тот же блог: из заявок по рекомендации платят 20–40%.",
+  "quote": "report 20–40% conversion on referred leads versus 5–10% for non-referral leads",
+  "url": "https://tutorbase.com/blog/tutoring-referral-program-ideas",
+  "publisher": "Tutorbase",
+  "published": "2025-10",
+  "value": 0.2,
+  "grade": 6,
+  "scale": 0.01
+ },
+ {
+  "id": "rs-base",
+  "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 57172,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "insurance",
+  "text": "Страхование ответственности малой фирмы: от 2000 динаров в месяц.",
+  "quote": "osiguranje odgovornosti od 2.000 RSD mesečno",
+  "value": 2000,
+  "url": "https://konektaplus.rs/osiguranje-za-mala-i-srednja-preduzeca-u-srbiji-2-deo/",
+  "archive_url": "https://web.archive.org/web/20260613030431id_/https://konektaplus.rs/osiguranje-za-mala-i-srednja-preduzeca-u-srbiji-2-deo/",
+  "publisher": "Konekta Plus",
+  "published": "2025-07",
+  "grade": 4
+ },
+ {
+  "id": "hosting-price",
+  "text": "Малый сервер: от 4 долларов в месяц.",
+  "quote": "Droplets Starting at $4 /month",
+  "url": "https://www.digitalocean.com/pricing",
+  "publisher": "DigitalOcean",
+  "published": "2026-12",
+  "value": 4,
+  "grade": 2
+ },
+ {
+  "id": "esir-price",
+  "text": "Программа для фискальных чеков: от 990 динаров в месяц без оборудования.",
+  "quote": "Od 990 RSD mesečno, bez opreme i bez ugovora",
+  "url": "https://www.gosimple.agency/fiskalna-kasa",
+  "publisher": "GoSimple",
+  "published": "2026-12",
+  "value": 990,
+  "grade": 2
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "few-reviews",
+  "text": "Опрос потребителей в США: 47% не пойдут к фирме, у которой меньше 20 отзывов.",
+  "quote": "47% of consumers won’t use a business with fewer than 20 reviews",
+  "url": "https://www.brightlocal.com/research/local-consumer-review-survey/",
+  "publisher": "BrightLocal",
+  "published": "2026-02",
+  "value": 0.47,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "new-site-visits",
+  "text": "У сайта с весом ссылок 0–10, как у нового, медиана 9 переходов из Google в месяц.",
+  "quote": "Domain Rating Median traffic Mean traffic Websites in sample 0-10 9 225 165,663",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 9,
+  "grade": 4
+ },
+ {
+  "id": "consent-person",
+  "text": "Закон о рекламе, статья 63: прямая реклама частным лицам только с их согласия заранее.",
+  "quote": "Za direktno oglašavanje prema fizičkim licima potrebna je njihova prethodna saglasnost",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_oglasavanju.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-institution",
+  "text": "Закон об основах образования: деятельность образования и воспитания ведёт учреждение.",
+  "quote": "Delatnost obrazovanja i vaspitanja obavlja ustanova",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_osnovama_sistema_obrazovanja_i_vaspitanja.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-permit-rule",
+  "text": "Закон о компаниях, статья 4 (для предпринимателей действует по статье 88): разрешение нужно только там, где его требует особый закон.",
+  "quote": "Posebnim zakonom može se usloviti registracija ili obavljanje određene delatnosti izdavanjem prethodnog odobrenja",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_privrednim_drustvima.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "must-register",
+  "text": "Тот же закон, статья 83: предприниматель это человек, который ведёт дело ради дохода и зарегистрирован.",
+  "quote": "Preduzetnik je poslovno sposobno fizičko lice koje obavlja delatnost u cilju ostvarivanja prihoda i koje je kao takvo registrovano u skladu sa zakonom o registraciji",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_privrednim_drustvima.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "data-15",
+  "text": "Закон о защите данных, статья 16: с 15 лет ребёнок сам даёт согласие в услугах информационного общества.",
+  "quote": "Maloletno lice koje je navršilo 15 godina može samostalno da daje pristanak za obradu podataka o svojoj ličnosti u korišćenju usluga informacionog društva",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_zastiti_podataka_o_licnosti.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "data-parent",
+  "text": "Та же статья: до 15 лет согласие даёт родитель.",
+  "quote": "pristanak mora dati roditelj koji vrši roditeljsko pravo, odnosno drugi zakonski zastupnik maloletnog lica",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_zastiti_podataka_o_licnosti.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "data-verify",
+  "text": "Та же статья: нужно разумно проверить, что согласие дал родитель.",
+  "quote": "Rukovalac mora preduzeti razumne mere u cilju utvrđivanja da li je pristanak dao roditelj",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_zastiti_podataka_o_licnosti.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "data-impact",
+  "text": "Оценка воздействия обязательна, если данные детей идут на профилирование, автоматические решения или рекламу.",
+  "quote": "obrade podataka o ličnosti dece i maloletnika u svrhu profilisanja, automatizovanog odlučivanja ili u marketinške svrhe",
+  "url": "https://propisi.net/kada-je-obavezno-sprovesti-procenu-uticaja-na-zastitu-podataka-o-licnosti/",
+  "publisher": "Propisi.net",
+  "published": "2020-01"
+ }
+]
