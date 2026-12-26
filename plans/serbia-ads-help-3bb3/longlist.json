@@ -1,0 +1,1895 @@
+{
+ "field": "Реклама в Google и Meta для малых фирм Сербии, Хорватии, Боснии и Черногории",
+ "method": "Турнир идей и обратный расчёт: 36 идей, не меньше 5 из каждого из семи источников Друкера, ни одна не отложена. Сравнили пять видов клиентов (клиники, стройка и ремонт, недвижимость, магазины, ремонт на дому), четыре страны (Сербия, Хорватия, Босния, Черногория) и шесть способов работы: ведение каждый месяц, настройка один раз, проверка чужой рекламы, страница с ведением, плата за заявку, работа под маркой веб-студий.\n\nЧтобы сравнивать идеи, а не каналы, у каждой строки три канала. Расчёт в евро, 1 евро это 117,8007 динара (rate-eur).\n\nОбщие числа. Расходы 440 евро в месяц: взносы и налог 187 (rs-contributions), бухгалтер 127 (bookkeeping), агенты 94 (agents-price, rate-usd), сервер, банк, домен и запас 32 (hosting-price, rs-bank). Запуск 300 евро и по 200 в месяц два месяца, шесть месяцев до полного темпа: без источника. 160 часов в месяц. Из цены уходит 10% налога (rs-profit-tax), при оплате из-за границы ещё 5% на приём денег. Уходит 12,1% клиентов в месяц (churn-small). Рекомендации 41% за 24 месяца (referral-firms).\n\nЦена новичка за одну площадку, самая низкая из прайсов полного ведения: Сербия 101,87 евро (price-low), Хорватия 100 (hr-price-low), Босния 76,69 (ba-price-low), Черногория 101,87, как в Сербии: своего прайса там не нашли, есть только упоминание 200 евро (me-price). Вторую площадку берут 16% (both-social, both-search). Настройка и проверка: 100 евро (price-setup, price-audit).\n\nКаналы. Реклама в поиске: 20 заявок в месяц, 4,49% платят (ads-close), заявка 33 евро с НДС (lead-cost, vat-foreign). Реклама в Meta: 1,51% (meta-close), заявка 13,8 евро. Поиск: 9 посетителей в месяц (site-new), 1,9% оставляют заявку (google-visit), 10,21% из них платят (seo-close). Партнёры: 40 в месяц, доля 0,78%. Визиты: 60 в месяц, доля 0,5%, как в serbia-local-shops-bb27 для рекламы. Бумажные письма: 0,092%. Письма фирмам Хорватии: один клиент на 26 000, доля из trade-bids-us-07a7. Магазинам визиты не считали: эта идея уже есть в serbia-local-shops-bb27.\n\nПлата за заявку: 20 евро за заявку на стройку, 15 заявок в месяц, показы платим мы (lead-build). Марка студий: студия оставляет себе 60% (white-margin), нам 40%.\n\nКлиенты: число фирм всех размеров в 2024 году у Евростата (rs-build, rs-clinic, rs-estate, rs-shop, hr-build, ba-build, me-build и те же таблицы для других разделов). Для Черногории клиники, магазины и ремонт на дому там не опубликованы, их числа это догадка. Налог, который страна клиента удерживает с услуг из Сербии, в Хорватии, Боснии и Черногории не подтвердили: искали в поиске и на страницах налоговых договоров. В расчёте он ноль, с ним эти строки только хуже.",
+ "ideas": [
+  {
+   "title": "Ведение Google и Meta для строителей и ремонта в Сербии",
+   "source": "неожиданное",
+   "pattern": "Subscription",
+   "channel": "Search Engine Marketing",
+   "client": "Фирма, которая строит и ремонтирует, Сербия",
+   "pays_now": "Агентству 100–350 евро в месяц за ведение, показы отдельно",
+   "income": "118,17 евро в месяц, одна площадка и у части клиентов вторая",
+   "numbers": {
+    "customers": 16906,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "audience": 1200,
+    "contacts_month": 20,
+    "conversion": 0.0449,
+    "cost_contact": 33,
+    "hours_contact": 1,
+    "price": 118.17,
+    "hours_once": 6,
+    "hours_client": 5,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 11.82,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Business Development",
+     "apart": "Клиенты бухгалтеров и веб-студий: их приводит партнёр, объявления они не искали",
+     "audience": 5775,
+     "contacts_month": 40,
+     "conversion": 0.0078,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5
+    },
+    {
+     "channel": "Sales",
+     "apart": "Фирмы, которые уже дают рекламу и сами никого не ищут: их видно в открытой библиотеке рекламы, основатель приходит к ним лично",
+     "contacts_month": 60,
+     "conversion": 0.005,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5,
+     "audience": 5072
+    }
+   ],
+   "checked": "Та же фирма и те же каналы, что у первой идеи, но без страницы: клиент приносит на 47 евро меньше (rs-build, price-low, ads-close)."
+  },
+  {
+   "title": "Дешёвое ведение для боснийских мастеров, которым 500 марок дорого",
+   "source": "неожиданное",
+   "pattern": "Target The Poor",
+   "channel": "Social and Display Ads",
+   "client": "Мастер или служба ремонта на дому, Босния",
+   "pays_now": "От 150 марок в месяц у недорогих, от 500 у агентства",
+   "income": "88,96 евро в месяц, одна площадка и у части клиентов вторая",
+   "numbers": {
+    "customers": 6881,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "audience": 1800,
+    "contacts_month": 30,
+    "conversion": 0.0151,
+    "cost_contact": 13.8,
+    "hours_contact": 0.7,
+    "price": 88.96,
+    "hours_once": 6,
+    "hours_client": 5,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 13.34,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Search Engine Marketing",
+     "apart": "Те, кто сам ищет исполнителя рекламы в Google и нажал на объявление",
+     "audience": 1200,
+     "contacts_month": 20,
+     "conversion": 0.0449,
+     "cost_contact": 33,
+     "hours_contact": 1
+    },
+    {
+     "channel": "Business Development",
+     "apart": "Клиенты бухгалтеров и веб-студий: их приводит партнёр, объявления они не искали",
+     "audience": 600,
+     "contacts_month": 10,
+     "conversion": 0.0078,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5
+    }
+   ]
+  },
+  {
+   "title": "Ведение для хорватских клиник с оплатой за квартал вперёд",
+   "source": "неожиданное",
+   "pattern": "Cash Machine",
+   "channel": "Search Engine Marketing",
+   "client": "Частная клиника или стоматология, Хорватия",
+   "pays_now": "В среднем 180 евро в месяц",
+   "income": "116,0 евро в месяц, одна площадка и у части клиентов вторая",
+   "numbers": {
+    "customers": 6146,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "audience": 1200,
+    "contacts_month": 20,
+    "conversion": 0.0449,
+    "cost_contact": 33,
+    "hours_contact": 1,
+    "price": 116.0,
+    "hours_once": 6,
+    "hours_client": 5,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 17.4,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Email Marketing",
+     "apart": "Юридические лица из открытых реестров, которые сами ничего не искали",
+     "contacts_month": 1500,
+     "conversion": 3.8e-05,
+     "cost_contact": 0.07,
+     "hours_contact": 0.005,
+     "audience": 1844
+    },
+    {
+     "channel": "Search Engine Optimization",
+     "apart": "Те, кто пришёл из обычной выдачи поиска, а не из объявления",
+     "audience": 540,
+     "contacts_month": 9,
+     "conversion": 0.00194,
+     "cost_contact": 0,
+     "hours_contact": 0.02
+    }
+   ]
+  },
+  {
+   "title": "Ведение рекламы под маркой веб-студий Сербии",
+   "source": "неожиданное",
+   "pattern": "Whitelabel",
+   "channel": "Business Development",
+   "client": "Веб-студия, у которой клиенты просят рекламу",
+   "pays_now": "Своему сотруднику или никому: от заказа отказываются",
+   "income": "47,27 евро в месяц за клиента студии",
+   "numbers": {
+    "customers": 500,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "audience": 500,
+    "contacts_month": 20,
+    "conversion": 0.0196,
+    "cost_contact": 0.5,
+    "hours_contact": 0.5,
+    "price": 47.27,
+    "hours_once": 5,
+    "hours_client": 4,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 4.73,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Offline Ads",
+     "apart": "Студии, которые получили бумажное письмо и сами ничего не искали",
+     "contacts_month": 100,
+     "conversion": 0.00092,
+     "cost_contact": 0.87,
+     "hours_contact": 0.1,
+     "audience": 150
+    },
+    {
+     "channel": "Search Engine Optimization",
+     "apart": "Те, кто пришёл из обычной выдачи поиска, а не из объявления",
+     "audience": 540,
+     "contacts_month": 9,
+     "conversion": 0.00194,
+     "cost_contact": 0,
+     "hours_contact": 0.02
+    }
+   ]
+  },
+  {
+   "title": "Одна площадка для магазинов Сербии: только Google, без созвонов",
+   "source": "неожиданное",
+   "pattern": "No Frills",
+   "channel": "Search Engine Marketing",
+   "client": "Магазин с доставкой или своим залом, Сербия",
+   "pays_now": "Агентству 100–350 евро в месяц за ведение, показы отдельно",
+   "income": "101,87 евро в месяц за одну площадку",
+   "numbers": {
+    "customers": 33493,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "audience": 1200,
+    "contacts_month": 20,
+    "conversion": 0.0449,
+    "cost_contact": 33,
+    "hours_contact": 1,
+    "price": 101.87,
+    "hours_once": 5,
+    "hours_client": 2.5,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 10.19,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Business Development",
+     "apart": "Клиенты бухгалтеров и веб-студий: их приводит партнёр, объявления они не искали",
+     "audience": 5775,
+     "contacts_month": 40,
+     "conversion": 0.0078,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5
+    },
+    {
+     "channel": "Search Engine Optimization",
+     "apart": "Те, кто пришёл из обычной выдачи поиска, а не из объявления",
+     "audience": 540,
+     "contacts_month": 9,
+     "conversion": 0.00194,
+     "cost_contact": 0,
+     "hours_contact": 0.02
+    }
+   ]
+  },
+  {
+   "title": "Ведение за твёрдую плату для агентств недвижимости Сербии",
+   "source": "несоответствие",
+   "pattern": "Flat Rate",
+   "channel": "Sales",
+   "client": "Агентство недвижимости, Сербия",
+   "pays_now": "Агентству 100–350 евро в месяц за ведение, показы отдельно",
+   "income": "118,17 евро в месяц, одна площадка и у части клиентов вторая",
+   "numbers": {
+    "customers": 3928,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "contacts_month": 60,
+    "conversion": 0.005,
+    "cost_contact": 0.5,
+    "hours_contact": 0.5,
+    "audience": 1178,
+    "price": 118.17,
+    "hours_once": 6,
+    "hours_client": 5,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 11.82,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Search Engine Marketing",
+     "apart": "Те, кто сам ищет исполнителя рекламы в Google и нажал на объявление",
+     "audience": 1200,
+     "contacts_month": 20,
+     "conversion": 0.0449,
+     "cost_contact": 33,
+     "hours_contact": 1
+    },
+    {
+     "channel": "Business Development",
+     "apart": "Клиенты бухгалтеров и веб-студий: их приводит партнёр, объявления они не искали",
+     "audience": 5775,
+     "contacts_month": 40,
+     "conversion": 0.0078,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5
+    }
+   ],
+   "checked": "Клиенты: 3928 (rs-estate). Цена и доли те же (price-low, ads-close). Визитов меньше: 1178 адресов с рекламой."
+  },
+  {
+   "title": "Страница объявления и ведение для клиник Сербии",
+   "source": "несоответствие",
+   "pattern": "Solution Provider",
+   "channel": "Sales",
+   "client": "Частная клиника или стоматология, Сербия",
+   "pays_now": "Страница от 14 200 динаров, ведение отдельно",
+   "income": "120,54 евро за страницу у тех, кому она нужна, и 118,17 в месяц",
+   "numbers": {
+    "customers": 3283,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "contacts_month": 60,
+    "conversion": 0.005,
+    "cost_contact": 0.5,
+    "hours_contact": 0.5,
+    "audience": 985,
+    "price_once": 51.83,
+    "price": 118.17,
+    "hours_once": 7.3,
+    "hours_client": 5,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 11.82,
+    "cost_once": 5.18,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Search Engine Marketing",
+     "apart": "Те, кто сам ищет исполнителя рекламы в Google и нажал на объявление",
+     "audience": 1200,
+     "contacts_month": 20,
+     "conversion": 0.0449,
+     "cost_contact": 33,
+     "hours_contact": 1
+    },
+    {
+     "channel": "Business Development",
+     "apart": "Клиенты бухгалтеров и веб-студий: их приводит партнёр, объявления они не искали",
+     "audience": 5775,
+     "contacts_month": 40,
+     "conversion": 0.0078,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5
+    }
+   ],
+   "checked": "Клиенты: 3283 (rs-clinic). Цена и доли те же (price-low, price-page, ads-close). Визитов меньше: рекламу даёт около 30% (rs-ad-firms), это 985 адресов."
+  },
+  {
+   "title": "Проверка чужого ведения, потом перевод к нам: строители Сербии",
+   "source": "несоответствие",
+   "pattern": "Lock-in",
+   "channel": "Offline Ads",
+   "client": "Фирма, которая строит и ремонтирует, которая уже даёт рекламу",
+   "pays_now": "Проверка 100–300 евро",
+   "income": "100 евро один раз и 118,17 в месяц у оставшихся",
+   "numbers": {
+    "customers": 16906,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "contacts_month": 100,
+    "conversion": 0.00092,
+    "cost_contact": 0.87,
+    "hours_contact": 0.1,
+    "audience": 5072,
+    "price_once": 100,
+    "price": 118.17,
+    "hours_once": 4,
+    "hours_client": 5,
+    "stay": 0.2,
+    "churn": 0.121,
+    "variable_cost": 11.82,
+    "cost_once": 10.0,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Search Engine Marketing",
+     "apart": "Те, кто сам ищет исполнителя рекламы в Google и нажал на объявление",
+     "audience": 1200,
+     "contacts_month": 20,
+     "conversion": 0.0449,
+     "cost_contact": 33,
+     "hours_contact": 1
+    },
+    {
+     "channel": "Business Development",
+     "apart": "Клиенты бухгалтеров и веб-студий: их приводит партнёр, объявления они не искали",
+     "audience": 5775,
+     "contacts_month": 40,
+     "conversion": 0.0078,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5
+    }
+   ]
+  },
+  {
+   "title": "Проверка рекламного аккаунта агентств недвижимости Хорватии",
+   "source": "несоответствие",
+   "pattern": "Reverse Engineering",
+   "channel": "Email Marketing",
+   "client": "Агентство недвижимости, Хорватия",
+   "pays_now": "Проверка 200–250 евро",
+   "income": "100 евро за проверку",
+   "numbers": {
+    "customers": 6904,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "contacts_month": 1500,
+    "conversion": 3.8e-05,
+    "cost_contact": 0.07,
+    "hours_contact": 0.005,
+    "audience": 2071,
+    "price_once": 150,
+    "hours_once": 3,
+    "hours_client": 0,
+    "repeat": 0.58,
+    "cost_once": 22.5,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Search Engine Marketing",
+     "apart": "Те, кто сам ищет исполнителя рекламы в Google и нажал на объявление",
+     "audience": 1200,
+     "contacts_month": 20,
+     "conversion": 0.0449,
+     "cost_contact": 33,
+     "hours_contact": 1
+    },
+    {
+     "channel": "Search Engine Optimization",
+     "apart": "Те, кто пришёл из обычной выдачи поиска, а не из объявления",
+     "audience": 540,
+     "contacts_month": 9,
+     "conversion": 0.00194,
+     "cost_contact": 0,
+     "hours_contact": 0.02
+    }
+   ]
+  },
+  {
+   "title": "Ведение с ответом за час для клиник Сербии",
+   "source": "несоответствие",
+   "pattern": "Guaranteed Availability",
+   "channel": "Search Engine Marketing",
+   "client": "Частная клиника или стоматология, Сербия",
+   "pays_now": "Агентству 100–350 евро в месяц за ведение, показы отдельно",
+   "income": "118,17 евро в месяц, одна площадка и у части клиентов вторая",
+   "numbers": {
+    "customers": 3283,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "audience": 1200,
+    "contacts_month": 20,
+    "conversion": 0.0449,
+    "cost_contact": 33,
+    "hours_contact": 1,
+    "price": 118.17,
+    "hours_once": 6,
+    "hours_client": 8,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 11.82,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Business Development",
+     "apart": "Клиенты бухгалтеров и веб-студий: их приводит партнёр, объявления они не искали",
+     "audience": 5775,
+     "contacts_month": 40,
+     "conversion": 0.0078,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5
+    },
+    {
+     "channel": "Sales",
+     "apart": "Фирмы, которые уже дают рекламу и сами никого не ищут: их видно в открытой библиотеке рекламы, основатель приходит к ним лично",
+     "contacts_month": 60,
+     "conversion": 0.005,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5,
+     "audience": 985
+    }
+   ]
+  },
+  {
+   "title": "Плата за заявку: строители Сербии",
+   "source": "потребность процесса",
+   "pattern": "Pay Per Use",
+   "channel": "Search Engine Marketing",
+   "client": "Фирма, которая строит и ремонтирует, Сербия",
+   "pays_now": "Агентству и площадке отдельно, итог на заявку 7–20 евро",
+   "income": "20 евро за заявку, 15 заявок в месяц; показы платим мы",
+   "numbers": {
+    "customers": 16906,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "audience": 1200,
+    "contacts_month": 20,
+    "conversion": 0.0449,
+    "cost_contact": 33,
+    "hours_contact": 1,
+    "price": 300,
+    "hours_once": 8,
+    "hours_client": 6,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 282.0,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Business Development",
+     "apart": "Клиенты бухгалтеров и веб-студий: их приводит партнёр, объявления они не искали",
+     "audience": 5775,
+     "contacts_month": 40,
+     "conversion": 0.0078,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5
+    },
+    {
+     "channel": "Sales",
+     "apart": "Фирмы, которые уже дают рекламу и сами никого не ищут: их видно в открытой библиотеке рекламы, основатель приходит к ним лично",
+     "contacts_month": 60,
+     "conversion": 0.005,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5,
+     "audience": 5072
+    }
+   ]
+  },
+  {
+   "title": "Плата за заявку: клиники Черногории",
+   "source": "потребность процесса",
+   "pattern": "Performance-based Contracting",
+   "channel": "Social and Display Ads",
+   "client": "Частная клиника или стоматология, Черногория",
+   "pays_now": "Агентству от 200 евро в месяц и площадке",
+   "income": "18 евро за заявку, 15 заявок в месяц; показы платим мы",
+   "numbers": {
+    "customers": 300,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "audience": 1800,
+    "contacts_month": 30,
+    "conversion": 0.0151,
+    "cost_contact": 13.8,
+    "hours_contact": 0.7,
+    "price": 270,
+    "hours_once": 8,
+    "hours_client": 6,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 238.5,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Search Engine Marketing",
+     "apart": "Те, кто сам ищет исполнителя рекламы в Google и нажал на объявление",
+     "audience": 1200,
+     "contacts_month": 20,
+     "conversion": 0.0449,
+     "cost_contact": 33,
+     "hours_contact": 1
+    },
+    {
+     "channel": "Business Development",
+     "apart": "Клиенты бухгалтеров и веб-студий: их приводит партнёр, объявления они не искали",
+     "audience": 600,
+     "contacts_month": 10,
+     "conversion": 0.0078,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5
+    }
+   ]
+  },
+  {
+   "title": "Учёт звонков и заявок из рекламы для ремонта на дому, Сербия",
+   "source": "потребность процесса",
+   "pattern": "Add-on",
+   "channel": "Business Development",
+   "client": "Мастер или служба ремонта на дому, Сербия",
+   "pays_now": "Настройка от 100 до 299 евро",
+   "income": "100 евро один раз",
+   "numbers": {
+    "customers": 7699,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "audience": 5775,
+    "contacts_month": 40,
+    "conversion": 0.0078,
+    "cost_contact": 0.5,
+    "hours_contact": 0.5,
+    "price_once": 100,
+    "hours_once": 6,
+    "hours_client": 0,
+    "cost_once": 10.0,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Search Engine Marketing",
+     "apart": "Те, кто сам ищет исполнителя рекламы в Google и нажал на объявление",
+     "audience": 1200,
+     "contacts_month": 20,
+     "conversion": 0.0449,
+     "cost_contact": 33,
+     "hours_contact": 1
+    },
+    {
+     "channel": "Sales",
+     "apart": "Фирмы, которые уже дают рекламу и сами никого не ищут: их видно в открытой библиотеке рекламы, основатель приходит к ним лично",
+     "contacts_month": 60,
+     "conversion": 0.005,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5,
+     "audience": 2310
+    }
+   ]
+  },
+  {
+   "title": "Ответ на заявки из рекламы за минуту и ведение, строители Хорватии",
+   "source": "потребность процесса",
+   "pattern": "Digitization",
+   "channel": "Search Engine Marketing",
+   "client": "Фирма, которая строит и ремонтирует, Хорватия",
+   "pays_now": "В среднем 180 евро в месяц",
+   "income": "116,0 евро в месяц, одна площадка и у части клиентов вторая",
+   "numbers": {
+    "customers": 33965,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "audience": 1200,
+    "contacts_month": 20,
+    "conversion": 0.0449,
+    "cost_contact": 33,
+    "hours_contact": 1,
+    "price": 116.0,
+    "hours_once": 6,
+    "hours_client": 6,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 17.4,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Email Marketing",
+     "apart": "Юридические лица из открытых реестров, которые сами ничего не искали",
+     "contacts_month": 1500,
+     "conversion": 3.8e-05,
+     "cost_contact": 0.07,
+     "hours_contact": 0.005,
+     "audience": 10190
+    },
+    {
+     "channel": "Search Engine Optimization",
+     "apart": "Те, кто пришёл из обычной выдачи поиска, а не из объявления",
+     "audience": 540,
+     "contacts_month": 9,
+     "conversion": 0.00194,
+     "cost_contact": 0,
+     "hours_contact": 0.02
+    }
+   ]
+  },
+  {
+   "title": "Обе площадки в одних руках для магазинов Боснии",
+   "source": "потребность процесса",
+   "pattern": "Integrator",
+   "channel": "Social and Display Ads",
+   "client": "Магазин с доставкой или своим залом, Босния",
+   "pays_now": "Две площадки у двух исполнителей",
+   "income": "153,38 евро в месяц за две площадки",
+   "numbers": {
+    "customers": 14151,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "audience": 1800,
+    "contacts_month": 30,
+    "conversion": 0.002416,
+    "cost_contact": 13.8,
+    "hours_contact": 0.7,
+    "price": 153.38,
+    "hours_once": 8,
+    "hours_client": 7,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 23.01,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Search Engine Marketing",
+     "apart": "Те, кто сам ищет исполнителя рекламы в Google и нажал на объявление",
+     "audience": 1200,
+     "contacts_month": 20,
+     "conversion": 0.007184,
+     "cost_contact": 33,
+     "hours_contact": 1
+    },
+    {
+     "channel": "Business Development",
+     "apart": "Клиенты бухгалтеров и веб-студий: их приводит партнёр, объявления они не искали",
+     "audience": 600,
+     "contacts_month": 10,
+     "conversion": 0.001248,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5
+    }
+   ]
+  },
+  {
+   "title": "Настройка с нуля за 100 евро, потом ведение: строители Сербии",
+   "source": "перемена в отрасли",
+   "pattern": "Razor And Blade",
+   "channel": "Business Development",
+   "client": "Фирма, которая строит и ремонтирует, Сербия",
+   "pays_now": "Настройка 70–500 евро",
+   "income": "100 евро один раз и 118,17 в месяц у оставшихся",
+   "numbers": {
+    "customers": 16906,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "audience": 5775,
+    "contacts_month": 40,
+    "conversion": 0.0078,
+    "cost_contact": 0.5,
+    "hours_contact": 0.5,
+    "price_once": 100,
+    "price": 118.17,
+    "hours_once": 6,
+    "hours_client": 5,
+    "stay": 0.3,
+    "churn": 0.121,
+    "variable_cost": 11.82,
+    "cost_once": 10.0,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Search Engine Marketing",
+     "apart": "Те, кто сам ищет исполнителя рекламы в Google и нажал на объявление",
+     "audience": 1200,
+     "contacts_month": 20,
+     "conversion": 0.0449,
+     "cost_contact": 33,
+     "hours_contact": 1
+    },
+    {
+     "channel": "Sales",
+     "apart": "Фирмы, которые уже дают рекламу и сами никого не ищут: их видно в открытой библиотеке рекламы, основатель приходит к ним лично",
+     "contacts_month": 60,
+     "conversion": 0.005,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5,
+     "audience": 5072
+    }
+   ]
+  },
+  {
+   "title": "Настройка аккаунта и урок владельцу магазина, Сербия",
+   "source": "перемена в отрасли",
+   "pattern": "Self-service",
+   "channel": "Search Engine Optimization",
+   "client": "Магазин с доставкой или своим залом, Сербия",
+   "pays_now": "Настройка 70–500 евро",
+   "income": "100 евро один раз",
+   "numbers": {
+    "customers": 33493,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "audience": 540,
+    "contacts_month": 9,
+    "conversion": 0.00194,
+    "cost_contact": 0,
+    "hours_contact": 0.02,
+    "price_once": 100,
+    "hours_once": 8,
+    "hours_client": 0,
+    "cost_once": 10.0,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Search Engine Marketing",
+     "apart": "Те, кто сам ищет исполнителя рекламы в Google и нажал на объявление",
+     "audience": 1200,
+     "contacts_month": 20,
+     "conversion": 0.0449,
+     "cost_contact": 33,
+     "hours_contact": 1
+    },
+    {
+     "channel": "Business Development",
+     "apart": "Клиенты бухгалтеров и веб-студий: их приводит партнёр, объявления они не искали",
+     "audience": 5775,
+     "contacts_month": 40,
+     "conversion": 0.0078,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5
+    }
+   ]
+  },
+  {
+   "title": "Только настройка измерения для веб-студий Хорватии",
+   "source": "перемена в отрасли",
+   "pattern": "Layer Player",
+   "channel": "Email Marketing",
+   "client": "Веб-студия, Хорватия",
+   "pays_now": "150 евро за измерение",
+   "income": "100 евро один раз",
+   "numbers": {
+    "customers": 500,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "contacts_month": 1500,
+    "conversion": 3.8e-05,
+    "cost_contact": 0.07,
+    "hours_contact": 0.005,
+    "audience": 150,
+    "price_once": 150,
+    "hours_once": 6,
+    "hours_client": 0,
+    "repeat": 0.58,
+    "cost_once": 22.5,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Search Engine Marketing",
+     "apart": "Те, кто сам ищет исполнителя рекламы в Google и нажал на объявление",
+     "audience": 1200,
+     "contacts_month": 20,
+     "conversion": 0.0449,
+     "cost_contact": 33,
+     "hours_contact": 1
+    },
+    {
+     "channel": "Search Engine Optimization",
+     "apart": "Те, кто пришёл из обычной выдачи поиска, а не из объявления",
+     "audience": 540,
+     "contacts_month": 9,
+     "conversion": 0.00194,
+     "cost_contact": 0,
+     "hours_contact": 0.02
+    }
+   ]
+  },
+  {
+   "title": "Ведение через бухгалтеров и студии: ремонт на дому, Сербия",
+   "source": "перемена в отрасли",
+   "pattern": "Orchestrator",
+   "channel": "Business Development",
+   "client": "Мастер или служба ремонта на дому, Сербия",
+   "pays_now": "Агентству 100–350 евро в месяц за ведение, показы отдельно",
+   "income": "118,17 евро в месяц, одна площадка и у части клиентов вторая",
+   "numbers": {
+    "customers": 7699,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "audience": 5775,
+    "contacts_month": 40,
+    "conversion": 0.0078,
+    "cost_contact": 0.5,
+    "hours_contact": 0.5,
+    "price": 118.17,
+    "hours_once": 6,
+    "hours_client": 5,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 11.82,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Search Engine Marketing",
+     "apart": "Те, кто сам ищет исполнителя рекламы в Google и нажал на объявление",
+     "audience": 1200,
+     "contacts_month": 20,
+     "conversion": 0.0449,
+     "cost_contact": 33,
+     "hours_contact": 1
+    },
+    {
+     "channel": "Sales",
+     "apart": "Фирмы, которые уже дают рекламу и сами никого не ищут: их видно в открытой библиотеке рекламы, основатель приходит к ним лично",
+     "contacts_month": 60,
+     "conversion": 0.005,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5,
+     "audience": 2310
+    }
+   ],
+   "checked": "Клиенты: 7699, это личные услуги и ремонт вещей у Евростата, 2024 год (те же таблицы, что rs-build, разделы S95 и S96). Цена и доли те же (price-low, partner-active-acc)."
+  },
+  {
+   "title": "Ведение для агентств недвижимости Черногории через партнёров",
+   "source": "перемена в отрасли",
+   "pattern": "Affiliation",
+   "channel": "Business Development",
+   "client": "Агентство недвижимости, Черногория",
+   "pays_now": "Около 200 евро в месяц",
+   "income": "118,17 евро в месяц, одна площадка и у части клиентов вторая",
+   "numbers": {
+    "customers": 2717,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "audience": 600,
+    "contacts_month": 10,
+    "conversion": 0.0078,
+    "cost_contact": 0.5,
+    "hours_contact": 0.5,
+    "price": 118.17,
+    "hours_once": 6,
+    "hours_client": 5,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 17.73,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Search Engine Marketing",
+     "apart": "Те, кто сам ищет исполнителя рекламы в Google и нажал на объявление",
+     "audience": 1200,
+     "contacts_month": 20,
+     "conversion": 0.0449,
+     "cost_contact": 33,
+     "hours_contact": 1
+    },
+    {
+     "channel": "Search Engine Optimization",
+     "apart": "Те, кто пришёл из обычной выдачи поиска, а не из объявления",
+     "audience": 540,
+     "contacts_month": 9,
+     "conversion": 0.00194,
+     "cost_contact": 0,
+     "hours_contact": 0.02
+    }
+   ]
+  },
+  {
+   "title": "Ведение для новых стоматологий Сербии, личные визиты",
+   "source": "демография",
+   "pattern": "Direct Selling",
+   "channel": "Sales",
+   "client": "Частная клиника или стоматология, Сербия",
+   "pays_now": "Агентству 100–350 евро в месяц за ведение, показы отдельно",
+   "income": "118,17 евро в месяц, одна площадка и у части клиентов вторая",
+   "numbers": {
+    "customers": 3283,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "contacts_month": 60,
+    "conversion": 0.005,
+    "cost_contact": 0.5,
+    "hours_contact": 0.5,
+    "audience": 985,
+    "price": 118.17,
+    "hours_once": 6,
+    "hours_client": 5,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 11.82,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Search Engine Marketing",
+     "apart": "Те, кто сам ищет исполнителя рекламы в Google и нажал на объявление",
+     "audience": 1200,
+     "contacts_month": 20,
+     "conversion": 0.0449,
+     "cost_contact": 33,
+     "hours_contact": 1
+    },
+    {
+     "channel": "Business Development",
+     "apart": "Клиенты бухгалтеров и веб-студий: их приводит партнёр, объявления они не искали",
+     "audience": 5775,
+     "contacts_month": 40,
+     "conversion": 0.0078,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5
+    }
+   ]
+  },
+  {
+   "title": "Ведение для мастеров на дому в малых городах Сербии",
+   "source": "демография",
+   "pattern": "Long Tail",
+   "channel": "Offline Ads",
+   "client": "Мастер или служба ремонта на дому, Сербия",
+   "pays_now": "Агентству 100–350 евро в месяц за ведение, показы отдельно",
+   "income": "101,87 евро в месяц за одну площадку",
+   "numbers": {
+    "customers": 7699,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "contacts_month": 100,
+    "conversion": 0.00092,
+    "cost_contact": 0.87,
+    "hours_contact": 0.1,
+    "audience": 2310,
+    "price": 101.87,
+    "hours_once": 5,
+    "hours_client": 4,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 10.19,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Search Engine Marketing",
+     "apart": "Те, кто сам ищет исполнителя рекламы в Google и нажал на объявление",
+     "audience": 1200,
+     "contacts_month": 20,
+     "conversion": 0.0449,
+     "cost_contact": 33,
+     "hours_contact": 1
+    },
+    {
+     "channel": "Business Development",
+     "apart": "Клиенты бухгалтеров и веб-студий: их приводит партнёр, объявления они не искали",
+     "audience": 5775,
+     "contacts_month": 40,
+     "conversion": 0.0078,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5
+    }
+   ]
+  },
+  {
+   "title": "Дешевле для новых фирм ремонта Боснии, дороже для старых",
+   "source": "демография",
+   "pattern": "Robin Hood",
+   "channel": "Search Engine Marketing",
+   "client": "Фирма, которая строит и ремонтирует, Босния",
+   "pays_now": "От 150 марок в месяц",
+   "income": "88,96 евро в месяц, одна площадка и у части клиентов вторая",
+   "numbers": {
+    "customers": 6509,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "audience": 1200,
+    "contacts_month": 20,
+    "conversion": 0.0449,
+    "cost_contact": 33,
+    "hours_contact": 1,
+    "price": 88.96,
+    "hours_once": 6,
+    "hours_client": 5,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 13.34,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Business Development",
+     "apart": "Клиенты бухгалтеров и веб-студий: их приводит партнёр, объявления они не искали",
+     "audience": 600,
+     "contacts_month": 10,
+     "conversion": 0.0078,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5
+    },
+    {
+     "channel": "Search Engine Optimization",
+     "apart": "Те, кто пришёл из обычной выдачи поиска, а не из объявления",
+     "audience": 540,
+     "contacts_month": 9,
+     "conversion": 0.00194,
+     "cost_contact": 0,
+     "hours_contact": 0.02
+    }
+   ]
+  },
+  {
+   "title": "Объявления о работе и о заказах для строителей Хорватии",
+   "source": "демография",
+   "pattern": "Cross Selling",
+   "channel": "Email Marketing",
+   "client": "Фирма, которая строит и ремонтирует, Хорватия",
+   "pays_now": "Сайтам вакансий и агентству",
+   "income": "116,0 евро в месяц, одна площадка и у части клиентов вторая",
+   "numbers": {
+    "customers": 33965,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "contacts_month": 1500,
+    "conversion": 3.8e-05,
+    "cost_contact": 0.07,
+    "hours_contact": 0.005,
+    "audience": 10190,
+    "price": 116.0,
+    "hours_once": 6,
+    "hours_client": 5,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 17.4,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Search Engine Marketing",
+     "apart": "Те, кто сам ищет исполнителя рекламы в Google и нажал на объявление",
+     "audience": 1200,
+     "contacts_month": 20,
+     "conversion": 0.0449,
+     "cost_contact": 33,
+     "hours_contact": 1
+    },
+    {
+     "channel": "Search Engine Optimization",
+     "apart": "Те, кто пришёл из обычной выдачи поиска, а не из объявления",
+     "audience": 540,
+     "contacts_month": 9,
+     "conversion": 0.00194,
+     "cost_contact": 0,
+     "hours_contact": 0.02
+    }
+   ]
+  },
+  {
+   "title": "Реклама жилья для приезжих у агентств Черногории",
+   "source": "демография",
+   "pattern": "Shop-in-shop",
+   "channel": "Search Engine Marketing",
+   "client": "Агентство недвижимости, Черногория",
+   "pays_now": "Около 200 евро в месяц",
+   "income": "120,54 евро за страницу у тех, кому она нужна, и 118,17 в месяц",
+   "numbers": {
+    "customers": 2717,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "audience": 1200,
+    "contacts_month": 20,
+    "conversion": 0.0449,
+    "cost_contact": 33,
+    "hours_contact": 1,
+    "price_once": 51.83,
+    "price": 118.17,
+    "hours_once": 7.3,
+    "hours_client": 5,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 17.73,
+    "cost_once": 7.77,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Business Development",
+     "apart": "Клиенты бухгалтеров и веб-студий: их приводит партнёр, объявления они не искали",
+     "audience": 600,
+     "contacts_month": 10,
+     "conversion": 0.0078,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5
+    },
+    {
+     "channel": "Search Engine Optimization",
+     "apart": "Те, кто пришёл из обычной выдачи поиска, а не из объявления",
+     "audience": 540,
+     "contacts_month": 9,
+     "conversion": 0.00194,
+     "cost_contact": 0,
+     "hours_contact": 0.02
+    }
+   ]
+  },
+  {
+   "title": "Разбор рекламы на встрече и ведение: магазины Сербии",
+   "source": "перемена восприятия",
+   "pattern": "Experience Selling",
+   "channel": "Sales",
+   "client": "Магазин с доставкой или своим залом, Сербия",
+   "pays_now": "Проверка 100–300 евро",
+   "income": "100 евро один раз и 118,17 в месяц у оставшихся",
+   "numbers": {
+    "customers": 33493,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "contacts_month": 60,
+    "conversion": 0.005,
+    "cost_contact": 0.5,
+    "hours_contact": 0.5,
+    "audience": 10048,
+    "price_once": 100,
+    "price": 118.17,
+    "hours_once": 4,
+    "hours_client": 5,
+    "stay": 0.2,
+    "churn": 0.121,
+    "variable_cost": 11.82,
+    "cost_once": 10.0,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Search Engine Marketing",
+     "apart": "Те, кто сам ищет исполнителя рекламы в Google и нажал на объявление",
+     "audience": 1200,
+     "contacts_month": 20,
+     "conversion": 0.0449,
+     "cost_contact": 33,
+     "hours_contact": 1
+    },
+    {
+     "channel": "Business Development",
+     "apart": "Клиенты бухгалтеров и веб-студий: их приводит партнёр, объявления они не искали",
+     "audience": 5775,
+     "contacts_month": 40,
+     "conversion": 0.0078,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5
+    }
+   ]
+  },
+  {
+   "title": "Бесплатная проверка аккаунта, потом ведение: клиники Хорватии",
+   "source": "перемена восприятия",
+   "pattern": "Freemium",
+   "channel": "Search Engine Marketing",
+   "client": "Частная клиника или стоматология, Хорватия",
+   "pays_now": "Проверка 200–250 евро, ведение 180",
+   "income": "116,0 евро в месяц, одна площадка и у части клиентов вторая",
+   "numbers": {
+    "customers": 6146,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "audience": 1200,
+    "contacts_month": 20,
+    "conversion": 0.0449,
+    "cost_contact": 33,
+    "hours_contact": 3,
+    "price": 116.0,
+    "hours_once": 6,
+    "hours_client": 5,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 17.4,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Email Marketing",
+     "apart": "Юридические лица из открытых реестров, которые сами ничего не искали",
+     "contacts_month": 1500,
+     "conversion": 3.8e-05,
+     "cost_contact": 0.07,
+     "hours_contact": 0.005,
+     "audience": 1844
+    },
+    {
+     "channel": "Search Engine Optimization",
+     "apart": "Те, кто пришёл из обычной выдачи поиска, а не из объявления",
+     "audience": 540,
+     "contacts_month": 9,
+     "conversion": 0.00194,
+     "cost_contact": 0,
+     "hours_contact": 0.02
+    }
+   ]
+  },
+  {
+   "title": "Ведение по правилам рекламы врачей Сербии",
+   "source": "перемена восприятия",
+   "pattern": "Ultimate Luxury",
+   "channel": "Sales",
+   "client": "Частная клиника или стоматология, Сербия",
+   "pays_now": "Агентствам от 250 евро в месяц",
+   "income": "203,74 евро в месяц за две площадки",
+   "numbers": {
+    "customers": 3283,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "contacts_month": 60,
+    "conversion": 0.0008,
+    "cost_contact": 0.5,
+    "hours_contact": 0.5,
+    "audience": 985,
+    "price": 203.74,
+    "hours_once": 8,
+    "hours_client": 7,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 20.37,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Search Engine Marketing",
+     "apart": "Те, кто сам ищет исполнителя рекламы в Google и нажал на объявление",
+     "audience": 1200,
+     "contacts_month": 20,
+     "conversion": 0.007184,
+     "cost_contact": 33,
+     "hours_contact": 1
+    },
+    {
+     "channel": "Business Development",
+     "apart": "Клиенты бухгалтеров и веб-студий: их приводит партнёр, объявления они не искали",
+     "audience": 5775,
+     "contacts_month": 40,
+     "conversion": 0.001248,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5
+    }
+   ]
+  },
+  {
+   "title": "Ведение с договором на аккаунт клиента: ремонт на дому, Сербия",
+   "source": "перемена восприятия",
+   "pattern": "Customer Loyalty",
+   "channel": "Search Engine Optimization",
+   "client": "Мастер или служба ремонта на дому, Сербия",
+   "pays_now": "Агентству 100–350 евро в месяц за ведение, показы отдельно",
+   "income": "118,17 евро в месяц, одна площадка и у части клиентов вторая",
+   "numbers": {
+    "customers": 7699,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "audience": 540,
+    "contacts_month": 9,
+    "conversion": 0.00194,
+    "cost_contact": 0,
+    "hours_contact": 0.02,
+    "price": 118.17,
+    "hours_once": 6,
+    "hours_client": 5,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 11.82,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Search Engine Marketing",
+     "apart": "Те, кто сам ищет исполнителя рекламы в Google и нажал на объявление",
+     "audience": 1200,
+     "contacts_month": 20,
+     "conversion": 0.0449,
+     "cost_contact": 33,
+     "hours_contact": 1
+    },
+    {
+     "channel": "Business Development",
+     "apart": "Клиенты бухгалтеров и веб-студий: их приводит партнёр, объявления они не искали",
+     "audience": 5775,
+     "contacts_month": 40,
+     "conversion": 0.0078,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5
+    }
+   ]
+  },
+  {
+   "title": "Настройка для магазинов Черногории с оплатой по итогу месяца",
+   "source": "перемена восприятия",
+   "pattern": "Pay What You Want",
+   "channel": "Social and Display Ads",
+   "client": "Магазин с доставкой или своим залом, Черногория",
+   "pays_now": "Около 200 евро в месяц",
+   "income": "100 евро один раз",
+   "numbers": {
+    "customers": 5000,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "audience": 1800,
+    "contacts_month": 30,
+    "conversion": 0.0151,
+    "cost_contact": 13.8,
+    "hours_contact": 0.7,
+    "price_once": 70,
+    "hours_once": 6,
+    "hours_client": 0,
+    "cost_once": 10.5,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Search Engine Marketing",
+     "apart": "Те, кто сам ищет исполнителя рекламы в Google и нажал на объявление",
+     "audience": 1200,
+     "contacts_month": 20,
+     "conversion": 0.0449,
+     "cost_contact": 33,
+     "hours_contact": 1
+    },
+    {
+     "channel": "Business Development",
+     "apart": "Клиенты бухгалтеров и веб-студий: их приводит партнёр, объявления они не искали",
+     "audience": 600,
+     "contacts_month": 10,
+     "conversion": 0.0078,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5
+    }
+   ]
+  },
+  {
+   "title": "Страница услуги, Google и Meta одним договором: строители и ремонт Сербии",
+   "source": "новое знание",
+   "pattern": "Mass Customization",
+   "channel": "Search Engine Marketing",
+   "client": "Фирма, которая строит и ремонтирует, Сербия",
+   "pays_now": "Страница от 14 200 динаров, ведение отдельно",
+   "income": "120,54 евро за страницу у тех, кому она нужна, и 118,17 в месяц",
+   "numbers": {
+    "customers": 16906,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "audience": 1200,
+    "contacts_month": 20,
+    "conversion": 0.0449,
+    "cost_contact": 33,
+    "hours_contact": 1,
+    "price_once": 51.83,
+    "price": 118.17,
+    "hours_once": 7.3,
+    "hours_client": 5,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 11.82,
+    "cost_once": 5.18,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Business Development",
+     "apart": "Клиенты бухгалтеров и веб-студий: их приводит партнёр, объявления они не искали",
+     "audience": 5775,
+     "contacts_month": 40,
+     "conversion": 0.0078,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5
+    },
+    {
+     "channel": "Sales",
+     "apart": "Фирмы, которые уже дают рекламу и сами никого не ищут: их видно в открытой библиотеке рекламы, основатель приходит к ним лично",
+     "contacts_month": 60,
+     "conversion": 0.005,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5,
+     "audience": 5072
+    }
+   ],
+   "checked": "Клиенты: 16 906 фирм (rs-build). Цена: нижняя цена ведения 12 000 динаров за площадку (price-low, рядом price-hundred), вторую берут 16%; страница 14 200 динаров (price-page) у 43% без сайта (no-site). Каналы: реклама 4,49% заявок (ads-close), заявка 27,5 евро и 20% НДС (lead-cost, vat-foreign); бухгалтеры и студии (rs-accountants, partner-active-acc, referral-close); визиты к тем, кто уже даёт рекламу (visit-sale, law-visit).",
+   "facts": {
+    "price": {
+     "claim": "price-low",
+     "grade": 5
+    },
+    "price_once": {
+     "claim": "price-page",
+     "grade": 5
+    },
+    "variable_cost": {
+     "claim": "rs-profit-tax",
+     "grade": 2
+    },
+    "cost_once": {
+     "claim": "rs-profit-tax",
+     "grade": 2
+    },
+    "churn": {
+     "claim": "churn-small",
+     "grade": 5
+    },
+    "referral": {
+     "claim": "referral-firms",
+     "grade": 6
+    },
+    "back_months": {
+     "claim": "back-two-years",
+     "grade": 5
+    },
+    "hours_client": {
+     "claim": "hours-small",
+     "grade": 5
+    },
+    "fixed_cost": {
+     "claim": "rs-contributions",
+     "grade": 4
+    },
+    "conversion": {
+     "claim": "ads-close",
+     "grade": 5
+    },
+    "cost_contact": {
+     "claim": "lead-cost",
+     "grade": 5
+    }
+   }
+  },
+  {
+   "title": "Проверка аккаунта по выгрузке, отчёт агентов: магазины Сербии",
+   "source": "новое знание",
+   "pattern": "Leverage Customer Data",
+   "channel": "Content Marketing",
+   "client": "Магазин с доставкой или своим залом, Сербия",
+   "pays_now": "Проверка 100–300 евро",
+   "income": "100 евро за проверку",
+   "numbers": {
+    "customers": 33493,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "audience": 540,
+    "contacts_month": 9,
+    "conversion": 0.00194,
+    "cost_contact": 0,
+    "hours_contact": 0.02,
+    "price_once": 100,
+    "hours_once": 3,
+    "hours_client": 0,
+    "repeat": 0.58,
+    "cost_once": 10.0,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Search Engine Marketing",
+     "apart": "Те, кто сам ищет исполнителя рекламы в Google и нажал на объявление",
+     "audience": 1200,
+     "contacts_month": 20,
+     "conversion": 0.0449,
+     "cost_contact": 33,
+     "hours_contact": 1
+    },
+    {
+     "channel": "Business Development",
+     "apart": "Клиенты бухгалтеров и веб-студий: их приводит партнёр, объявления они не искали",
+     "audience": 5775,
+     "contacts_month": 40,
+     "conversion": 0.0078,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5
+    }
+   ]
+  },
+  {
+   "title": "Две площадки, страница и карта одним договором: строители Сербии",
+   "source": "новое знание",
+   "pattern": "Supermarket",
+   "channel": "Search Engine Marketing",
+   "client": "Фирма, которая строит и ремонтирует, Сербия",
+   "pays_now": "37 700 динаров в месяц за две площадки",
+   "income": "203,74 евро в месяц за две площадки",
+   "numbers": {
+    "customers": 16906,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "audience": 1200,
+    "contacts_month": 20,
+    "conversion": 0.007184,
+    "cost_contact": 33,
+    "hours_contact": 1,
+    "price": 203.74,
+    "hours_once": 8,
+    "hours_client": 7,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 20.37,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Business Development",
+     "apart": "Клиенты бухгалтеров и веб-студий: их приводит партнёр, объявления они не искали",
+     "audience": 5775,
+     "contacts_month": 40,
+     "conversion": 0.001248,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5
+    },
+    {
+     "channel": "Sales",
+     "apart": "Фирмы, которые уже дают рекламу и сами никого не ищут: их видно в открытой библиотеке рекламы, основатель приходит к ним лично",
+     "contacts_month": 60,
+     "conversion": 0.0008,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5,
+     "audience": 5072
+    }
+   ]
+  },
+  {
+   "title": "Поиск пустых расходов в аккаунтах клиник Боснии",
+   "source": "новое знание",
+   "pattern": "Trash-to-cash",
+   "channel": "Email Marketing",
+   "client": "Частная клиника или стоматология, Босния",
+   "pays_now": "Агентству от 150 марок в месяц",
+   "income": "100 евро за проверку",
+   "numbers": {
+    "customers": 1570,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "contacts_month": 1500,
+    "conversion": 3.8e-05,
+    "cost_contact": 0.07,
+    "hours_contact": 0.005,
+    "audience": 471,
+    "price_once": 100,
+    "hours_once": 3,
+    "hours_client": 0,
+    "repeat": 0.58,
+    "cost_once": 15.0,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Search Engine Marketing",
+     "apart": "Те, кто сам ищет исполнителя рекламы в Google и нажал на объявление",
+     "audience": 1200,
+     "contacts_month": 20,
+     "conversion": 0.0449,
+     "cost_contact": 33,
+     "hours_contact": 1
+    },
+    {
+     "channel": "Business Development",
+     "apart": "Клиенты бухгалтеров и веб-студий: их приводит партнёр, объявления они не искали",
+     "audience": 600,
+     "contacts_month": 10,
+     "conversion": 0.0078,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5
+    }
+   ]
+  },
+  {
+   "title": "Объявления из списка квартир агентства недвижимости, Сербия",
+   "source": "новое знание",
+   "pattern": "Object Self-service",
+   "channel": "Sales",
+   "client": "Агентство недвижимости, Сербия",
+   "pays_now": "Две площадки у двух исполнителей",
+   "income": "203,74 евро в месяц за две площадки",
+   "numbers": {
+    "customers": 3928,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "contacts_month": 60,
+    "conversion": 0.0008,
+    "cost_contact": 0.5,
+    "hours_contact": 0.5,
+    "audience": 1178,
+    "price": 203.74,
+    "hours_once": 8,
+    "hours_client": 7,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 20.37,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Search Engine Marketing",
+     "apart": "Те, кто сам ищет исполнителя рекламы в Google и нажал на объявление",
+     "audience": 1200,
+     "contacts_month": 20,
+     "conversion": 0.007184,
+     "cost_contact": 33,
+     "hours_contact": 1
+    },
+    {
+     "channel": "Business Development",
+     "apart": "Клиенты бухгалтеров и веб-студий: их приводит партнёр, объявления они не искали",
+     "audience": 5775,
+     "contacts_month": 40,
+     "conversion": 0.001248,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5
+    }
+   ]
+  },
+  {
+   "title": "Работа под маркой хорватских веб-студий",
+   "source": "новое знание",
+   "pattern": "Open Business Model",
+   "channel": "Email Marketing",
+   "client": "Веб-студия, Хорватия",
+   "pays_now": "Своему сотруднику",
+   "income": "46,4 евро в месяц за клиента студии",
+   "numbers": {
+    "customers": 500,
+    "hours_team": 160,
+    "fixed_cost": 440,
+    "launch_cost": 300,
+    "launch_monthly": 200,
+    "launch_months": 2,
+    "ramp_months": 6,
+    "contacts_month": 1500,
+    "conversion": 3.8e-05,
+    "cost_contact": 0.07,
+    "hours_contact": 0.005,
+    "audience": 150,
+    "price": 46.4,
+    "hours_once": 5,
+    "hours_client": 4,
+    "stay": 1,
+    "churn": 0.121,
+    "variable_cost": 6.96,
+    "referral": 0.41,
+    "back_months": 24
+   },
+   "more": [
+    {
+     "channel": "Search Engine Optimization",
+     "apart": "Те, кто пришёл из обычной выдачи поиска, а не из объявления",
+     "audience": 540,
+     "contacts_month": 9,
+     "conversion": 0.00194,
+     "cost_contact": 0,
+     "hours_contact": 0.02
+    },
+    {
+     "channel": "Business Development",
+     "apart": "Клиенты бухгалтеров и веб-студий: их приводит партнёр, объявления они не искали",
+     "audience": 600,
+     "contacts_month": 10,
+     "conversion": 0.0078,
+     "cost_contact": 0.5,
+     "hours_contact": 0.5
+    }
+   ]
+  }
+ ]
+}
