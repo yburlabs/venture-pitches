@@ -1,0 +1,635 @@
+[
+ {
+  "id": "accept-profs",
+  "text": "The Profs берёт меньше 3% подавших заявку репетиторов.",
+  "quote": "The Profs accepts fewer than 3% of tutor applicants.",
+  "url": "https://www.theprofs.co.uk/profs-faq/",
+  "publisher": "The Profs",
+  "published": "2026-10",
+  "value": 0.03,
+  "grade": 4,
+  "scale": 0.01,
+  "archive_url": "https://web.archive.org/web/20261019084307id_/https://www.theprofs.co.uk/profs-faq/"
+ },
+ {
+  "id": "accept-threshold",
+  "text": "Threshold Education берёт около 15% подавших.",
+  "quote": "only around 15% of those who apply to work with us are accepted into our network",
+  "url": "https://www.thresholdeducation.com/about",
+  "publisher": "Threshold Education",
+  "published": "2026-12",
+  "value": 0.15,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "accept-tutorful",
+  "text": "Площадка Tutorful берёт одного из восьми подавших.",
+  "quote": "We only accept 1 in 8 of the tutors who apply.",
+  "url": "https://tutorful.co.uk/",
+  "publisher": "Tutorful",
+  "published": "2026-12",
+  "value": 8,
+  "grade": 4
+ },
+ {
+  "id": "screening",
+  "text": "У MyTutor после проверки кандидатов в один клик доля ставших репетиторами выросла с 2,5% до 5–10%.",
+  "quote": "Conversion from applicant to active tutor rose from 2.5% to 5–10% after one-click screening",
+  "url": "https://www.verifile.co.uk/getattachment/b5fca55c-b8cb-45ed-8db1-4df18875a1b9/MyTutor-Accelerates-Onboarding-with-Verifile.aspx",
+  "publisher": "Verifile",
+  "published": "2026-12",
+  "value": 0.025,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "exp-threshold",
+  "text": "Threshold Education требует не меньше года частных уроков один на один.",
+  "quote": "We expect all tutors to have at least one year's experience of one-to-one, private tuition",
+  "url": "https://www.thresholdeducation.com/about",
+  "publisher": "Threshold Education",
+  "published": "2026-12"
+ },
+ {
+  "id": "exp-tutorful",
+  "text": "У всех репетиторов Tutorful опыт от двух лет.",
+  "quote": "All our tutors have 2+ years' experience",
+  "url": "https://tutorful.co.uk/",
+  "publisher": "Tutorful",
+  "published": "2026-12"
+ },
+ {
+  "id": "exp-latimer",
+  "text": "Latimer Tuition требует, чтобы раньше было не меньше четырёх платящих учеников онлайн.",
+  "quote": "You have tutored at least four paying clients one-to-one online",
+  "url": "https://latimertuition.com/become-a-tutor",
+  "publisher": "Latimer Tuition",
+  "published": "2026-12"
+ },
+ {
+  "id": "exp-winterwood",
+  "text": "Winterwood Tutors: опыт желателен, но не обязателен (нужен диплом британского университета).",
+  "quote": "Prior tutoring experience is helpful but not essential",
+  "url": "https://www.winterwoodtutors.co.uk/become-a-tutor/",
+  "publisher": "Winterwood Tutors",
+  "published": "2026-12"
+ },
+ {
+  "id": "abroad-pmt",
+  "text": "PMT берёт только живущих в Великобритании.",
+  "quote": "We require all of our tutors to be based in the United Kingdom",
+  "url": "https://support.pmt.education/en/articles/842114",
+  "publisher": "PMT",
+  "published": "2026-12"
+ },
+ {
+  "id": "abroad-suited",
+  "text": "Suited Tutor не берёт репетиторов из-за границы.",
+  "quote": "who are based elsewhere or outside the UK",
+  "url": "https://support.suitedtutor.com/tutor-faqs/can-tutors-or-teachers-living-outside-the-uk-teach-students",
+  "publisher": "Suited Tutor",
+  "published": "2026-12"
+ },
+ {
+  "id": "abroad-principal",
+  "text": "Principal Tutors: живущий не в Великобритании не получит DBS и не подойдёт.",
+  "quote": "If you are not residing in the UK, we will not be able to obtain a DBS for you",
+  "url": "https://principaltutors.com/tutor-jobs/",
+  "publisher": "Principal Tutors",
+  "published": "2026-12"
+ },
+ {
+  "id": "abroad-latimer",
+  "text": "Latimer Tuition: нужно жить в Великобритании.",
+  "quote": "Resident in the UK at application.",
+  "url": "https://latimertuition.com/become-a-tutor",
+  "publisher": "Latimer Tuition",
+  "published": "2026-12"
+ },
+ {
+  "id": "abroad-titanium",
+  "text": "Titanium Tutors: нужно жить в Великобритании.",
+  "quote": "You must be living in the UK",
+  "url": "https://www.titaniumtutors.co.uk/apply",
+  "publisher": "Titanium Tutors",
+  "published": "2026-12"
+ },
+ {
+  "id": "abroad-hotel",
+  "text": "Education Hotel: нужна база в Великобритании.",
+  "quote": "A UK base and confidence teaching online.",
+  "url": "https://educationhotel.co.uk/becoming-a-tutor-2",
+  "publisher": "Education Hotel",
+  "published": "2026-12"
+ },
+ {
+  "id": "abroad-threshold",
+  "text": "Threshold Education спрашивает о праве работать в Великобритании.",
+  "quote": "Do you have the right to work as a self-employed contractor in the UK?",
+  "url": "https://www.thresholdeducation.com/tutor-applications",
+  "publisher": "Threshold Education",
+  "published": "2026-12"
+ },
+ {
+  "id": "abroad-brightheart",
+  "text": "Bright Heart требует права работать в Великобритании.",
+  "quote": "have the right to work in the UK",
+  "url": "https://www.brightheart.co.uk/tutor-application/",
+  "publisher": "Bright Heart",
+  "published": "2026-12"
+ },
+ {
+  "id": "abroad-mixt",
+  "text": "Mixt Academy требует права работать в Великобритании и DBS.",
+  "quote": "Applicants must be eligible to work in the UK",
+  "url": "https://mixtacademy.co.uk/online-tutor-jobs/",
+  "publisher": "Mixt Academy",
+  "published": "2026-12"
+ },
+ {
+  "id": "abroad-tutorsroom",
+  "text": "The Tutors Room требует статус учителя, опыт в британской школе и право работать в Великобритании.",
+  "quote": "The right to work in the UK",
+  "url": "https://thetutorsroom.com/become-a-tutor",
+  "publisher": "The Tutors Room",
+  "published": "2026-12"
+ },
+ {
+  "id": "abroad-cardiff",
+  "text": "Cardiff & Vale Tutors: нужно право работать в Великобритании самозанятым.",
+  "quote": "eligible to work on a self-employed basis in the UK",
+  "url": "https://cardiffvaletutors.co.uk/become-a-tutor/",
+  "publisher": "Cardiff & Vale Tutors",
+  "published": "2026-12"
+ },
+ {
+  "id": "abroad-open",
+  "text": "Teachers To Your Home принимает репетиторов из-за границы с местной или международной справкой.",
+  "quote": "or accepted international/police clearance for overseas teachers",
+  "url": "https://www.teacherstoyourhome.com/uk",
+  "publisher": "Teachers To Your Home",
+  "published": "2026-12"
+ },
+ {
+  "id": "abroad-tutorful",
+  "text": "Площадка Tutorful платит только на британские счета.",
+  "quote": "We only pay earnings into UK bank accounts.",
+  "url": "https://tutorful.freshdesk.com/support/solutions/articles/80000952577-new-for-tutors-can-i-tutor-outside-of-the-uk-",
+  "publisher": "Tutorful",
+  "published": "2026-12"
+ },
+ {
+  "id": "abroad-tutorful-work",
+  "text": "Tutorful требует права работать в Великобритании.",
+  "quote": "You must have the right to work in the UK.",
+  "url": "https://tutorful.freshdesk.com/support/solutions/articles/80000952577-new-for-tutors-can-i-tutor-outside-of-the-uk-",
+  "publisher": "Tutorful",
+  "published": "2026-12"
+ },
+ {
+  "id": "abroad-tutorhunt",
+  "text": "Площадка Tutor Hunt требует права работать в Великобритании.",
+  "quote": "have the right to work in the UK",
+  "url": "https://www.tutorhunt.com/become-a-tutor/",
+  "publisher": "Tutor Hunt",
+  "published": "2026-12"
+ },
+ {
+  "id": "open-teachtutti",
+  "text": "Площадка TeachTutti берёт репетиторов из-за границы с проверкой, равной британской.",
+  "quote": "Overseas tutors must meet comparable background-check requirements for their country.",
+  "url": "https://www.teachtutti.co.uk/",
+  "publisher": "TeachTutti",
+  "published": "2026-12"
+ },
+ {
+  "id": "abroad-tutorlink",
+  "text": "TheTutorLink требует права работать в Великобритании.",
+  "quote": "Tutors must accurately represent their qualifications, hold the right to work in the UK",
+  "url": "https://thetutor.link/terms/",
+  "publisher": "TheTutorLink",
+  "published": "2026-05"
+ },
+ {
+  "id": "tt-gbp",
+  "text": "TeachTutti требует банковский счёт, который принимает выплаты в фунтах.",
+  "quote": "In possession of a bank account able to receive lesson payments from TeachTutti (currently settled in GBP)",
+  "url": "https://www.teachtutti.co.uk/terms-conditions-tutor/",
+  "publisher": "TeachTutti",
+  "published": "2026-12"
+ },
+ {
+  "id": "tt-residence",
+  "text": "TeachTutti требует права работать самозанятым в стране проживания.",
+  "quote": "Eligible to work legally in your country of residence as a self-employed individual",
+  "url": "https://www.teachtutti.co.uk/terms-conditions-tutor/",
+  "publisher": "TeachTutti",
+  "published": "2026-12"
+ },
+ {
+  "id": "tt-insurance",
+  "text": "TeachTutti требует страхование ответственности перед третьими лицами.",
+  "quote": "In possession of public liability insurance to cover your work as a tutor with TeachTutti",
+  "url": "https://www.teachtutti.co.uk/terms-conditions-tutor/",
+  "publisher": "TeachTutti",
+  "published": "2026-12"
+ },
+ {
+  "id": "tt-countries",
+  "text": "Для онлайн-уроков TeachTutti ищет учеников репетиторам в Великобритании и в других странах своей работы; список стран не нашли.",
+  "quote": "for online tuition, in other countries where TeachTutti operates",
+  "url": "https://www.teachtutti.co.uk/terms-conditions-tutor/",
+  "publisher": "TeachTutti",
+  "published": "2026-12"
+ },
+ {
+  "id": "tt-fee",
+  "text": "Сбор TeachTutti (не больше 12%) добавляется к цене урока и платится учеником.",
+  "quote": "This fee is added to the total lesson cost and is deducted before the remaining lesson payment is paid to the tutor via a bank transfer.",
+  "url": "https://www.teachtutti.co.uk/terms-conditions-tutor/",
+  "publisher": "TeachTutti",
+  "published": "2026-12"
+ },
+ {
+  "id": "tt-qualif",
+  "text": "TeachTutti требует профильный диплом или иную квалификацию.",
+  "quote": "Tutors listed on TeachTutti must meet TeachTutti’s requirements for relevant academic qualifications",
+  "url": "https://www.teachtutti.co.uk/faq",
+  "publisher": "TeachTutti",
+  "published": "2026-12"
+ },
+ {
+  "id": "agencies-dfe",
+  "text": "Поиск в сети нашёл 504 агентства частных уроков в Англии (опрос 2009 года; агентства только с онлайн-уроками в него не брали, часть учебных центров брали).",
+  "quote": "Web searches identified 504 private tuition agencies in England",
+  "url": "https://dera.ioe.ac.uk/id/eprint/11367/1/dcsf-rr081.pdf",
+  "publisher": "Министерство образования Англии (DCSF)",
+  "published": "2009-01",
+  "value": 504,
+  "grade": 3
+ },
+ {
+  "id": "agencies-revenuebase",
+  "text": "RevenueBase находит 1658 компаний по запросу о репетиторских фирмах Великобритании: в их числе центры, площадки и фонды.",
+  "quote": "RevenueBase identified 1,658 company matches for tutoring companies associated with the United Kingdom",
+  "url": "https://revenuebase.ai/companies/tutoring-companies/united-kingdom",
+  "publisher": "RevenueBase",
+  "published": "2026-11",
+  "value": 1658,
+  "grade": 4
+ },
+ {
+  "id": "several-agencies",
+  "text": "Репетиторы часто записаны в несколько агентств сразу.",
+  "quote": "tutors are often registered with several agencies",
+  "url": "https://dera.ioe.ac.uk/id/eprint/11367/1/dcsf-rr081.pdf",
+  "publisher": "Министерство образования Англии (DCSF)",
+  "published": "2009-01"
+ },
+ {
+  "id": "agency-hours",
+  "text": "У малого агентства (до 10 репетиторов) медиана 15 часов уроков в неделю, у среднего 50, у крупного 150.",
+  "quote": "Median number of hours tuition provided each week n 15 50 150",
+  "url": "https://dera.ioe.ac.uk/id/eprint/11367/1/dcsf-rr081.pdf",
+  "publisher": "Министерство образования Англии (DCSF)",
+  "published": "2009-01",
+  "value": 15,
+  "grade": 3
+ },
+ {
+  "id": "season",
+  "text": "Обычно урок идёт час раз в неделю, 5–6 месяцев в году, весной и осенью перед экзаменами.",
+  "quote": "Most lessons last one hour and are weekly, with 5-6 months of tuition per year",
+  "url": "https://dera.ioe.ac.uk/30226/1/Shadow-Schooling-formatted-report_FINAL.pdf",
+  "publisher": "Sutton Trust",
+  "published": "2019-09",
+  "value": 6,
+  "grade": 3
+ },
+ {
+  "id": "rate-tutor",
+  "text": "Репетитору агентства платят медиану 35 фунтов в час.",
+  "quote": "tutors were paid a median of £35 an hour",
+  "url": "https://tutorcruncher.com/average-tutoring-rates-uk/",
+  "publisher": "TutorCruncher",
+  "published": "2026-12",
+  "value": 35,
+  "grade": 2
+ },
+ {
+  "id": "rate-family",
+  "text": "Семья платит за урок через агентство медиану 55 фунтов в час.",
+  "quote": "UK families paid a median of £55 an hour for tutoring booked through an agency",
+  "url": "https://tutorcruncher.com/average-tutoring-rates-uk/",
+  "publisher": "TutorCruncher",
+  "published": "2026-12",
+  "value": 55,
+  "grade": 2
+ },
+ {
+  "id": "rate-cs",
+  "text": "Репетитор по информатике A-level берёт 45–70 фунтов в час.",
+  "quote": "£45-£70 per hour in 2026",
+  "url": "https://thetutor.link/a-level-computer-science-tutor/",
+  "publisher": "TheTutorLink",
+  "published": "2026-12",
+  "value": 45,
+  "grade": 4
+ },
+ {
+  "id": "rate-11plus",
+  "text": "Репетитору агентства за урок 11+ платят медиану 40 фунтов в час.",
+  "quote": "11+ £50 £32–£80 £40",
+  "url": "https://tutorcruncher.com/average-tutoring-rates-uk/",
+  "publisher": "TutorCruncher",
+  "published": "2026-12",
+  "value": 40,
+  "grade": 2
+ },
+ {
+  "id": "nea-price",
+  "text": "Сопровождение проекта по информатике: 8 занятий по полтора часа, около 660–800 фунтов.",
+  "quote": "NEA-only mentoring (8 sessions of 90 minutes) is roughly £660-£800.",
+  "url": "https://thetutor.link/a-level-computer-science-tutor/",
+  "publisher": "TheTutorLink",
+  "published": "2026-12",
+  "value": 660,
+  "grade": 4
+ },
+ {
+  "id": "lead-cold",
+  "text": "Обучение, США, блог продавца программы: из заявок без рекомендации платят 5–10%.",
+  "quote": "report 20–40% conversion on referred leads versus 5–10% for non-referral leads",
+  "url": "https://tutorbase.com/blog/tutoring-referral-program-ideas",
+  "publisher": "Tutorbase",
+  "published": "2025-10",
+  "value": 0.05,
+  "grade": 6,
+  "scale": 0.01
+ },
+ {
+  "id": "tutor-churn",
+  "text": "Площадки с учителями: в месяц уходит 7,8% учеников. Обзор продавца программы, как считали, не сказано.",
+  "quote": "Tutoring Platforms churn averages 7.8% monthly",
+  "url": "https://retentioncheck.com/churn-benchmarks/tutoring-platforms",
+  "publisher": "RetentionCheck",
+  "published": "2026-05",
+  "value": 0.078,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "cs-entries",
+  "text": "Информатику A-level (computing) в 2026 году сдавали 20 009 человек.",
+  "quote": "this year, 20,009 students were entered for the qualification, compared with 19,796 in 2025",
+  "url": "https://teachcomputing.org/blog/a-level-results-2026",
+  "publisher": "National Centre for Computing Education",
+  "published": "2026-08",
+  "value": 20009,
+  "grade": 2,
+  "critical": true,
+  "confirmed_by": "cs-entries-2"
+ },
+ {
+  "id": "cs-entries-2",
+  "text": "Таблица EngineeringUK: computing 19 796 в 2025 и 20 009 в 2026.",
+  "quote": "Computing 19,796 20,009 1.1%",
+  "url": "https://www.engineeringuk.com/media/hxblje3o/a-levels-and-scottish-highers-results-engineeringuk-aug-26.pdf",
+  "publisher": "EngineeringUK",
+  "published": "2026-08",
+  "value": 20009,
+  "grade": 2
+ },
+ {
+  "id": "demand-29",
+  "text": "Частного репетитора когда-либо брали 29% учеников средней школы Англии и Уэльса, двадцать лет назад 18%.",
+  "quote": "29% of secondary school students in England and Wales have had private tutoring at some point. This has increased from 18%",
+  "url": "https://www.suttontrust.com/wp-content/uploads/2026/02/Private-Tutoring-2026.pdf",
+  "publisher": "Sutton Trust",
+  "published": "2026-02",
+  "value": 0.29,
+  "grade": 2,
+  "scale": 0.01
+ },
+ {
+  "id": "revision-93",
+  "text": "Из учеников без репетитора 93% берут сайты повторения.",
+  "quote": "Among students without a tutor, 93% use revision platforms",
+  "url": "https://www.savemyexams.com/learning-hub/insights/tutoring-statistics-uk/",
+  "publisher": "Save My Exams",
+  "published": "2026-12",
+  "value": 0.93,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "ai-56",
+  "text": "Из учеников без репетитора 56% берут ИИ.",
+  "quote": "56% use AI tools for extra academic support",
+  "url": "https://www.savemyexams.com/learning-hub/insights/tutoring-statistics-uk/",
+  "publisher": "Save My Exams",
+  "published": "2026-12",
+  "value": 0.56,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "cert-serbia",
+  "text": "Сербия выдаёт справку о несудимости: Uverenje o nekažnjavanju.",
+  "quote": "Certificate of Judgement / Uverenje o nekažnjavanju",
+  "url": "https://www.gov.uk/government/publications/criminal-records-checks-for-overseas-applicants/countries-q-z",
+  "publisher": "GOV.UK",
+  "published": "2025-01"
+ },
+ {
+  "id": "cert-apply",
+  "text": "Справку получает сам человек, британский работодатель подать не может.",
+  "quote": "prospective UK employers cannot apply",
+  "url": "https://www.gov.uk/government/publications/criminal-records-checks-for-overseas-applicants/countries-q-z",
+  "publisher": "GOV.UK",
+  "published": "2025-01"
+ },
+ {
+  "id": "cert-fee",
+  "text": "Справка на сербском стоит 22 фунта, перевод на английский ещё 35.",
+  "quote": "fee of £22 GBP for certificate in Serbian, additional fee of £35 GBP for translation into English",
+  "url": "https://www.gov.uk/government/publications/criminal-records-checks-for-overseas-applicants/countries-q-z",
+  "publisher": "GOV.UK",
+  "published": "2025-01",
+  "value": 22,
+  "grade": 2
+ },
+ {
+  "id": "cert-time",
+  "text": "Справку делают обычно 6–10 недель.",
+  "quote": "turnaround time varies, but it normally 6-10 weeks",
+  "url": "https://www.gov.uk/government/publications/criminal-records-checks-for-overseas-applicants/countries-q-z",
+  "publisher": "GOV.UK",
+  "published": "2025-01",
+  "value": 10,
+  "grade": 2
+ },
+ {
+  "id": "dbs-abroad",
+  "text": "Британская проверка DBS не видит время, прожитое за границей.",
+  "quote": "DBS checks will not cover the time someone lived outside the UK.",
+  "url": "https://www.gov.uk/dbs-check-applicant-criminal-record",
+  "publisher": "GOV.UK",
+  "published": "2026-12"
+ },
+ {
+  "id": "dbs-overseas",
+  "text": "Работодателю советуют просить справку страны, где жил кандидат.",
+  "quote": "You should try to obtain a certificate of good conduct, and any other references, from potential overseas employees.",
+  "url": "https://www.gov.uk/guidance/dbs-check-requests-guidance-for-employers",
+  "publisher": "GOV.UK",
+  "published": "2026-12"
+ },
+ {
+  "id": "dbs-family",
+  "text": "Семья не может заказать DBS на самозанятого, которого нанимает сама.",
+  "quote": "you cannot request a DBS check for them",
+  "url": "https://www.gov.uk/dbs-check-applicant-criminal-record",
+  "publisher": "GOV.UK",
+  "published": "2026-12"
+ },
+ {
+  "id": "dbs-2026",
+  "text": "С 21 января 2026 года часть самозанятых может сама подать на расширенную проверку DBS.",
+  "quote": "From 21 January 2026, some self-employed workers and personal employees can apply for an Enhanced DBS check where eligible.",
+  "url": "https://www.gov.uk/government/publications/dbs-guidance-leaflets/a-guide-for-parents-and-carers-employing-self-employed-workers-or-personal-employees",
+  "publisher": "GOV.UK",
+  "published": "2026-12"
+ },
+ {
+  "id": "wise-rs",
+  "text": "Wise переводит деньги на счёт в банке Сербии, в динарах.",
+  "quote": "The recipient gets money in RSD directly from Wise’s local bank account.",
+  "url": "https://wise.com/us/send-money/send-money-to-serbia",
+  "publisher": "Wise",
+  "published": "2026-12"
+ },
+ {
+  "id": "paypal-rs",
+  "text": "PayPal по своей документации работает в Сербии: получать и выводить деньги можно.",
+  "quote": "Serbia Send, receive, and withdraw RS",
+  "url": "https://developer.paypal.com/docs/payouts/standard/reference/country-feature/",
+  "publisher": "PayPal",
+  "published": "2026-12"
+ },
+ {
+  "id": "vat-tuition",
+  "text": "Частный урок учителя-одиночки по школьному или университетскому предмету освобождён от британского НДС.",
+  "quote": "the subject is one taught regularly in a number of schools or universities",
+  "url": "https://www.gov.uk/guidance/vat-on-education-and-vocational-training-notice-70130",
+  "publisher": "GOV.UK (HMRC)",
+  "published": "2026-12"
+ },
+ {
+  "id": "tutorful-fee",
+  "text": "Tutorful добавляет к ставке репетитора сбор 35%, его платит ученик.",
+  "quote": "students pay a 35% service fee on top of your hourly rate",
+  "url": "https://www.pmt.education/blog/tutors/tutoring-platform-fees-and-commissions-explained/",
+  "publisher": "PMT",
+  "published": "2026-12",
+  "value": 0.35,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "tc-price",
+  "text": "Программа учёта TutorCruncher стоит от 25 фунтов в месяц.",
+  "quote": "Starting from £ 25 /month",
+  "url": "https://tutorcruncher.com/pricing/",
+  "publisher": "TutorCruncher",
+  "published": "2026-12",
+  "value": 25,
+  "grade": 2
+ },
+ {
+  "id": "preply-fee",
+  "text": "Preply берёт весь пробный урок и потом от 33% до 18%.",
+  "quote": "For all subsequent lessons, the commission starts at 33% and decreases to 18%",
+  "url": "https://preply.com/en/teach",
+  "publisher": "Preply",
+  "published": "2026-12",
+  "value": 0.33,
+  "grade": 2,
+  "scale": 0.01
+ },
+ {
+  "id": "rs-base",
+  "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 57172,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "rate-gbp",
+  "text": "Курс на 23.12.2026: 1 фунт это 140,7248 динара.",
+  "quote": "GBP 826 Велика Британија 1 140,7248",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 140.7248,
+  "grade": 1
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "site-pages",
+  "text": "У сайта, где в поиске 10–50 страниц, 97 переходов из Google в месяц (медиана, 87 037 сайтов всех отраслей, данные Search Console). Среднее 1161: его тянут вверх немногие большие.",
+  "quote": "10-50 97 1,161 87,037",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "archive_url": "https://web.archive.org/web/20260811140852/https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 97,
+  "grade": 4
+ },
+ {
+  "id": "insurance",
+  "text": "Страхование ответственности малой фирмы: от 2000 динаров в месяц.",
+  "quote": "osiguranje odgovornosti od 2.000 RSD mesečno",
+  "value": 2000,
+  "url": "https://konektaplus.rs/osiguranje-za-mala-i-srednja-preduzeca-u-srbiji-2-deo/",
+  "archive_url": "https://web.archive.org/web/20260613030431id_/https://konektaplus.rs/osiguranje-za-mala-i-srednja-preduzeca-u-srbiji-2-deo/",
+  "publisher": "Konekta Plus",
+  "published": "2025-07",
+  "grade": 4
+ }
+]
