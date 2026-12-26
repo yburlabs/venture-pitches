@@ -251,5 +251,124 @@
   "published": "2026-12",
   "value": 150,
   "grade": 4
+ },
+ {
+  "id": "buyers-5354",
+  "text": "Заказчиков по закону о закупках в 2025 году: 5 354.",
+  "quote": "dok je njihov broj u 2025. porastao na 5.354",
+  "url": "https://biznis.rs/vesti/srbija/javne-nabavke-dostigle-65-milijardi-evra-u-2026-godini-svaka-druga-izuzeta-od-zakona/",
+  "publisher": "Biznis.rs, данные CompanyWall",
+  "published": "2026-10",
+  "value": 5354,
+  "grade": 3,
+  "critical": true,
+  "confirmed_by": "buyers-registered"
+ },
+ {
+  "id": "buyers-registered",
+  "text": "Другой издатель о том же: на Портале было зарегистрировано 6 183 заказчика (не все покупают каждый год).",
+  "quote": "trenutno je na Portalu registrovano njih 6.183",
+  "url": "https://www.transparentnost.org.rs/images/dokumenti_uz_vesti/RASIPANJE_JAVNIH_RESURSA_kroz_javne_nabavke.pdf",
+  "publisher": "Transparentnost Srbija",
+  "published": "2024-09",
+  "value": 6183,
+  "grade": 3
+ },
+ {
+  "id": "price-site",
+  "text": "Прямой договор института на дизайн и сайт, февраль 2025 года: 320 000 динаров без НДС.",
+  "quote": "\"total_value\":320000,\"total_value_vat\":\"384000\"",
+  "url": "https://otvorene-nabavke.rs/api/v1/contracts/2309139",
+  "publisher": "Otvorene nabavke, данные Портала закупок",
+  "published": "2025-02",
+  "value": 320000,
+  "grade": 2
+ },
+ {
+  "id": "price-site-support",
+  "text": "Прямой годовой договор города на поддержку сайта, январь 2026 года: 140 600 динаров, около 11 700 в месяц.",
+  "quote": "\"total_value\":140600,\"total_value_vat\":\"140600\",\"contract_type\":3,\"agreement_type\":1,\"duration_months\":12",
+  "url": "https://otvorene-nabavke.rs/api/v1/contracts/3490369",
+  "publisher": "Otvorene nabavke, данные Портала закупок",
+  "published": "2026-01",
+  "value": 140600,
+  "grade": 2
+ },
+ {
+  "id": "bids-software-aleksandrovac",
+  "text": "Прямая покупка программы общиной в 2021 году: запрос на три адреса и на сайте, пришло 3 заявки.",
+  "quote": "Број примљених понуда:3 понуде, 1 понуда-прихватљива",
+  "url": "https://www.aleksandrovac.rs/obavestenje-o-zakljucenom-ugovoru-broj-14u-2021/",
+  "publisher": "Община Александровац",
+  "published": "2021-09",
+  "value": 3,
+  "grade": 6
+ },
+ {
+  "id": "bids-direct-traffic",
+  "text": "Прямая покупка стратегии безопасности движения, ноябрь 2024 года: 2 заявки, взял исполнитель без такого договора раньше в открытых данных.",
+  "quote": "Број примљених понуда: 2 понуде",
+  "url": "https://www.aleksandrovac.rs/obavestenje-o-zakljucenom-ugovoru-15/",
+  "publisher": "Община Александровац",
+  "published": "2024-11",
+  "value": 2,
+  "grade": 2
+ },
+ {
+  "id": "bids-direct-devplan",
+  "text": "Прямая покупка помощи с планом развития, апрель 2025 года: 4 заявки.",
+  "quote": "Број примљених понуда: 4 понуде",
+  "url": "https://www.aleksandrovac.rs/obavestenje-o-zakljucenom-ugovoru-za-nabavku-konsultantske-usluge-za-koordinaciju-izrade-plana-razvoja-opstine-aleksandrovac-za-period-2025-2032/",
+  "publisher": "Община Александровац",
+  "published": "2025-04",
+  "value": 4,
+  "grade": 2
+ },
+ {
+  "id": "bids-open-energy",
+  "text": "Открытая закупка программы энергоэффективности, май 2023 года: 1 заявка.",
+  "quote": "Број примљених понуда: 1",
+  "url": "https://www.vrnjackabanja.gov.rs/images/clanak/3436/dokumenta/obavestenje-o-dodeli-ugovora.pdf",
+  "publisher": "Община Врнячка-Баня",
+  "published": "2023-05",
+  "value": 1,
+  "grade": 4
+ },
+ {
+  "id": "call-site-price-only",
+  "text": "Прямой вызов на новый сайт города, декабрь 2024 года: выбор только по цене, прошлых работ не просят.",
+  "quote": "Kriterijum, elementi kriterijuma za dodelu ugovora: Najniža ponuđena cena",
+  "url": "https://javnenabavke.novipazar.rs/wp-content/uploads/2024/12/404-189-24/Poziv_404-189-24.pdf",
+  "publisher": "Город Нови-Пазар",
+  "published": "2024-12",
+  "grade": 2
+ },
+ {
+  "id": "call-software-price-only",
+  "text": "Прямой вызов на программу общины, январь 2022 года: выбор по цене.",
+  "quote": "Наручилац ће изабрати најповољнијег понуђача применом критеријума цена.",
+  "url": "https://sokobanja.ls.gov.rs/wp-content/uploads/2022/01/Poziv-softver-spasavanje.pdf",
+  "publisher": "Община Сокобаня",
+  "published": "2022-01",
+  "grade": 5
+ },
+ {
+  "id": "call-needs-past",
+  "text": "Прямой вызов на план, август 2023 года: нужен хотя бы один уже сделанный проект по теме.",
+  "quote": "Da ponuđač poseduje prethodno iskustvu u realizaciji najmanje 1 projekat",
+  "url": "https://javnenabavke.novipazar.rs/wp-content/uploads/2023/08/404-161-23/Poziv_404-161-23.pdf",
+  "publisher": "Город Нови-Пазар",
+  "published": "2023-08",
+  "value": 1,
+  "grade": 4
+ },
+ {
+  "id": "addresses-rule",
+  "text": "Правило общины Шид: вне закона запрос идёт минимум трём лицам, которых заказчик считает способными выполнить работу.",
+  "quote": "У случају набавки на које се Закон не примењује позив се упућује, увек ако је то могуће, на адресе најмање три лица",
+  "url": "https://sid.rs/wp-content/uploads/2023/07/sluzbeni-list-25.pdf",
+  "publisher": "Община Шид, служебный лист 25/2020",
+  "published": "2020-09",
+  "grade": 6
  }
 ]

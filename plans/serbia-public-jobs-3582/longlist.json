@@ -7,36 +7,36 @@
    "pattern": "Solution Provider",
    "channel": "Sales",
    "client": "Община или город, которому нужен план, стратегия или программа и который не требует прошлых работ",
-   "pays_now": "Прямая покупка до 1 000 000 динаров: запрос на 3–5 адресов; из 102 таких договоров общин 2025–2026 годов половина не дороже 679 750 динаров; открытой закупкой половина не дороже 1 235 000 динаров",
-   "income": "8 145 евро за документ: среднее 679 750 динаров прямым договором и 1 235 000 открытой закупкой по числу обращений (1,28 и 1,3 в месяц), одна победа на десять",
+   "pays_now": "Прямая покупка до 1 000 000 динаров: запрос на 3–5 адресов; из 102 таких договоров общин 2025–2026 годов половина не дороже 679 750 динаров; открытой закупкой половина не дороже 1 235 000 динаров, но в прочитанных вызовах по закону новичка не допускают",
+   "income": "679 750 динаров (5 770 евро) за документ прямым договором",
    "numbers": {
     "customers": 145,
     "hours_team": 160,
     "fixed_cost": 480,
-    "launch_cost": 1348,
+    "launch_cost": 300,
     "launch_monthly": 410,
     "launch_months": 5,
     "ramp_months": 6,
-    "audience": 153.0,
-    "contacts_month": 1.28,
-    "conversion": 0.1,
+    "audience": 142.8,
+    "contacts_month": 1.19,
+    "conversion": 0.16,
     "cost_contact": 5,
     "hours_contact": 15,
-    "hours_once": 212,
+    "hours_once": 150,
     "hours_client": 0,
-    "price_once": 8145,
-    "cost_once": 1045,
+    "price_once": 5770,
+    "cost_once": 807,
     "repeat": 0.08,
     "back_months": 24
    },
-   "checked": "Число общин: два издателя. Цена: договоры из открытых данных о закупках. Условия: 5 вызовов на плановые документы кроме отходов, из них 3 без требования прошлых работ (Нови-Пазар 197/25, Тутин 47/2024 и 48/2024), 2 требуют. Два вызова на план отходов не в счёте: в договорах этих планов тоже нет. Ни один исполнитель не получил больше 4 таких договоров в год, 89% получили один",
+   "checked": "Число общин: два издателя. Цена: договоры из открытых данных о закупках. Прямые вызовы на документы: по 17 городам и общинам доля без требования прошлых работ в среднем 0,56 (27 вызовов из 42); открытые по закону: 0 из 13. Пять вызовов, проверенных раньше. Без требования прошлых работ: Тутин 47/2024 https://www.tutin.rs/wp-content/uploads/2024/10/6.-404-47-1-2024-Poziv-za-podnosenje-ponuda.doc , Тутин 48/2024 https://www.tutin.rs/wp-content/uploads/2024/10/6.-404-48-1-2024-Poziv-za-podnosenje-ponuda.doc , Нови-Пазар 197/25 https://javnenabavke.novipazar.rs/wp-content/uploads/2025/09/404-197-25/Poziv_404-197-25.docx (это услуга по связям с общественностью, в новый подсчёт не взята). Требуют прошлые работы: Нови-Пазар 404-151/23 https://javnenabavke.novipazar.rs/wp-content/uploads/2023/07/404-151-23/Poziv_404-151-23.pdf и повтор той же покупки 404-161/23 https://javnenabavke.novipazar.rs/wp-content/uploads/2023/08/404-161-23/Poziv_404-161-23.pdf . Два вызова на план отходов не в счёте: в договорах этих планов тоже нет. Ни один исполнитель не получил больше 4 таких договоров в год, 89% получили один",
    "more": [
     {
      "channel": "Existing Platforms",
-     "apart": "Открытые закупки на Портале: другие покупки, заявку подаёт любой, списка адресов нет, решает комиссия; здесь и учреждения, не только общины",
-     "audience": 78.0,
-     "contacts_month": 1.3,
-     "conversion": 0.1,
+     "apart": "Открытые закупки на Портале: другие покупки, заявку подаёт любой, списка адресов нет, решает комиссия; здесь и учреждения, не только общины; по прочитанным вызовам новичка не допускают, поэтому людей в расчёте 0",
+     "audience": 0.0,
+     "contacts_month": 0.0,
+     "conversion": 0.14,
      "cost_contact": 10,
      "hours_contact": 30
     },
@@ -48,7 +48,7 @@
      "conversion": 0.02,
      "cost_contact": 5,
      "hours_contact": 6,
-     "cost_client": 4073
+     "cost_client": 2885
     }
    ],
    "facts": {
@@ -210,9 +210,9 @@
     "launch_monthly": 410,
     "launch_months": 5,
     "ramp_months": 6,
-    "audience": 19.5,
-    "contacts_month": 0.16,
-    "conversion": 0.1,
+    "audience": 18.2,
+    "contacts_month": 0.15,
+    "conversion": 0.16,
     "cost_contact": 5,
     "hours_contact": 15,
     "hours_once": 188,
@@ -254,8 +254,8 @@
    "pattern": "Subscription",
    "channel": "Sales",
    "client": "Школа, дом культуры, туристическая организация, местное предприятие",
-   "pays_now": "Платит исполнителю около 13 000 динаров в месяц и редко его меняет",
-   "income": "13 000 динаров в месяц",
+   "pays_now": "Платит исполнителю около 11 700 динаров в месяц и редко его меняет",
+   "income": "11 700 динаров в месяц",
    "numbers": {
     "customers": 5354,
     "hours_team": 160,
@@ -272,12 +272,12 @@
     "hours_once": 0,
     "hours_client": 4,
     "price_once": 0,
-    "price": 110,
+    "price": 99,
     "variable_cost": 12,
     "stay": 1,
     "churn": 0.015
    },
-   "checked": "Цена из открытых данных: половина договоров поддержки около 13 000 динаров в месяц; 84% заказчиков не меняют исполнителя, поэтому новичку достаётся мало",
+   "checked": "Цена из открытых данных: половина прямых годовых договоров на поддержку сайтов не дороже 11 700 динаров в месяц (581 договор за 2025–2026 годы); 84% заказчиков не меняют исполнителя, поэтому новичку достаётся мало",
    "more": [
     {
      "channel": "Affiliate Programs",
@@ -360,8 +360,8 @@
    "pattern": "Lock-in",
    "channel": "Sales",
    "client": "Школа, учреждение, местное предприятие со старым сайтом",
-   "pays_now": "Платит местной студии: прямых договоров на новый сайт 139 за 2025–2026 годы, половина не дороже 339 000 динаров; поддержка около 13 000 в месяц. Ни один исполнитель не взял больше 2 таких договоров в год",
-   "income": "339 000 динаров за сайт и 13 000 в месяц",
+   "pays_now": "Платит студии или предпринимателю: в открытых данных за 2025–2026 годы 121 прямой договор на новый сайт от 100 000 динаров, половина не дороже 320 000; поддержка по годовым договорам в середине около 11 700 динаров в месяц. Открытых закупок на новый сайт 3",
+   "income": "320 000 динаров за сайт и 11 700 в месяц",
    "numbers": {
     "customers": 5354,
     "hours_team": 160,
@@ -370,21 +370,21 @@
     "launch_monthly": 410,
     "launch_months": 4,
     "ramp_months": 6,
-    "audience": 278.0,
-    "contacts_month": 2.32,
-    "conversion": 0.1,
+    "audience": 277.4,
+    "contacts_month": 2.31,
+    "conversion": 0.16,
     "cost_contact": 5,
     "hours_contact": 15,
-    "hours_once": 75,
+    "hours_once": 71,
     "hours_client": 4,
-    "price_once": 2878,
-    "cost_once": 518,
-    "price": 110,
+    "price_once": 2716,
+    "cost_once": 502,
+    "price": 99,
     "variable_cost": 12,
     "stay": 0.6,
     "churn": 0.015
    },
-   "checked": "Договоры из открытых данных: 139 прямых на новый сайт за 2025–2026 годы, 124 исполнителя, больше 2 в год не взял никто",
+   "checked": "Мой подсчёт по открытым данным (otvorene-nabavke.rs, 2025–2026, отбор по названию: новый сайт или переделка, без приложений, поддержки и лицензий): прямых от 100 000 динаров 121, медиана 320 000, 107 исполнителей, больше 4 за два года никто; 94 из 121 (78%) достались исполнителю без такого договора раньше в данных; открытых 3, медиана 1 780 000. Поддержка: 581 прямой договор на 12 месяцев, медиана 11 700 в месяц. Прежний отбор давал 139 договоров, 339 000 и 13 000; взяты меньшие числа. Вызовы: 11 из 12 прямых на новые программы и сайты в 6 городах и общинах не требуют прошлых работ; из них о сайтах только два (call-site-price-only и веб-презентация предприятия общины Рача). Пять вызовов на плановые документы, проверенных раньше. Без требования прошлых работ: Тутин 47/2024 https://www.tutin.rs/wp-content/uploads/2024/10/6.-404-47-1-2024-Poziv-za-podnosenje-ponuda.doc , Тутин 48/2024 https://www.tutin.rs/wp-content/uploads/2024/10/6.-404-48-1-2024-Poziv-za-podnosenje-ponuda.doc , Нови-Пазар 197/25 https://javnenabavke.novipazar.rs/wp-content/uploads/2025/09/404-197-25/Poziv_404-197-25.docx . Требуют прошлые работы: Нови-Пазар 404-151/23 https://javnenabavke.novipazar.rs/wp-content/uploads/2023/07/404-151-23/Poziv_404-151-23.pdf и 404-161/23 https://javnenabavke.novipazar.rs/wp-content/uploads/2023/08/404-161-23/Poziv_404-161-23.pdf (это повтор одной покупки).",
    "more": [
     {
      "channel": "Content Marketing",
@@ -405,7 +405,45 @@
      "hours_contact": 3,
      "cost_client": 690
     }
-   ]
+   ],
+   "facts": {
+    "price_once": {
+     "claim": "price-site",
+     "grade": 3
+    },
+    "price": {
+     "claim": "price-site-support",
+     "grade": 3
+    },
+    "cost_once": {
+     "claim": "rs-profit-tax",
+     "grade": 5
+    },
+    "hours_contact": {
+     "claim": "bid-hours",
+     "grade": 5
+    },
+    "conversion": {
+     "claim": "bids-software-aleksandrovac",
+     "grade": 6
+    },
+    "audience": {
+     "claim": "call-site-price-only",
+     "grade": 6
+    },
+    "fixed_cost": {
+     "claim": "rs-base",
+     "grade": 3
+    },
+    "launch_monthly": {
+     "claim": "rs-base",
+     "grade": 3
+    },
+    "launch_months": {
+     "claim": "law-pay-45",
+     "grade": 5
+    }
+   }
   },
   {
    "title": "Приложение «Сообщить о проблеме» для жителей общины: проба бесплатно",
@@ -453,9 +491,9 @@
     "launch_monthly": 410,
     "launch_months": 5,
     "ramp_months": 6,
-    "audience": 12.0,
-    "contacts_month": 0.1,
-    "conversion": 0.1,
+    "audience": 13.8,
+    "contacts_month": 0.11,
+    "conversion": 0.16,
     "cost_contact": 5,
     "hours_contact": 15,
     "hours_once": 145,
@@ -697,9 +735,9 @@
     "launch_monthly": 410,
     "launch_months": 5,
     "ramp_months": 6,
-    "audience": 10.5,
-    "contacts_month": 0.09,
-    "conversion": 0.1,
+    "audience": 9.8,
+    "contacts_month": 0.08,
+    "conversion": 0.16,
     "cost_contact": 5,
     "hours_contact": 15,
     "hours_once": 88,
@@ -805,9 +843,9 @@
     "launch_monthly": 410,
     "launch_months": 5,
     "ramp_months": 6,
-    "audience": 1.5,
+    "audience": 1.4,
     "contacts_month": 0.01,
-    "conversion": 0.1,
+    "conversion": 0.16,
     "cost_contact": 5,
     "hours_contact": 15,
     "hours_once": 129,
@@ -916,9 +954,9 @@
     "launch_monthly": 410,
     "launch_months": 5,
     "ramp_months": 6,
-    "audience": 7.5,
+    "audience": 7.0,
     "contacts_month": 0.06,
-    "conversion": 0.1,
+    "conversion": 0.16,
     "cost_contact": 5,
     "hours_contact": 15,
     "hours_once": 220,
@@ -1021,7 +1059,7 @@
    "channel": "Existing Platforms",
    "client": "Служба имущества общины",
    "pays_now": "Платит геодезическим и программным фирмам",
-   "income": "7 759 евро за слой: среднее 745 000 динаров прямым договором и 1 477 423 открытой закупкой по числу обращений",
+   "income": "6 842 евро за слой: среднее 745 000 динаров прямым договором и 1 477 423 открытой закупкой по числу обращений",
    "numbers": {
     "customers": 145,
     "hours_team": 160,
@@ -1030,24 +1068,24 @@
     "launch_monthly": 410,
     "launch_months": 5,
     "ramp_months": 6,
-    "audience": 12.0,
-    "contacts_month": 0.1,
-    "conversion": 0.1,
+    "audience": 13.8,
+    "contacts_month": 0.11,
+    "conversion": 0.16,
     "cost_contact": 5,
     "hours_contact": 15,
-    "hours_once": 202,
+    "hours_once": 178,
     "hours_client": 0,
-    "price_once": 7759,
-    "cost_once": 1006
+    "price_once": 6842,
+    "cost_once": 914
    },
    "checked": "В открытых данных за 2025–2026 годы 6 прямых договоров на программы и базы с картами и 1 открытый; половина прямых не дороже 745 000 динаров. Открытой ценой взят один договор коммунального предприятия на расширение такой системы, 1 477 423 динара: https://otvorene-nabavke.rs/api/v1/contracts/4467857",
    "more": [
     {
      "channel": "Existing Platforms",
      "apart": "Открытые закупки на Портале: другие покупки, заявку подаёт любой",
-     "audience": 2.0,
-     "contacts_month": 0.03,
-     "conversion": 0.1,
+     "audience": 0.4,
+     "contacts_month": 0.01,
+     "conversion": 0.14,
      "cost_contact": 10,
      "hours_contact": 30
     },
@@ -1059,7 +1097,7 @@
      "conversion": 0.02,
      "cost_contact": 5,
      "hours_contact": 6,
-     "cost_client": 3880
+     "cost_client": 3421
     }
    ]
   },
@@ -1133,9 +1171,9 @@
     "launch_monthly": 410,
     "launch_months": 7,
     "ramp_months": 6,
-    "audience": 32.0,
-    "contacts_month": 0.53,
-    "conversion": 0.1,
+    "audience": 5.6,
+    "contacts_month": 0.09,
+    "conversion": 0.14,
     "cost_contact": 10,
     "hours_contact": 30,
     "hours_once": 415,
@@ -1173,7 +1211,7 @@
    "channel": "Sales",
    "client": "Заказчик, которому нужна своя небольшая программа или приложение",
    "pays_now": "За 2025–2026 годы 72 прямых договора на новые программы у 2 лет, половина не дороже 544 000 динаров; поддержка около 13 000 динаров в месяц",
-   "income": "8 099 евро за программу: среднее 544 000 динаров прямым договором и 1 882 500 открытой закупкой по числу обращений; 13 000 динаров в месяц",
+   "income": "5 313 евро за программу: среднее 544 000 динаров прямым договором и 1 882 500 открытой закупкой по числу обращений; 13 000 динаров в месяц",
    "numbers": {
     "customers": 5354,
     "hours_team": 160,
@@ -1182,28 +1220,28 @@
     "launch_monthly": 410,
     "launch_months": 5,
     "ramp_months": 6,
-    "audience": 144.0,
-    "contacts_month": 1.2,
-    "conversion": 0.1,
+    "audience": 165.1,
+    "contacts_month": 1.38,
+    "conversion": 0.16,
     "cost_contact": 5,
     "hours_contact": 15,
-    "hours_once": 210,
+    "hours_once": 138,
     "hours_client": 3,
-    "price_once": 8099,
-    "cost_once": 1040,
+    "price_once": 5313,
+    "cost_once": 761,
     "price": 110,
     "variable_cost": 12,
     "stay": 0.5,
     "churn": 0.015
    },
-   "checked": "4 из 5 прочитанных вызовов на программы и сайты (Нови-Пазар) не требуют прошлых работ. Ни один исполнитель не взял больше 3 таких договоров в год",
+   "checked": "Прямые вызовы на новые программы и сайты в 6 городах и общинах: 11 из 12 не требуют прошлых работ. Открытые: 1 из 7 (не требует только Кладово 404-78/2022; остальные шесть 2018–2020 годов, по старому закону). Раньше для открытых было 0,48 без прочитанных вызовов. Ни один исполнитель не взял больше 3 таких договоров в год",
    "more": [
     {
      "channel": "Existing Platforms",
      "apart": "Открытые закупки на Портале: другие покупки, заявку подаёт любой, списка адресов нет",
-     "audience": 32.0,
-     "contacts_month": 0.53,
-     "conversion": 0.1,
+     "audience": 5.6,
+     "contacts_month": 0.09,
+     "conversion": 0.14,
      "cost_contact": 10,
      "hours_contact": 30
     },
@@ -1215,7 +1253,7 @@
      "conversion": 0.02,
      "cost_contact": 5,
      "hours_contact": 6,
-     "cost_client": 4050
+     "cost_client": 2656
     }
    ]
   },
@@ -1235,9 +1273,9 @@
     "launch_monthly": 410,
     "launch_months": 5,
     "ramp_months": 6,
-    "audience": 57.0,
-    "contacts_month": 0.48,
-    "conversion": 0.1,
+    "audience": 53.2,
+    "contacts_month": 0.44,
+    "conversion": 0.16,
     "cost_contact": 5,
     "hours_contact": 15,
     "hours_once": 210,
