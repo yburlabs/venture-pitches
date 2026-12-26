@@ -1,0 +1,117 @@
+[
+ {
+  "id": "sql-us-firms",
+  "text": "101 080 фирм с SQL Server в США, все размеры. Счёт продавца данных по следам в сети, обновлён 1 декабря 2026. То же число, что sql-us, здесь оно важное.",
+  "quote": "United States 101,080 36%",
+  "value": 101080,
+  "url": "https://enlyft.com/tech/products/microsoft-sql-server",
+  "publisher": "Enlyft",
+  "published": "2026-12",
+  "grade": 4,
+  "critical": true,
+  "confirmed_by": "sql-us-firms-two"
+ },
+ {
+  "id": "sql-us-firms-two",
+  "text": "Второй счёт: 144 325 фирм с SQL Server в США, все размеры. Их находят по объявлениям о работе и профилям работников, поэтому счёт шире: работник мог знать программу по прошлому месту.",
+  "quote": "| United States | 144,325 | 29% | 43% |",
+  "value": 144325,
+  "url": "https://sumble.com/tech/microsoft-sql-server.md",
+  "publisher": "Sumble",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "sql-us-ads",
+  "text": "13 854 фирмы США назвали SQL Server в своих объявлениях о работе. Копия страницы от 8 июня 2026.",
+  "quote": "United States 13,854 United Kingdom 1,928 Canada 1,395",
+  "value": 13854,
+  "url": "https://theirstack.com/en/technology/microsoft-sql-server",
+  "archive_url": "https://web.archive.org/web/20260608134539/https://theirstack.com/en/technology/microsoft-sql-server",
+  "publisher": "TheirStack",
+  "published": "2026-06",
+  "grade": 4
+ },
+ {
+  "id": "sql-ads-share",
+  "text": "Из 535 684 фирм с SQL Server во всех странах в своих объявлениях о работе его назвали 114 912, это 21,5%.",
+  "quote": "535,684 companies in our data use Microsoft SQL Server, and 114,912 of them name it in job posts they wrote",
+  "value": 114912,
+  "url": "https://sumble.com/tech/microsoft-sql-server.md",
+  "publisher": "Sumble",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "dba-own",
+  "text": "Свой администратор баз есть только у трети опрошенных. Около 280 руководителей ИТ; размер их фирм не назван. Опрос продавца услуг удалённого администратора.",
+  "quote": "Only a third of respondents employ dedicated DBAs",
+  "url": "https://www.datastrike.com/blogs/the-2026-data-infrastructure-survey-why-rising-budgets-arent-solving-its-biggest-challenges",
+  "publisher": "DataStrike",
+  "published": "2025-11"
+ },
+ {
+  "id": "dba-jobs",
+  "text": "Администраторов баз данных в США 75 000 рабочих мест в 2025 году, по всем программам и размерам фирм.",
+  "quote": "Database administrators held about 75,000 jobs in 2025",
+  "value": 75000,
+  "url": "https://www.bls.gov/ooh/computer-and-information-technology/database-administrators.htm",
+  "archive_url": "https://web.archive.org/web/20261224005915/https://www.bls.gov/ooh/computer-and-information-technology/database-administrators.htm",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "published": "2026-11",
+  "grade": 2
+ },
+ {
+  "id": "dba-cloud",
+  "text": "Там же: в облаке меньше администраторов обслуживают больше фирм, поэтому спрос на них может быть ограничен.",
+  "quote": "many companies operate in the cloud, allowing fewer administrators to serve more companies at the same time",
+  "url": "https://www.bls.gov/ooh/computer-and-information-technology/database-administrators.htm",
+  "archive_url": "https://web.archive.org/web/20261224005915/https://www.bls.gov/ooh/computer-and-information-technology/database-administrators.htm",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "published": "2026-11"
+ },
+ {
+  "id": "dev-sql-2026",
+  "text": "С SQL Server работали 27,1% опрошенных разработчиков, 12 061 ответ со всего мира, 2026 год.",
+  "quote": "Microsoft SQL Server 3,270 27.1%",
+  "value": 0.271,
+  "scale": 0.01,
+  "url": "https://survey.stackoverflow.co/2026/technology/data/databases",
+  "publisher": "Stack Overflow",
+  "published": "2026-10",
+  "grade": 4
+ },
+ {
+  "id": "dev-sql-2025",
+  "text": "Годом раньше их было 30,1%, тоже среди всех ответивших.",
+  "quote": "SQLite 37.5% Microsoft SQL Server 30.1% Redis 28%",
+  "value": 0.301,
+  "scale": 0.01,
+  "url": "https://survey.stackoverflow.co/2025/technology",
+  "publisher": "Stack Overflow",
+  "published": "2025-07",
+  "grade": 4
+ },
+ {
+  "id": "outsource-data",
+  "text": "Данные отдают подрядчикам 60% опрошенных, годом раньше 26%. Тот же опрос продавца таких услуг.",
+  "quote": "60% of organizations now relying on managed service providers, more than double the 26% reported in last year's survey",
+  "value": 0.6,
+  "scale": 0.01,
+  "url": "https://www.datastrike.com/blogs/the-2026-data-infrastructure-survey-why-rising-budgets-arent-solving-its-biggest-challenges",
+  "publisher": "DataStrike",
+  "published": "2025-11",
+  "grade": 5
+ },
+ {
+  "id": "old-sql-2016",
+  "text": "SQL Server 2016 стоял на 10% серверов под присмотром этой программы, кварталом раньше на 13%. Зима 2026 года, клиенты одной фирмы.",
+  "quote": "SQL Server 2016: 10%, was 13%",
+  "value": 0.1,
+  "scale": 0.01,
+  "url": "https://www.brentozar.com/archive/2026/01/sql-constantcare-population-report-winter-2026/",
+  "publisher": "Brent Ozar Unlimited",
+  "published": "2026-01",
+  "grade": 4
+ }
+]
