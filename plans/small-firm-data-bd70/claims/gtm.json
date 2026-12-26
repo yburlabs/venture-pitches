@@ -221,5 +221,153 @@
   "url": "https://ozar.me/2025/12/how-the-company-startup-thing-worked-out-for-me-in-2024/",
   "publisher": "ozar.me",
   "published": "2025-12"
+ },
+ {
+  "id": "call-owner",
+  "text": "Звонки за ИТ-фирмы, набирают продавцы агентства из США: владельцам нужно 238 наборов на один назначенный разговор. Назначенный, а не состоявшийся. Всего владельцам 62 297 наборов (файл sales-benchmarks.csv на том же сайте). С какого года счёт, не сказано.",
+  "quote": "Owner 238 209 President 245 171",
+  "value": 238,
+  "url": "https://www.abstraktmg.com/managed-it-services-who-to-call/",
+  "publisher": "Abstrakt Marketing Group",
+  "published": "2026-10",
+  "grade": 4
+ },
+ {
+  "id": "call-president",
+  "text": "Там же: президентам фирм нужно 245 наборов на разговор, всего 46 135 наборов.",
+  "quote": "Owner 238 209 President 245 171",
+  "value": 245,
+  "url": "https://www.abstraktmg.com/managed-it-services-who-to-call/",
+  "publisher": "Abstrakt Marketing Group",
+  "published": "2026-10",
+  "grade": 4
+ },
+ {
+  "id": "call-ceo",
+  "text": "Там же: директорам нужно 318 наборов на разговор, всего 15 251 набор.",
+  "quote": "CEO 318 48 Source: Abstrakt Performance Intelligence",
+  "value": 318,
+  "url": "https://www.abstraktmg.com/managed-it-services-who-to-call/",
+  "publisher": "Abstrakt Marketing Group",
+  "published": "2026-10",
+  "grade": 4
+ },
+ {
+  "id": "msp-won",
+  "text": "Там же: у ИТ-фирм из предложений, сделанных после звонков, оплатой кончаются 20,5%. Долю агентство печатает только там, где она высокая.",
+  "quote": "594,121 calls and 3,657 appointments set. 20.5% of proposals were won.",
+  "value": 0.205,
+  "scale": 0.01,
+  "url": "https://www.abstraktmg.com/sales-benchmarks/",
+  "publisher": "Abstrakt Marketing Group",
+  "published": "2026-10",
+  "grade": 4
+ },
+ {
+  "id": "msp-proposal",
+  "text": "Первая встреча у ИТ-фирмы доходит до предложения в 25–39% случаев, ниже 25% плохо. Норма консультанта по его программам звонков, не замер.",
+  "quote": "First appointment to proposal Below 25% 25-39% 40-55%",
+  "value": 0.25,
+  "scale": 0.01,
+  "url": "https://foxcrowgroup.com/insights/msp-lead-generation-guide/",
+  "publisher": "Fox & Crow",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "call-held",
+  "text": "Разговоры, назначенные по телефону: состоялись 60,6% (2928 разговоров, июнь–август 2026, больше 13 отраслей, среди них ИТ-фирмы). Отмены считаны как несостоявшиеся.",
+  "quote": "Across OSP customer campaigns from June through August 2026, 60.6% of resolved meetings were held.",
+  "value": 0.606,
+  "scale": 0.01,
+  "url": "https://outboundsalespro.com/next-week-is-too-late-b2b-meetings-booked-within-48-hours-hold-nearly-30-more-often/",
+  "archive_url": "https://web.archive.org/web/20261003011548id_/https://outboundsalespro.com/next-week-is-too-late-b2b-meetings-booked-within-48-hours-hold-nearly-30-more-often/",
+  "publisher": "Outbound Sales Pro",
+  "published": "2026-09",
+  "grade": 4
+ },
+ {
+  "id": "call-held-eu",
+  "text": "Второй замер: состоялись 69,6% из 1380 разговоров, назначенных холодными звонками. В основном Италия и Европа.",
+  "quote": "Of 1,380 B2B sales meetings booked by cold calling for 25 clients between September 2024 and September 2026, 69.6% took place",
+  "value": 0.696,
+  "scale": 0.01,
+  "url": "https://www.growthcab.com/b2b-meeting-show-rate-study",
+  "publisher": "Growth Cab",
+  "published": "2026-09",
+  "grade": 5
+ },
+ {
+  "id": "hire-abroad",
+  "text": "Опрос больше 1100 бухгалтерских фирм США, 2023 год: 30% отдают работу подрядчикам в своей стране, 25% за границу.",
+  "quote": "about 30% said they outsourced domestically and 25% said they outsourced to offshore workers",
+  "value": 25,
+  "url": "https://www.journalofaccountancy.com/issues/2024/nov/offshoring-for-cpa-firms-the-hows-and-whys.html",
+  "publisher": "Journal of Accountancy",
+  "published": "2024-11",
+  "grade": 5
+ },
+ {
+  "id": "call-abroad",
+  "text": "Звонки в Австралию: из-за границы 0,3 разговора на 100 наборов, из своей страны 1,3. Проверено около 800 звонков. Автор сам продаёт звонки из Австралии.",
+  "quote": "Meetings booked per 100 dials: 0.3, versus Nousu onshore 1.3",
+  "value": 0.3,
+  "url": "https://www.nousucollective.com/blog/inside-200000-cold-calls",
+  "publisher": "Nousu Collective",
+  "published": "2026-05",
+  "grade": 5
+ },
+ {
+  "id": "call-answer",
+  "text": "Из 23,4 млн наборов живой человек ответил на 10,3%, разговор с ним длился в среднем 75 секунд. Продавец программы для звонков, США.",
+  "quote": "Dials that reached a live person 10.3%",
+  "value": 0.103,
+  "scale": 0.01,
+  "url": "https://www.trellus.ai/cold-calling-report",
+  "publisher": "Trellus",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "call-browser",
+  "text": "Звонок из браузера: ещё 0,004 доллара за минуту сверх цены звонка на номер.",
+  "quote": "Browser/app $0.0040 / min $0.0040 / min",
+  "value": 0.004,
+  "url": "https://www.twilio.com/en-us/voice/pricing/us",
+  "publisher": "Twilio",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "firms-row",
+  "text": "Выгрузка фирм стоит кредит за строку и кредит за платный столбец; имя и сайт бесплатны, каждая выбранная технология ещё кредит.",
+  "quote": "1 credit per row, plus 1 credit per row for each paid column you include. Name, Domain, Alternative names and Alternative domains are part of the row price.",
+  "value": 1,
+  "url": "https://docs.sumble.com/web-app/data-exports.md",
+  "publisher": "Sumble",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "post-hours",
+  "text": "Одна статья для сайта занимает в среднем 3 часа 20 минут: опрос 1042 авторов, 92,4% из них пользуются ИИ.",
+  "quote": "3 hours, 20 minutes – The average time to write one, down from a peak of 4:10 in 2022",
+  "value": 3,
+  "url": "https://www.orbitmedia.com/blog/blogging-statistics/",
+  "publisher": "Orbit Media",
+  "published": "2026-09",
+  "grade": 4
+ },
+ {
+  "id": "organic-lead",
+  "text": "Из посетителей, пришедших из Google на сайты ИТ-фирм, заявку оставляют 2,5% (медиана, 312 фирм с доходом от 2 млн долларов, 2025 год). Автор продаёт продвижение в поиске.",
+  "quote": "Google organic median: 2.5%",
+  "value": 0.025,
+  "scale": 0.01,
+  "url": "https://opollo.com/blog/the-2026-ai-search-benchmark-report/",
+  "archive_url": "https://web.archive.org/web/20261105001435id_/https://opollo.com/blog/the-2026-ai-search-benchmark-report/",
+  "publisher": "Opollo",
+  "published": "2026-02",
+  "grade": 4
  }
 ]
