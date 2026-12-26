@@ -1,0 +1,150 @@
+[
+ {
+  "id": "small-firm-consultant",
+  "text": "В фирмах США на 2–9 адвокатов при поломках чаще всего обращаются к консультанту со стороны: 31%. Опрос ABA 2024 года. Сколько ответов дали такие фирмы, статья не говорит.",
+  "quote": "small firms most commonly rely on consultants (31%) and internal technical support staff (25%)",
+  "url": "https://www.americanbar.org/groups/law_practice/resources/tech-report/2024/2024-solo-and-small-firm-techreport/",
+  "archive_url": "https://web.archive.org/web/20250712160245/https://www.americanbar.org/groups/law_practice/resources/tech-report/2024/2024-solo-and-small-firm-techreport/",
+  "scale": 0.01,
+  "publisher": "American Bar Association",
+  "published": "2025-04",
+  "value": 0.31,
+  "grade": 3
+ },
+ {
+  "id": "small-firm-own-it",
+  "text": "Там же: на своих работников техподдержки полагаются 25%.",
+  "quote": "small firms most commonly rely on consultants (31%) and internal technical support staff (25%)",
+  "url": "https://www.americanbar.org/groups/law_practice/resources/tech-report/2024/2024-solo-and-small-firm-techreport/",
+  "archive_url": "https://web.archive.org/web/20250712160245/https://www.americanbar.org/groups/law_practice/resources/tech-report/2024/2024-solo-and-small-firm-techreport/",
+  "scale": 0.01,
+  "publisher": "American Bar Association",
+  "published": "2025-04",
+  "value": 0.25,
+  "grade": 3
+ },
+ {
+  "id": "consultant-2022",
+  "text": "Тот же опрос ABA в 2022 году, третье число строки это фирмы на 2–9 адвокатов: к консультанту первым делом шли 37,7%.",
+  "quote": "Consultant 23.3% 40.9% 37.7% 22.4%",
+  "url": "https://www.americanbar.org/groups/law_practice/resources/tech-report/2022/technology-training/",
+  "archive_url": "https://web.archive.org/web/20250811045656/https://www.americanbar.org/groups/law_practice/resources/tech-report/2022/technology-training/",
+  "scale": 0.01,
+  "publisher": "American Bar Association",
+  "published": "2022-11",
+  "value": 0.377,
+  "grade": 3
+ },
+ {
+  "id": "own-it-2022",
+  "text": "Там же: к своей техподдержке первым делом шли 18,9% фирм на 2–9 адвокатов.",
+  "quote": "Internal Technical Staff Support 52% 18.2% 18.9% 59.2%",
+  "url": "https://www.americanbar.org/groups/law_practice/resources/tech-report/2022/technology-training/",
+  "archive_url": "https://web.archive.org/web/20250811045656/https://www.americanbar.org/groups/law_practice/resources/tech-report/2022/technology-training/",
+  "scale": 0.01,
+  "publisher": "American Bar Association",
+  "published": "2022-11",
+  "value": 0.189,
+  "grade": 3
+ },
+ {
+  "id": "companydata-5-9",
+  "text": "Каталог фирм CompanyData, 18 декабря 2026 года: адвокатских фирм США с 5–9 людьми 51 592. Счёт продавца списков, без проверки.",
+  "quote": "51,592 have five to nine, 23,883 have ten to 49 and 3,040 have 50 or more",
+  "url": "https://companydata.com/usa/lawyers-usa/",
+  "publisher": "CompanyData",
+  "published": "2026-12",
+  "value": 51592,
+  "grade": 6
+ },
+ {
+  "id": "companydata-branches",
+  "text": "Там же: из 688 226 записей 24 878 это филиалы, остальные отдельные фирмы и главные офисы.",
+  "quote": "Head offices 12,155 Branch offices 24,878",
+  "url": "https://companydata.com/usa/lawyers-usa/",
+  "publisher": "CompanyData",
+  "published": "2026-12",
+  "value": 24878,
+  "grade": 6
+ },
+ {
+  "id": "census-no-partners",
+  "text": "Census считает работников на зарплате; владельцев и партнёров фирм без статуса корпорации в счёте нет.",
+  "quote": "not included are sole proprietors and partners of unincorporated businesses",
+  "url": "https://www.census.gov/programs-surveys/susb/about/glossary.html",
+  "publisher": "U.S. Census Bureau",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-all",
+  "text": "Адвокатских фирм США с работниками, всех размеров: 154 570. Census SUSB за 2023 год.",
+  "quote": "541110,01,154570",
+  "url": "https://www2.census.gov/programs-surveys/susb/tables/2023/us_state_naics_detailedsizes_2023.txt",
+  "publisher": "U.S. Census Bureau",
+  "published": "2026-12",
+  "value": 154570,
+  "grade": 1
+ },
+ {
+  "id": "solo-legal",
+  "text": "Юристов и других юридических фирм без работников: 274 000. Пересказ счёта Census за 2023 год; кроме адвокатов туда входят и другие услуги.",
+  "quote": "inside a group of 274,000 one-person legal businesses",
+  "url": "https://listminer.com/blog/how-many-law-firms-in-the-us",
+  "publisher": "ListMiner",
+  "published": "2026-11",
+  "value": 274000,
+  "grade": 4
+ },
+ {
+  "id": "naics-offices",
+  "text": "Каталог NAICS Association: 345 506 адвокатских фирм США, без деления по размеру. Входят ли фирмы без работников, не сказано.",
+  "quote": "541110 Offices of Lawyers 345,506",
+  "url": "https://www.naics.com/six-digit-naics/?v=2022&code=54",
+  "publisher": "NAICS Association",
+  "published": "2026-12",
+  "value": 345506,
+  "grade": 6
+ },
+ {
+  "id": "law-firms-2022",
+  "text": "Адвокатских фирм США с 5–9 работниками в 2022 году: 22 518. Та же таблица Census годом раньше.",
+  "quote": "541110,03,22518",
+  "url": "https://www2.census.gov/programs-surveys/susb/tables/2022/us_state_naics_detailedsizes_2022.txt",
+  "publisher": "U.S. Census Bureau",
+  "published": "2025-04",
+  "value": 22518,
+  "grade": 1
+ },
+ {
+  "id": "insurance-agencies-2022",
+  "text": "Страховых агентств и брокеров США с 5–9 работниками в 2022 году: 20 081.",
+  "quote": "524210,03,20081",
+  "url": "https://www2.census.gov/programs-surveys/susb/tables/2022/us_state_naics_detailedsizes_2022.txt",
+  "publisher": "U.S. Census Bureau",
+  "published": "2025-04",
+  "value": 20081,
+  "grade": 1
+ },
+ {
+  "id": "full-outsourcing",
+  "text": "Доля адвокатских фирм, которые отдали IT целиком на сторону, выросла с 33% в 2024 году до 44% в 2026. Опрос больше 230 руководителей фирм всех размеров; его проводит IT-фирма для адвокатов.",
+  "quote": "Fully outsourced IT models grew from 33% to 44% since 2024, and 38% now leverage co-managed IT services",
+  "url": "https://www.tabush.com/managed-it-services-for-law-firms",
+  "scale": 0.01,
+  "publisher": "Tabush Group",
+  "published": "2026-12",
+  "value": 0.44,
+  "grade": 4
+ },
+ {
+  "id": "breaches-double",
+  "text": "Тот же опрос: доля адвокатских фирм со взломом за год выросла с 6% до 13%.",
+  "quote": "breach incidence more than doubling from 6% to 13% year over year",
+  "url": "https://www.tabush.com/blog/law-firms-technology-challenges",
+  "scale": 0.01,
+  "publisher": "Tabush Group",
+  "published": "2026-12",
+  "value": 0.13,
+  "grade": 4
+ }
+]
