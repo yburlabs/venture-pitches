@@ -829,13 +829,115 @@
  },
  {
   "id": "paypal-fee",
-  "text": "Комиссия PayPal за платёж от покупателя вне Европы: 5,39% (плюс фиксированная часть).",
-  "quote": "PayPal charges 5.39 percent to receive payments from buyers outside Europe",
-  "url": "https://alidropship.com/ai-dropshipping-in-serbia/",
-  "publisher": "AliDropship",
-  "published": "2026-09",
+  "text": "Тариф PayPal для продавца из Сербии: 5,39% за платёж от покупателя вне Европы плюс фиксированная часть.",
+  "quote": "EEA & UK 4.69% + fixed fee All other markets 5.39% + fixed fee",
+  "url": "https://www.paypalobjects.com/marketing/ua/pdf/row/row-en-merchant-fees-october-28-2026.pdf",
+  "publisher": "PayPal",
+  "published": "2026-10",
   "value": 0.0539,
   "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "paypal-convert",
+  "text": "Тариф PayPal: пересчёт полученных денег в другую валюту стоит 3% для счёта из Сербии.",
+  "quote": "Montenegro, Serbia, Ukraine 3.0%",
+  "url": "https://www.paypalobjects.com/marketing/ua/pdf/row/row-en-merchant-fees-october-28-2026.pdf",
+  "publisher": "PayPal",
+  "published": "2026-10",
+  "value": 0.03,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "paypal-withdraw",
+  "text": "Тариф PayPal: вывод денег на счёт в Сербии стоит 550 динаров за раз.",
+  "quote": "RS 550.00 RSD (per RSD withdrawal)",
+  "url": "https://www.paypalobjects.com/marketing/ua/pdf/row/row-en-merchant-fees-october-28-2026.pdf",
+  "publisher": "PayPal",
+  "published": "2026-10",
+  "value": 550,
+  "grade": 2
+ },
+ {
+  "id": "bill-clearing",
+  "text": "Отправка счетов через клиринговый центр: eAssist берёт за неё с практики 79–89 долларов в месяц сверх цены биллинга. Соперник сверил цены по сайту eAssist в сентябре 2026 года.",
+  "quote": "eAssist adds a clearinghouse charge (published at $79–89 a month)",
+  "url": "https://cleardentalbilling.com/guides/dental-billing-companies-compared/",
+  "publisher": "Clear Dental Billing",
+  "published": "2026-11",
+  "value": 89,
   "grade": 3
+ },
+ {
+  "id": "phone-price",
+  "text": "Телефон и факс для медицины с договором HIPAA: 24 доллара в месяц за человека.",
+  "quote": "streamline patient interactions, simplify daily workflows, and stay compliant. $24/month * per user",
+  "url": "https://sprucehealth.com/plans",
+  "publisher": "Spruce Health",
+  "published": "2026-12",
+  "value": 24,
+  "grade": 2
+ },
+ {
+  "id": "rs-contributions",
+  "text": "Взносы и налог предпринимателя с наименьшей личной зарплаты в 2027 году: 22 019 динаров в месяц. Источник зовёт всю сумму взносами, но в неё входят 1980 динаров налога.",
+  "quote": "Ukupan iznos doprinosa obračunatih na bruto zaradu iznosi 22.019,09 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 22019.09,
+  "grade": 2
+ },
+ {
+  "id": "agents-hipaa",
+  "text": "Договор HIPAA у Anthropic покрывает API и корпоративный тариф с включённым режимом HIPAA. Обычный корпоративный тариф без этого режима не покрыт.",
+  "quote": "Anthropic provides a BAA covering our HIPAA-ready services, such as use of our first-party API, Claude in Microsoft Foundry, or Enterprise plans",
+  "url": "https://privacy.claude.com/en/articles/8114513-business-associate-agreements-baa-for-commercial-customers",
+  "publisher": "Anthropic",
+  "published": "2026-12"
+ },
+ {
+  "id": "agents-enterprise",
+  "text": "Корпоративный тариф агентов: 20 долларов за место в месяц, не меньше 20 мест, оплата за год вперёд, работа агентов оплачивается отдельно.",
+  "quote": "US$20/seat/month + tax, billed annually, 20 seat minimum",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 20,
+  "grade": 2
+ },
+ {
+  "id": "bill-renewal",
+  "text": "CareCloud ведёт счета врачей в США: из практик, с которыми был договор на 1 января 2025 года, к концу года остались клиентами 91%. За 2024 год 95%. Считают практики, а не выручку. Годовой отчёт для SEC.",
+  "quote": "Our renewal rates for 2025 and 2024 were 91% and 95% of the number of practices that renewed, respectively",
+  "url": "https://www.sec.gov/Archives/edgar/data/1582982/000149315226009872/form10-k.htm",
+  "publisher": "CareCloud, Inc.",
+  "published": "2026-03",
+  "value": 0.91,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "referral-affiliates",
+  "text": "У фирмы, которая ведёт биллинг и звонки стоматологий на удалёнке, 32% новых клиентов приводят партнёры за комиссию: 5% первого месяца и 3% дальше. Фирма пишет о себе, период не назван. В копии страницы от сентября 2023 года этого числа нет, в копии от марта 2025 есть.",
+  "quote": "32% of our new clients come from our Dentistry Support® Affiliates",
+  "url": "https://www.dentistrysupport.com/affiliate",
+  "publisher": "Dentistry Support",
+  "published": "2025-03",
+  "value": 0.32,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "bill-loss-buyers",
+  "text": "Покупатели биллинговых фирм закладывают потерю 15–30% клиентов за первый год, если договоры слабые. Пишет посредник по продаже фирм, без источника.",
+  "quote": "Buyers of medical billing companies routinely model 15% to 30% Year-1 client attrition on portfolios dominated by weak contract terms",
+  "url": "https://www.vanlagroup.com/insights/medical-billing-business-valuation/",
+  "publisher": "Vanla Group",
+  "published": "2026-08",
+  "value": 0.3,
+  "scale": 0.01,
+  "grade": 6
  }
 ]
