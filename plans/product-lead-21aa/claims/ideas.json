@@ -343,5 +343,27 @@
   "published": "2026-07",
   "value": 9,
   "grade": 4
+ },
+ {
+  "id": "frac-pm-offer",
+  "text": "Продакт на часть ставки, ставки в открытых объявлениях работодателей на Go Fractional: средняя 112 долларов в час, средняя половина от 85 до 135. Это объявления, а не оплата, и зовут на них опытных.",
+  "quote": "Employer offers $112/hr 25th–75th: $85/hr – $135/hr Average hourly rate posted in live fractional job listings.",
+  "url": "https://www.gofractional.com/insights/rates/product-manager",
+  "archive_url": "https://web.archive.org/web/20261109222410/https://www.gofractional.com/insights/rates/product-manager",
+  "publisher": "Go Fractional",
+  "published": "2026-11",
+  "value": 85,
+  "grade": 3
+ },
+ {
+  "id": "frac-pm-rate",
+  "text": "Там же, общая сводка по объявлениям и профилям (17 объявлений и 498 профилей за 90 дней): средняя 153 доллара в час, медиана 150, средняя половина от 120 до 175.",
+  "quote": "The median is $150/hr. The middle 50% of rates fall between $120/hr and $175/hr.",
+  "url": "https://www.gofractional.com/insights/rates/product-manager",
+  "archive_url": "https://web.archive.org/web/20261109222410/https://www.gofractional.com/insights/rates/product-manager",
+  "publisher": "Go Fractional",
+  "published": "2026-11",
+  "value": 150,
+  "grade": 3
  }
 ]
