@@ -2,7 +2,7 @@
  {
   "id": "firms-small-2023",
   "text": "Перепись США, 2023 год: 112 213 фирм стоматологов, где меньше 20 работников (NAICS 621210, все штаты, строка «06: <20», первый столбец). Всех фирм 119 138.",
-  "quote": "00,621210,33,112213",
+  "quote": "621210,33,112213",
   "value": 112213,
   "url": "https://www2.census.gov/programs-surveys/susb/tables/2023/us_state_naics_detailedsizes_2023.txt",
   "publisher": "U.S. Census Bureau",
