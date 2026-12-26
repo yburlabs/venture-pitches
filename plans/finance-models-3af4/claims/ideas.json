@@ -40,6 +40,14 @@
   "published": "2026-11"
  },
  {
+  "id": "skill-model-fixed",
+  "text": "Заказы с меткой Financial Modeling за 72 дня: 152 с твёрдой ценой, медиана 300 долларов.",
+  "quote": "Financial Modeling,519,7.2,195,22,45,65,152,96,300,800",
+  "url": "https://raw.githubusercontent.com/droopboop/upwork-jobs-data/v2026.11/data/rates-by-skill.csv",
+  "publisher": "flconsole (открытый набор на GitHub)",
+  "published": "2026-11"
+ },
+ {
   "id": "skill-analysis",
   "text": "Заказы с меткой Financial Analysis: медиана почасовой ставки 32 доллара.",
   "quote": "Financial Analysis,880,12.2,366,18,32,50",
@@ -335,15 +343,23 @@
  },
  {
   "id": "survey-senior",
-  "text": "Опрос 1 733 руководителей на части ставки: у двух третей опыт больше 16 лет.",
+  "text": "Опрос 1 733 человек о работе на части ставки, все профессии; так работают сейчас 47%. У двух третей опыт больше 16 лет.",
   "quote": "Two-thirds of respondents have more than 16 years of experience",
   "url": "https://www.fractionaljobs.io/blog/the-2026-fractional-work-survey-what-1-733-fractional-leaders-told-us",
   "publisher": "Fractional Jobs",
   "published": "2026-10"
  },
  {
+  "id": "survey-finance",
+  "text": "Там же: финансы основная работа у 6% ответивших. Отдельных цифр по финансистам в опросе нет.",
+  "quote": "People / HR 16% Finance 6% Sales 5% Product 5%",
+  "url": "https://www.fractionaljobs.io/blog/the-2026-fractional-work-survey-what-1-733-fractional-leaders-told-us",
+  "publisher": "Fractional Jobs",
+  "published": "2026-10"
+ },
+ {
   "id": "survey-first",
-  "text": "Там же: первого клиента по рекомендации нашли 70%, на площадке талантов 4%.",
+  "text": "Там же, все профессии: первого клиента по рекомендации нашли 70%, на площадке талантов 4%.",
   "quote": "70% found their first client this way, and 95% say referrals remain their source",
   "value": 70,
   "url": "https://www.fractionaljobs.io/blog/the-2026-fractional-work-survey-what-1-733-fractional-leaders-told-us",
@@ -353,7 +369,7 @@
  },
  {
   "id": "survey-long",
-  "text": "Там же: две трети договоров идут полгода и дольше.",
+  "text": "Там же, все профессии: две трети договоров идут полгода и дольше.",
   "quote": "Two-thirds run six months or longer, and when they end",
   "url": "https://www.fractionaljobs.io/blog/the-2026-fractional-work-survey-what-1-733-fractional-leaders-told-us",
   "publisher": "Fractional Jobs",
@@ -481,5 +497,13 @@
   "publisher": "LivePlan",
   "published": "2026-12",
   "grade": 2
+ },
+ {
+  "id": "agents-bench",
+  "text": "Замер MBABench-2.0, 101 задача собрать финансовую таблицу с нуля: лучший агент прошёл 16%. Проверяли и числа, и устройство таблицы. Задачи составлены для замера, это не заказы с биржи.",
+  "quote": "the top agent achieves a pass rate of only 16% on the benchmark",
+  "url": "https://arxiv.org/abs/2610.31711",
+  "publisher": "arXiv",
+  "published": "2026-10"
  }
 ]
