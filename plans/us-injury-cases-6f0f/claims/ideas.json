@@ -647,5 +647,111 @@
   "value": 0.0539,
   "scale": 0.01,
   "grade": 4
+ },
+ {
+  "id": "records-price-payg",
+  "text": "Запрос записей без обязательства объёма: от 30 долларов. Сборы клиники отдельно.",
+  "quote": "From $30 per request, pay-as-you-go, with no monthly fee.",
+  "url": "https://www.inquery.ai/pricing",
+  "publisher": "InQuery",
+  "published": "2026-12",
+  "value": 30,
+  "grade": 2
+ },
+ {
+  "id": "records-price-rrs",
+  "text": "Служба получения записей берёт 45 долларов за запрос.",
+  "quote": "Pay a flat $45 for each request",
+  "url": "https://www.recordrs.com/medical-record-retrieval-for-personal-injury-lawyers/",
+  "publisher": "Record Retrieval Solutions",
+  "published": "2026-12",
+  "value": 45,
+  "grade": 2
+ },
+ {
+  "id": "records-price-rot",
+  "text": "Другая служба берёт 49,95 доллара за запрос.",
+  "quote": "our $49.95 flat fee can be passed through to the client as a case expense",
+  "url": "https://www.recordsontime.com/",
+  "publisher": "Records On Time",
+  "published": "2026-12",
+  "value": 49.95,
+  "grade": 2
+ },
+ {
+  "id": "records-price-llama",
+  "text": "Ещё одна берёт 50 долларов за запрос и 150 за заведение дела.",
+  "quote": "Published Basic rates are $50 per facility request and a $150 case setup fee",
+  "url": "https://www.llamalab.ai/medical-record-retrieval-cost",
+  "publisher": "LlamaLab",
+  "published": "2026-12",
+  "value": 50,
+  "grade": 2
+ },
+ {
+  "id": "records-per-case",
+  "text": "По оценке поставщика, делу обычно нужно от 2 до 10 запросов.",
+  "quote": "A case usually needs 2 to 10 requests.",
+  "url": "https://www.inquery.ai/pricing",
+  "publisher": "InQuery",
+  "published": "2026-12"
+ },
+ {
+  "id": "records-minutes-rot",
+  "text": "Служба получения записей считает, что фирма тратит на запрос 108 минут. Замер не описан.",
+  "quote": "Average time per request: 108 minutes",
+  "url": "https://www.recordsontime.com/",
+  "publisher": "Records On Time",
+  "published": "2026-12",
+  "value": 108,
+  "grade": 6
+ },
+ {
+  "id": "records-minutes-qvery",
+  "text": "Пример продавца программы: 40 минут на запрос вручную, 25 с агентами. Минуты это его допущение.",
+  "quote": "40 minutes a request by hand, 25 with the agents",
+  "url": "https://qvery.ai/blog/records-retrieval-vendor-vs-in-house/",
+  "publisher": "Qvery",
+  "published": "2026-11",
+  "value": 40,
+  "grade": 6
+ },
+ {
+  "id": "chronology-page-medcron",
+  "text": "Хронология по страницам: 0,75 доллара за страницу, не меньше 75 за заказ.",
+  "quote": "$0.75 per page · $75.00 minimum per order",
+  "url": "https://medcron.net/pricing",
+  "publisher": "Medcron",
+  "published": "2026-12",
+  "value": 0.75,
+  "grade": 2
+ },
+ {
+  "id": "chronology-range-apex",
+  "text": "По подсчёту продавца, хронологию на стороне делают за 1,5–4 доллара за страницу.",
+  "quote": "Standalone range uses published per-page rates of $1.50 to $4.00",
+  "url": "https://apexdemands.com/medical-chronology-services",
+  "publisher": "Apex Demands",
+  "published": "2026-10",
+  "value": 1.5,
+  "grade": 6
+ },
+ {
+  "id": "hipaa-authorization",
+  "text": "Клиника без разрешения пациента записи постороннему не отдаёт, кроме случаев, названных в правиле HIPAA.",
+  "quote": "a covered entity may not use or disclose protected health information without an authorization that is valid under this section",
+  "url": "https://www.law.cornell.edu/cfr/text/45/164.508",
+  "publisher": "Legal Information Institute, Cornell",
+  "published": "2026-12"
+ },
+ {
+  "id": "records-price-usmr",
+  "text": "Есть и заметно дороже: 149 долларов за запрос, срочный 229.",
+  "quote": "$149 Standard / $229 Priority Rush all-inclusive flat fee",
+  "url": "https://www.usmedicalrecords.com/guides/best-medical-record-retrieval-services/",
+  "publisher": "USMedicalRecords.com",
+  "published": "2026-12",
+  "value": 149,
+  "grade": 2
  }
 ]
