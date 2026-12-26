@@ -1,0 +1,445 @@
+[
+ {
+  "id": "price-hr-ar",
+  "text": "Фирма в Аргентине: сопровождение получения хорватского гражданства стоит 1500 долларов за человека, пошлины и переводы отдельно.",
+  "quote": "Contratarnos $1,500 USD + tasas gubernamentales y traducciones",
+  "url": "https://croatapordescendencia.ar/precios",
+  "publisher": "Croata por Descendencia",
+  "published": "2026-12",
+  "value": 1500,
+  "grade": 2
+ },
+ {
+  "id": "price-hr-family",
+  "text": "Та же фирма даёт семье скидку от 25 до 50%.",
+  "quote": "Descuento familiar: 25% a 50%",
+  "url": "https://croatapordescendencia.ar/precios",
+  "publisher": "Croata por Descendencia",
+  "published": "2026-12"
+ },
+ {
+  "id": "price-hr-refund",
+  "text": "Та же фирма возвращает гонорар, если заявление не приняли при подаче.",
+  "quote": "Si seguís nuestro proceso y tu solicitud no es aceptada al momento de presentación, ayudamos a corregirla o reembolsamos el 100% de nuestro honorario.",
+  "url": "https://croatapordescendencia.ar/precios",
+  "publisher": "Croata por Descendencia",
+  "published": "2026-12"
+ },
+ {
+  "id": "hr-time",
+  "text": "Та же фирма: рассмотрение дела обычно идёт 18–24 месяца.",
+  "quote": "El tiempo de procesamiento suele variar entre 18 y 24 meses",
+  "url": "https://croatapordescendencia.ar/",
+  "publisher": "Croata por Descendencia",
+  "published": "2026-12"
+ },
+ {
+  "id": "own-hours",
+  "text": "Та же фирма пишет, что самому на дело нужно от 50 до 100 часов за 1,5–3 года. Это часы клиента, а не фирмы.",
+  "quote": "Prever entre 50 y 100 horas a lo largo de 1,5 a 3 años",
+  "url": "https://croatapordescendencia.ar/precios",
+  "publisher": "Croata por Descendencia",
+  "published": "2026-12",
+  "value": 50,
+  "grade": 2
+ },
+ {
+  "id": "price-hr-premium",
+  "text": "Фирма на английском берёт те же 1500 долларов за человека, семье скидка от 25 до 50%.",
+  "quote": "$1,500 USD per person Fixed Transparent Price 25% to 50% discount for Families",
+  "url": "https://croatianbydescent.com/premium-service",
+  "publisher": "Croatian by Descent",
+  "published": "2026-12",
+  "value": 1500,
+  "grade": 2
+ },
+ {
+  "id": "price-gestor",
+  "text": "Гестор в Буэнос-Айресе: цены на сопровождение гражданства от 500 до 2000 долларов.",
+  "quote": "Los precios pueden variar entre: 500 y 2000 dólares.",
+  "url": "https://www.docbsas.com.ar/?p=34",
+  "publisher": "DocBsAs",
+  "published": "2026-03",
+  "value": 2000,
+  "grade": 4
+ },
+ {
+  "id": "price-pl-split",
+  "text": "Фирма по польскому гражданству берёт половину в начале и половину после подтверждения.",
+  "quote": "Payable 50% at start, 50% upon confirming your Polish citizenship",
+  "url": "https://lexmotion.eu/pricing/",
+  "publisher": "Lexmotion",
+  "published": "2026-12",
+  "value": 0.5,
+  "grade": 2,
+  "scale": 0.01
+ },
+ {
+  "id": "price-sk",
+  "text": "Фирма по словацкому гражданству: 4000 евро за человека, 3500 при четырёх и более родственниках.",
+  "quote": "Our fee is €4,000 per person, or €3,500 per person for four or more relatives applying together.",
+  "url": "https://citizenshipofslovakia.com/guides/slovak-citizenship-by-descent/",
+  "publisher": "Citizenship of Slovakia",
+  "published": "2026-12",
+  "value": 4000,
+  "grade": 2
+ },
+ {
+  "id": "law-sk",
+  "text": "С 15 июля 2026 года вид на жительство в Словакии потомкам не нужен, подать можно из своей страны.",
+  "quote": "Since 15 July 2026 that condition no longer applies. You can apply from your own country",
+  "url": "https://citizenshipofslovakia.com/guides/slovak-citizenship-by-descent/",
+  "publisher": "Citizenship of Slovakia",
+  "published": "2026-12"
+ },
+ {
+  "id": "demand-ba",
+  "text": "Заявления о хорватском гражданстве в посольстве в Буэнос-Айресе из Аргентины, Парагвая и Уругвая: около 2500 в лучшем, 2024 году.",
+  "quote": "alcanzando su punto máximo en 2024, con aproximadamente 2.500 solicitudes procedentes de Argentina, Paraguay y Uruguay.",
+  "url": "https://glashrvatske.hrt.hr/es/del-mundo/jelena-nadinic-las-necesidades-actuales-de-los-croatas-en-america-del-sur-12689133",
+  "publisher": "HRT, Glas Hrvatske",
+  "published": "2026-04",
+  "value": 2500,
+  "grade": 3,
+  "critical": true,
+  "confirmed_by": "demand-ba-2"
+ },
+ {
+  "id": "demand-ba-2",
+  "text": "Советник того же посольства в мае 2023 года: за прошлый год оформили 3000 дел о гражданстве.",
+  "quote": "El año pasado terminamos tramitando 3000 ciudadanías y ya tenemos lista de espera",
+  "url": "https://es-us.noticias.yahoo.com/croacia-pa%C3%ADs-cambi%C3%B3-ley-ciudadan%C3%ADa-153911439.html",
+  "publisher": "La Nación в Yahoo Noticias",
+  "published": "2023-05",
+  "value": 3000,
+  "grade": 4
+ },
+ {
+  "id": "demand-santiago",
+  "text": "В посольстве в Сантьяго принимают около двух тысяч заявлений о гражданстве в год.",
+  "quote": "Cada año recibimos alrededor de dos mil solicitudes de ciudadanía croata en la Embajada de la República de Croacia en S",
+  "url": "https://glashrvatske.hrt.hr/es/de-croacia/jovenes-de-la-diaspora-miran-hacia-croacia-12892774",
+  "publisher": "HRT, Glas Hrvatske",
+  "published": "2026-12"
+ },
+ {
+  "id": "ads-lead-cost",
+  "text": "Агентство по рекламе: у консультации по итальянскому гражданству заявка из Meta стоила 38,03 реала. Страница без даты.",
+  "quote": "ROAS 5,55 leads a R$ 38,03 18.000",
+  "url": "https://trafego.sallesmarinho.com.br/cases/",
+  "publisher": "Julio Marinho",
+  "published": "2026-12",
+  "value": 38.03,
+  "grade": 5
+ },
+ {
+  "id": "ads-roas",
+  "text": "Там же: каждый реал рекламы вернулся 5,55 реала продаж.",
+  "quote": "Cada real em mídia voltou como R$ 5,55 em vendas.",
+  "url": "https://trafego.sallesmarinho.com.br/cases/",
+  "publisher": "Julio Marinho",
+  "published": "2026-12",
+  "value": 5.55,
+  "grade": 5
+ },
+ {
+  "id": "ads-leads",
+  "text": "Там же: число 18 000 стоит рядом с ценой заявки. Мы читаем его как число заявок: 18 000 × 38,03 × 5,55 = 3,8 млн реалов продаж, как в заголовке.",
+  "quote": "ROAS 5,55 leads a R$ 38,03 18.000",
+  "url": "https://trafego.sallesmarinho.com.br/cases/",
+  "publisher": "Julio Marinho",
+  "published": "2026-12",
+  "value": 18000,
+  "grade": 5
+ },
+ {
+  "id": "cit-leads",
+  "text": "Другое агентство, другая консультация по итальянскому гражданству: 1488 заявок из своего сайта и писем. Страница без даты.",
+  "quote": "Total Geral: 1.488 leads qualificados.",
+  "url": "http://incandescente.com.br/cases/minha-cidadania/",
+  "publisher": "Incandescente",
+  "published": "2026-12",
+  "value": 1488,
+  "grade": 5
+ },
+ {
+  "id": "cit-sales",
+  "text": "Там же: 80 продаж.",
+  "quote": "Vendas: 80 vendas realizadas.",
+  "url": "http://incandescente.com.br/cases/minha-cidadania/",
+  "publisher": "Incandescente",
+  "published": "2026-12",
+  "value": 80,
+  "grade": 5
+ },
+ {
+  "id": "cit-revenue",
+  "text": "Там же: 80 продаж принесли 1,6 млн реалов, это 20 000 реалов на продажу.",
+  "quote": "Receita Gerada: R$ 1.600.000,00 em negócios.",
+  "url": "http://incandescente.com.br/cases/minha-cidadania/",
+  "publisher": "Incandescente",
+  "published": "2026-12",
+  "value": 1600000,
+  "grade": 5
+ },
+ {
+  "id": "visit-legal",
+  "text": "Из 10 000 посетителей сайта юридических услуг клиентами становятся 18,3. Расчёт Octo по данным First Page Sage, клиентская база американская. Доли шагов от заявки до продажи: 32, 35, 48 и 46%, вместе 2,47%.",
+  "quote": "Legal services 32% 35% 48% 46% 18.3",
+  "url": "https://www.octoagency.io/blog/b2b-website-conversion-rate/",
+  "publisher": "Octo Agency, по First Page Sage",
+  "published": "2026-11",
+  "value": 0.00183,
+  "grade": 5,
+  "scale": 0.0001
+ },
+ {
+  "id": "cpc-ar",
+  "text": "Медиана цены клика по запросам юристов в Аргентине: 1,70 доллара, в Чили 3,30.",
+  "quote": "Lawyers USD 2.27 · Chile 3.30 · Mexico 1.74 · Colombia 2.55 · Peru 2.07 · Argentina 1.70",
+  "url": "https://esbuenisimolinks.com/en/blog/google-ads-cpc-latin-america-2026",
+  "publisher": "ESBUENISIMO LINKS",
+  "published": "2026-11",
+  "value": 1.7,
+  "grade": 4
+ },
+ {
+  "id": "mycase-consult",
+  "text": "Обзор программы для юристов: в иммиграционных делах 21% обращений доходят до консультации. Это не доля оплативших.",
+  "quote": "# OF LEADS # OF CONSULTATIONS % ATTENDING A CONSULTATION",
+  "url": "https://mycase.com/wp-content/uploads/2024/09/MyCase-BenchmarkReport-Part2-2024.pdf",
+  "publisher": "MyCase",
+  "published": "2024-09"
+ },
+ {
+  "id": "mycase-immigration",
+  "text": "Там же строка об иммиграции: 110 704 обращения, 23 330 консультаций, 21%.",
+  "quote": "Immigration 110,704 23,330 21%",
+  "url": "https://mycase.com/wp-content/uploads/2024/09/MyCase-BenchmarkReport-Part2-2024.pdf",
+  "publisher": "MyCase",
+  "published": "2024-09",
+  "value": 0.21,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "ads-policy",
+  "text": "Google разрешает рекламу прямого получения государственных документов и услуг только государству и уполномоченным. Относится ли это к нашей услуге, решает Google.",
+  "quote": "Only certified governments and authorized providers may run ads that promote direct acquisition of specific government documents and services.",
+  "url": "https://support.google.com/adspolicy/answer/6368711?hl=en",
+  "publisher": "Google",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-consulate",
+  "text": "МИД Хорватии: заявление о гражданстве подаётся лично, с 14 лет.",
+  "quote": "La solicitud para adquirir la ciudadanía croata es un trámite personal y presencial para personas mayores de 14 años.",
+  "url": "https://mvep.gov.hr/informacion-consular-138205/ciudadania/138206",
+  "publisher": "МИД Хорватии",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-mup",
+  "text": "МВД Хорватии: в самой Хорватии заявление тоже подаётся лично.",
+  "quote": "Zahtjev za stjecanje hrvatskog državljanstva prirođenjem podnosi se osobno u policijskoj upravi",
+  "url": "https://mup.gov.hr/drzavljanstvo-281594/281594",
+  "publisher": "МВД Хорватии",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-lawyer",
+  "text": "Закон Хорватии об адвокатуре, статья 5: правовой помощью как занятием вправе заниматься только адвокаты, если закон не говорит иначе.",
+  "quote": "Pružanjem pravne pomoći kao zanimanjem smiju se baviti samo odvjetnici, ako zakonom nije drugačije određeno.",
+  "url": "https://informator.hr/zakoni/9405-zakon-o-odvjetnistvu",
+  "publisher": "Informator",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-poa",
+  "text": "Польский кодекс административного производства: представителем стороны может быть любое дееспособное физическое лицо.",
+  "quote": "Pełnomocnikiem strony może być osoba fizyczna posiadająca zdolność do czynności prawnych.",
+  "url": "https://lexlege.pl/kpa/art-33/",
+  "publisher": "LexLege",
+  "published": "2026-12"
+ },
+ {
+  "id": "paypal-ar",
+  "text": "PayPal по своей документации работает в Аргентине: отправлять, получать и выводить деньги можно.",
+  "quote": "Argentina Send, receive, and withdraw AR",
+  "url": "https://developer.paypal.com/docs/payouts/standard/reference/country-feature/",
+  "publisher": "PayPal",
+  "published": "2026-12"
+ },
+ {
+  "id": "paypal-cl",
+  "text": "То же для Чили.",
+  "quote": "Chile Send, receive, and withdraw CL",
+  "url": "https://developer.paypal.com/docs/payouts/standard/reference/country-feature/",
+  "publisher": "PayPal",
+  "published": "2026-12"
+ },
+ {
+  "id": "tax-ar",
+  "text": "Аргентина: при оплате картой за границу банк берёт с покупателя 30% в счёт налога.",
+  "quote": "el único recargo vigente sobre el dólar tarjeta es la percepción del 30% de la RG 5617/2024 (ARCA)",
+  "url": "https://fortunaweb.com.ar/blog/dolar-tarjeta-como-se-calcula-el-costo-real-de-pagar-en-el-exterior",
+  "publisher": "Fortuna Web",
+  "published": "2026-12",
+  "value": 0.3,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "tax-cl",
+  "text": "Чили: иностранные поставщики удалённых услуг должны платить НДС 19%.",
+  "quote": "que entreguen un servicio remoto remunerado, deben declarar y pagar IVA (19%)",
+  "url": "https://eldiariodesantiago.cl/2025/04/07/recaudacion-por-iva-a-las-plataformas-digitales-suma-mas-us1-300-millones-en-cinco-anos/",
+  "publisher": "El Diario de Santiago",
+  "published": "2025-04",
+  "value": 0.19,
+  "grade": 3,
+  "scale": 0.01
+ },
+ {
+  "id": "rs-contributions",
+  "text": "Взносы и налог предпринимателя с наименьшей личной зарплаты в 2027 году: 22 019 динаров в месяц. Источник зовёт всю сумму взносами, но в неё входят 1980 динаров налога.",
+  "quote": "Ukupan iznos doprinosa obračunatih na bruto zaradu iznosi 22.019,09 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 22019.09,
+  "grade": 2
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "hosting-price",
+  "text": "Малый сервер: от 4 долларов в месяц.",
+  "quote": "Droplets Starting at $4 /month",
+  "url": "https://www.digitalocean.com/pricing",
+  "publisher": "DigitalOcean",
+  "published": "2026-12",
+  "value": 4,
+  "grade": 2
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "paypal-rs",
+  "text": "PayPal по своей документации работает в Сербии: получать и выводить деньги можно.",
+  "quote": "Serbia Send, receive, and withdraw RS",
+  "url": "https://developer.paypal.com/docs/payouts/standard/reference/country-feature/",
+  "publisher": "PayPal",
+  "published": "2026-12"
+ },
+ {
+  "id": "paypal-law",
+  "text": "Нацбанк Сербии: резидент может получать платежи из-за границы через эмитента электронных денег за электронную куплю-продажу товаров и услуг. Что сюда входит наша услуга, это наше чтение.",
+  "quote": "rezidenti mogu obavljati platni promet sa inostranstvom i preko izdavaoca elektronskog novca radi plaćanja i naplate po osnovu elektronske kupoprodaje robe i usluga",
+  "url": "https://www.nbs.rs/sr/scripts/showcontent/index.html?id=9879&konverzija=no",
+  "publisher": "Народный банк Сербии",
+  "published": "2016-07",
+  "why_old": "Разъяснение действующей статьи 32 закона, более нового ответа банка не нашли."
+ },
+ {
+  "id": "paypal-fee",
+  "text": "Тариф PayPal для продавца из Сербии: 5,39% за платёж от покупателя вне Европы, 4,69% от покупателя из ЕЭЗ и Британии, плюс фиксированная часть.",
+  "quote": "EEA & UK 4.69% + fixed fee All other markets 5.39% + fixed fee",
+  "url": "https://www.paypalobjects.com/marketing/ua/pdf/row/row-en-merchant-fees-october-28-2026.pdf",
+  "publisher": "PayPal",
+  "published": "2026-10",
+  "value": 0.0539,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "paypal-convert",
+  "text": "Тариф PayPal: пересчёт полученных денег в другую валюту стоит 3% для счёта из Сербии.",
+  "quote": "Montenegro, Serbia, Ukraine 3.0%",
+  "url": "https://www.paypalobjects.com/marketing/ua/pdf/row/row-en-merchant-fees-october-28-2026.pdf",
+  "publisher": "PayPal",
+  "published": "2026-10",
+  "value": 0.03,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "paypal-fixed",
+  "text": "Там же: фиксированная часть за платёж в долларах 0,30 доллара.",
+  "quote": "US dollar 0.30 USD",
+  "value": 0.3,
+  "url": "https://www.paypalobjects.com/marketing/ua/pdf/row/row-en-merchant-fees-october-28-2026.pdf",
+  "publisher": "PayPal",
+  "published": "2026-10",
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "rate-usd",
+  "text": "Курс на 23.12.2026: 1 доллар это 110,3209 динара.",
+  "quote": "USD 840 САД 1 110,3209",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 110.3209,
+  "grade": 1
+ },
+ {
+  "id": "rate-brl",
+  "text": "Курс на 23.12.2026: 1 евро это 6,06 реала Бразилии.",
+  "quote": "Brazilian Real 6.057087",
+  "url": "https://www.x-rates.com/historical/?from=EUR&amount=1&date=2026-12-23",
+  "publisher": "X-Rates",
+  "published": "2026-12",
+  "value": 6.057087,
+  "grade": 2
+ },
+ {
+  "id": "site-new",
+  "text": "Там же: у сайта с весом ссылок 0–10 из 100 медиана 9 переходов в месяц (165 663 сайта).",
+  "quote": "0-10 9 225 165,663",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "archive_url": "https://web.archive.org/web/20260811140852/https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 9,
+  "grade": 4
+ }
+]
