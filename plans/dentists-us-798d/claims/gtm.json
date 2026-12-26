@@ -1,0 +1,243 @@
+[
+ {
+  "id": "call-attempts",
+  "text": "Первых наборов 80 499, всего с повторными 149 436: на одного человека 1,86 набора. Встреча с первого набора в 0,62%, с пятого в 0,34%.",
+  "quote": "1st dial 80,499 14.8% 0.62% 2nd dial 34,378 11.8% 0.47% 3rd dial 17,292 9.9% 0.43% 4th dial 10,897 8.6% 0.43% 5th dial 3,804 7.3% 0.34% 6th and later 2,566 8.2% 0.59%",
+  "url": "https://salessourcers.com/research/cold-calling-benchmark/",
+  "publisher": "SalesSourcers",
+  "published": "2026-12",
+  "value": 80499,
+  "grade": 3
+ },
+ {
+  "id": "list-price",
+  "text": "Список 122 147 стоматологий США с почтой и телефонами стоит 699 долларов один раз.",
+  "quote": "$ 699 All 50 states and DC 122,147 practices and 130,120 people in two files",
+  "url": "https://www.dentistemaillist.com/",
+  "publisher": "DentistEmailList",
+  "published": "2026-12",
+  "value": 699,
+  "grade": 2
+ },
+ {
+  "id": "list-phones",
+  "text": "Телефон есть почти у всех практик этого списка: 121 651 из 122 147.",
+  "quote": "Phone 100 % 121,651",
+  "url": "https://www.dentistemaillist.com/",
+  "publisher": "DentistEmailList",
+  "published": "2026-12",
+  "value": 121651,
+  "grade": 4
+ },
+ {
+  "id": "list-emails",
+  "text": "В том же списке почта есть у 70 521 практики, около 58%. Это больше, чем 26,5% проверенных адресов у другого продавца (email-share).",
+  "quote": "70,521 practices with an email address",
+  "url": "https://www.dentistemaillist.com/",
+  "publisher": "DentistEmailList",
+  "published": "2026-12",
+  "value": 70521,
+  "grade": 4
+ },
+ {
+  "id": "meeting-paid",
+  "text": "Из назначенных встреч оплатой кончились 4,9%: 7 из 143. Продавали маркетинг. Сама страница даёт разброс 2–10%. Кто не пришёл, тоже в знаменателе.",
+  "quote": "4.9% of booked calls had become paying customers by October 6, 2026 (7 of 143)",
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "value": 0.049,
+  "scale": 0.01,
+  "grade": 4,
+  "critical": true,
+  "confirmed_by": "call-close"
+ },
+ {
+  "id": "call-close",
+  "text": "Из лидов холодных звонков, с которыми состоялся разговор о продаже, платят 8,67%. Если на встречу приходят 70% (meeting-show), это 6,1% от назначенных.",
+  "quote": "Cold calling 12.47% 8.67% 1.08% 52 days",
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.0867,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "meeting-show",
+  "text": "На назначенную встречу приходят 70–80%. Дальше разговор о покупке у 30–40% и оплата у 15–22% из них.",
+  "quote": "Meeting attendance rate 70–80% 85–90% 90%+ Meeting → qualified opportunity 30–40% 45–55% 60%+ Opportunity → closed-won 15–22% 25–30% 35%+",
+  "url": "https://updately.ai/blog/cost-per-meeting-benchmarks-2026",
+  "publisher": "Updately",
+  "published": "2026-11",
+  "value": 0.7,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "mail-health",
+  "text": "Холодные письма в медицину: 44 604 адресата, живой ответ у 0,57%, положительный у 0,15% (66).",
+  "quote": "Healthcare & life sciences 44,604 2.35% 255 (0.57%) 66 0.15%",
+  "url": "https://sales.co/research/cold-email-reply-rates-by-industry",
+  "publisher": "Sales.co",
+  "published": "2026-11",
+  "value": 0.0015,
+  "scale": 0.01,
+  "grade": 3
+ },
+ {
+  "id": "mail-booked",
+  "text": "На 296 положительных ответов пришлось 98 встреч, где компания назвала источником письмо: 33%.",
+  "quote": "Positive reply 296 0.24% 421 Company booked a call 143 0.11% 871 Booked a call and named cold email as the source 98 0.08% 1,271",
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "value": 98,
+  "grade": 4
+ },
+ {
+  "id": "mail-dentists",
+  "text": "Зуботехническая лаборатория написала 1409 стоматологиям Британии с холодных списков: 11 ответов любого рода, 0,8%. Продажи не измерены.",
+  "quote": "Contacts emailed 1,409 332 Different audience sizes Reply rate 0.8% 3.3%",
+  "url": "https://forge-marketing.com/case-study-flora-dental-lab",
+  "publisher": "Forge Marketing",
+  "published": "2026-09",
+  "value": 0.008,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "ads-click-billing",
+  "text": "Клик по словам о медицинском биллинге в Google стоит 45–140 долларов, заявка 400–3000.",
+  "quote": "cost per click for RCM-related keywords commonly falling between $45 and $140 depending on specialty, and cost per qualified lead ranging from $400 for best-in-class campaigns up to $2,000 to $3,000",
+  "url": "https://voyanthealth.io/medical-billing-google-ads",
+  "publisher": "Voyant",
+  "published": "2026-12",
+  "value": 45,
+  "grade": 4
+ },
+ {
+  "id": "ads-click-services",
+  "text": "Средний клик в Google у услуг для бизнеса 5,87 доллара.",
+  "quote": "Business Services $5.87",
+  "url": "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
+  "publisher": "WordStream",
+  "published": "2026-09",
+  "value": 5.87,
+  "grade": 4
+ },
+ {
+  "id": "ads-lead",
+  "text": "У услуг для бизнеса заявку оставляют 4,85% кликов по рекламе в Google.",
+  "quote": "Business Services 4.85%",
+  "url": "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
+  "publisher": "WordStream",
+  "published": "2026-09",
+  "value": 0.0485,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "lead-sources",
+  "text": "Доля заявок, которые платят, у услуг для бизнеса: по рекомендации 22,28%, из поиска 10,15%, из рекламы в поиске 5,56%.",
+  "quote": "B2B professional services 22.28% 10.15% 5.56% 1.59% 1.55%",
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.0556,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "letter-reply",
+  "text": "На холодное бумажное письмо отвечают 0,9%. Британия, все отрасли, не только фирмы.",
+  "quote": "0.9% average response rate, cold direct mail",
+  "url": "https://yotru.com/blog/b2b-direct-mail-statistics",
+  "publisher": "Yotru",
+  "published": "2026-10",
+  "value": 0.009,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "letter-price",
+  "text": "Напечатать и отправить письмо по США: от 0,834 доллара.",
+  "quote": "Letters Starting at $0.834/piece",
+  "url": "https://www.lob.com/pricing",
+  "publisher": "Lob",
+  "published": "2026-12",
+  "value": 0.834,
+  "grade": 2
+ },
+ {
+  "id": "fair-booth",
+  "text": "Обычный стенд на стоматологической выставке в Чикаго в 2026 году: 4800 долларов без поездки.",
+  "quote": "Standard booths: $4,800",
+  "url": "https://2eb88d5a26c9d8f57ffb-aeafbf82c2963100e9056663ea595989.ssl.cf1.rackcdn.com/CDS_3204_LVUBJBJP_107_2026-prospectus.pdf",
+  "publisher": "Chicago Dental Society",
+  "published": "2025-05",
+  "value": 4800,
+  "grade": 2
+ },
+ {
+  "id": "billing-referrals",
+  "text": "72% биллинговых фирм называют рекомендации главным источником новых клиентов. Опрос продавца программ, медицина в целом.",
+  "quote": "72% of billing companies say referrals are their top new business driver",
+  "url": "https://www.tebra.com/theintake/healthcare-reports/billing-companies/getting-paid-how-to-get-medical-billing-clients",
+  "publisher": "Tebra",
+  "published": "2026-04",
+  "value": 0.72,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "affiliate-fee",
+  "text": "Фирма удалённой помощи стоматологиям платит партнёру 5% первого месяца и потом 3% каждый месяц.",
+  "quote": "standard percentage commission rate of 5% one time payment and an on going 3% monthly payment",
+  "url": "https://www.dentistrysupport.com/affiliate",
+  "publisher": "Dentistry Support",
+  "published": "2026-12",
+  "value": 0.05,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "affiliate-share",
+  "text": "У той же фирмы 32% новых клиентов приходят от партнёров. Пишет о себе.",
+  "quote": "32% of our new clients come from our Dentistry Support",
+  "url": "https://www.dentistrysupport.com/affiliate",
+  "publisher": "Dentistry Support",
+  "published": "2026-12",
+  "value": 0.32,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "upwork-billing",
+  "text": "На Upwork за 72 дня 371 заказ по медицинскому биллингу. Середина ставок 10 долларов в час, верхняя четверть от 20. Строка таблицы, пробелы после запятых наши.",
+  "quote": "Medical Billing & Coding, 371, 5.2, 184, 8, 10, 20, 115, 10, 25, 175, 0.7601, 0.8949",
+  "url": "https://raw.githubusercontent.com/droopboop/upwork-jobs-data/v2026.11/data/rates-by-skill.csv",
+  "publisher": "Upwork jobs data (droopboop)",
+  "published": "2026-11",
+  "value": 10,
+  "grade": 3
+ },
+ {
+  "id": "vendor-page",
+  "text": "Программа для практик Open Dental держит страницу поставщиков, где названы биллинговые фирмы. Условия и цена места там не указаны.",
+  "quote": "Clear Dental Billing is an outsourced dental billing company whose US-based team handles insurance verification, claims, denials",
+  "url": "https://www.opendental.com/site/vendorssupplementalservices.html",
+  "publisher": "Open Dental",
+  "published": "2026-12"
+ },
+ {
+  "id": "newsletter-price",
+  "text": "Баннер в одном выпуске рассылки стоматологов штата Теннесси: 150 долларов. Сколько читателей, не сказано.",
+  "quote": "SIZE 1 EMAIL 2 EMAILS 4 EMAILS Banner $150 $275 $500",
+  "url": "https://assets-002.noviams.com/novi-file-uploads/tda/2026_Newsletter___e-News_Agreement_Fillable_2.pdf",
+  "publisher": "Tennessee Dental Association",
+  "published": "2026-05",
+  "value": 150,
+  "grade": 2
+ }
+]
