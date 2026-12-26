@@ -10,6 +10,36 @@
   "grade": 3
  },
  {
+  "id": "calls-clinics",
+  "text": "IT-фирмы звонят в больницы и клиники врачей: одна назначенная встреча на 249 наборов, 0,40%. Всего 25 159 наборов, это число из таблицы sales-benchmarks.csv того же издателя. Второе число цитаты, 93, там названо возможными сделками, а не встречами. Звонило агентство из США, стоматологии отдельно не названы.",
+  "quote": "Hospitals & Physicians Clinics 249 93",
+  "url": "https://www.abstraktmg.com/managed-it-services-who-to-call/",
+  "publisher": "Abstrakt",
+  "published": "2026-12",
+  "value": 249,
+  "grade": 4
+ },
+ {
+  "id": "calls-care",
+  "text": "Там же, прочие медицинские услуги: одна встреча на 177 наборов, 0,56%. Всего 27 070 наборов.",
+  "quote": "Healthcare Services 177 139",
+  "url": "https://www.abstraktmg.com/managed-it-services-who-to-call/",
+  "publisher": "Abstrakt",
+  "published": "2026-12",
+  "value": 177,
+  "grade": 4
+ },
+ {
+  "id": "calls-abroad",
+  "text": "Звонящие из-за границы назначают 0,3 встречи на 100 наборов, свои 1,3: разница больше чем в четыре раза. Австралия, пишет агентство, которое продаёт своих звонящих.",
+  "quote": "Meetings booked per 100 dials: 0.3, versus Nousu onshore 1.3",
+  "url": "https://www.nousucollective.com/blog/inside-200000-cold-calls",
+  "publisher": "Nousu Collective",
+  "published": "2026-05",
+  "value": 0.3,
+  "grade": 5
+ },
+ {
   "id": "list-price",
   "text": "Список 122 147 стоматологий США с почтой и телефонами стоит 699 долларов один раз.",
   "quote": "$ 699 All 50 states and DC 122,147 practices and 130,120 people in two files",
@@ -37,6 +67,16 @@
   "publisher": "DentistEmailList",
   "published": "2026-12",
   "value": 70521,
+  "grade": 4
+ },
+ {
+  "id": "list-inboxes",
+  "text": "В том же списке 65 560 общих адресов практик, почтовый сервер подтвердил 79% из них: 51 792 на 122 147 строк, 42,4%. Остальные 21% домен принимает любые, их не проверить. Продавец считает сам себя.",
+  "quote": "65,560 Practice inbox emails : 79 % verified, 21 % catch-all",
+  "url": "https://www.dentistemaillist.com/methodology",
+  "publisher": "DentistEmailList",
+  "published": "2026-12",
+  "value": 65560,
   "grade": 4
  },
  {
