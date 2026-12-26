@@ -1,0 +1,254 @@
+[
+ {
+  "id": "towns-145",
+  "text": "Городов и общин в Сербии: 145.",
+  "quote": "Ocenjivanjem je obuhvaćeno ukupno 145 gradova i opština",
+  "url": "https://localpress.org.rs/wp-content/uploads/2026/09/LTI-2026-kona%C4%8Dni-izve%C5%A1taj.pdf",
+  "publisher": "Transparentnost Srbija, отчёт LTI 2026",
+  "published": "2026-09",
+  "value": 145,
+  "grade": 2,
+  "critical": true,
+  "confirmed_by": "towns-145-horizonti"
+ },
+ {
+  "id": "towns-145-horizonti",
+  "text": "То же число у другого издателя: 117 общин, 27 городов и Белград.",
+  "quote": "njena teritorija se sastoji od 145 lokalnih samouprava",
+  "url": "https://horizonti.ekf.rs/sites/default/files/Casopis/2021_3/EH_2021_3_rs_2_SR.pdf",
+  "publisher": "Ekonomski horizonti, экономический факультет в Крагуеваце",
+  "published": "2021-09",
+  "value": 145,
+  "grade": 4
+ },
+ {
+  "id": "price-direct-vladicin",
+  "text": "Прямой договор общины на стратегию безопасности движения, сентябрь 2026 года: 660 000 динаров без НДС.",
+  "quote": "\"total_value\":660000,\"total_value_vat\":\"792000\"",
+  "url": "https://otvorene-nabavke.rs/api/v1/contracts/4989578",
+  "publisher": "Otvorene nabavke, данные Портала закупок",
+  "published": "2026-09",
+  "value": 660000,
+  "grade": 2
+ },
+ {
+  "id": "price-direct-novavaros",
+  "text": "Прямой договор общины на программу развития, июль 2025 года: 830 000 динаров.",
+  "quote": "\"total_value\":830000,\"total_value_vat\":\"830000\"",
+  "url": "https://otvorene-nabavke.rs/api/v1/contracts/2541030",
+  "publisher": "Otvorene nabavke, данные Портала закупок",
+  "published": "2025-07",
+  "value": 830000,
+  "grade": 2
+ },
+ {
+  "id": "price-open-valjevo",
+  "text": "Открытая закупка плана развития города, декабрь 2025 года: 1 235 000 динаров, выиграла группа во главе с фирмой.",
+  "quote": "\"total_value\":1235000,\"total_value_vat\":\"1235000\"",
+  "url": "https://otvorene-nabavke.rs/api/v1/contracts/3383027",
+  "publisher": "Otvorene nabavke, данные Портала закупок",
+  "published": "2025-12",
+  "value": 1235000,
+  "grade": 2
+ },
+ {
+  "id": "price-waste-vrsac",
+  "text": "Открытая закупка местного плана по отходам, август 2026 года: 599 000 динаров без НДС.",
+  "quote": "\"total_value\":599000,\"total_value_vat\":\"718800\"",
+  "url": "https://otvorene-nabavke.rs/api/v1/contracts/4741883",
+  "publisher": "Otvorene nabavke, данные Портала закупок",
+  "published": "2026-08",
+  "value": 599000,
+  "grade": 2
+ },
+ {
+  "id": "waste-condition",
+  "text": "Нови-Пазар, вызов на план по отходам 2022 года: нужны три таких плана за три года.",
+  "quote": "Uslov: Da je ponuđač u poslednje 3 godine računajući od dana isteka roka za podnošenje ponuda izradio najmanje tri Plana upravljanja otpadom.",
+  "url": "https://javnenabavke.novipazar.rs/wp-content/uploads/2022/09/404-173-22/Poziv_404-173-22.pdf",
+  "publisher": "Город Нови-Пазар",
+  "published": "2022-09"
+ },
+ {
+  "id": "waste-bids",
+  "text": "На этот вызов пришло 6 заявок (решение о выборе, скан с ошибками распознавания).",
+  "quote": "ispel{ je Sest (6)",
+  "url": "https://javnenabavke.novipazar.rs/wp-content/uploads/2022/09/404-173-22/Odluka%20o%20dodeli_404-173-22.PDF",
+  "publisher": "Город Нови-Пазар",
+  "published": "2022-09",
+  "value": 6,
+  "grade": 1
+ },
+ {
+  "id": "invited-addresses",
+  "text": "Ниже порога заказчик чаще всего шлёт запрос на три–пять адресов со сроком в несколько дней.",
+  "quote": "Poziv za ponude ispod praga naručilac najčešće šalje mejlom na tri do pet adresa, sa rokom od nekoliko dana.",
+  "url": "https://strazanabavki.rs/vodic/nabavke-male-vrednosti",
+  "publisher": "Straža nabavki",
+  "published": "2026-09",
+  "grade": 4
+ },
+ {
+  "id": "threshold-1m",
+  "text": "Товары и услуги дешевле 1 000 000 динаров без НДС покупают вне закона о закупках.",
+  "quote": "nabavku dobara, usluga i sprovođenje konkursa za dizajn, čija je procenjena vrednost manja od 1.000.000 dinara",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-javnim-nabavkama.html",
+  "publisher": "Paragraf, закон о публичных закупках",
+  "published": "2026-12",
+  "value": 1000000,
+  "grade": 2
+ },
+ {
+  "id": "price-not-alone",
+  "text": "Программы, инженерные, переводческие и консультационные услуги выбирают не только по цене.",
+  "quote": "U slučaju dodele ugovora o javnoj nabavci usluga razvoja računarskog programa, arhitektonskih usluga, inženjerskih usluga, usluga prevođenja ili savetodavnih usluga, naručilac određuje ekonomski najpovoljniju ponudu",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-javnim-nabavkama.html",
+  "publisher": "Paragraf, закон о публичных закупках",
+  "published": "2026-12"
+ },
+ {
+  "id": "guarantee-cap",
+  "text": "Обеспечение исполнения не больше 10% цены договора без НДС.",
+  "quote": "ne može da bude veće od 10% vrednosti ugovora o javnoj nabavci bez poreza na dodatu vrednost",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-javnim-nabavkama.html",
+  "publisher": "Paragraf, закон о публичных закупках",
+  "published": "2026-12",
+  "value": 0.1,
+  "grade": 2,
+  "scale": 0.01
+ },
+ {
+  "id": "law-pay-45",
+  "text": "Заказчик из публичного сектора платит фирме не позже чем через 45 дней.",
+  "quote": "ne može se predvideti rok za izmirenje novčanih obaveza duži od 45 dana, u slučaju kada je u tom ugovornom odnosu javni sektor dužnik",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_rokovima_izmirenja_novcanih_obaveza_u_komercijalnim_transakcijama.html",
+  "publisher": "Paragraf, закон о сроках расчётов",
+  "published": "2026-12",
+  "value": 45,
+  "grade": 2
+ },
+ {
+  "id": "skgo-days",
+  "text": "Экспертная работа по одной задаче общины в проекте союза городов: от 18 до 38 дней.",
+  "quote": "uspostavljanju jedinstvenog upravnog mesta je od 18 do 38 dana po JLS",
+  "url": "https://skgo.org/storage/app/uploads/public/176/424/907/1764249073_1%20-%20Javni%20poziv%20JUM%20eksperti%202.deo.pdf",
+  "publisher": "Stalna konferencija gradova i opština",
+  "published": "2025-11",
+  "value": 18,
+  "grade": 5
+ },
+ {
+  "id": "bid-hours",
+  "text": "Одна заявка: медиана 30–64 часа.",
+  "quote": "At the median, bidders invest 30 to 64 hours per bid",
+  "url": "https://www.procuris.eu/en/blog/oeffentliche-auftraege-gewinnen-kmu",
+  "publisher": "Procuris",
+  "published": "2026-03",
+  "value": 30,
+  "grade": 4
+ },
+ {
+  "id": "bids-per-procedure",
+  "text": "В среднем по стране 2,5 заявки на процедуру.",
+  "quote": "dok je republički prosek iznosio 2,5",
+  "url": "https://www.021.rs/info/srbija/465020/istrazivanje-u-vecini-javnih-nabavki-drzavnih-preduzeca-u-srbiji-nije-bilo-konkurencije",
+  "publisher": "021.rs, по отчёту Transparentnost Srbija",
+  "published": "2026-12",
+  "value": 2.5,
+  "grade": 2
+ },
+ {
+  "id": "software-one-bid",
+  "text": "Закупки разработки программ: в 89,8% одна заявка (отчёт 2021 года).",
+  "quote": "u čak 89,8% postupaka javnih nabavki pristigla je samo jedna ponuda",
+  "url": "https://naled.rs/htdocs/Files/09359/Analiza-stanja-javnih-usluga-programiranja-i-savetodavnih-usluga.pdf",
+  "publisher": "NALED",
+  "published": "2021-10",
+  "value": 0.898,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "single-bid",
+  "text": "Процедур с одной заявкой в 2025 году: 47,05%.",
+  "quote": "47,05% postupaka javnih nabavki u 2025. završeno sa samo jednom ponudom",
+  "url": "https://medijan.rs/",
+  "publisher": "Medijan, по отчёту Канцелярии по закупкам",
+  "published": "2026-12",
+  "value": 0.4705,
+  "grade": 3,
+  "scale": 0.01
+ },
+ {
+  "id": "rs-base",
+  "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 57172,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "hosting-price",
+  "text": "Малый сервер: от 4 долларов в месяц.",
+  "quote": "Droplets Starting at $4 /month",
+  "url": "https://www.digitalocean.com/pricing",
+  "publisher": "DigitalOcean",
+  "published": "2026-12",
+  "value": 4,
+  "grade": 2
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "proofreading",
+  "text": "Корректура на сербском: 150–300 динаров за страницу в 1800 знаков.",
+  "quote": "lektura u Srbiji najčešće košta između 150 i 300 dinara po lektorskoj strani od 1800 znakova sa razmacima",
+  "url": "https://honorarci.rs/blog/lektor-lektura-cena",
+  "publisher": "Honorarci.rs",
+  "published": "2026-12",
+  "value": 150,
+  "grade": 4
+ }
+]
