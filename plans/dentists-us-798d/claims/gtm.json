@@ -1,57 +1,5 @@
 [
  {
-  "id": "firms-under5",
-  "text": "Фирм стоматологов в США, где меньше 5 работников: 45 904. Выручка всех 19,38 млрд долларов, это около 422 000 на фирму в год (2022 год). Строка таблицы, пробелы после запятых наши.",
-  "quote": "00, 6212, 02, 45904, 46033, 90058, G, 5799243, G, 19384992",
-  "url": "https://www2.census.gov/programs-surveys/susb/tables/2022/us_state_naics_detailedsizes_2022.txt",
-  "publisher": "U.S. Census Bureau",
-  "published": "2025-04",
-  "value": 45904,
-  "grade": 2
- },
- {
-  "id": "firms-5to9",
-  "text": "Фирм стоматологов в США, где 5–9 работников: 42 843. Выручка всех 41,01 млрд долларов, это около 957 000 на фирму в год (2022 год). Строка таблицы, пробелы после запятых наши.",
-  "quote": "00, 6212, 03, 42843, 43172, 291877, G, 14879955, G, 41008876",
-  "url": "https://www2.census.gov/programs-surveys/susb/tables/2022/us_state_naics_detailedsizes_2022.txt",
-  "publisher": "U.S. Census Bureau",
-  "published": "2025-04",
-  "value": 42843,
-  "grade": 2
- },
- {
-  "id": "firms-10to14",
-  "text": "Фирм стоматологов в США, где 10–14 работников: 18 328. Выручка около 1,63 млн долларов на фирму в год (2022 год). Строка таблицы, пробелы после запятых наши.",
-  "quote": "00, 6212, 04, 18328, 19127, 212232, G, 11351164, G, 29814048",
-  "url": "https://www2.census.gov/programs-surveys/susb/tables/2022/us_state_naics_detailedsizes_2022.txt",
-  "publisher": "U.S. Census Bureau",
-  "published": "2025-04",
-  "value": 18328,
-  "grade": 2
- },
- {
-  "id": "insurer-share-spend",
-  "text": "Частные страховые платят 41,3% всех расходов на стоматологов в США (2024 год). Пересказ счетов CMS, таблица 12.",
-  "quote": "Private health insurance $ 78.2 billion 41.3%",
-  "url": "https://www.dentistemaillist.com/blog/us-dental-market-size",
-  "publisher": "DentistEmailList",
-  "published": "2026-11",
-  "value": 0.413,
-  "scale": 0.01,
-  "grade": 4
- },
- {
-  "id": "medicaid-dentists",
-  "text": "В Medicaid или CHIP записан 41% стоматологов США (2024 год). Это врачи, а не практики, и запись, а не приём таких пациентов.",
-  "quote": "Two in five dentists (41%) in the U.S. participate in Medicaid/CHIP as of 2024.",
-  "url": "https://www.ada.org/-/media/project/ada-organization/ada/ada-org/files/resources/research/hpi/dental_care_in_medicaid_programs.pdf",
-  "publisher": "ADA Health Policy Institute",
-  "published": "2025-12",
-  "value": 0.41,
-  "scale": 0.01,
-  "grade": 3
- },
- {
   "id": "call-attempts",
   "text": "Первых наборов 80 499, всего с повторными 149 436: на одного человека 1,86 набора. Встреча с первого набора в 0,62%, с пятого в 0,34%.",
   "quote": "1st dial 80,499 14.8% 0.62% 2nd dial 34,378 11.8% 0.47% 3rd dial 17,292 9.9% 0.43% 4th dial 10,897 8.6% 0.43% 5th dial 3,804 7.3% 0.34% 6th and later 2,566 8.2% 0.59%",
