@@ -427,5 +427,15 @@
   "value": 0.1015,
   "grade": 4,
   "scale": 0.01
+ },
+ {
+  "id": "bids-067018",
+  "text": "Запись о закупке: исследование энергетики для уполномоченного по будущим поколениям Уэльса, пришло 14 заявок.",
+  "quote": "\"measure\": \"bids\", \"value\": 14",
+  "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-067018",
+  "publisher": "Find a Tender",
+  "published": "2026-05",
+  "value": 14,
+  "grade": 1
  }
 ]
