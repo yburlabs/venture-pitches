@@ -11,6 +11,27 @@
   "scale": 0.01
  },
  {
+  "id": "newcomer-hire",
+  "text": "Freelancer.com, заказы на PHP, 2018 год: первый хороший отзыв повышает вероятность найма на 51%. Значит, без отзывов она составляет 0,66 от вероятности с одним отзывом.",
+  "quote": "The first good review increases the likelihood of winning by 51%, while the first ten good reviews raise it by 175%.",
+  "url": "https://jingyi-cui.github.io/Cui_JMP.pdf",
+  "publisher": "Jingyi Cui",
+  "published": "2026-12",
+  "value": 0.51,
+  "grade": 6,
+  "scale": 0.01
+ },
+ {
+  "id": "newcomer-median",
+  "text": "Там же: обычный (медианный) отклик подаёт исполнитель с 23 хорошими и 4 плохими отзывами.",
+  "quote": "The median bid is submitted by a worker with 23 good reviews and 4 bad reviews.",
+  "url": "https://jingyi-cui.github.io/Cui_JMP.pdf",
+  "publisher": "Jingyi Cui",
+  "published": "2026-12",
+  "value": 23,
+  "grade": 6
+ },
+ {
   "id": "upwork-bid",
   "text": "Отклик на Upwork стоит в среднем 2,10 доллара (один исполнитель, три месяца).",
   "quote": "14 × $0.15 = $2.10",
@@ -601,5 +622,15 @@
   "scale": 0.01,
   "value": 0.0303,
   "grade": 4
+ },
+ {
+  "id": "fiverr-product",
+  "text": "Fiverr, раздел средних цен на 3D CAD: промышленный дизайн и дизайн изделий 118,74 доллара за заказ. Сколько заказов посчитано и оплата это или цена услуги, издатель не пишет.",
+  "quote": "Industrial & Product Design | Fixed Price: $118.74",
+  "url": "https://www.fiverr.com/resources/guides/costs/3d-cad-modeler",
+  "publisher": "Fiverr",
+  "published": "2026-08",
+  "value": 118.74,
+  "grade": 5
  }
 ]
