@@ -22,16 +22,6 @@
   "grade": 3
  },
  {
-  "id": "price-mse",
-  "text": "Кружок программирования и электроники для детей в Белграде: 5500 динаров в месяц, занятия в классе.",
-  "quote": "Cena: 5.500 din / mesečno",
-  "url": "http://malaskolaelektronike.com/kursevi.html",
-  "publisher": "Mala škola elektronike i robotike",
-  "published": "2026-12",
-  "value": 5500,
-  "grade": 2
- },
- {
   "id": "price-logiscool-online",
   "text": "Logiscool, онлайн для Сербии: 7000 динаров в месяц (прайс 2023/2024 учебного года), плата курса девятью равными частями.",
   "quote": "The course fee can be paid in 9 equal monthly instalments . This fee is 7 000 RSD / month (October 2023 - June 2024)",
@@ -246,19 +236,21 @@
  },
  {
   "id": "wspay-cards",
-  "text": "Обзор: WSPay работает с банками в Сербии и принимает карты своей и других стран.",
-  "quote": "podržava domaće i strane kartice uključujući DinaCard",
-  "url": "https://reload.rs/blog/online-placanje-u-srbiji/",
-  "publisher": "Reload",
-  "published": "2026-09"
+  "text": "WSPay принимает карты Amex, Mastercard, Maestro, Visa и DinaCard (по копии от 08.06.2026).",
+  "quote": "AMEX, MASTERCARD, MAESTRO, VISA i DINACARD karticama u realnom vremenu",
+  "url": "https://www.wspay.rs/product/262/monri-wspay",
+  "archive_url": "https://web.archive.org/web/20260608073753id_/https://www.wspay.rs/product/262/monri-wspay",
+  "publisher": "Monri Payments",
+  "published": "2026-06"
  },
  {
   "id": "stripe-rs",
   "text": "Stripe фирмам из Сербии недоступен.",
-  "quote": "firmama registrovanim u Srbiji nije dostupan",
-  "url": "https://reload.rs/blog/online-placanje-u-srbiji/",
-  "publisher": "Reload",
-  "published": "2026-09"
+  "quote": "još ne stavljaju Srbiju na listu podržanih zemalja zbog regulatornih prepreka i procene rizika, pa domaće firme ne mogu otvoriti nalog direktno na srpski račun",
+  "url": "https://www.mccann-talks.rs/kako-otvoriti-stripe-nalog-iz-srbije/",
+  "archive_url": "https://web.archive.org/web/20260718053657id_/https://www.mccann-talks.rs/kako-otvoriti-stripe-nalog-iz-srbije/",
+  "publisher": "McCann Talks",
+  "published": "2025-09"
  },
  {
   "id": "paddle-human",
@@ -529,6 +521,7 @@
   "text": "Оценка воздействия обязательна, если данные детей идут на профилирование, автоматические решения или рекламу.",
   "quote": "obrade podataka o ličnosti dece i maloletnika u svrhu profilisanja, automatizovanog odlučivanja ili u marketinške svrhe",
   "url": "https://propisi.net/kada-je-obavezno-sprovesti-procenu-uticaja-na-zastitu-podataka-o-licnosti/",
+  "archive_url": "https://web.archive.org/web/20260712092014id_/https://propisi.net/kada-je-obavezno-sprovesti-procenu-uticaja-na-zastitu-podataka-o-licnosti/",
   "publisher": "Propisi.net",
   "published": "2020-01"
  },
@@ -555,9 +548,10 @@
  },
  {
   "id": "lead-digitalk-pl",
-  "text": "Польская онлайн-школа для детей и подростков: 10 730 заявок по 18,34 злотых. Что это курсы Minecraft, на странице не сказано.",
-  "quote": "Łącznie: 196 814,72 zł wydatków i 10 730 zgłoszeń po 18,34 zł.",
+  "text": "Польская онлайн-школа для детей и подростков: 10 730 заявок по 18,34 злотых. Minecraft назван одним из способов учить; что реклама была про курс Minecraft, не сказано (по копии 2024 года; на нынешней странице Minecraft нет).",
+  "quote": "Wydając 196 814,72 zł wygenerowaliśmy 10 730 leadów. Daje nam to 18,34 zł za jeden.",
   "url": "https://digitalk.pl/case-studies/czterokrotnie-obnizylismy-sredni-koszt-leada-w-branzy-b2c/",
+  "archive_url": "https://web.archive.org/web/20241007232054id_/https://digitalk.pl/case-studies/czterokrotnie-obnizylismy-sredni-koszt-leada-w-branzy-b2c/",
   "publisher": "Digitalk",
   "published": "2022-02",
   "value": 18.34,
@@ -663,14 +657,15 @@
   "grade": 2
  },
  {
-  "id": "phone-mts",
-  "text": "Мобильный тариф МТС Сербия без договора: 1699 динаров в месяц.",
-  "quote": "Bez ugovorne obaveze i eRačuna: 1.699 RSD/mes.",
-  "url": "http://mts.vk-rs.rs/mobilna.html",
-  "publisher": "Продавец тарифов МТС",
-  "published": "2026-12",
+  "id": "phone-yettel",
+  "text": "Мобильный тариф Yettel для бизнеса в Сербии, Biznis Start 4000: 1699 динаров в месяц (прайс 2022 года).",
+  "quote": "Mesečna pretplata 959 1.699",
+  "url": "https://www.yettel.rs/static/file/yettel_biznis-cenovnik-mobilnih-usluga.pdf",
+  "archive_url": "https://web.archive.org/web/20240801061904id_/https://www.yettel.rs/static/file/yettel_biznis-cenovnik-mobilnih-usluga.pdf",
+  "publisher": "Yettel",
+  "published": "2022-03",
   "value": 1699,
-  "grade": 3
+  "grade": 2
  },
  {
   "id": "apr-fee",
@@ -832,12 +827,13 @@
  },
  {
   "id": "mc-server-price",
-  "text": "Хостинг Minecraft в Сербии: 8 ГБ, 60 игроков, 2500 динаров в месяц.",
-  "quote": "Creeper 2500 RSD mesečno 8 GB RAM 8 GB Storage 60 Players",
-  "url": "https://minecraft.rs/hosting/",
-  "publisher": "minecraft.rs",
-  "published": "2026-12",
-  "value": 2500,
+  "text": "Сервер Minecraft у сербского хостинга BeoHosting: тариф CLOUD 4 (8 ГБ) на 50 игроков, 3390 динаров в месяц (по копии от 14.05.2026; 26.12.2026 цена та же, но 50 игроков Minecraft страница уже не называет).",
+  "quote": "VPS CLOUD 4 (3.390 RSD/mes) . Minecraft server? VPS CLOUD 2 (1.790 RSD/mes) za 10 igrača, CLOUD 4 za 50",
+  "url": "https://beohosting.com/hosting-za-gaming",
+  "archive_url": "https://web.archive.org/web/20260514005820id_/https://beohosting.com/hosting-za-gaming",
+  "publisher": "BeoHosting",
+  "published": "2026-05",
+  "value": 3390,
   "grade": 2
  },
  {
