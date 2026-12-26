@@ -181,12 +181,13 @@
  },
  {
   "id": "orders-smart",
-  "text": "Продавец smartpozivnice.com: больше 1000 клиентов за 5 лет и дольше, это не больше 200 в год по этим словам, вместе с печатными.",
-  "quote": "1000+ zadovoljnih klijenata 5+ godina na tržištu",
+  "text": "Продавец smartpozivnice.com в копии страницы от марта 2025 года показывал 324 клиента и 408 приглашений, вместе с печатными.",
+  "quote": "324 Klijenata 408 Pozivnica",
   "url": "https://smartpozivnice.com/",
+  "archive_url": "https://web.archive.org/web/20250331020856id_/http://smartpozivnice.com/",
   "publisher": "Smart pozivnice",
-  "published": "2026-12",
-  "value": 1000,
+  "published": "2025-03",
+  "value": 324,
   "grade": 3
  },
  {
@@ -229,12 +230,13 @@
  },
  {
   "id": "visits-bol",
-  "text": "Для сравнения: сайт bol.rs по Google Analytics за ноябрь 2026, 34 586 сессий.",
-  "quote": "Ukupan broj sesija 34.586",
+  "text": "Для сравнения: сайт bol.rs по Google Analytics с 28 апреля по 25 мая 2026, 66 609 сессий.",
+  "quote": "Ukupan broj sesija 66.609",
   "url": "https://bol.rs/marketing/",
+  "archive_url": "https://web.archive.org/web/20260907132246id_/https://bol.rs/marketing/",
   "publisher": "bol.rs",
-  "published": "2026-12",
-  "value": 34586,
+  "published": "2026-05",
+  "value": 66609,
   "grade": 3
  },
  {
@@ -424,29 +426,32 @@
  },
  {
   "id": "wspay-cards",
-  "text": "Обзор: WSPay работает с банками в Сербии и принимает карты своей и других стран.",
-  "quote": "podržava domaće i strane kartice uključujući DinaCard",
-  "url": "https://reload.rs/blog/online-placanje-u-srbiji/",
-  "publisher": "Reload",
-  "published": "2026-09"
+  "text": "Monri WSPay в Сербии принимает карты AMEX, MasterCard, Maestro, Visa и DinaCard.",
+  "quote": "omogućava autorizaciju i naplatu platnih i debitnih kartica: AMEX, MASTERCARD, MAESTRO, VISA i DINACARD",
+  "url": "https://www.wspay.rs/WSPayRequest.aspx",
+  "archive_url": "https://web.archive.org/web/20251209225520id_/https://www.wspay.rs/WSPayRequest.aspx",
+  "publisher": "Monri Payments",
+  "published": "2025-12"
  },
  {
   "id": "stripe-rs",
   "text": "Stripe фирмам из Сербии недоступен.",
-  "quote": "firmama registrovanim u Srbiji nije dostupan",
-  "url": "https://reload.rs/blog/online-placanje-u-srbiji/",
-  "publisher": "Reload",
-  "published": "2026-09"
+  "quote": "Stripe ne radi u Srbiji",
+  "url": "https://natasahartweger.rs/blog/online-naplata-karticama-srbija",
+  "archive_url": "https://web.archive.org/web/20260813182723id_/https://natasahartweger.rs/blog/online-naplata-karticama-srbija",
+  "publisher": "Nataša Hartweger",
+  "published": "2026-08"
  },
  {
-  "id": "phone-mts",
-  "text": "Мобильный тариф МТС Сербия без договора: 1699 динаров в месяц.",
-  "quote": "Bez ugovorne obaveze i eRačuna: 1.699 RSD/mes.",
-  "url": "http://mts.vk-rs.rs/mobilna.html",
-  "publisher": "Продавец тарифов МТС",
+  "id": "phone-yettel",
+  "text": "Мобильный тариф Yettel Start в Сербии: на странице оператора 2099 динаров в месяц, с электронным счётом и договором дешевле, 1499. Берём большую цену.",
+  "quote": "2.099 RSD 1.499 RSD",
+  "url": "https://www.yettel.rs/sr/privatni/ponuda/tarifni-paketi/yettel-start-surf",
+  "archive_url": "https://web.archive.org/web/20260809171314id_/https://www.yettel.rs/sr/privatni/ponuda/tarifni-paketi/yettel-start-surf/",
+  "publisher": "Yettel",
   "published": "2026-12",
-  "value": 1699,
-  "grade": 3
+  "value": 2099,
+  "grade": 2
  },
  {
   "id": "agents-price",
