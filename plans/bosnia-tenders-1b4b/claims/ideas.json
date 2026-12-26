@@ -1,0 +1,275 @@
+[
+ {
+  "id": "buyers-open",
+  "text": "В открытых данных Портала закупок БиГ 3 276 заказчиков.",
+  "quote": "\"@odata.count\":3276",
+  "url": "https://open.ejn.gov.ba/ContractingAuthorities?$count=true&$top=0",
+  "publisher": "Агентство по публичным закупкам БиГ, открытые данные",
+  "published": "2026-12",
+  "value": 3276,
+  "grade": 1,
+  "critical": true,
+  "confirmed_by": "buyers-press"
+ },
+ {
+  "id": "buyers-press",
+  "text": "Пресса: на Портале зарегистрировано больше 3 000 договорных органов.",
+  "quote": "kojih je registrovanih preko 3000 na Portalu javnih nabavki",
+  "url": "https://inforadar.ba/sistemski-propusti-javnih-nabavki-u-bih-skoro-polovina-institucija-krsi-pravila-konkurencije/",
+  "publisher": "Inforadar",
+  "published": "2026-01",
+  "value": 3000,
+  "grade": 3
+ },
+ {
+  "id": "buyers-it",
+  "text": "Компьютерные услуги открытой процедурой или запросом предложений за 07.2024–06.2026 покупали 245 заказчиков (группировка по заказчику).",
+  "quote": "\"@odata.id\":null,\"n\":245",
+  "url": "https://open.ejn.gov.ba/Awards?$apply=filter(ContractCategoryName%20eq%20'Kompjuterske%20i%20uz%20njih%20vezane%20usluge'%20and%20ContractDate%20ge%202024-07-01T00%3A00%3A00Z%20and%20ContractDate%20lt%202026-07-01T00%3A00%3A00Z%20and%20(ProcedureType%20eq%20'OpenProcedure'%20or%20ProcedureType%20eq%20'CompetitiveRequest'))/groupby((ContractingAuthorityId))/aggregate($count%20as%20n)",
+  "publisher": "Агентство по публичным закупкам БиГ, открытые данные",
+  "published": "2026-12",
+  "value": 245,
+  "grade": 1
+ },
+ {
+  "id": "new-wins",
+  "text": "Четыре новые программы и сайта, которые взял исполнитель без прошлых побед в открытых данных: 6 900, 15 700, 5 899 и 42 400 KM. Медиана (6 900 + 15 700) / 2 = 11 300 KM, это мой расчёт.",
+  "quote": "\"Id\":2779633,\"Value\":15700.00",
+  "url": "https://open.ejn.gov.ba/Awards?$filter=Id%20in%20(2771507,2779633,2910326,3171309)&$select=Id,Value",
+  "publisher": "Агентство по публичным закупкам БиГ, открытые данные",
+  "published": "2026-12",
+  "value": 15700,
+  "grade": 2
+ },
+ {
+  "id": "entry-bids",
+  "text": "Новые программы и сайты 07.2024–06.2026: фирмы без прошлых побед подавались в 7 партий, всего в них 26 заявок. Из них заявок таких фирм 11, побед 4: это мой расчёт по тем же данным (36%).",
+  "quote": "\"@odata.count\":26",
+  "url": "https://open.ejn.gov.ba/SupplierGroups?$filter=LotId%20in%20(2771507,2779633,2885302,2902373,2910326,2955157,3171309)&$count=true&$top=0",
+  "publisher": "Агентство по публичным закупкам БиГ, открытые данные",
+  "published": "2026-12",
+  "value": 26,
+  "grade": 1
+ },
+ {
+  "id": "foreign-winners",
+  "text": "Из 21 разного победителя в новых программах и сайтах иностранный один, из Сербии (институт из Белграда, поставщик 56005).",
+  "quote": "\"@odata.count\":1,\"value\":[{\"Id\":56005,\"CountryEnglishName\":\"Serbia\"}",
+  "url": "https://open.ejn.gov.ba/Suppliers?$filter=Id%20in%20(49540,50052,50178,50443,50872,51245,51541,51783,56005,56440,63314,64629,66574,70200,70458,72468,73038,73122,73731,74067,74073)%20and%20IsForeign%20eq%20true&$count=true&$select=Id,CountryEnglishName",
+  "publisher": "Агентство по публичным закупкам БиГ, открытые данные",
+  "published": "2026-12",
+  "value": 1,
+  "grade": 1
+ },
+ {
+  "id": "refs-econ",
+  "text": "Пример требования: Экономический факультет Университета Сараева, поддержка сайта: хотя бы один выполненный договор за 3 года, всего не меньше 12 000 KM без НДС.",
+  "quote": "ukupna vrijednost iznosi najmanje 12.000,00 KM bez uračunatog PDV-a",
+  "url": "https://open.ejn.gov.ba/ProcurementNotices?$filter=ProcedureId%20eq%202591657&$select=TechnicalAbility",
+  "publisher": "Агентство по публичным закупкам БиГ, открытые данные",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-refs",
+  "text": "Закон, статья 48(2): если заказчик требует прошлые договоры, нужен их список с подтверждениями.",
+  "quote": "taj dokaz se podnosi u formi spiska izvršenih ugovora uz potvrdu o njihovoj realizaciji",
+  "url": "https://advokat-prnjavorac.com/zakoni/Zakon_o_javnim_nabavkama_BiH.pdf",
+  "publisher": "Advokat Prnjavorac (текст закона БиГ)",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-group",
+  "text": "Закон: группа участников может опираться на возможности своих членов и других фирм.",
+  "quote": "grupe ponuđača mogu se osloniti na resurse svojih članova ili drugih privrednih subjekata",
+  "url": "https://advokat-prnjavorac.com/zakoni/Zakon_o_javnim_nabavkama_BiH.pdf",
+  "publisher": "Advokat Prnjavorac (текст закона БиГ)",
+  "published": "2026-12"
+ },
+ {
+  "id": "law-direct",
+  "text": "Закон, статья 87(3): прямое соглашение до 6 000 KM за покупку и не больше 10 000 KM в год на однородные покупки.",
+  "quote": "čija je procijenjena vrijednost jednaka ili manja od iznosa od 6.000,00 KM",
+  "url": "https://advokat-prnjavorac.com/zakoni/Zakon_o_javnim_nabavkama_BiH.pdf",
+  "publisher": "Advokat Prnjavorac (текст закона БиГ)",
+  "published": "2026-12",
+  "value": 6000,
+  "grade": 2
+ },
+ {
+  "id": "reg-foreign",
+  "text": "Для иностранного участника на Портале есть свой вид регистрации «Strani ponuđač».",
+  "quote": "vrstu pravnog subjekta „Strani ponuđač“ za registraciju sjedišta stranog ponuđača",
+  "url": "https://files.javnenabavke.gov.ba/news/b92ed732-8a42-43df-ac3c-3224bdd712cc.pdf",
+  "publisher": "Агентство по публичным закупкам БиГ",
+  "published": "2024-05"
+ },
+ {
+  "id": "reg-days",
+  "text": "Агентство включает пользователя не позже 7 дней после полного запроса.",
+  "quote": "Agencija aktivira korisnika najkasnije u roku od 7 dana od dana prijema potpunog zahtjeva",
+  "url": "https://files.javnenabavke.gov.ba/news/b92ed732-8a42-43df-ac3c-3224bdd712cc.pdf",
+  "publisher": "Агентство по публичным закупкам БиГ",
+  "published": "2024-05",
+  "value": 7,
+  "grade": 3
+ },
+ {
+  "id": "one-bid",
+  "text": "Доклад Еврокомиссии за 2025 год: в БиГ больше половины закупок получили только одну заявку.",
+  "quote": "Over half of tenders received only one bid",
+  "url": "https://enlargement.ec.europa.eu/document/download/5d8fc547-f8f8-456f-84e3-b38998acfafd_en?filename=bosnia-and-herzegovina-report-2025.pdf",
+  "publisher": "European Commission",
+  "published": "2025-11"
+ },
+ {
+  "id": "audit-terms",
+  "text": "Пресса об отчёте аудита институций БиГ: почти половина институций хотя бы раз нарушила равные условия и конкуренцию в документации или при оценке заявок.",
+  "quote": "Skoro polovina institucija BiH bar jednom je narušila jednak tretman ponuđača i uslove pravične i aktivne konkurencije prilikom pripreme tenderske dokumentacije (TD) ili ocjene ponuda",
+  "url": "https://inforadar.ba/sistemski-propusti-javnih-nabavki-u-bih-skoro-polovina-institucija-krsi-pravila-konkurencije/",
+  "publisher": "Inforadar",
+  "published": "2026-01"
+ },
+ {
+  "id": "treaty-profit",
+  "text": "Договор о двойном налогообложении: прибыль предприятия из Сербии облагается только в Сербии, если в БиГ нет постоянного представительства.",
+  "quote": "Dobit preduzeća države ugovornice oporezuje se samo u toj državi, osim ako preduzeće obavlja poslovanje u drugoj državi ugovornici",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-ratifikaciji-ugovora-izmedju-srbije-i-crne-gore-i-bosne-i-hercegovine-o-izbegavanju-dvostrukog-oporezivanja-u-odnosu-na-poreze-na-dohodak-i-na-imovinu.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "treaty-royalty",
+  "text": "Тот же договор: налог на авторские вознаграждения не больше 10% суммы.",
+  "quote": "razrezan porez ne može biti veći od 10 odsto bruto iznosa autorskih naknada",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-ratifikaciji-ugovora-izmedju-srbije-i-crne-gore-i-bosne-i-hercegovine-o-izbegavanju-dvostrukog-oporezivanja-u-odnosu-na-poreze-na-dohodak-i-na-imovinu.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "grade": 2,
+  "scale": 0.01
+ },
+ {
+  "id": "fbih-withholding",
+  "text": "Закон о налоге на прибыль ФБиГ: налог у источника с услуг берут только с нерезидентов из стран без договора об избежании двойного налогообложения.",
+  "quote": "samo za nerezidente iz država sa kojima nema potpisan ugovor o izbjegavanju dvostrukog oporezivanja",
+  "url": "https://www.pufbih.ba/v1/public/upload/zakoni/9080b-zakon-o-porezu-na-dobit-precisceni.pdf",
+  "publisher": "Porezna uprava FBiH",
+  "published": "2026-12"
+ },
+ {
+  "id": "payment-60",
+  "text": "ФБиГ: в договоре, где должник публичный субъект, срок оплаты можно назначить до 60 дней.",
+  "quote": "može se ugovoriti rok izvršenja novčane obaveze do 60 dana",
+  "url": "https://www.paragraf.ba/propisi/fbih/zakon-o-finansijskom-poslovanju.html",
+  "publisher": "Paragraf Lex BA",
+  "published": "2026-12",
+  "value": 60,
+  "grade": 2
+ },
+ {
+  "id": "vat-recipient",
+  "text": "Закон о PDV БиГ, статья 13: если поставщик услуг без места в БиГ не назначил там налогового представителя, PDV платит получатель услуг «при ведении деятельности».",
+  "quote": "primalac usluga nabavljenih prilikom unapređivanja poslovanja, ako pružalac usluga",
+  "url": "https://advokat-prnjavorac.com/zakoni/Zakon-o-porezu-na-dodatu-vrijednost-BiH.pdf",
+  "publisher": "Advokat Prnjavorac (текст закона БиГ)",
+  "published": "2026-12"
+ },
+ {
+  "id": "bank-receipt",
+  "text": "Тариф сербского банка для фирм и предпринимателей: есть приём переводов из-за границы на валютный счёт.",
+  "quote": "Prijem novčanih sredstava iz inostranstva na devizni tekuči račun",
+  "url": "https://www.yettelbank.rs/wp-content/uploads/2026/10/Tarifnik-za-pravna-lica-i-preduzetnike-1.10.2026.pdf",
+  "publisher": "Yettel Bank",
+  "published": "2026-10"
+ },
+ {
+  "id": "km-rate",
+  "text": "Курс Центрального банка БиГ: 1 евро это 1,955830 KM.",
+  "quote": "EUR 1 978 1.955830 1.955830 1.955830",
+  "url": "https://www.cbbh.ba/CurrencyExchange/?lang=en",
+  "publisher": "Центральный банк БиГ",
+  "published": "2026-12",
+  "value": 1.95583,
+  "grade": 1
+ },
+ {
+  "id": "preference-end",
+  "text": "Пресса 2021: Совет министров БиГ не продлил льготу 30% для местных участников.",
+  "quote": "SAVET ministara BiH izglasao je da ne dođe do produženja odluke",
+  "url": "https://www.novosti.rs/planeta/region/1003105/nasi-proizvodjaci-bez-popusta-tenderima-hrvatski-ministri-savetu-ministara-glasali-stetu-slom-domace-privrede-bih",
+  "publisher": "Večernje novosti",
+  "published": "2021-06"
+ },
+ {
+  "id": "direct-web",
+  "text": "Новый сайт прямым соглашением: за 07.2025–06.2026 у 30 договоров медиана 4 000 KM (мой отбор по названию); в цитате один из срединных договоров.",
+  "quote": "\"Id\":3008705,\"Value\":4000.00",
+  "url": "https://open.ejn.gov.ba/Awards?$filter=Id%20in%20(3008705,3143221)&$select=Id,Value",
+  "publisher": "Агентство по публичным закупкам БиГ, открытые данные",
+  "published": "2026-12",
+  "value": 4000,
+  "grade": 2
+ },
+ {
+  "id": "bid-hours",
+  "text": "Одна заявка: медиана 30–64 часа (опрос в ЕС).",
+  "quote": "At the median, bidders invest 30 to 64 hours per bid",
+  "url": "https://www.procuris.eu/en/blog/oeffentliche-auftraege-gewinnen-kmu",
+  "publisher": "Procuris",
+  "published": "2026-03",
+  "value": 30,
+  "grade": 4
+ },
+ {
+  "id": "rs-base",
+  "text": "Наименьшая база взносов предпринимателя в Сербии на 2027 год: 57 172 динара в месяц.",
+  "quote": "Za 2027. godinu utvrđena je nova najniža osnovica za obračun doprinosa koja iznosi 57.172 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 57172,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "grade": 2,
+  "scale": 0.01,
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html"
+ }
+]
