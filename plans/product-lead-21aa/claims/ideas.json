@@ -1,0 +1,347 @@
+[
+ {
+  "id": "pm-jobs",
+  "text": "Заказы подраздела Product Management & Scrum на Upwork за 72 дня (14.09–24.11.2026): 333. Это новые заказы из всех стран, а не фирмы.",
+  "quote": "subcategory,\"Web, Mobile & Software Dev\",Product Management & Scrum,333,0.0015,167,25",
+  "url": "https://raw.githubusercontent.com/droopboop/upwork-jobs-data/v2026.11/data/categories.csv",
+  "publisher": "flconsole (открытый набор на GitHub)",
+  "published": "2026-11",
+  "value": 333,
+  "grade": 3,
+  "critical": true,
+  "confirmed_by": "pm-jobs-apify"
+ },
+ {
+  "id": "pm-jobs-apify",
+  "text": "Другой сборщик: 4 944 заказа того же подраздела с ноября 2024 по август 2026 года, около 225 в месяц.",
+  "quote": "Desktop Application Development (7,772), Product Management & Scrum (4,944)",
+  "url": "https://apify.com/hyperbach/upwork-jobs-history",
+  "publisher": "Hyperbach",
+  "published": "2026-09",
+  "value": 4944,
+  "grade": 3
+ },
+ {
+  "id": "pm-pay",
+  "text": "Заказы по управлению продуктом на Upwork: нанимают в 30% заказов, средняя оплата найма 2 985 долларов.",
+  "quote": "Product management 14.5 30% $2,985 $62",
+  "url": "https://uphunt.io/blog/upwork-low-competition-high-paying-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-11",
+  "value": 2985,
+  "grade": 4
+ },
+ {
+  "id": "pm-proposals",
+  "text": "Там же: 14,5 отклика на один наём у заказов, где наняли.",
+  "quote": "Product management 14.5 30% $2,985 $62",
+  "url": "https://uphunt.io/blog/upwork-low-competition-high-paying-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-11",
+  "value": 14.5,
+  "grade": 4
+ },
+ {
+  "id": "pm-pay-limits",
+  "text": "Там же: оплата известна примерно по трети заказов с наймом, у тех клиентов, кто заказывал снова.",
+  "quote": "payment data exists for about a third of hired jobs, the ones whose client posted again",
+  "url": "https://uphunt.io/blog/upwork-low-competition-high-paying-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-11"
+ },
+ {
+  "id": "pm-pay-long",
+  "text": "Там же: среднюю поднимают долгие почасовые договоры, обычная победа меньше.",
+  "quote": "Long hourly contracts pull it up. A typical single win is smaller.",
+  "url": "https://uphunt.io/blog/upwork-low-competition-high-paying-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-11"
+ },
+ {
+  "id": "pm-rate",
+  "text": "Заказы того же подраздела за 72 дня: медиана середины почасовой вилки 25 долларов. Это объявление, а не оплата.",
+  "quote": "Product Management & Scrum,333,0.0015,167,25",
+  "url": "https://raw.githubusercontent.com/droopboop/upwork-jobs-data/v2026.11/data/categories.csv",
+  "publisher": "flconsole (открытый набор на GitHub)",
+  "published": "2026-11",
+  "value": 25,
+  "grade": 3
+ },
+ {
+  "id": "pm-rate-skill",
+  "text": "Заказы с меткой Product Management: 358, медиана почасовой вилки 24 доллара.",
+  "quote": "Product Management,358,5.0,161,14,24,45",
+  "url": "https://raw.githubusercontent.com/droopboop/upwork-jobs-data/v2026.11/data/rates-by-skill.csv",
+  "publisher": "flconsole (открытый набор на GitHub)",
+  "published": "2026-11"
+ },
+ {
+  "id": "pm-trust",
+  "text": "Обзор UpHunt о тихих видах заказов, среди них управление продуктом: у них общее то, что заказчик покупает доверие.",
+  "quote": "What these have in common: the client is buying trust.",
+  "url": "https://uphunt.io/blog/upwork-low-competition-high-paying-jobs-2026",
+  "publisher": "UpHunt",
+  "published": "2026-11"
+ },
+ {
+  "id": "survey-senior",
+  "text": "Опрос 1 733 человек о работе на части ставки, все профессии; так работают сейчас 47%. У двух третей опыт больше 16 лет.",
+  "quote": "Two-thirds of respondents have more than 16 years of experience",
+  "url": "https://www.fractionaljobs.io/blog/the-2026-fractional-work-survey-what-1-733-fractional-leaders-told-us",
+  "publisher": "Fractional Jobs",
+  "published": "2026-10"
+ },
+ {
+  "id": "survey-first",
+  "text": "Там же, все профессии: первого клиента по рекомендации нашли 70%, на площадке талантов 4%.",
+  "quote": "70% found their first client this way, and 95% say referrals remain their source",
+  "value": 70,
+  "url": "https://www.fractionaljobs.io/blog/the-2026-fractional-work-survey-what-1-733-fractional-leaders-told-us",
+  "publisher": "Fractional Jobs",
+  "published": "2026-10",
+  "grade": 4
+ },
+ {
+  "id": "pm-typical",
+  "text": "Фрилансеры с навыком Product Management в рейтинге Upwork: 347 из 4 769 зарабатывают от 1 000 долларов в месяц, обычный получающий деньги зарабатывает 590.",
+  "quote": "347 of them earn $1k+ a month and the typical earner makes $590",
+  "url": "https://uphunt.io/rank/skills/Product%20Management",
+  "publisher": "UpHunt",
+  "published": "2026-12",
+  "value": 590,
+  "grade": 3
+ },
+ {
+  "id": "connects-pm",
+  "text": "Отклик на Upwork: медиана 15 Connects, 2,25 доллара, по 1040 откликам.",
+  "quote": "Across 1,040 proposals the median asked 15 Connects, $2.25, and nothing asked more than 27.",
+  "url": "https://www.upsight.fyi/blog/upwork-connects-per-proposal",
+  "publisher": "Upsight",
+  "published": "2026-11",
+  "value": 2.25,
+  "grade": 3
+ },
+ {
+  "id": "referral-it",
+  "text": "Немецкие фрилансеры: проекты по рекомендации находят 14%, на площадках проектов 34%, через личные связи 23%.",
+  "quote": "Weitere Wege zur Projektakquise sind Empfehlungen (14%), soziale Netzwerke (7%)",
+  "url": "https://www.freelancermap.de/freelancer-kompass/marktsituation",
+  "publisher": "freelancermap",
+  "published": "2026-12",
+  "value": 0.14,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "odesk-repeat",
+  "text": "Биржа oDesk (ныне Upwork), административные заказы за январь–апрель 2015: повторных сделок около 20%.",
+  "quote": "there are a relatively high percentage of repeat transactions (around 20% in my sample)",
+  "url": "http://awooddoughty.com/Wood-Doughty_JMP.pdf",
+  "publisher": "Abe Wood-Doughty",
+  "published": "2018-03",
+  "scale": 0.01,
+  "value": 0.2,
+  "grade": 3
+ },
+ {
+  "id": "repeat-two-years",
+  "text": "За два года 42% клиентов малых фирм получили один счёт, остальные платили ещё. Отсюда срок в два года, за который возвращаются клиенты.",
+  "quote": "About 42% of clients are billed exactly once in two years; the rest are repeat business (1,917 clients, 133 businesses)",
+  "value": 0.42,
+  "scale": 0.01,
+  "url": "https://www.billbooks.com/blog/good-at-the-work-no-clients/",
+  "publisher": "Billbooks",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "upwork-fee",
+  "text": "Upwork берёт с исполнителя от 0 до 15% оплаты по договору.",
+  "quote": "The fee ranges from 0% to 15% per contract",
+  "url": "https://support.upwork.com/hc/en-us/articles/211062538",
+  "archive_url": "https://web.archive.org/web/20261220015547/https://support.upwork.com/hc/en-us/articles/211062538",
+  "publisher": "Upwork",
+  "published": "2026-12",
+  "value": 0.15,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "upwork-fee-fixed",
+  "text": "Комиссия Upwork берётся с дохода по договору, её доля до конца договора не меняется. Значит, она идёт и с месячных платежей.",
+  "quote": "the fee is fixed and won’t change",
+  "url": "https://support.upwork.com/hc/en-us/articles/211062538",
+  "publisher": "Upwork",
+  "published": "2026-12",
+  "archive_url": "https://web.archive.org/web/20261220015547/https://support.upwork.com/hc/en-us/articles/211062538"
+ },
+ {
+  "id": "upwork-rs",
+  "text": "Upwork выводит деньги на счёт в банке Сербии: от 5 до 10 000 долларов за раз.",
+  "quote": "Serbia Minimum: $5 USD Limit: $10,000 USD",
+  "url": "https://support.upwork.com/hc/en-us/articles/211060578-What-are-the-fees-limits-and-timing-of-Direct-to-Local-Bank-payments",
+  "archive_url": "https://web.archive.org/web/20261223022119/https://support.upwork.com/hc/en-us/articles/211060578-What-are-the-fees-limits-and-timing-of-Direct-to-Local-Bank-payments",
+  "publisher": "Upwork",
+  "published": "2026-12"
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "rs-contributions",
+  "text": "Взносы и налог предпринимателя с наименьшей личной зарплаты в 2027 году: 22 019 динаров в месяц. Источник зовёт всю сумму взносами, но в неё входят 1980 динаров налога.",
+  "quote": "Ukupan iznos doprinosa obračunatih na bruto zaradu iznosi 22.019,09 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 22019.09,
+  "grade": 2
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "rate-usd",
+  "text": "Курс на 23.12.2026: 1 доллар это 110,3209 динара.",
+  "quote": "USD 840 САД 1 110,3209",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 110.3209,
+  "grade": 1
+ },
+ {
+  "id": "newcomer",
+  "text": "Опыт на бирже фриланса: новичку отвечают в 3,41% заявок, опытному в 5,26%. Отношение 0,65.",
+  "quote": "callback rates increase by 54% from 3.41 percentage points, while veteran callback rates increase by only 16% from 5.26 percentage points",
+  "url": "https://econ.cuhk.edu.hk/wp-content/uploads/2026/01/Paper_RuoxuanWu.pdf",
+  "publisher": "Chinese University of Hong Kong",
+  "published": "2025-11",
+  "value": 0.0341,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "long-part",
+  "text": "Почасовые объявления Upwork в первом полугодии 2026 года: 69,8% это неполная неделя.",
+  "quote": "among hourly postings, 69.8% are part-time in H1 2026",
+  "url": "https://uphunt.io/blog/upwork-long-term-clients-2026-data",
+  "publisher": "UpHunt",
+  "published": "2026-08",
+  "value": 0.698,
+  "grade": 3,
+  "scale": 0.01
+ },
+ {
+  "id": "mail-paid",
+  "text": "Холодные письма Sales.co о своей услуге: купили 4,9% записавшихся на звонок, 7 из 143; один клиент на 17 788 адресатов.",
+  "quote": "4.9% of booked calls had become paying customers by October 6, 2026 (7 of 143), one customer per 17,788 contacts emailed",
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "value": 0.049,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "us-only",
+  "text": "Upwork: только для исполнителей из США закрыты 5,7% заказов по разработке.",
+  "quote": "Web, Mobile & Software Dev: 5.7%",
+  "url": "https://uphunt.io/blog/upwork-us-only-jobs-2026-data",
+  "publisher": "UpHunt",
+  "published": "2026-10",
+  "value": 0.057,
+  "grade": 3,
+  "scale": 0.01
+ },
+ {
+  "id": "upwork-jss",
+  "text": "Минимальный балл успешности требуют 4,2% заказов всей биржи: новичку без истории они закрыты.",
+  "quote": "Minimum Job Success Score: 4.2% of postings set one.",
+  "url": "https://uphunt.io/blog/upwork-us-only-jobs-2026-data",
+  "publisher": "UpHunt",
+  "published": "2026-10",
+  "scale": 0.01,
+  "value": 0.042,
+  "grade": 3
+ },
+ {
+  "id": "us-software-2",
+  "text": "По SUSB за 2022 год таких фирм 62 773, и у 89,8% меньше 20 работников.",
+  "quote": "The U.S. had 62,773 custom software development firms in 2022",
+  "url": "https://thebrokershopinc.com/software-development-industry-statistics.html",
+  "publisher": "The Broker Shop",
+  "published": "2026-12",
+  "value": 62773,
+  "grade": 4
+ },
+ {
+  "id": "seo-lead-saas",
+  "text": "Сайты SaaS-фирм: заявку оставляют 2,1% посетителей из поиска (48 фирм, замер агентства по своим клиентам).",
+  "quote": "SEO (Organic Search) 2.1% 2.9% 2.4% 2.7%",
+  "url": "https://firstpagesage.com/reports/conversion-rate-by-traffic-source/",
+  "publisher": "First Page Sage",
+  "published": "2026-12",
+  "value": 0.021,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "seo-close-services",
+  "text": "У фирм профессиональных услуг для бизнеса покупают 10,15% заявок из поиска (от заявки до оплаты, 2026 год).",
+  "quote": "B2B professional services 22.28% 10.15% 5.56% 1.59% 1.55%",
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.1015,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "site-new",
+  "text": "У сайта с весом ссылок 0–10 из 100 медиана 9 переходов из Google в месяц (165 663 сайта, замер Ahrefs).",
+  "quote": "0-10 9 225 165,663",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "archive_url": "https://web.archive.org/web/20260811140852/https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 9,
+  "grade": 4
+ }
+]
