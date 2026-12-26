@@ -137,13 +137,34 @@
  },
  {
   "id": "rs-contract",
-  "text": "Договор без оценённой суммы у адвоката в Сербии: по тарифу 32 500 динаров.",
-  "quote": "neprocenjivi ugovori po tarifi nose 650 poena (32.500 din)",
-  "value": 32500,
-  "url": "https://najboljiadvokati.rs/blog/advokatska-tarifa/",
-  "publisher": "Najbolji Advokati",
+  "text": "Тариф адвокатов Сербии: договор без оценённой суммы, не названный отдельно, 650 пунктов.",
+  "quote": "za sastavljanje ostalih ugovora 650 poena",
+  "value": 650,
+  "url": "https://www.paragraf.rs/propisi/tarifa_o_nagradama_i_naknadama_troskova_za_rad_advokata.html",
+  "publisher": "Paragraf",
   "published": "2026-12",
-  "grade": 3
+  "grade": 2
+ },
+ {
+  "id": "rs-point",
+  "text": "Тот же тариф: пункт стоит 50 динаров.",
+  "quote": "Vrednost jednog poena iznosi 50,00 dinara",
+  "value": 50,
+  "url": "https://www.paragraf.rs/propisi/tarifa_o_nagradama_i_naknadama_troskova_za_rad_advokata.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "rs-foreign",
+  "text": "Тот же тариф: за помощь на иностранном языке адвокат может с согласия клиента взять на 50% больше.",
+  "quote": "Kada pruža pravnu pomoć na stranom jeziku, advokat može uz saglasnost stranke da, na nagradu predviđenu ovom tarifom, primeni uvećanje od 50%",
+  "value": 0.5,
+  "scale": 0.01,
+  "url": "https://www.paragraf.rs/propisi/tarifa_o_nagradama_i_naknadama_troskova_za_rad_advokata.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "grade": 2
  },
  {
   "id": "box-limit",
