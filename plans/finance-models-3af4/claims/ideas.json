@@ -404,6 +404,16 @@
   "grade": 5
  },
  {
+  "id": "offshore-2025",
+  "text": "США, 2025 год: 29% бухгалтерских фирм отдают работу за границу, почти как в прошлом опросе. Опрос AICPA и CPA.com, 1 073 ответа.",
+  "quote": "29% utilized offshoring, little changed from the last",
+  "value": 29,
+  "url": "https://www.tx.cpa/docs/default-source/about-tscpa-documents/2025-national-map-survey-executive-summary.pdf?sfvrsn=1158dbb0_1",
+  "publisher": "AICPA и CPA.com",
+  "published": "2025-11",
+  "grade": 5
+ },
+ {
   "id": "mail-accounting",
   "text": "Холодные письма бухгалтерским фирмам США: 20 742 адресата, интерес у 0,35%.",
   "quote": "Accounting, United States 20,742 60,578 0.35% 284",
@@ -453,6 +463,17 @@
   "publisher": "ProGeekTech",
   "published": "2026-08",
   "value": 0.026,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "seo-lead-finance",
+  "text": "Финансовые услуги: заявку оставляют 2,4% посетителей из поиска (31 фирма, замер агентства по своим клиентам; заявка это форма, запрос показа или проба).",
+  "quote": "The gap is widest in Financial Services, where organic visitors convert at 2.4% and paid search visitors at 0.4%",
+  "url": "https://firstpagesage.com/reports/conversion-rate-by-traffic-source/",
+  "publisher": "First Page Sage",
+  "published": "2026-12",
+  "value": 0.024,
   "scale": 0.01,
   "grade": 4
  },
