@@ -61,12 +61,12 @@
     "customers": 59966,
     "audience": 540
    },
-   "checked": "Посетители как у нового сайта (site-new), заявки и покупки 1,5% на 8,65% (visit-lead, seo-close-msp), это другие ИТ-услуги. Цена 1500 это прайс за 40 часов старших инженеров (ops-price-40): новичок не берёт больше. Писем 30 000 из 59 966 фирм, пишущих программы на заказ (us-software, us-software-2), звонков 18 000 из остальных: долю фирм без инженера по серверам не нашли, взята половина. Уходят 35,3% в год, как у агентств на 1–10 человек (churn-agency). По рекомендации 41% новых (referral-firms), это старые фирмы.",
+   "checked": "Посетители как у нового сайта (site-new), заявки и покупки 1,5% на 8,65% (visit-lead, seo-close-msp), это другие ИТ-услуги. Цена 1500 это прайс за 40 часов старших инженеров (ops-price-40): новичок не берёт больше. Размер списка писем (Email Marketing, audience) 18 582: фирмы кода 541511 с адресом почты в одной базе контактов (sic-email, оценка 4). Размер списка звонков (Sales, audience) 5 003: в той же базе фирм с телефоном 23 585, с почтой 18 582 (sic-phone, sic-email), разница это наименьшее возможное число фирм с телефоном и без почты (оценка 4). Долю фирм без инженера по серверам не нашли, списки на неё не уменьшены. Уходят 35,3% в год, как у агентств на 1–10 человек (churn-agency). По рекомендации 41% новых (referral-firms), это старые фирмы.",
    "more": [
     {
      "channel": "Email Marketing",
      "apart": "Фирмы с адресом почты в списке: сами на бирже заказ не ставили",
-     "audience": 30000,
+     "audience": 18582,
      "contacts_month": 1000,
      "conversion": 5.68e-05,
      "cost_contact": 0.0704,
@@ -76,7 +76,7 @@
     {
      "channel": "Sales",
      "apart": "Фирмы с телефоном без адреса почты, кому писать некуда",
-     "audience": 18000,
+     "audience": 5003,
      "contacts_month": 300,
      "conversion": 0.000131,
      "cost_contact": 0.0356,
@@ -246,7 +246,7 @@
     {
      "channel": "Email Marketing",
      "apart": "Фирмы с адресом почты в списке: сами на бирже заказ не ставили",
-     "audience": 30000,
+     "audience": 18582,
      "contacts_month": 1000,
      "conversion": 5.68e-05,
      "cost_contact": 0.0704,
@@ -256,7 +256,7 @@
     {
      "channel": "Sales",
      "apart": "Фирмы с телефоном без адреса почты, кому писать некуда",
-     "audience": 18000,
+     "audience": 5003,
      "contacts_month": 300,
      "conversion": 0.000131,
      "cost_contact": 0.0356,
@@ -289,7 +289,7 @@
     "cost_contact": 0.0356,
     "hours_contact": 0.077,
     "customers": 59966,
-    "audience": 18000
+    "audience": 5003
    },
    "checked": "Цена и условие чужие (aws-check). Считаем, что платят все, это в нашу пользу. Доля звонков до клиента взята из замеров на ИТ-услугах (calls-mfg, msp-proposal, msp-win, offshore-share)."
   },
@@ -414,7 +414,7 @@
     {
      "channel": "Email Marketing",
      "apart": "Фирмы с адресом почты в списке: сами на бирже заказ не ставили",
-     "audience": 30000,
+     "audience": 18582,
      "contacts_month": 1000,
      "conversion": 5.68e-05,
      "cost_contact": 0.0704,
@@ -424,7 +424,7 @@
     {
      "channel": "Sales",
      "apart": "Фирмы с телефоном без адреса почты, кому писать некуда",
-     "audience": 18000,
+     "audience": 5003,
      "contacts_month": 300,
      "conversion": 0.000131,
      "cost_contact": 0.0356,
@@ -466,7 +466,7 @@
     {
      "channel": "Email Marketing",
      "apart": "Фирмы с адресом почты в списке: сами на бирже заказ не ставили",
-     "audience": 30000,
+     "audience": 18582,
      "contacts_month": 1000,
      "conversion": 5.68e-05,
      "cost_contact": 0.0704,
@@ -476,7 +476,7 @@
     {
      "channel": "Sales",
      "apart": "Фирмы с телефоном без адреса почты, кому писать некуда",
-     "audience": 18000,
+     "audience": 5003,
      "contacts_month": 300,
      "conversion": 0.000131,
      "cost_contact": 0.0356,
@@ -520,7 +520,7 @@
     {
      "channel": "Email Marketing",
      "apart": "Фирмы с адресом почты в списке: сами на бирже заказ не ставили",
-     "audience": 30000,
+     "audience": 18582,
      "contacts_month": 1000,
      "conversion": 5.68e-05,
      "cost_contact": 0.0704,
@@ -530,7 +530,7 @@
     {
      "channel": "Sales",
      "apart": "Фирмы с телефоном без адреса почты, кому писать некуда",
-     "audience": 18000,
+     "audience": 5003,
      "contacts_month": 300,
      "conversion": 0.000131,
      "cost_contact": 0.0356,
@@ -681,14 +681,14 @@
     "cost_contact": 0.0356,
     "hours_contact": 0.077,
     "customers": 59966,
-    "audience": 18000
+    "audience": 5003
    },
    "checked": "Старая версия дороже на 0,50 доллара в час, около 365 в месяц (eks-old): выгода клиента есть. Цена догадка. Доля звонков до клиента взята из замеров на ИТ-услугах (calls-mfg, msp-proposal, msp-win, offshore-share).",
    "more": [
     {
      "channel": "Email Marketing",
      "apart": "Фирмы с адресом почты в списке: сами на бирже заказ не ставили",
-     "audience": 30000,
+     "audience": 18582,
      "contacts_month": 1000,
      "conversion": 5.68e-05,
      "cost_contact": 0.0704,
@@ -826,7 +826,7 @@
     {
      "channel": "Email Marketing",
      "apart": "Фирмы с адресом почты в списке: сами на бирже заказ не ставили",
-     "audience": 30000,
+     "audience": 18582,
      "contacts_month": 1000,
      "conversion": 5.68e-05,
      "cost_contact": 0.0704,
@@ -836,7 +836,7 @@
     {
      "channel": "Sales",
      "apart": "Фирмы с телефоном без адреса почты, кому писать некуда",
-     "audience": 18000,
+     "audience": 5003,
      "contacts_month": 300,
      "conversion": 0.000131,
      "cost_contact": 0.0356,
@@ -869,7 +869,7 @@
     "cost_contact": 0.0356,
     "hours_contact": 0.077,
     "customers": 59966,
-    "audience": 18000
+    "audience": 5003
    },
    "checked": "Цена: 50 часов по 40 долларов, как лишний час у одной фирмы (nextgen-hour). Доля звонков до клиента взята из замеров на ИТ-услугах (calls-mfg, msp-proposal, msp-win, offshore-share)."
   },
@@ -925,7 +925,7 @@
     "cost_contact": 0.0704,
     "hours_contact": 0.005,
     "customers": 59966,
-    "audience": 30000
+    "audience": 18582
    },
    "checked": "Доля писем до покупки из замера холодных писем (mail-reply, mail-booked, mail-paid). Цена догадка."
   },
@@ -1071,14 +1071,14 @@
     "cost_contact": 0.0356,
     "hours_contact": 0.077,
     "customers": 59966,
-    "audience": 18000
+    "audience": 5003
    },
    "checked": "Доля звонков до клиента взята из замеров на ИТ-услугах (calls-mfg, msp-proposal, msp-win, offshore-share). Цена догадка.",
    "more": [
     {
      "channel": "Email Marketing",
      "apart": "Фирмы с адресом почты в списке: сами на бирже заказ не ставили",
-     "audience": 30000,
+     "audience": 18582,
      "contacts_month": 1000,
      "conversion": 5.68e-05,
      "cost_contact": 0.0704,

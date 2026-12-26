@@ -997,5 +997,57 @@
   "value": 0.09,
   "grade": 5,
   "scale": 0.01
+ },
+ {
+  "id": "sic-firms",
+  "text": "Одна база контактов: в США по коду 541511 в ней 31 824 фирмы, а не все 59 966 из переписи.",
+  "quote": "31,824 Companies",
+  "value": 31824,
+  "url": "https://siccode.com/naics-code/541511/custom-computer-programming-services",
+  "publisher": "SICCODE",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "sic-email",
+  "text": "Та же база: фирм с адресами почты 18 582. Это счётчик самой базы; как проверен адрес у каждой фирмы, на странице не видно.",
+  "quote": "18,582 Companies with email addresses",
+  "value": 18582,
+  "url": "https://siccode.com/naics-code/541511/custom-computer-programming-services",
+  "publisher": "SICCODE",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "sic-phone",
+  "text": "Та же база: фирм с номером телефона 23 585. Сколько из них без адреса почты, не сказано.",
+  "quote": "23,585 Companies with phone numbers",
+  "value": 23585,
+  "url": "https://siccode.com/naics-code/541511/custom-computer-programming-services",
+  "publisher": "SICCODE",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "mail-software",
+  "text": "Холодные письма фирмам из группы Software & SaaS: ответ с интересом у 198 из 63 544 адресатов, 0,31%. Это ответы, а не покупки, и не только фирмы, пишущие на заказ.",
+  "quote": "0.31% Positive reply rate in Software & SaaS (198 of 63,544 contacts)",
+  "value": 0.0031,
+  "scale": 0.01,
+  "url": "https://sales.co/research/cold-email-reply-rates-by-industry",
+  "publisher": "Sales.co",
+  "published": "2026-11",
+  "grade": 4
+ },
+ {
+  "id": "mail-all",
+  "text": "Тот же замер по всем 23 отраслям: 975 из 336 257 адресатов, 0,29%.",
+  "quote": "0.29% Positive reply rate across all 23 B2B verticals (975 of 336,257)",
+  "value": 0.0029,
+  "scale": 0.01,
+  "url": "https://sales.co/research/cold-email-reply-rates-by-industry",
+  "publisher": "Sales.co",
+  "published": "2026-11",
+  "grade": 4
  }
 ]
