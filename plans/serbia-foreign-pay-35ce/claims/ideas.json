@@ -179,6 +179,16 @@
   "grade": 2
  },
  {
+  "id": "medium-workers",
+  "text": "Занятых в фирмах с 50–249 работниками в Сербии в 2024 году: 320 559. На фирму 320 559 / 3 152 (firms-50-249) = 101,7, счёт наш.",
+  "quote": "\"value\":{\"0\":320559},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?format=JSON&geo=RS&nace_r2=B-S_X_O_S94&size_emp=50-249&indic_sbs=EMP_NR&time=2024&lang=en",
+  "publisher": "Eurostat",
+  "published": "2026-09",
+  "value": 320559,
+  "grade": 2
+ },
+ {
   "id": "firms-20-49",
   "text": "Фирм с 20–49 работниками в Сербии в 2024 году: 5 650.",
   "quote": "\"value\":{\"0\":5650},\"id\":[",
@@ -205,6 +215,16 @@
   "url": "http://publikacije.stat.gov.rs/G2026/pdfE/G202610136.pdf",
   "publisher": "Статистическое управление Сербии",
   "published": "2026-08"
+ },
+ {
+  "id": "belgrade-medium",
+  "text": "Там же: средних фирм (50–249 работников) в Белградском регионе 1 270.",
+  "quote": "Beogradski region 53 861 46 909 5 382 1 270",
+  "url": "http://publikacije.stat.gov.rs/G2026/pdfE/G202610136.pdf",
+  "publisher": "Статистическое управление Сербии",
+  "published": "2026-08",
+  "value": 1270,
+  "grade": 2
  },
  {
   "id": "full-outsource",
@@ -245,6 +265,16 @@
   "publisher": "Lider Consalting Group на Navidiku",
   "published": "2026-12",
   "value": 6,
+  "grade": 3
+ },
+ {
+  "id": "lider-5",
+  "text": "Там же: фирмы больше 50 работников, 5 евро за работника в месяц. Даты у прайса нет.",
+  "quote": "preko 50 zaposlenih (Po 1-om zaposlenom mesecno) 5 €",
+  "url": "https://www.navidiku.rs/firme/knjigovodstvene-agencije-beograd/agencija-za-knjigovodstvo-lider-consalting-group",
+  "publisher": "Lider Consalting Group на Navidiku",
+  "published": "2026-12",
+  "value": 5,
   "grade": 3
  },
  {
@@ -778,7 +808,7 @@
  },
  {
   "id": "fincohelp-200",
-  "text": "Отдельный расчёт зарплаты, больше 200 работников: ориентировочно 5 евро за работника. Дешевле в прайсах не нашли.",
+  "text": "Отдельный расчёт зарплаты, больше 200 работников: ориентировочно 5 евро за работника. Дешевле 5 евро в прайсах не нашли.",
   "quote": "Preko 200 radnika 5 eur po radniku",
   "url": "https://fincohelp.com/obracun-zarada-i-drugih-licnih-primanja/",
   "publisher": "FinCoHelp",
