@@ -1,6 +1,6 @@
 {
  "field": "Реклама в Google и Meta для малых фирм Сербии, Хорватии, Боснии и Черногории",
- "method": "Турнир идей и обратный расчёт: 36 идей, не меньше 5 из каждого из семи источников Друкера, ни одна не отложена. Сравнили пять видов клиентов (клиники, стройка и ремонт, недвижимость, магазины, ремонт на дому), четыре страны (Сербия, Хорватия, Босния, Черногория) и шесть способов работы: ведение каждый месяц, настройка один раз, проверка чужой рекламы, страница с ведением, плата за заявку, работа под маркой веб-студий.\n\nЧтобы сравнивать идеи, а не каналы, у каждой строки три канала. Расчёт в евро, 1 евро это 117,8007 динара (rate-eur).\n\nОбщие числа. Расходы 440 евро в месяц: взносы и налог 187 (rs-contributions), бухгалтер 127 (bookkeeping), агенты 94 (agents-price, rate-usd), сервер, банк, домен и запас 32 (hosting-price, rs-bank). Запуск 300 евро и по 200 в месяц два месяца, шесть месяцев до полного темпа: без источника. 160 часов в месяц. Из цены уходит 10% налога (rs-profit-tax), при оплате из-за границы ещё 5% на приём денег. Уходит 12,1% клиентов в месяц (churn-small). Рекомендации 41% за 24 месяца (referral-firms).\n\nЦена новичка за одну площадку, самая низкая из прайсов полного ведения: Сербия 101,87 евро (price-low), Хорватия 100 (hr-price-low), Босния 76,69 (ba-price-low), Черногория 101,87, как в Сербии: своего прайса там не нашли, есть только упоминание 200 евро (me-price). Вторую площадку берут 16% (both-social, both-search). Настройка и проверка: 100 евро (price-setup, price-audit).\n\nКаналы. Реклама в поиске: 20 заявок в месяц, 4,49% платят (ads-close), заявка 33 евро с НДС (lead-cost, vat-foreign). Реклама в Meta: 1,51% (meta-close), заявка 13,8 евро. Поиск: 9 посетителей в месяц (site-new), 1,9% оставляют заявку (google-visit), 10,21% из них платят (seo-close). Партнёры: 40 в месяц, доля 0,78%. Визиты: 60 в месяц, доля 0,5%, как в serbia-local-shops-bb27 для рекламы. Бумажные письма: 0,092%. Письма фирмам Хорватии: один клиент на 26 000, доля из trade-bids-us-07a7. Магазинам визиты не считали: эта идея уже есть в serbia-local-shops-bb27.\n\nПлата за заявку: 20 евро за заявку на стройку, 15 заявок в месяц, показы платим мы (lead-build). Марка студий: студия оставляет себе 60% (white-margin), нам 40%.\n\nКлиенты: число фирм всех размеров в 2024 году у Евростата (rs-build, rs-clinic, rs-estate, rs-shop, hr-build, ba-build, me-build и те же таблицы для других разделов). Для Черногории клиники, магазины и ремонт на дому там не опубликованы, их числа это догадка. Налог, который страна клиента удерживает с услуг из Сербии, в Хорватии, Боснии и Черногории не подтвердили: искали в поиске и на страницах налоговых договоров. В расчёте он ноль, с ним эти строки только хуже.",
+ "method": "Турнир идей и обратный расчёт: 36 идей, не меньше 5 из каждого из семи источников Друкера, ни одна не отложена. Сравнили пять видов клиентов (клиники, стройка и ремонт, недвижимость, магазины, ремонт на дому), четыре страны (Сербия, Хорватия, Босния, Черногория) и шесть способов работы: ведение каждый месяц, настройка один раз, проверка чужой рекламы, страница с ведением, плата за заявку, работа под маркой веб-студий.\n\nЧтобы сравнивать идеи, а не каналы, у каждой строки три канала. Расчёт в евро, 1 евро это 117,8007 динара (rate-eur).\n\nОбщие числа. Расходы 440 евро в месяц: взносы и налог 187 (rs-contributions), бухгалтер 127 (bookkeeping), агенты 94 (agents-price, rate-usd), сервер, банк, домен и запас 32 (hosting-price, rs-bank). Запуск 300 евро и по 200 в месяц два месяца, шесть месяцев до полного темпа: без источника. 160 часов в месяц. Из цены уходит 10% налога (rs-profit-tax), при оплате из-за границы ещё 5% на приём денег. Уходит 12,1% клиентов в месяц (churn-small). Рекомендации 41% за 24 месяца (referral-firms).\n\nЦена новичка за одну площадку, самая низкая из прайсов полного ведения: Сербия 101,87 евро (price-low), Хорватия 100 (hr-price-low), Босния 76,69 (ba-price-low), Черногория 101,87, как в Сербии: своего прайса там не нашли, есть только упоминание 200 евро (me-price). Вторую площадку берут 16% (both-social, both-search). Настройка и проверка: 100 евро (price-setup, price-audit).\n\nКаналы. Реклама в поиске: 20 заявок в месяц, 4,49% платят (ads-close), заявка 62 евро с НДС: 2,5 евро за нажатие (cpc-google) ÷ 4,85% нажавших (search-cvr) × 1,2 (vat-foreign). Реклама в Meta: 1,51% (meta-close), заявка 6,25 евро с НДС: 27,5 евро за отобранную (lead-cost) × 18,93% отобранных (meta-qualified) × 1,2. Обе цены за любую заявку, потому что обе доли тоже от всех заявок. Обе выведены, готовой цены не нашли. Поиск: 9 посетителей в месяц (site-new), 1,9% оставляют заявку (google-visit), 10,21% из них платят (seo-close). Партнёры: 40 в месяц, доля 0,78%. Визиты: 60 в месяц, доля 0,5%, как в serbia-local-shops-bb27 для рекламы. Бумажные письма: 0,092%. Письма фирмам Хорватии: один клиент на 26 000, доля из trade-bids-us-07a7. Магазинам визиты не считали: эта идея уже есть в serbia-local-shops-bb27.\n\nПлата за заявку: 20 евро за заявку на стройку, 15 заявок в месяц, показы платим мы. Заявка берётся из Meta: 14 евро, середина 8–20 (lead-build), с НДС 16,8. У клиник Черногории 18 евро за заявку, из Meta она стоит 12, середина 6–18 (lead-health), с НДС 14,4. Марка студий: студия оставляет себе 60% (white-margin), нам 40%.\n\nКлиенты: число фирм всех размеров в 2024 году у Евростата (rs-build, rs-clinic, rs-estate, rs-shop, hr-build, ba-build, me-build и те же таблицы для других разделов). Для Черногории клиники, магазины и ремонт на дому там не опубликованы, их числа это догадка. Налог, который страна клиента удерживает с услуг из Сербии, в Хорватии, Боснии и Черногории не подтвердили: искали в поиске и на страницах налоговых договоров. В расчёте он ноль, с ним эти строки только хуже.",
  "ideas": [
   {
    "title": "Ведение Google и Meta для строителей и ремонта в Сербии",
@@ -21,7 +21,7 @@
     "audience": 1200,
     "contacts_month": 20,
     "conversion": 0.0449,
-    "cost_contact": 33,
+    "cost_contact": 62,
     "hours_contact": 1,
     "price": 118.17,
     "hours_once": 6,
@@ -73,7 +73,7 @@
     "audience": 1800,
     "contacts_month": 30,
     "conversion": 0.0151,
-    "cost_contact": 13.8,
+    "cost_contact": 6.25,
     "hours_contact": 0.7,
     "price": 88.96,
     "hours_once": 6,
@@ -91,7 +91,7 @@
      "audience": 1200,
      "contacts_month": 20,
      "conversion": 0.0449,
-     "cost_contact": 33,
+     "cost_contact": 62,
      "hours_contact": 1
     },
     {
@@ -124,7 +124,7 @@
     "audience": 1200,
     "contacts_month": 20,
     "conversion": 0.0449,
-    "cost_contact": 33,
+    "cost_contact": 62,
     "hours_contact": 1,
     "price": 116.0,
     "hours_once": 6,
@@ -226,7 +226,7 @@
     "audience": 1200,
     "contacts_month": 20,
     "conversion": 0.0449,
-    "cost_contact": 33,
+    "cost_contact": 62,
     "hours_contact": 1,
     "price": 101.87,
     "hours_once": 5,
@@ -295,7 +295,7 @@
      "audience": 1200,
      "contacts_month": 20,
      "conversion": 0.0449,
-     "cost_contact": 33,
+     "cost_contact": 62,
      "hours_contact": 1
     },
     {
@@ -349,7 +349,7 @@
      "audience": 1200,
      "contacts_month": 20,
      "conversion": 0.0449,
-     "cost_contact": 33,
+     "cost_contact": 62,
      "hours_contact": 1
     },
     {
@@ -403,7 +403,7 @@
      "audience": 1200,
      "contacts_month": 20,
      "conversion": 0.0449,
-     "cost_contact": 33,
+     "cost_contact": 62,
      "hours_contact": 1
     },
     {
@@ -453,7 +453,7 @@
      "audience": 1200,
      "contacts_month": 20,
      "conversion": 0.0449,
-     "cost_contact": 33,
+     "cost_contact": 62,
      "hours_contact": 1
     },
     {
@@ -486,7 +486,7 @@
     "audience": 1200,
     "contacts_month": 20,
     "conversion": 0.0449,
-    "cost_contact": 33,
+    "cost_contact": 62,
     "hours_contact": 1,
     "price": 118.17,
     "hours_once": 6,
@@ -524,7 +524,7 @@
    "pattern": "Pay Per Use",
    "channel": "Search Engine Marketing",
    "client": "Фирма, которая строит и ремонтирует, Сербия",
-   "pays_now": "Агентству и площадке отдельно, итог на заявку 7–20 евро",
+   "pays_now": "Агентству и площадке отдельно, заявка из Meta 8–20 евро",
    "income": "20 евро за заявку, 15 заявок в месяц; показы платим мы",
    "numbers": {
     "customers": 16906,
@@ -537,7 +537,7 @@
     "audience": 1200,
     "contacts_month": 20,
     "conversion": 0.0449,
-    "cost_contact": 33,
+    "cost_contact": 62,
     "hours_contact": 1,
     "price": 300,
     "hours_once": 8,
@@ -588,14 +588,14 @@
     "audience": 1800,
     "contacts_month": 30,
     "conversion": 0.0151,
-    "cost_contact": 13.8,
+    "cost_contact": 6.25,
     "hours_contact": 0.7,
     "price": 270,
     "hours_once": 8,
     "hours_client": 6,
     "stay": 1,
     "churn": 0.121,
-    "variable_cost": 238.5,
+    "variable_cost": 256.5,
     "referral": 0.41,
     "back_months": 24
    },
@@ -606,7 +606,7 @@
      "audience": 1200,
      "contacts_month": 20,
      "conversion": 0.0449,
-     "cost_contact": 33,
+     "cost_contact": 62,
      "hours_contact": 1
     },
     {
@@ -655,7 +655,7 @@
      "audience": 1200,
      "contacts_month": 20,
      "conversion": 0.0449,
-     "cost_contact": 33,
+     "cost_contact": 62,
      "hours_contact": 1
     },
     {
@@ -688,7 +688,7 @@
     "audience": 1200,
     "contacts_month": 20,
     "conversion": 0.0449,
-    "cost_contact": 33,
+    "cost_contact": 62,
     "hours_contact": 1,
     "price": 116.0,
     "hours_once": 6,
@@ -739,7 +739,7 @@
     "audience": 1800,
     "contacts_month": 30,
     "conversion": 0.002416,
-    "cost_contact": 13.8,
+    "cost_contact": 6.25,
     "hours_contact": 0.7,
     "price": 153.38,
     "hours_once": 8,
@@ -757,7 +757,7 @@
      "audience": 1200,
      "contacts_month": 20,
      "conversion": 0.007184,
-     "cost_contact": 33,
+     "cost_contact": 62,
      "hours_contact": 1
     },
     {
@@ -810,7 +810,7 @@
      "audience": 1200,
      "contacts_month": 20,
      "conversion": 0.0449,
-     "cost_contact": 33,
+     "cost_contact": 62,
      "hours_contact": 1
     },
     {
@@ -859,7 +859,7 @@
      "audience": 1200,
      "contacts_month": 20,
      "conversion": 0.0449,
-     "cost_contact": 33,
+     "cost_contact": 62,
      "hours_contact": 1
     },
     {
@@ -909,7 +909,7 @@
      "audience": 1200,
      "contacts_month": 20,
      "conversion": 0.0449,
-     "cost_contact": 33,
+     "cost_contact": 62,
      "hours_contact": 1
     },
     {
@@ -960,7 +960,7 @@
      "audience": 1200,
      "contacts_month": 20,
      "conversion": 0.0449,
-     "cost_contact": 33,
+     "cost_contact": 62,
      "hours_contact": 1
     },
     {
@@ -1012,7 +1012,7 @@
      "audience": 1200,
      "contacts_month": 20,
      "conversion": 0.0449,
-     "cost_contact": 33,
+     "cost_contact": 62,
      "hours_contact": 1
     },
     {
@@ -1063,7 +1063,7 @@
      "audience": 1200,
      "contacts_month": 20,
      "conversion": 0.0449,
-     "cost_contact": 33,
+     "cost_contact": 62,
      "hours_contact": 1
     },
     {
@@ -1114,7 +1114,7 @@
      "audience": 1200,
      "contacts_month": 20,
      "conversion": 0.0449,
-     "cost_contact": 33,
+     "cost_contact": 62,
      "hours_contact": 1
     },
     {
@@ -1147,7 +1147,7 @@
     "audience": 1200,
     "contacts_month": 20,
     "conversion": 0.0449,
-    "cost_contact": 33,
+    "cost_contact": 62,
     "hours_contact": 1,
     "price": 88.96,
     "hours_once": 6,
@@ -1216,7 +1216,7 @@
      "audience": 1200,
      "contacts_month": 20,
      "conversion": 0.0449,
-     "cost_contact": 33,
+     "cost_contact": 62,
      "hours_contact": 1
     },
     {
@@ -1249,7 +1249,7 @@
     "audience": 1200,
     "contacts_month": 20,
     "conversion": 0.0449,
-    "cost_contact": 33,
+    "cost_contact": 62,
     "hours_contact": 1,
     "price_once": 51.83,
     "price": 118.17,
@@ -1322,7 +1322,7 @@
      "audience": 1200,
      "contacts_month": 20,
      "conversion": 0.0449,
-     "cost_contact": 33,
+     "cost_contact": 62,
      "hours_contact": 1
     },
     {
@@ -1355,7 +1355,7 @@
     "audience": 1200,
     "contacts_month": 20,
     "conversion": 0.0449,
-    "cost_contact": 33,
+    "cost_contact": 62,
     "hours_contact": 3,
     "price": 116.0,
     "hours_once": 6,
@@ -1424,7 +1424,7 @@
      "audience": 1200,
      "contacts_month": 20,
      "conversion": 0.007184,
-     "cost_contact": 33,
+     "cost_contact": 62,
      "hours_contact": 1
     },
     {
@@ -1475,7 +1475,7 @@
      "audience": 1200,
      "contacts_month": 20,
      "conversion": 0.0449,
-     "cost_contact": 33,
+     "cost_contact": 62,
      "hours_contact": 1
     },
     {
@@ -1508,7 +1508,7 @@
     "audience": 1800,
     "contacts_month": 30,
     "conversion": 0.0151,
-    "cost_contact": 13.8,
+    "cost_contact": 6.25,
     "hours_contact": 0.7,
     "price_once": 70,
     "hours_once": 6,
@@ -1524,7 +1524,7 @@
      "audience": 1200,
      "contacts_month": 20,
      "conversion": 0.0449,
-     "cost_contact": 33,
+     "cost_contact": 62,
      "hours_contact": 1
     },
     {
@@ -1557,7 +1557,7 @@
     "audience": 1200,
     "contacts_month": 20,
     "conversion": 0.0449,
-    "cost_contact": 33,
+    "cost_contact": 62,
     "hours_contact": 1,
     "price_once": 51.83,
     "price": 118.17,
@@ -1590,7 +1590,7 @@
      "audience": 5072
     }
    ],
-   "checked": "Клиенты: 16 906 фирм (rs-build). Цена: нижняя цена ведения 12 000 динаров за площадку (price-low, рядом price-hundred), вторую берут 16%; страница 14 200 динаров (price-page) у 43% без сайта (no-site). Каналы: реклама 4,49% заявок (ads-close), заявка 27,5 евро и 20% НДС (lead-cost, vat-foreign); бухгалтеры и студии (rs-accountants, partner-active-acc, referral-close); визиты к тем, кто уже даёт рекламу (visit-sale, law-visit).",
+   "checked": "Клиенты: 16 906 фирм (rs-build). Цена: нижняя цена ведения 12 000 динаров за площадку (price-low, рядом price-hundred), вторую берут 16%; страница 14 200 динаров (price-page) у 43% без сайта (no-site). Каналы: реклама 4,49% заявок (ads-close), заявка 62 евро: 2,5 за нажатие ÷ 4,85% и 20% НДС (cpc-google, search-cvr, vat-foreign), выведена, готовой цены не нашли; бухгалтеры и студии (rs-accountants, partner-active-acc, referral-close); визиты к тем, кто уже даёт рекламу (visit-sale, law-visit).",
    "facts": {
     "price": {
      "claim": "price-low",
@@ -1633,8 +1633,8 @@
      "grade": 5
     },
     "cost_contact": {
-     "claim": "lead-cost",
-     "grade": 5
+     "claim": "cpc-google",
+     "grade": 6
     }
    }
   },
@@ -1674,7 +1674,7 @@
      "audience": 1200,
      "contacts_month": 20,
      "conversion": 0.0449,
-     "cost_contact": 33,
+     "cost_contact": 62,
      "hours_contact": 1
     },
     {
@@ -1707,7 +1707,7 @@
     "audience": 1200,
     "contacts_month": 20,
     "conversion": 0.007184,
-    "cost_contact": 33,
+    "cost_contact": 62,
     "hours_contact": 1,
     "price": 203.74,
     "hours_once": 8,
@@ -1775,7 +1775,7 @@
      "audience": 1200,
      "contacts_month": 20,
      "conversion": 0.0449,
-     "cost_contact": 33,
+     "cost_contact": 62,
      "hours_contact": 1
     },
     {
@@ -1826,7 +1826,7 @@
      "audience": 1200,
      "contacts_month": 20,
      "conversion": 0.007184,
-     "cost_contact": 33,
+     "cost_contact": 62,
      "hours_contact": 1
     },
     {

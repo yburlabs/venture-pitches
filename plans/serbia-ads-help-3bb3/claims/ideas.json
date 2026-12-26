@@ -325,6 +325,17 @@
   "scale": 0.01
  },
  {
+  "id": "meta-qualified",
+  "text": "Реклама в Meta, все отрасли: отобранными становятся 18,93% заявок, из отобранных платят 11,93%, из всех 2,25%. Отдельно для агентств есть только доля от всех, 1,51%.",
+  "quote": "Paid social (Meta) 18.93% 11.93% 2.25%",
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.1893,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
   "id": "agency-ads",
   "text": "Платная реклама дала клиента только 4% агентств, хотя пробовали её 47%.",
   "quote": "Paid ads brought in a client at 4% of agencies, though 47% have tried them.",
@@ -390,6 +401,16 @@
   "grade": 2
  },
  {
+  "id": "price-basic",
+  "text": "Облегчённое ведение: 2 400 динаров в месяц за площадку, около 20 евро. Одна проверка бюджета и показов в месяц и короткий отчёт.",
+  "quote": "Osnovno vođenje (2.400 RSD mesečno): mesečna provera i korekcija budžeta i ciljanja i kratak izveštaj.",
+  "url": "https://webup.rs/oglasavanje/",
+  "publisher": "WebUp",
+  "published": "2026-12",
+  "value": 2400,
+  "grade": 2
+ },
+ {
   "id": "budget-low",
   "text": "Та же фирма советует начинать с 23 000 динаров на показы в месяц, это около 195 евро.",
   "quote": "Za početak od 23.000 din mesečno.",
@@ -397,6 +418,16 @@
   "publisher": "Pro Web Dizajn",
   "published": "2026-12",
   "value": 23000,
+  "grade": 2
+ },
+ {
+  "id": "budget-webup",
+  "text": "Исполнитель советует от 17 700 динаров в месяц на показы за площадку, около 150 евро.",
+  "quote": "17.700 RSD mesečno po platformi",
+  "url": "https://webup.rs/oglasavanje/",
+  "publisher": "WebUp",
+  "published": "2026-12",
+  "value": 17700,
   "grade": 2
  },
  {
@@ -481,7 +512,7 @@
  },
  {
   "id": "lead-cost",
-  "text": "Цена заявки от фирм на услуги для бизнеса в Сербии: 8–15 евро в Meta, 15–40 в Google. Оценка агентства.",
+  "text": "Meta в Сербии, услуги для бизнеса: 8–15 евро за 1000 показов, 15–40 евро за отобранную заявку. Оценка агентства. Цены заявки из Google на этой странице нет.",
   "quote": "IT / B2B usluge €8 – €15 €15 – €40 po kvalifikovanom lead-u",
   "url": "https://happymedia.rs/blog-cena-meta-ads-kampanje",
   "publisher": "Happy Media",
@@ -491,13 +522,72 @@
  },
  {
   "id": "lead-build",
-  "text": "Цена заявки на стройку и ремонт в Сербии: 7–14 евро в Meta, 8–20 в Google. Оценка агентства.",
+  "text": "Meta в Сербии, стройка и ремонт: 7–14 евро за 1000 показов, 8–20 евро за заявку. Оценка агентства. Цены заявки из Google на этой странице нет.",
   "quote": "Građevina / renoviranje €7 – €14 €8 – €20 po lead-u",
   "url": "https://happymedia.rs/blog-cena-meta-ads-kampanje",
   "publisher": "Happy Media",
   "published": "2026-08",
   "value": 20,
   "grade": 4
+ },
+ {
+  "id": "lead-health",
+  "text": "Meta в Сербии, здоровье и эстетическая медицина: 6–11 евро за 1000 показов, 6–18 евро за заявку. Оценка агентства.",
+  "quote": "Zdravlje / estetska medicina €6 – €11 €6 – €18 po lead-u",
+  "url": "https://happymedia.rs/blog-cena-meta-ads-kampanje",
+  "publisher": "Happy Media",
+  "published": "2026-08",
+  "value": 18,
+  "grade": 4
+ },
+ {
+  "id": "cpc-google",
+  "text": "Google в Сербии, услуги для бизнеса: 1,5–3,5 евро за нажатие. Оценка агентства.",
+  "quote": "IT / B2B usluge €1,50 – €3,50",
+  "url": "https://happymedia.rs/blog-cena-google-ads-kampanje",
+  "publisher": "Happy Media",
+  "published": "2026-08",
+  "value": 3.5,
+  "grade": 4
+ },
+ {
+  "id": "search-cvr",
+  "text": "Реклама в поиске, услуги для бизнеса, США: заявку оставляют 4,85% нажавших.",
+  "quote": "Business Services 4.85%",
+  "url": "https://localiq.com/blog/search-advertising-benchmarks/",
+  "publisher": "LocaliQ",
+  "published": "2026-06",
+  "value": 0.0485,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "search-cvr-base",
+  "text": "Эта доля посчитана от всех заявок, не только от отобранных: заявки делят на нажатия.",
+  "quote": "The conversion rate for search advertising is determined by the number of leads you get divided by clicks.",
+  "url": "https://localiq.com/blog/search-advertising-benchmarks/",
+  "publisher": "LocaliQ",
+  "published": "2026-06"
+ },
+ {
+  "id": "lead-google-case",
+  "text": "Белград, один клиент агентства, услуги для людей: заявка из поиска Google стоила 55 евро, продажей стали 22%. Для сверки, в расчёт не входит.",
+  "quote": "Test A: 100% Google Search 18 €55 22%",
+  "url": "https://happymedia.rs/blog-google-ads-vs-facebook-ads",
+  "publisher": "Happy Media",
+  "published": "2026-04",
+  "value": 55,
+  "grade": 5
+ },
+ {
+  "id": "lead-meta-case",
+  "text": "Тот же клиент: заявка из Meta стоила 142 евро, продажей стали 14%. Для сверки, в расчёт не входит.",
+  "quote": "Test B: 100% Meta 7 €142 14%",
+  "url": "https://happymedia.rs/blog-google-ads-vs-facebook-ads",
+  "publisher": "Happy Media",
+  "published": "2026-04",
+  "value": 142,
+  "grade": 5
  },
  {
   "id": "hr-price-avg",
