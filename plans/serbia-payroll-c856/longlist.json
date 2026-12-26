@@ -1,0 +1,1545 @@
+{
+ "field": "Фирмы Сербии с 20–249 работниками, которые считают зарплату и ведут кадровые бумаги сами или вместе с бухгалтерией",
+ "ideas": [
+  {
+   "title": "Пересчёт зарплаты после замечаний инспекции труда или налоговой",
+   "source": "неожиданное",
+   "pattern": "Performance-based Contracting",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками, получившая замечания проверки",
+   "pays_now": "Штраф по закону о труде для юрлица от 800 000 динаров (labor-fine)",
+   "income": "600 евро за пересчёт, половина после исправления",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 300,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 554,
+    "launch_cost": 812,
+    "launch_monthly": 205,
+    "launch_months": 6,
+    "price_once": 600,
+    "cost_once": 65,
+    "hours_once": 30,
+    "hours_client": 0
+   }
+  },
+  {
+   "title": "Возврат из фонда за больничные дольше 30 дней, плата из возвращённого",
+   "source": "неожиданное",
+   "pattern": "Revenue Sharing",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками, у которой есть долгие больничные",
+   "pays_now": "Бюро берут 30 евро за расчёт и пакет на возврат (ideal-sick)",
+   "income": "около 200 евро с фирмы из возвращённого",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 3103,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 554,
+    "launch_cost": 812,
+    "launch_monthly": 205,
+    "launch_months": 6,
+    "price_once": 200,
+    "cost_once": 25,
+    "hours_once": 8,
+    "hours_client": 0
+   }
+  },
+  {
+   "title": "Принять расчёт, брошенный ушедшим бухгалтером, за три дня",
+   "source": "неожиданное",
+   "pattern": "Guaranteed Availability",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками, где расчётчик ушёл",
+   "pays_now": "Нанимают нового или идут в бюро",
+   "income": "500 евро за приём и первый расчёт",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 600,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 554,
+    "launch_cost": 812,
+    "launch_monthly": 205,
+    "launch_months": 6,
+    "price_once": 500,
+    "cost_once": 55,
+    "hours_once": 25,
+    "hours_client": 0
+   }
+  },
+  {
+   "title": "Набор кадровых решений и договоров по лицензии с обновлением",
+   "source": "неожиданное",
+   "pattern": "License",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками",
+   "pays_now": "Договор или решение у бюро: 25 евро за штуку (contract-price)",
+   "income": "20 евро в месяц за набор",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 3103,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 529,
+    "launch_cost": 300,
+    "launch_monthly": 180,
+    "launch_months": 3,
+    "price": 20,
+    "variable_cost": 7,
+    "stay": 0.85,
+    "churn": 0.05,
+    "hours_once": 4,
+    "hours_client": 0.5
+   }
+  },
+  {
+   "title": "Обучить своего работника расчёту, когда расчёт подвёл",
+   "source": "неожиданное",
+   "pattern": "Experience Selling",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками с ошибками в расчёте",
+   "pays_now": "Курс расчёта около 512 евро (course-3m)",
+   "income": "400 евро за обучение на своих данных",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 600,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 554,
+    "launch_cost": 812,
+    "launch_monthly": 205,
+    "launch_months": 6,
+    "price_once": 400,
+    "cost_once": 45,
+    "hours_once": 16,
+    "hours_client": 0
+   }
+  },
+  {
+   "title": "Расчёт зарплаты и кадровые бумаги по договору: считают агенты, основатель проверяет и приезжает",
+   "source": "несоответствие",
+   "pattern": "Subscription",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками, где зарплату считают сами или платят бюро за каждого работника",
+   "pays_now": "Бюро берут 8 евро за работника, 51–100 работников 7 евро (fincohelp-50, fincohelp-100)",
+   "income": "300 евро в месяц за 50 работников, 6 евро за работника",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 3103,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 554,
+    "launch_cost": 812,
+    "launch_monthly": 205,
+    "launch_months": 6,
+    "price": 300,
+    "variable_cost": 45,
+    "stay": 0.85,
+    "churn": 0.0159,
+    "hours_once": 15,
+    "hours_client": 12
+   },
+   "more": [
+    {
+     "channel": "Business Development",
+     "apart": "Бухгалтерские бюро вне Белграда, которым удобно отдать расчёт: их клиентов нет в списке визитов по Белграду",
+     "audience": 3043,
+     "contacts_month": 10,
+     "conversion": 0.0011,
+     "cost_contact": 5,
+     "hours_contact": 3,
+     "cost_client": 300
+    },
+    {
+     "channel": "Existing Platforms",
+     "apart": "Иностранные фирмы с работниками в Сербии без своей фирмы на 20–249 человек: их приводят сети партнёров по расчёту, в списке визитов их нет",
+     "audience": 60,
+     "contacts_month": 1,
+     "conversion": 0.05,
+     "cost_contact": 0,
+     "hours_contact": 3,
+     "cost_client": 300
+    }
+   ],
+   "facts": {
+    "conversion": {
+     "claim": "visit-150",
+     "grade": 6
+    },
+    "hours_contact": {
+     "claim": "visits-day",
+     "grade": 4
+    },
+    "stay": {
+     "claim": "early-churn",
+     "grade": 5
+    },
+    "churn": {
+     "claim": "paychex-retention",
+     "grade": 5
+    },
+    "referral": {
+     "claim": "referral-it",
+     "grade": 5
+    },
+    "back_months": {
+     "claim": "repeat-two-years",
+     "grade": 5
+    },
+    "fixed_cost": {
+     "claim": "rs-contributions",
+     "grade": 4
+    },
+    "launch_cost": {
+     "claim": "course-3m",
+     "grade": 4
+    },
+    "launch_monthly": {
+     "claim": "lex-price",
+     "grade": 4
+    },
+    "variable_cost": {
+     "claim": "rs-profit-tax",
+     "grade": 4
+    },
+    "price": {
+     "claim": "lider-6",
+     "grade": 3
+    },
+    "hours_client": {
+     "claim": "cipp-640",
+     "grade": 5
+    },
+    "audience": {
+     "claim": "firms-20-49",
+     "grade": 3
+    }
+   },
+   "checked": "Клиенты: в стране 3 008 фирм с 50–249 работниками с отчётностью (medium-rzs), Eurostat даёт 3 152 (firms-50-249); взяты только они как осторожный потолок, фирмы с 20–49 (firms-20-49, 5 650) сверх того. Рядом с Белградом 3103 = 1270 средних (belgrade-size) + 5382 малых × 5650 / 16 586 (доля 20–49 среди 10–49 по Eurostat, firms-10-19 и firms-20-49, наш шаг, grade 3). Цена: 6 евро за работника × 50 работников = 300. Прайсы: 8 евро до 50 работников и 7 за 51–100 (fincohelp-50, fincohelp-100), 10 у Ceca (ceca-10), 6 у Lider (lider-6, без даты). Новичку без отзывов взято 6. Часы: 12 на фирму в месяц = 50 листков × 150 рабочих часов / 640 листков на расчётчика (cipp-640; 150 часов наша прикидка) = 11,7; это опытное бюро в Британии, grade 5. Уход: за год остаётся 82% (paychex-retention), в месяц уходит 1,59%. stay 0,85 = 1 − 0,148 (early-churn). Подготовка: курс 512 евро и 3 месяца (course-3m, course-length), ещё 3 месяца пробных расчётов (untested); запуск 812 = 512 + 300 (untested), до продаж 205 в месяц: агенты 94, база законов 54 (lex-price), программа 25 (softek-agency), прочее 32 (untested). С начала продаж 554: взносы 187 (rs-contributions, rate-eur), бухгалтер 127 (bookkeeping), агенты 94 (agents-price), база законов 54, программа 25, страховка, банк, связь 67 (untested; страховщик есть, цены нет: uniqa). На клиента 45: налог 10% (rs-profit-tax) и 15 евро на дорогу и хранение (untested). Канал бюро: 5775 в стране (accountants), вне Белграда 3043 (firms-belgrade, firms-total); доля 0,11% = согласны отдать 10% (догадка) × приводят клиента 12% (partner-active-acc) × заявка стала договором 19% (lead-close) × у половины есть подходящий (догадка); бюро 300 евро за клиента (untested). Канал иностранных фирм: 60 заявок за срок, доля 5%, 3 часа на заявку, сети 300 евро за клиента: всё untested. Сети есть (lano-serbia, partner-limit: не больше трёх партнёров на страну)."
+  },
+  {
+   "title": "Проверка чужого расчёта зарплаты раз в месяц",
+   "source": "несоответствие",
+   "pattern": "Flat Rate",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками",
+   "pays_now": "Не проверяют или платят за повторный расчёт 15 евро за работника (ideal-redo)",
+   "income": "100 евро в месяц",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 3103,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 554,
+    "launch_cost": 812,
+    "launch_monthly": 205,
+    "launch_months": 6,
+    "price": 100,
+    "variable_cost": 15,
+    "stay": 0.85,
+    "churn": 0.0159,
+    "hours_once": 6,
+    "hours_client": 3
+   }
+  },
+  {
+   "title": "Понятный расчётный лист для работника, бесплатный до 20 человек",
+   "source": "несоответствие",
+   "pattern": "Freemium",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками",
+   "pays_now": "Лист из учётной программы",
+   "income": "25 евро в месяц с платной части",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 3103,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 475,
+    "launch_cost": 300,
+    "launch_monthly": 126,
+    "launch_months": 2,
+    "price": 25,
+    "variable_cost": 8,
+    "stay": 0.5,
+    "churn": 0.05,
+    "hours_once": 4,
+    "hours_client": 0.5
+   }
+  },
+  {
+   "title": "Табель и смены с телефона с твёрдой ценой за фирму",
+   "source": "несоответствие",
+   "pattern": "No Frills",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками со сменами",
+   "pays_now": "Таблицы на бумаге или в Excel",
+   "income": "40 евро в месяц",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 3103,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 475,
+    "launch_cost": 300,
+    "launch_monthly": 126,
+    "launch_months": 2,
+    "price": 40,
+    "variable_cost": 9,
+    "stay": 0.85,
+    "churn": 0.05,
+    "hours_once": 6,
+    "hours_client": 1
+   }
+  },
+  {
+   "title": "Перенос кадровых дел из папок в электронный архив",
+   "source": "несоответствие",
+   "pattern": "Digitization",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками",
+   "pays_now": "Ведут папки сами",
+   "income": "800 евро один раз",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 3103,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 475,
+    "launch_cost": 300,
+    "launch_monthly": 126,
+    "launch_months": 2,
+    "price_once": 800,
+    "cost_once": 85,
+    "hours_once": 40,
+    "hours_client": 0
+   }
+  },
+  {
+   "title": "Учёт отпусков и отгулов, где работник подаёт просьбу сам",
+   "source": "несоответствие",
+   "pattern": "Self-service",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками",
+   "pays_now": "Заявления на бумаге",
+   "income": "30 евро в месяц",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 3103,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 475,
+    "launch_cost": 300,
+    "launch_monthly": 126,
+    "launch_months": 2,
+    "price": 30,
+    "variable_cost": 8,
+    "stay": 0.85,
+    "churn": 0.05,
+    "hours_once": 6,
+    "hours_client": 0.5
+   }
+  },
+  {
+   "title": "Собрать табели из цехов и отдать бухгалтеру готовыми",
+   "source": "потребность процесса",
+   "pattern": "Integrator",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками с несколькими участками",
+   "pays_now": "Собирают вручную перед расчётом",
+   "income": "100 евро в месяц",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 3103,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 529,
+    "launch_cost": 300,
+    "launch_monthly": 180,
+    "launch_months": 3,
+    "price": 100,
+    "variable_cost": 15,
+    "stay": 0.85,
+    "churn": 0.0159,
+    "hours_once": 8,
+    "hours_client": 4
+   }
+  },
+  {
+   "title": "Связка eBolovanje с расчётом к учётной программе",
+   "source": "потребность процесса",
+   "pattern": "Add-on",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками",
+   "pays_now": "Переносят вручную или через XML в программе (misystems-xml)",
+   "income": "40 евро в месяц",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 3103,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 475,
+    "launch_cost": 300,
+    "launch_monthly": 126,
+    "launch_months": 2,
+    "price": 40,
+    "variable_cost": 9,
+    "stay": 0.85,
+    "churn": 0.05,
+    "hours_once": 4,
+    "hours_client": 1
+   }
+  },
+  {
+   "title": "Приём и увольнение с регистрацией под ключ, плата за случай",
+   "source": "потребность процесса",
+   "pattern": "Pay Per Use",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками",
+   "pays_now": "Бюро: регистрация 15 евро (ideal-croso), договор 25 евро (contract-price)",
+   "income": "в среднем 60 евро в месяц",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 3103,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 529,
+    "launch_cost": 300,
+    "launch_monthly": 180,
+    "launch_months": 3,
+    "price": 60,
+    "variable_cost": 11,
+    "stay": 0.85,
+    "churn": 0.0159,
+    "hours_once": 4,
+    "hours_client": 3
+   }
+  },
+  {
+   "title": "Личный кабинет работника: справки, листы, просьбы",
+   "source": "потребность процесса",
+   "pattern": "Object Self-service",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками",
+   "pays_now": "Ходят в бухгалтерию за справкой",
+   "income": "40 евро в месяц",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 3103,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 475,
+    "launch_cost": 300,
+    "launch_monthly": 126,
+    "launch_months": 2,
+    "price": 40,
+    "variable_cost": 9,
+    "stay": 0.5,
+    "churn": 0.05,
+    "hours_once": 6,
+    "hours_client": 0.5
+   }
+  },
+  {
+   "title": "Переход со старой программы расчёта на новую",
+   "source": "потребность процесса",
+   "pattern": "Solution Provider",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками, меняющая программу",
+   "pays_now": "Переносит продавец программы или свой бухгалтер",
+   "income": "600 евро один раз",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 600,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 554,
+    "launch_cost": 812,
+    "launch_monthly": 205,
+    "launch_months": 6,
+    "price_once": 600,
+    "cost_once": 65,
+    "hours_once": 30,
+    "hours_client": 0
+   }
+  },
+  {
+   "title": "Подменить расчётчика на время отпуска или болезни",
+   "source": "потребность процесса",
+   "pattern": "Rent Instead Of Buy",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками с одним расчётчиком",
+   "pays_now": "Ждут или просят коллегу",
+   "income": "350 евро за расчёт одного месяца",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 1000,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 554,
+    "launch_cost": 812,
+    "launch_monthly": 205,
+    "launch_months": 6,
+    "price_once": 350,
+    "cost_once": 40,
+    "hours_once": 14,
+    "hours_client": 0
+   }
+  },
+  {
+   "title": "Ведение eBolovanje за работодателя по подписке",
+   "source": "перемена в отрасли",
+   "pattern": "Subscription",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками",
+   "pays_now": "Вводят сами: с 2026 года больничные приходят только электронно (ebol-only)",
+   "income": "30 евро в месяц",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 3103,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 529,
+    "launch_cost": 300,
+    "launch_monthly": 180,
+    "launch_months": 3,
+    "price": 30,
+    "variable_cost": 8,
+    "stay": 0.85,
+    "churn": 0.0159,
+    "hours_once": 3,
+    "hours_client": 1
+   }
+  },
+  {
+   "title": "Электронный учёт рабочего времени к проверке инспекции",
+   "source": "перемена в отрасли",
+   "pattern": "Digitization",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками",
+   "pays_now": "Инспекция проверяет и учёт рабочего времени (inspect)",
+   "income": "50 евро в месяц",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 3103,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 475,
+    "launch_cost": 300,
+    "launch_monthly": 126,
+    "launch_months": 2,
+    "price": 50,
+    "variable_cost": 10,
+    "stay": 0.85,
+    "churn": 0.05,
+    "hours_once": 8,
+    "hours_client": 1
+   }
+  },
+  {
+   "title": "Расчёт зарплаты под именем бухгалтерского бюро",
+   "source": "перемена в отрасли",
+   "pattern": "Whitelabel",
+   "channel": "Sales",
+   "client": "Бухгалтерское бюро, где людей на расчёт не хватает",
+   "pays_now": "Бюро считают сами; жалуются, что людей на эту работу трудно найти (agency-people)",
+   "income": "200 евро в месяц за 50 работников, 4 евро за работника",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 2732,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 554,
+    "launch_cost": 812,
+    "launch_monthly": 205,
+    "launch_months": 6,
+    "price": 200,
+    "variable_cost": 35,
+    "stay": 0.85,
+    "churn": 0.0159,
+    "hours_once": 15,
+    "hours_client": 12
+   },
+   "more": [
+    {
+     "channel": "Business Development",
+     "apart": "Продавцы программ расчёта: приводят бюро, которые не в списке визитов",
+     "audience": 60,
+     "contacts_month": 2,
+     "conversion": 0.0023,
+     "cost_contact": 2,
+     "hours_contact": 2,
+     "cost_client": 200
+    },
+    {
+     "channel": "Offline Events",
+     "apart": "Бюро с семинаров бухгалтеров из других городов",
+     "audience": 600,
+     "contacts_month": 10,
+     "conversion": 0.003,
+     "cost_contact": 10,
+     "hours_contact": 1,
+     "cost_client": 0
+    }
+   ],
+   "facts": {
+    "conversion": {
+     "claim": "visit-150",
+     "grade": 6
+    },
+    "hours_contact": {
+     "claim": "visits-day",
+     "grade": 4
+    },
+    "stay": {
+     "claim": "early-churn",
+     "grade": 5
+    },
+    "churn": {
+     "claim": "paychex-retention",
+     "grade": 5
+    },
+    "referral": {
+     "claim": "referral-it",
+     "grade": 5
+    },
+    "back_months": {
+     "claim": "repeat-two-years",
+     "grade": 5
+    },
+    "fixed_cost": {
+     "claim": "rs-contributions",
+     "grade": 4
+    },
+    "launch_cost": {
+     "claim": "course-3m",
+     "grade": 4
+    },
+    "launch_monthly": {
+     "claim": "lex-price",
+     "grade": 4
+    },
+    "variable_cost": {
+     "claim": "rs-profit-tax",
+     "grade": 4
+    },
+    "audience": {
+     "claim": "accountants",
+     "grade": 3
+    }
+   },
+   "checked": "Клиенты: 5775 поставщиков услуг в стране (accountants), около Белграда 2732 по доле обществ 47,3% (firms-belgrade, firms-total). Что людей не хватает, пишет пресса (agency-people). Что бюро отдают расчёт наружу и по какой цене, не нашли: 4 евро за работника untested (прямым клиентам 6–8). Визиты к бюро, доля та же (visit-150)."
+  },
+  {
+   "title": "Отчёт о гендерном равенстве для работодателя",
+   "source": "перемена в отрасли",
+   "pattern": "Flat Rate",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 50–249 работниками",
+   "pays_now": "Делают сами; закон сейчас проверяет Конституционный суд",
+   "income": "200 евро один раз",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 1270,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 529,
+    "launch_cost": 300,
+    "launch_monthly": 180,
+    "launch_months": 3,
+    "price_once": 200,
+    "cost_once": 25,
+    "hours_once": 8,
+    "hours_client": 0
+   }
+  },
+  {
+   "title": "Пересчёт расчётов с января по новым минимуму и необлагаемой сумме",
+   "source": "перемена в отрасли",
+   "pattern": "Guaranteed Availability",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками",
+   "pays_now": "Меняет свой бухгалтер или бюро (minwage)",
+   "income": "150 евро один раз",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 3103,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 554,
+    "launch_cost": 812,
+    "launch_monthly": 205,
+    "launch_months": 6,
+    "price_once": 150,
+    "cost_once": 20,
+    "hours_once": 6,
+    "hours_client": 0
+   }
+  },
+  {
+   "title": "Разрешения и кадровые бумаги на иностранных работников",
+   "source": "перемена в отрасли",
+   "pattern": "Solution Provider",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками с иностранцами",
+   "pays_now": "Платят посредникам или делают сами",
+   "income": "600 евро за пакет",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 600,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 529,
+    "launch_cost": 300,
+    "launch_monthly": 180,
+    "launch_months": 3,
+    "price_once": 600,
+    "cost_once": 65,
+    "hours_once": 20,
+    "hours_client": 0
+   }
+  },
+  {
+   "title": "Расчёт и бумаги по иностранным работникам по договору",
+   "source": "демография",
+   "pattern": "Solution Provider",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками с иностранцами",
+   "pays_now": "Выдано больше 60 000 разрешений на работу (foreign-permits)",
+   "income": "300 евро в месяц",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 600,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 554,
+    "launch_cost": 812,
+    "launch_monthly": 205,
+    "launch_months": 6,
+    "price": 300,
+    "variable_cost": 45,
+    "stay": 0.85,
+    "churn": 0.0159,
+    "hours_once": 20,
+    "hours_client": 14
+   }
+  },
+  {
+   "title": "Учёт сезонных работников через государственный портал",
+   "source": "демография",
+   "pattern": "Pay Per Use",
+   "channel": "Sales",
+   "client": "Фирма в сельском хозяйстве с сезонными работниками",
+   "pays_now": "Вводят сами на портале (seasonal)",
+   "income": "200 евро за сезон",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 500,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 529,
+    "launch_cost": 300,
+    "launch_monthly": 180,
+    "launch_months": 3,
+    "price_once": 200,
+    "cost_once": 25,
+    "hours_once": 6,
+    "hours_client": 0
+   }
+  },
+  {
+   "title": "Принять расчёт у бухгалтера, уходящего на пенсию",
+   "source": "демография",
+   "pattern": "Layer Player",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками, где расчётчик скоро уйдёт",
+   "pays_now": "Зарплата своего человека",
+   "income": "300 евро в месяц",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 600,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 554,
+    "launch_cost": 812,
+    "launch_monthly": 205,
+    "launch_months": 6,
+    "price": 300,
+    "variable_cost": 45,
+    "stay": 0.85,
+    "churn": 0.0159,
+    "hours_once": 25,
+    "hours_client": 12
+   },
+   "more": [
+    {
+     "channel": "Business Development",
+     "apart": "Бухгалтерские бюро вне Белграда, которым удобно отдать расчёт: их клиентов нет в списке визитов по Белграду",
+     "audience": 3043,
+     "contacts_month": 10,
+     "conversion": 0.0011,
+     "cost_contact": 5,
+     "hours_contact": 3,
+     "cost_client": 300
+    },
+    {
+     "channel": "Search Engine Optimization",
+     "apart": "Те, кто сам ищет расчёт в поиске вне Белграда: визитов к ним нет",
+     "audience": 540,
+     "contacts_month": 9,
+     "conversion": 0.0002,
+     "cost_contact": 0,
+     "hours_contact": 0.1,
+     "cost_client": 0
+    }
+   ],
+   "facts": {
+    "conversion": {
+     "claim": "visit-150",
+     "grade": 6
+    },
+    "hours_contact": {
+     "claim": "visits-day",
+     "grade": 4
+    },
+    "stay": {
+     "claim": "early-churn",
+     "grade": 5
+    },
+    "churn": {
+     "claim": "paychex-retention",
+     "grade": 5
+    },
+    "referral": {
+     "claim": "referral-it",
+     "grade": 5
+    },
+    "back_months": {
+     "claim": "repeat-two-years",
+     "grade": 5
+    },
+    "fixed_cost": {
+     "claim": "rs-contributions",
+     "grade": 4
+    },
+    "launch_cost": {
+     "claim": "course-3m",
+     "grade": 4
+    },
+    "launch_monthly": {
+     "claim": "lex-price",
+     "grade": 4
+    },
+    "variable_cost": {
+     "claim": "rs-profit-tax",
+     "grade": 4
+    },
+    "price": {
+     "claim": "lider-6",
+     "grade": 3
+    }
+   },
+   "checked": "Цена и подготовка как у выбранной идеи. Сколько фирм скоро останутся без расчётчика, не нашли: 600 untested. Это часть клиентов выбранной идеи."
+  },
+  {
+   "title": "Расчётный лист и правила на языке иностранных работников",
+   "source": "демография",
+   "pattern": "Mass Customization",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками с иностранцами",
+   "pays_now": "Объясняют устно",
+   "income": "30 евро в месяц",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 600,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 475,
+    "launch_cost": 300,
+    "launch_monthly": 126,
+    "launch_months": 2,
+    "price": 30,
+    "variable_cost": 8,
+    "stay": 0.85,
+    "churn": 0.05,
+    "hours_once": 6,
+    "hours_client": 0.5
+   }
+  },
+  {
+   "title": "Расчёт зарплаты иностранной фирме с работниками в Сербии",
+   "source": "демография",
+   "pattern": "Direct Selling",
+   "channel": "Sales",
+   "client": "Иностранная фирма, филиал или представительство с работниками в Сербии",
+   "pays_now": "Провайдеры берут от 200 евро в месяц (aconto-200)",
+   "income": "200 евро в месяц",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 2200,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 554,
+    "launch_cost": 812,
+    "launch_monthly": 205,
+    "launch_months": 6,
+    "price": 200,
+    "variable_cost": 35,
+    "stay": 0.85,
+    "churn": 0.0159,
+    "hours_once": 15,
+    "hours_client": 8
+   },
+   "more": [
+    {
+     "channel": "Existing Platforms",
+     "apart": "Иностранные фирмы с работниками в Сербии без своей фирмы на 20–249 человек: их приводят сети партнёров по расчёту, в списке визитов их нет",
+     "audience": 60,
+     "contacts_month": 1,
+     "conversion": 0.05,
+     "cost_contact": 0,
+     "hours_contact": 3,
+     "cost_client": 300
+    },
+    {
+     "channel": "Search Engine Optimization",
+     "apart": "Те, кто сам ищет расчёт в поиске вне Белграда: визитов к ним нет",
+     "audience": 540,
+     "contacts_month": 9,
+     "conversion": 0.0002,
+     "cost_contact": 0,
+     "hours_contact": 0.1,
+     "cost_client": 0
+    }
+   ],
+   "facts": {
+    "conversion": {
+     "claim": "visit-150",
+     "grade": 6
+    },
+    "hours_contact": {
+     "claim": "visits-day",
+     "grade": 4
+    },
+    "stay": {
+     "claim": "early-churn",
+     "grade": 5
+    },
+    "churn": {
+     "claim": "paychex-retention",
+     "grade": 5
+    },
+    "referral": {
+     "claim": "referral-it",
+     "grade": 5
+    },
+    "back_months": {
+     "claim": "repeat-two-years",
+     "grade": 5
+    },
+    "fixed_cost": {
+     "claim": "rs-contributions",
+     "grade": 4
+    },
+    "launch_cost": {
+     "claim": "course-3m",
+     "grade": 4
+    },
+    "launch_monthly": {
+     "claim": "lex-price",
+     "grade": 4
+    },
+    "variable_cost": {
+     "claim": "rs-profit-tax",
+     "grade": 4
+    },
+    "price": {
+     "claim": "aconto-200",
+     "grade": 3
+    },
+    "audience": {
+     "claim": "foreign-reps",
+     "grade": 3
+    }
+   },
+   "checked": "Клиенты: 1 280 представительств и 920 филиалов (foreign-reps). Цена 200 евро: наименьший пакет для иностранных фирм (aconto-200), добавка 15 евро за работника у сервиса переезда (relocation-15). Канал: визиты в Белграде; нужен ли английский, не проверяли. Сети партнёров просят опыт (partner-limit)."
+  },
+  {
+   "title": "Расчёт вне фирмы, чтобы зарплаты не видели коллеги",
+   "source": "перемена восприятия",
+   "pattern": "Layer Player",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками, где считает свой сотрудник",
+   "pays_now": "Считает сотрудник, который видит все суммы",
+   "income": "100 евро в месяц за расчёт руководителей",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 3103,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 554,
+    "launch_cost": 812,
+    "launch_monthly": 205,
+    "launch_months": 6,
+    "price": 100,
+    "variable_cost": 15,
+    "stay": 0.85,
+    "churn": 0.0159,
+    "hours_once": 6,
+    "hours_client": 3
+   }
+  },
+  {
+   "title": "Защищённое хранение кадровых данных по закону о личных данных",
+   "source": "перемена восприятия",
+   "pattern": "Lock-in",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками",
+   "pays_now": "Папки и общий диск",
+   "income": "20 евро в месяц",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 3103,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 475,
+    "launch_cost": 300,
+    "launch_monthly": 126,
+    "launch_months": 2,
+    "price": 20,
+    "variable_cost": 7,
+    "stay": 0.85,
+    "churn": 0.02,
+    "hours_once": 4,
+    "hours_client": 0.5
+   }
+  },
+  {
+   "title": "Расчёт на открытых правилах, плата за настройку и уход",
+   "source": "перемена восприятия",
+   "pattern": "Open Source",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками со своим расчётчиком",
+   "pays_now": "Программа расчёта для малой фирмы 80 евро в месяц (softek-small)",
+   "income": "40 евро в месяц",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 3103,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 554,
+    "launch_cost": 812,
+    "launch_monthly": 205,
+    "launch_months": 6,
+    "price": 40,
+    "variable_cost": 9,
+    "stay": 0.85,
+    "churn": 0.05,
+    "hours_once": 8,
+    "hours_client": 1
+   }
+  },
+  {
+   "title": "Просьбы и ответы работников без похода в кадры",
+   "source": "перемена восприятия",
+   "pattern": "Self-service",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками",
+   "pays_now": "Спрашивают лично",
+   "income": "30 евро в месяц",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 3103,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 475,
+    "launch_cost": 300,
+    "launch_monthly": 126,
+    "launch_months": 2,
+    "price": 30,
+    "variable_cost": 8,
+    "stay": 0.5,
+    "churn": 0.05,
+    "hours_once": 4,
+    "hours_client": 0.5
+   }
+  },
+  {
+   "title": "Бесплатный калькулятор зарплаты и платная проверка расчёта",
+   "source": "перемена восприятия",
+   "pattern": "Freemium",
+   "channel": "Search Engine Optimization",
+   "client": "Фирма в Сербии, которая считает сама",
+   "pays_now": "Бесплатные калькуляторы",
+   "income": "100 евро за проверку",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 540,
+    "contacts_month": 9,
+    "conversion": 0.002,
+    "cost_contact": 0,
+    "hours_contact": 0.1,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 554,
+    "launch_cost": 812,
+    "launch_monthly": 205,
+    "launch_months": 6,
+    "price_once": 100,
+    "cost_once": 15,
+    "hours_once": 4,
+    "hours_client": 0
+   }
+  },
+  {
+   "title": "Дешёвый расчёт без выездов: фирма шлёт данные, агент считает",
+   "source": "новое знание",
+   "pattern": "No Frills",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками с простым расчётом",
+   "pays_now": "Бюро берут 5–10 евро за работника",
+   "income": "200 евро в месяц за 50 работников, 4 евро за работника",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 3103,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 554,
+    "launch_cost": 812,
+    "launch_monthly": 205,
+    "launch_months": 6,
+    "price": 200,
+    "variable_cost": 30,
+    "stay": 0.85,
+    "churn": 0.0159,
+    "hours_once": 12,
+    "hours_client": 10
+   },
+   "more": [
+    {
+     "channel": "Business Development",
+     "apart": "Бухгалтерские бюро вне Белграда, которым удобно отдать расчёт: их клиентов нет в списке визитов по Белграду",
+     "audience": 3043,
+     "contacts_month": 10,
+     "conversion": 0.0011,
+     "cost_contact": 5,
+     "hours_contact": 3,
+     "cost_client": 300
+    },
+    {
+     "channel": "Search Engine Optimization",
+     "apart": "Те, кто сам ищет расчёт в поиске вне Белграда: визитов к ним нет",
+     "audience": 540,
+     "contacts_month": 9,
+     "conversion": 0.0002,
+     "cost_contact": 0,
+     "hours_contact": 0.1,
+     "cost_client": 0
+    }
+   ],
+   "facts": {
+    "conversion": {
+     "claim": "visit-150",
+     "grade": 6
+    },
+    "hours_contact": {
+     "claim": "visits-day",
+     "grade": 4
+    },
+    "stay": {
+     "claim": "early-churn",
+     "grade": 5
+    },
+    "churn": {
+     "claim": "paychex-retention",
+     "grade": 5
+    },
+    "referral": {
+     "claim": "referral-it",
+     "grade": 5
+    },
+    "back_months": {
+     "claim": "repeat-two-years",
+     "grade": 5
+    },
+    "fixed_cost": {
+     "claim": "rs-contributions",
+     "grade": 4
+    },
+    "launch_cost": {
+     "claim": "course-3m",
+     "grade": 4
+    },
+    "launch_monthly": {
+     "claim": "lex-price",
+     "grade": 4
+    },
+    "variable_cost": {
+     "claim": "rs-profit-tax",
+     "grade": 4
+    },
+    "audience": {
+     "claim": "firms-20-49",
+     "grade": 3
+    }
+   },
+   "checked": "Клиенты и канал те же, что у выбранной идеи. Цена 4 евро за работника ниже найденных прайсов (lider-6 6, fincohelp-100 7): untested. Часы 10 вместо 12: без поездок за данными, untested. Это тот же расчёт дешевле, поэтому ниже."
+  },
+  {
+   "title": "Проверка расчёта программой по открытым правилам",
+   "source": "новое знание",
+   "pattern": "Leverage Customer Data",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками",
+   "pays_now": "Не проверяют",
+   "income": "60 евро в месяц",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 3103,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 554,
+    "launch_cost": 812,
+    "launch_monthly": 205,
+    "launch_months": 6,
+    "price": 60,
+    "variable_cost": 11,
+    "stay": 0.85,
+    "churn": 0.05,
+    "hours_once": 4,
+    "hours_client": 1
+   }
+  },
+  {
+   "title": "Ответы работникам о расчётном листе от агента",
+   "source": "новое знание",
+   "pattern": "Virtualization",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками",
+   "pays_now": "Отвечает бухгалтер",
+   "income": "30 евро в месяц",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 3103,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 475,
+    "launch_cost": 300,
+    "launch_monthly": 126,
+    "launch_months": 2,
+    "price": 30,
+    "variable_cost": 8,
+    "stay": 0.5,
+    "churn": 0.05,
+    "hours_once": 4,
+    "hours_client": 0.5
+   }
+  },
+  {
+   "title": "Табель из фото бумажного журнала",
+   "source": "новое знание",
+   "pattern": "Digitization",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками с бумажными табелями",
+   "pays_now": "Перебивают вручную",
+   "income": "40 евро в месяц",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 3103,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 475,
+    "launch_cost": 300,
+    "launch_monthly": 126,
+    "launch_months": 2,
+    "price": 40,
+    "variable_cost": 9,
+    "stay": 0.85,
+    "churn": 0.05,
+    "hours_once": 4,
+    "hours_client": 1
+   }
+  },
+  {
+   "title": "Прогноз фонда зарплаты из данных расчёта",
+   "source": "новое знание",
+   "pattern": "Hidden Revenue",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками",
+   "pays_now": "Владелец считает в Excel",
+   "income": "30 евро в месяц",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 3103,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 475,
+    "launch_cost": 300,
+    "launch_monthly": 126,
+    "launch_months": 2,
+    "price": 30,
+    "variable_cost": 8,
+    "stay": 0.85,
+    "churn": 0.05,
+    "hours_once": 4,
+    "hours_client": 1
+   }
+  },
+  {
+   "title": "Научить бухгалтера клиента считать вместе с агентом",
+   "source": "новое знание",
+   "pattern": "Experience Selling",
+   "channel": "Sales",
+   "client": "Фирма в Сербии с 20–249 работниками со своим бухгалтером",
+   "pays_now": "Курс расчёта 30 000–75 000 динаров (course-3m, course-hr)",
+   "income": "300 евро один раз",
+   "numbers": {
+    "hours_team": 160,
+    "ramp_months": 3,
+    "customers": 3008,
+    "audience": 3103,
+    "contacts_month": 80,
+    "conversion": 0.00667,
+    "cost_contact": 2,
+    "hours_contact": 1.57,
+    "referral": 0.14,
+    "back_months": 24,
+    "fixed_cost": 554,
+    "launch_cost": 812,
+    "launch_monthly": 205,
+    "launch_months": 6,
+    "price_once": 300,
+    "cost_once": 35,
+    "hours_once": 12,
+    "hours_client": 0
+   }
+  }
+ ]
+}

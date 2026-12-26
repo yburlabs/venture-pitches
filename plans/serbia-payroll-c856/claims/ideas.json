@@ -1,0 +1,664 @@
+[
+ {
+  "id": "visit-150",
+  "text": "Страхование фирм, Япония: из 150 фирм, куда зашли без приглашения, выслушали 3–5, договор у одной. Пересказ без метода; на той же странице названо и 0,3%.",
+  "quote": "法人150社に当たった後、話しを聞いてくれたのが3〜5社。そのうち成約に繋がるのが1社",
+  "url": "https://hoken-mammoth.com/business/column/walk_in_sales.php",
+  "publisher": "Hoken Mammoth",
+  "published": "2021-01",
+  "value": 150,
+  "grade": 6
+ },
+ {
+  "id": "visits-day",
+  "text": "Выездной продавец в среднем делает 5,1 визита в день; данные программы за январь–июль 2025 года.",
+  "quote": "The average outside sales rep makes 5.1 visits per day",
+  "url": "https://repmove.app/what-is-outside-sales/",
+  "publisher": "RepMove",
+  "published": "2025-08",
+  "value": 5.1,
+  "grade": 4
+ },
+ {
+  "id": "early-churn",
+  "text": "Фирмы услуг, в том числе ИТ по договору: в первые 90 дней уходит 14,8% новых клиентов (средние 60% фирм). Число фирм в выборке не названо.",
+  "quote": "First-90-day churn rate Top 20% 5.2% Middle 60% 14.8% Bottom 20% 28.6%",
+  "url": "https://onboardmap.com/insights/onboarding/client-onboarding-benchmark-report-2026/",
+  "publisher": "OnboardMap",
+  "published": "2026-03",
+  "value": 0.148,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "referral-it",
+  "text": "Немецкие программисты-одиночки: проекты по рекомендации находят 14%.",
+  "quote": "Weitere Wege zur Projektakquise sind Empfehlungen (14%), soziale Netzwerke (7%)",
+  "url": "https://www.freelancermap.de/freelancer-kompass/marktsituation",
+  "publisher": "freelancermap",
+  "published": "2026-12",
+  "value": 0.14,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "repeat-two-years",
+  "text": "За два года 42% клиентов малых фирм получили один счёт, остальные платили ещё. Отсюда срок в два года, за который возвращаются клиенты.",
+  "quote": "About 42% of clients are billed exactly once in two years; the rest are repeat business (1,917 clients, 133 businesses)",
+  "url": "https://www.billbooks.com/blog/good-at-the-work-no-clients/",
+  "publisher": "Billbooks",
+  "published": "2026-12",
+  "value": 0.42,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "rs-contributions",
+  "text": "Взносы и налог предпринимателя с наименьшей личной зарплаты в 2027 году: 22 019 динаров в месяц.",
+  "quote": "Ukupan iznos doprinosa obračunatih na bruto zaradu iznosi 22.019,09 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 22019.09,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "grade": 2,
+  "scale": 0.01,
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html"
+ },
+ {
+  "id": "accountants",
+  "text": "Поставщиков бухгалтерских услуг в реестре Сербии: 5 775, октябрь 2025 года.",
+  "quote": "Evidentirano je i 5.775 pružalaca računovodstvenih usluga",
+  "url": "https://rkp.rs/apr-u-brojkama-privredna-slika-srbije-u-2025-godini/",
+  "publisher": "Pravni kutak, по данным APR",
+  "published": "2025-10",
+  "value": 5775,
+  "grade": 2
+ },
+ {
+  "id": "firms-belgrade",
+  "text": "Обществ в Белградском районе: 53 297.",
+  "quote": "(53.297 društava)",
+  "url": "https://biznis.rs/vesti/srbija/apr-privreda-srbije-u-2024-ocuvala-stabilnost-i-ostvarila-znacajan-rast/",
+  "publisher": "Biznis.rs, по данным APR",
+  "published": "2025-06",
+  "value": 53297,
+  "grade": 2
+ },
+ {
+  "id": "firms-total",
+  "text": "Обществ во всей Сербии: 112 670.",
+  "quote": "112.670 privrednih društava",
+  "url": "https://www.danas.rs/vesti/ekonomija/poslovanje-privrede-u-2024-trgovina-imala-najveci-profit-javna-preduzeca-opet-u-gubicima/",
+  "publisher": "Danas, по данным APR",
+  "published": "2025-07",
+  "value": 112670,
+  "grade": 2
+ },
+ {
+  "id": "partner-active-acc",
+  "text": "Партнёры-бухгалтеры у программ учёта: клиентов правда приводят 12–22%. Как считали, не сказано.",
+  "quote": "Average referral rate: 12-22% of accountant partners actively refer clients",
+  "url": "https://growsurf.com/examples/accounting-software-referral-programs/",
+  "publisher": "GrowSurf",
+  "published": "2026-01",
+  "value": 0.12,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "lead-close",
+  "text": "ИТ-услуги: из заявок по рекомендации платят 18,89%.",
+  "quote": "IT and managed services 18.89% 8.65% 4.76% 1.36% 1.26%",
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.1889,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "law-visit",
+  "text": "Статья 63 закона о рекламе: согласие заранее не нужно, если предложение делают предпринимателю по его делу.",
+  "quote": "ne odnosi se na oglašavanje prema licima koja obavljaju profesionalnu ili poslovnu delatnost, u vezi sa tom delatnošću",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_oglasavanju.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "medium-rzs",
+  "text": "Средних фирм (50–249 работников) в Сербии в 2025 году: 3 008 (после micro и small идут medium). Только фирмы с финансовой отчётностью.",
+  "quote": "REPUBLIC OF SERBIA 112 391 96 030 12 678 3 008",
+  "url": "http://publikacije.stat.gov.rs/G2026/pdfE/G202610136.pdf",
+  "publisher": "Статистическое управление Сербии",
+  "published": "2026-08",
+  "value": 3008,
+  "grade": 2,
+  "critical": true,
+  "confirmed_by": "firms-50-249"
+ },
+ {
+  "id": "firms-50-249",
+  "text": "Фирм с 50–249 работниками в Сербии в 2024 году: 3 152.",
+  "quote": "\"value\":{\"0\":3152},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?format=JSON&geo=RS&nace_r2=B-S_X_O_S94&size_emp=50-249&indic_sbs=ENT_NR&time=2024&lang=en",
+  "publisher": "Eurostat",
+  "published": "2026-09",
+  "value": 3152,
+  "grade": 2
+ },
+ {
+  "id": "firms-20-49",
+  "text": "Фирм с 20–49 работниками в Сербии в 2024 году: 5 650.",
+  "quote": "\"value\":{\"0\":5650},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?format=JSON&geo=RS&nace_r2=B-S_X_O_S94&size_emp=20-49&indic_sbs=ENT_NR&time=2024&lang=en",
+  "publisher": "Eurostat",
+  "published": "2026-09",
+  "value": 5650,
+  "grade": 2
+ },
+ {
+  "id": "firms-10-19",
+  "text": "Фирм с 10–19 работниками в Сербии в 2024 году: 10 936.",
+  "quote": "\"value\":{\"0\":10936},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?format=JSON&geo=RS&nace_r2=B-S_X_O_S94&size_emp=10-19&indic_sbs=ENT_NR&time=2024&lang=en",
+  "publisher": "Eurostat",
+  "published": "2026-09",
+  "value": 10936,
+  "grade": 2
+ },
+ {
+  "id": "workers-20-49",
+  "text": "Работников в фирмах с 20–49 работниками: 175 222, в среднем 31 на фирму.",
+  "quote": "\"value\":{\"0\":175222},\"id\":[",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?format=JSON&geo=RS&nace_r2=B-S_X_O_S94&size_emp=20-49&indic_sbs=EMP_NR&time=2024&lang=en",
+  "publisher": "Eurostat",
+  "published": "2026-09",
+  "value": 175222,
+  "grade": 2
+ },
+ {
+  "id": "belgrade-size",
+  "text": "Белградский регион, 2025: всего 53 861 фирма, микро 46 909, малых (10–49) 5 382, средних (50–249) 1 270, крупных 300.",
+  "quote": "Beogradski region 53 861 46 909 5 382 1 270 300",
+  "url": "http://publikacije.stat.gov.rs/G2026/pdfE/G202610136.pdf",
+  "publisher": "Статистическое управление Сербии",
+  "published": "2026-08"
+ },
+ {
+  "id": "full-outsource",
+  "text": "Опрос SD Worx, 16 стран Европы, среди них Сербия, начало 2026: расчёт целиком отдают около 6% фирм.",
+  "quote": "Around 6% fully outsource payroll today",
+  "url": "https://www.sdworx.com/en-en/about-sd-worx/press/2026-04-21-european-companies-increasingly-outsource-payroll",
+  "publisher": "SD Worx",
+  "published": "2026-04",
+  "value": 0.06,
+  "grade": 3,
+  "scale": 0.01
+ },
+ {
+  "id": "outsource-accountant",
+  "text": "Тот же опрос 2024 года: из фирм, что отдают расчёт наружу хотя бы частично, в Сербии 51% отдают бухгалтерам.",
+  "quote": "especially in Eastern European countries such as Serbia (51%)",
+  "url": "https://international.sdworx.com/en-en/press/nine-ten-european-companies-count-external-help-payroll",
+  "publisher": "SD Worx",
+  "published": "2024-03",
+  "value": 0.51,
+  "grade": 3,
+  "scale": 0.01
+ },
+ {
+  "id": "fincohelp-50",
+  "text": "Отдельный расчёт зарплаты, до 50 работников: ориентировочно 8 евро за работника.",
+  "quote": "1 – 50 8 eur po radniku",
+  "url": "https://fincohelp.com/obracun-zarada-i-drugih-licnih-primanja/",
+  "publisher": "FinCoHelp",
+  "published": "2026-12",
+  "value": 8,
+  "grade": 2
+ },
+ {
+  "id": "fincohelp-100",
+  "text": "Там же: 51–100 работников 7 евро за работника, 101–200 шесть.",
+  "quote": "51-100 7 eur po radniku 101-200 6 eur po radniku",
+  "url": "https://fincohelp.com/obracun-zarada-i-drugih-licnih-primanja/",
+  "publisher": "FinCoHelp",
+  "published": "2026-12",
+  "value": 7,
+  "grade": 2
+ },
+ {
+  "id": "lider-6",
+  "text": "Агентство Lider Consalting: фирмы с 11–50 работниками, 6 евро за работника в месяц. Даты у прайса нет.",
+  "quote": "11-50 zaposlenih (Po 1-om zaposlenom mesecno) 6 €",
+  "url": "https://www.navidiku.rs/firme/knjigovodstvene-agencije-beograd/agencija-za-knjigovodstvo-lider-consalting-group",
+  "publisher": "Lider Consalting Group на Navidiku",
+  "published": "2026-12",
+  "value": 6,
+  "grade": 3
+ },
+ {
+  "id": "ceca-10",
+  "text": "Ceca Conto: расчёт фирме без договора на бухгалтерию, 10 евро за работника.",
+  "quote": "Obračun zarada po zaposlenom radniku za preduzetnike i pravna lica koja nemaju zaključen ugovor 10 EUR",
+  "url": "https://cecaconto.com/index.php/cenovnik",
+  "publisher": "Ceca Conto",
+  "published": "2026-12",
+  "value": 10,
+  "grade": 2
+ },
+ {
+  "id": "ideal-run",
+  "text": "Ideal: расчёт фирме без договора на ведение книг, 35 евро за расчёт. За фирму или за работника, страница не говорит.",
+  "quote": "za klijente bez ugovora o vođenju poslovnih knjiga 35 EUR/obračun",
+  "url": "https://ideal-racunovodstvo.rs/cenovnik/",
+  "publisher": "Ideal računovodstvo",
+  "published": "2026-12",
+  "value": 35,
+  "grade": 2
+ },
+ {
+  "id": "ideal-sick",
+  "text": "Ideal: больничный дольше 30 дней и документы на возврат, 30 евро.",
+  "quote": "Obračun bolovanja preko 30 dana i priprema dokumentacije za refundaciju, po obračunu 30 EUR",
+  "url": "https://ideal-racunovodstvo.rs/cenovnik/",
+  "publisher": "Ideal računovodstvo",
+  "published": "2026-12",
+  "value": 30,
+  "grade": 2
+ },
+ {
+  "id": "ideal-redo",
+  "text": "Ideal: повторный расчёт с исправлением декларации, 15 евро за работника.",
+  "quote": "Ponovljeni obračun zarade i izmena poreske prijave za obračun zarada, po zaposlenom 15 EUR",
+  "url": "https://ideal-racunovodstvo.rs/cenovnik/",
+  "publisher": "Ideal računovodstvo",
+  "published": "2026-12",
+  "value": 15,
+  "grade": 2
+ },
+ {
+  "id": "ideal-croso",
+  "text": "Ideal: регистрация и снятие работника в регистре страхования, 15 евро.",
+  "quote": "Prijava, odjava i promena podataka zaposlenih na CROSO 15 EUR",
+  "url": "https://ideal-racunovodstvo.rs/cenovnik/",
+  "publisher": "Ideal računovodstvo",
+  "published": "2026-12",
+  "value": 15,
+  "grade": 2
+ },
+ {
+  "id": "contract-price",
+  "text": "Составление трудового договора: 25 евро.",
+  "quote": "Izrada ugovora o radu ili sličnih ugovora 25 €",
+  "url": "https://www.knjigovodstveneusluge.rs/cenovnik-knjigovodstvenih-usluga",
+  "publisher": "knjigovodstveneusluge.rs",
+  "published": "2024-01",
+  "value": 25,
+  "grade": 2
+ },
+ {
+  "id": "aconto-200",
+  "text": "Расчёт для иностранных фирм в Сербии: пакеты от 200 евро в месяц.",
+  "quote": "Our packages start from €200 per month",
+  "url": "https://aconto.rs/en/payroll-services-serbia/",
+  "publisher": "Aconto",
+  "published": "2026-01",
+  "value": 200,
+  "grade": 2
+ },
+ {
+  "id": "relocation-15",
+  "text": "Расчёт для клиентов сервиса переезда: добавка 15 евро за работника в месяц.",
+  "quote": "payroll add-on €15/employee/month",
+  "url": "https://www.relocationserbia.com/services/corporate",
+  "publisher": "Relocation Serbia",
+  "published": "2026-12",
+  "value": 15,
+  "grade": 2
+ },
+ {
+  "id": "cipp-640",
+  "text": "Британские бюро расчёта, 2025: на одного расчётчика в среднем 70 клиентов и 640 расчётных листов в месяц.",
+  "quote": "The median number of clients and payrolls per payroll employee is 70 and they produce 640 payslips per month.",
+  "url": "https://online.flippingbook.com/view/646724650/",
+  "publisher": "CIPP",
+  "published": "2025-01",
+  "value": 640,
+  "grade": 3
+ },
+ {
+  "id": "cipp-3days",
+  "text": "Там же: у бюро от закрытия данных до выплаты в среднем 3 дня.",
+  "quote": "outsourced teams give an average of 3 days",
+  "url": "https://online.flippingbook.com/view/646724650/",
+  "publisher": "CIPP",
+  "published": "2025-01",
+  "value": 3,
+  "grade": 3
+ },
+ {
+  "id": "payday-law",
+  "text": "Закон о труде, статья 110: зарплату платят не реже раза в месяц и не позже конца следующего месяца. Одного дня выплаты для всех нет.",
+  "quote": "najmanje jedanput mesečno, a najkasnije do kraja tekućeg meseca za prethodni mesec",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_radu.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "ppppd-before",
+  "text": "Налоговую декларацию по доходу подают перед каждой выплатой.",
+  "quote": "Pojedinačna poreska prijava podnosi se pre svake isplate prihoda",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_poreskom_postupku_i_poreskoj_administraciji.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "paychex-retention",
+  "text": "Paychex, крупный поставщик расчёта зарплаты малым фирмам США: за год остаётся 82–83% клиентов, считая закрывшиеся фирмы.",
+  "quote": "our client retention of Paychex clients was in the range of 82% to 83% of our beginning client base",
+  "url": "https://investor.paychex.com/sec-filings/annual-reports/content/0001193125-25-191882/0001193125-25-191882.pdf",
+  "publisher": "Paychex",
+  "published": "2025-08",
+  "value": 0.82,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "course-3m",
+  "text": "Онлайн-курс расчёта зарплаты: 512 евро.",
+  "quote": "Cena znanja koje se odmah koristi 512€",
+  "url": "https://www.obukeikursevi.com/kurs-za-obracun-zarada/",
+  "publisher": "obukeikursevi.com",
+  "published": "2026-12",
+  "value": 512,
+  "grade": 2
+ },
+ {
+  "id": "course-length",
+  "text": "Тот же курс длится 3 месяца.",
+  "quote": "Trajanje 3 meseca",
+  "url": "https://www.obukeikursevi.com/kurs-za-obracun-zarada/",
+  "publisher": "obukeikursevi.com",
+  "published": "2026-12",
+  "value": 3,
+  "grade": 2
+ },
+ {
+  "id": "course-hr",
+  "text": "Другой курс: 75 000 динаров, четыре занятия.",
+  "quote": "Investicija u program je 75.000din.",
+  "url": "https://hrcentar.rs/obracun-zarada/",
+  "publisher": "HR Centar",
+  "published": "2026-12",
+  "value": 75000,
+  "grade": 2
+ },
+ {
+  "id": "lex-price",
+  "text": "Правовая база Paragraf Lex: 69 000 динаров в год.",
+  "quote": "Pravna baza Paragraf Lex - online | 69.000 RSD",
+  "url": "https://www.paragraf.rs/strane/pravna_baza_paragraf.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 69000,
+  "grade": 2
+ },
+ {
+  "id": "softek-agency",
+  "text": "Программа расчёта для агентства до 10 клиентов (микрофирм): 25 евро в месяц за расчёт.",
+  "quote": "Agencije do 10 klijenata (mikro pred. i preduzet. radnje) 40€ 25€ 50€",
+  "url": "https://www.softek.rs/cenovnik-programa-i-usluga/",
+  "publisher": "Softek",
+  "published": "2026-12",
+  "value": 25,
+  "grade": 2
+ },
+ {
+  "id": "softek-small",
+  "text": "Та же программа для малой фирмы, которая считает сама: 80 евро в месяц за расчёт.",
+  "quote": "Privredna društva-mala pravna lica 150€ 80€ 200€",
+  "url": "https://www.softek.rs/cenovnik-programa-i-usluga/",
+  "publisher": "Softek",
+  "published": "2026-12",
+  "value": 80,
+  "grade": 2
+ },
+ {
+  "id": "law-art16",
+  "text": "Действующий закон о бухгалтерии, статья 16: только зарегистрированным поставщикам можно поручить ведение книг и финансовую отчётность. Расчёт зарплаты там не назван.",
+  "quote": "Vođenje poslovnih knjiga i sastavljanje finansijskih izveštaja",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-racunovodstvu-2020.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "draft-art16",
+  "text": "Проект нового закона, апрель 2026, статья 16: то же самое, поручить регистру обязаны книги и отчётность.",
+  "quote": "Vođenje poslovnih knjiga i sastavljanje finansijskih izveštaja pravno lice, odnosno preduzetnik može poveriti ugovorom u pisanom obliku u skladu sa zakonom",
+  "url": "https://www.paragraf.rs/dnevne-vesti/270426/270426-vest11.html",
+  "publisher": "Paragraf",
+  "published": "2026-04"
+ },
+ {
+  "id": "mfin-opinion",
+  "text": "Мнение министерства финансов 011-00-00767/2022-16: фирма вне регистра может считать зарплату, но не вести книги.",
+  "quote": "može obavljati poslove obračuna zarada zaposlenih i ostalih obračuna isplata prihoda fizičkih lica, ali ne može da vodi poslovne knjige",
+  "url": "https://www.uriks.rs/zakon-o-racunovodstvu-ministarstvo-finansija-objavilo-misljenje-po-kojem-pravno-lice-odnosno-preduzetnik-koji-nije-upisan-u-registar-pruzalaca-racunovodstvenih-usluga-moze-pruziti-uslugu-obracuna-z/",
+  "publisher": "Уникальные расчёты (uriks.rs)",
+  "published": "2022-09"
+ },
+ {
+  "id": "mfin-consult",
+  "text": "Проект закона был на общественном обсуждении с 24 апреля по 15 мая 2026 года. О принятии не нашли.",
+  "quote": "спроводи се у периоду од 24. априла до 15. маја 2026. године",
+  "url": "https://www.mfin.gov.rs/propisi/nacrt-zakona-o-raunovodstvu",
+  "publisher": "Министерство финансов Сербии",
+  "published": "2026-04"
+ },
+ {
+  "id": "draft-insurance",
+  "text": "Тот же проект, статья 20: поставщики бухгалтерских услуг из регистра должны страховать ответственность.",
+  "quote": "dužan je da zaključi ugovor o osiguranju od odgovornosti za štete prouzrokovane pravnim licima",
+  "url": "https://www.paragraf.rs/dnevne-vesti/270426/270426-vest11.html",
+  "publisher": "Paragraf",
+  "published": "2026-04"
+ },
+ {
+  "id": "uniqa",
+  "text": "UNIQA в Сербии страхует профессиональную ответственность поставщика бухгалтерских услуг. Цены нет.",
+  "quote": "osigurava se Rizik profesionalne odgovornosti osiguranika – davaoca računovodstvene usluge.",
+  "url": "https://www.uniqa.rs/pub/media/wysiwyg/documents/ser/5_PUI_-_Odgovornost_-_Osiguranje_od_odgovornosti_davaoca_racunovodstvenih.pdf",
+  "publisher": "UNIQA Serbia",
+  "published": "2026-12"
+ },
+ {
+  "id": "ppppd-agent",
+  "text": "Декларацию может подать уполномоченный плательщиком.",
+  "quote": "poreski punomoćnik ili drugo lice koje je poreski obveznik, odnosno poreski platac ovlastio za podnošenje poreske prijave",
+  "url": "https://www.paragraf.rs/propisi/pravilnik_o_poreskoj_prijavi_za_porez_po_odbitku.html",
+  "publisher": "Paragraf",
+  "published": "2021-12"
+ },
+ {
+  "id": "tax-joint",
+  "text": "За налог, удержанный с дохода, солидарно отвечает тот, кто платит доход, то есть работодатель.",
+  "quote": "Za porez po odbitku jemči solidarno isplatilac prihoda",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_porezu_na_dohodak_gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-08"
+ },
+ {
+  "id": "tax-fine",
+  "text": "Штраф юрлицу за налоговые нарушения, в том числе неверные данные в декларации: 100 000–2 000 000 динаров.",
+  "quote": "Novčanom kaznom od 100.000 do 2.000.000 dinara kazniće se za prekršaj pravno lice ako:",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_poreskom_postupku_i_poreskoj_administraciji.html",
+  "publisher": "Paragraf",
+  "published": "2026-08",
+  "value": 2000000,
+  "grade": 2
+ },
+ {
+  "id": "labor-fine",
+  "text": "Штраф работодателю по закону о труде: 800 000–2 000 000 динаров.",
+  "quote": "Novčanom kaznom od 800.000 do 2.000.000 dinara kazniće se za prekršaj poslodavac sa svojstvom pravnog lica",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_radu.html",
+  "publisher": "Paragraf",
+  "published": "2025-12",
+  "value": 800000,
+  "grade": 2
+ },
+ {
+  "id": "data-contract",
+  "text": "Закон о личных данных: работа обработчика оформляется письменным договором.",
+  "quote": "Obrada od strane obrađivača mora biti uređena ugovorom ili drugim pravno obavezujućim aktom",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_zastiti_podataka_o_licnosti.html",
+  "publisher": "Paragraf",
+  "published": "2018-11"
+ },
+ {
+  "id": "data-fine",
+  "text": "Штраф обработчику-юрлицу за нарушения с личными данными: 50 000–2 000 000 динаров.",
+  "quote": "Novčanom kaznom od 50.000 do 2.000.000 dinara kazniće se za prekršaj rukovalac, odnosno obrađivač",
+  "url": "https://www.paragraf.rs/propisi/zakon_o_zastiti_podataka_o_licnosti.html",
+  "publisher": "Paragraf",
+  "published": "2018-11",
+  "value": 2000000,
+  "grade": 2
+ },
+ {
+  "id": "ebol-only",
+  "text": "С 2026 года сведения о больничных приходят только электронно, работодатель следит за системой и переносит данные.",
+  "quote": "Informacije o bolovanju će stizati isključivo elektronski, pa je potrebno redovno pratiti sistem i unositi podatke iz elektronskih doznaka",
+  "url": "https://www.paragraf.rs/dnevne-vesti/191225/191225-vest7.html",
+  "publisher": "Paragraf",
+  "published": "2025-12"
+ },
+ {
+  "id": "ebol-uneven",
+  "text": "Работодатели знают о системе неодинаково и сомневаются в порядке действий.",
+  "quote": "prisutan je neujednačen nivo informisanosti poslodavaca za njegovo korišćenje, kao i nedoumice u vezi sa pojedinim procedurama",
+  "url": "https://biznis.rs/vesti/srbija/od-1-aprila-obavezni-elektronski-zahtevi-za-obracun-i-refundaciju-bolovanja/",
+  "publisher": "Biznis.rs",
+  "published": "2026-03"
+ },
+ {
+  "id": "misystems-xml",
+  "text": "Продавец программы: больничные из eBolovanje загружаются файлом XML прямо в расчёт.",
+  "quote": "omogućava uvoz XML fajla sa podacima o zaposlenima na bolovanju sa Portala eBolovanja",
+  "url": "https://misystemsgroup.com/ebolovanje-poslodavac/",
+  "publisher": "MI Systems",
+  "published": "2026-09"
+ },
+ {
+  "id": "agency-people",
+  "text": "Бухгалтерские бюро уже с трудом находят людей на эту работу.",
+  "quote": "koje opslužuju desetine malih klijenata i već sada teško pronalaze ljude spremne da rade ovaj posao",
+  "url": "https://biznis.rs/preduzetnik/porezi/zakon-ponovo-menja-obaveze-racunovodstva-bez-agencija-mali-privrednici-ne-mogu-da-funkcionisu/",
+  "publisher": "Biznis.rs",
+  "published": "2026-05"
+ },
+ {
+  "id": "minwage",
+  "text": "Наименьшая оплата с января 2027 года: 405 динаров нетто за час.",
+  "quote": "godine iznosi 405 dinara neto, po radnom času",
+  "url": "https://biznis.rs/vesti/srbija/minimalna-cena-rada-od-januara-2027-godine-405-dinara-po-satu/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 405,
+  "grade": 2
+ },
+ {
+  "id": "inspect",
+  "text": "Инспекция труда проверяет договоры, расчёт и выплату, расчётные листы и учёт рабочего времени.",
+  "quote": "Inspekcija proverava ugovore o radu, obračun i isplatu zarada, dostavljanje obračunskih listića, kao i evidencije o radnom vremenu",
+  "url": "https://www.paragraf.rs/dnevne-vesti/031126/031126-vest2.html",
+  "publisher": "Paragraf",
+  "published": "2026-11"
+ },
+ {
+  "id": "foreign-permits",
+  "text": "Выдано больше 60 000 разрешений на работу иностранцам.",
+  "quote": "izdato je više od 60.000 radnih dozvola",
+  "url": "https://biznis.kurir.rs/info-biz/10006617/kako-se-angazuju-strani-radnici-u-srbiji-i-na-kojim-poslovima",
+  "publisher": "Kurir Biznis",
+  "published": "2026-12",
+  "value": 60000,
+  "grade": 3
+ },
+ {
+  "id": "seasonal",
+  "text": "За шесть лет на портале сезонных работников записано больше 100 000 человек.",
+  "quote": "Za šest godina rada portala evidentirano je više od 100.000 sezonskih radnika",
+  "url": "https://www.stips.minpolj.gov.rs/index.php/en/node/28112",
+  "publisher": "STIPS",
+  "published": "2026-12",
+  "value": 100000,
+  "grade": 3
+ },
+ {
+  "id": "foreign-reps",
+  "text": "В Сербии 1 280 иностранных представительств и 920 филиалов.",
+  "quote": "1.280 stranih predstavništava i 920 stranih ogranaka",
+  "url": "https://srpske.rs/vesti/ekonomija/2026/11/15/genge-objavio-mapu-svih-125-054-aktivnih-firmi-po-opstinama-srbije",
+  "publisher": "srpske.rs",
+  "published": "2026-11",
+  "value": 1280,
+  "grade": 3
+ },
+ {
+  "id": "partner-limit",
+  "text": "Сеть партнёров по расчёту берёт не больше трёх партнёров на страну.",
+  "quote": "each country holds at most three referenced partners",
+  "url": "https://expatries-network.com/en/",
+  "publisher": "Expatries Network",
+  "published": "2026-12"
+ },
+ {
+  "id": "lano-serbia",
+  "text": "Lano набирает партнёров по расчёту в Сербии для своих клиентов.",
+  "quote": "Get access to our network of payroll partners and quickly set up payroll in Serbia",
+  "url": "https://www.lano.io/global-payroll-guide/serbia",
+  "publisher": "Lano",
+  "published": "2026-12"
+ }
+]
