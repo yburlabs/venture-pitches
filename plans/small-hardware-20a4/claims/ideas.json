@@ -22,6 +22,16 @@
   "scale": 0.01
  },
  {
+  "id": "newcomer-median",
+  "text": "Там же: обычный (медианный) отклик подаёт исполнитель с 23 хорошими и 4 плохими отзывами.",
+  "quote": "The median bid is submitted by a worker with 23 good reviews and 4 bad reviews.",
+  "url": "https://jingyi-cui.github.io/Cui_JMP.pdf",
+  "publisher": "Jingyi Cui",
+  "published": "2026-12",
+  "value": 23,
+  "grade": 6
+ },
+ {
   "id": "upwork-bid",
   "text": "Отклик на Upwork стоит в среднем 2,10 доллара (один исполнитель, три месяца).",
   "quote": "14 × $0.15 = $2.10",
