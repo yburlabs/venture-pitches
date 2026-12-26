@@ -226,8 +226,8 @@
  },
  {
   "id": "full-outsource",
-  "text": "Опрос SD Worx, 16 стран Европы, среди них Сербия, начало 2026: расчёт целиком отдают около 6% фирм.",
-  "quote": "Around 6% fully outsource payroll today",
+  "text": "Опрос SD Worx, 16 стран Европы, среди них Сербия, начало 2026: расчёт целиком отдают около 6% фирм, через три года это ждёт каждая десятая. Отдельной цифры по Сербии и по фирмам с 20–249 работниками нет.",
+  "quote": "Around 6% fully outsource payroll today, while one in ten expects to do so within three years",
   "url": "https://www.sdworx.com/en-en/about-sd-worx/press/2026-04-21-european-companies-increasingly-outsource-payroll",
   "publisher": "SD Worx",
   "published": "2026-04",
@@ -659,6 +659,49 @@
   "quote": "Get access to our network of payroll partners and quickly set up payroll in Serbia",
   "url": "https://www.lano.io/global-payroll-guide/serbia",
   "publisher": "Lano",
+  "published": "2026-12"
+ },
+ {
+  "id": "cranet-payroll",
+  "text": "Cranet, опрос 2014–2016 годов; целевые фирмы от 100 работников, из Сербии 160 ответов. Внешних исполнителей для расчёта берут редко. По диаграмме 16b, числа прочитаны с рисунка: в Сербии около 83% не отдают расчёт совсем, около 7% целиком, около 10% частично.",
+  "quote": "The use of external providers in payroll is not common in countries which participated in the survey (except Hungary and Finland).",
+  "url": "https://www.fdv.uni-lj.si/docs/default-source/cpocv-doc/cranet-international-report-2017.pdf?sfvrsn=4",
+  "publisher": "Cranet",
+  "published": "2017-01"
+ },
+ {
+  "id": "clutch-lead-deal",
+  "text": "Агентство лидогенерации о своих заявках из каталога услуг Clutch за 2023 год: договором кончаются 3%. Заявки уже отобранные, услуга и страна другие.",
+  "quote": "Our lead-to-deal rate from Clutch is 3%.",
+  "url": "https://belkins.io/blog/lead-generation-conversion",
+  "publisher": "Belkins",
+  "published": "2024-03",
+  "value": 0.03,
+  "grade": 5,
+  "scale": 0.01
+ },
+ {
+  "id": "lano-enterprise",
+  "text": "Lano берёт в партнёры по расчёту тех, кто способен обслуживать международные фирмы на 1 000–2 000 работников и у кого есть офис и команда в стране.",
+  "quote": "Being able to cater to big multinationals with a headcount of between 1,000 and 2,000 employees is the second key requirement",
+  "url": "https://www.lano.io/blog/how-we-pre-vet-payroll-providers-at-lano",
+  "publisher": "Lano",
+  "published": "2024-12"
+ },
+ {
+  "id": "eor-remote",
+  "text": "Сербская фирма посредника-работодателя Remote за 2025 год, по данным реестра у CompanyWall: 438 работников. Сколько из них наняты для клиентов и сколько клиентов, не сказано.",
+  "quote": "Kompanija zapošljava ukupno 438 radnika",
+  "url": "https://www.companywall.rs/firma/remote-technology-rs-doo-beograd/MMx76bu20",
+  "publisher": "CompanyWall",
+  "published": "2026-12"
+ },
+ {
+  "id": "eor-deel",
+  "text": "Сербская фирма посредника-работодателя Deel за 2025 год, там же: 235 работников.",
+  "quote": "Kompanija zapošljava ukupno 235 radnika",
+  "url": "https://www.companywall.rs/firma/deel-sb-doo/MMx5v9ZXD",
+  "publisher": "CompanyWall",
   "published": "2026-12"
  }
 ]
