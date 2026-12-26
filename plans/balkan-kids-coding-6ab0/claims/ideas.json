@@ -531,5 +531,173 @@
   "url": "https://propisi.net/kada-je-obavezno-sprovesti-procenu-uticaja-na-zastitu-podataka-o-licnosti/",
   "publisher": "Propisi.net",
   "published": "2020-01"
+ },
+ {
+  "id": "fb-adults-rs",
+  "text": "Facebook в Сербии в конце 2026 года пользовались 57,4% взрослых (по рекламному кабинету Meta).",
+  "quote": "57.4 percent of adults aged 18 and above in Serbia used Facebook at the end of 2026",
+  "url": "https://datareportal.com/reports/digital-2027-serbia",
+  "publisher": "DataReportal",
+  "published": "2026-11",
+  "value": 0.574,
+  "grade": 3,
+  "scale": 0.01
+ },
+ {
+  "id": "meta-parents-rs",
+  "text": "Сегмент «родители» в рекламе Meta по Сербии: 642 500 человек, дети любого возраста.",
+  "quote": "Parents (All) in Serbia Segment size: 642,500.",
+  "url": "https://affectgroup.com/blog/serbia-meta-ads-audience-by-age-and-gender-2026/",
+  "publisher": "Affect Group",
+  "published": "2026-04",
+  "value": 642500,
+  "grade": 5
+ },
+ {
+  "id": "lead-digitalk-pl",
+  "text": "Польская онлайн-школа для детей и подростков, программирование в Minecraft: 10 730 заявок по 18,34 злотых.",
+  "quote": "Łącznie: 196 814,72 zł wydatków i 10 730 zgłoszeń po 18,34 zł.",
+  "url": "https://digitalk.pl/case-studies/czterokrotnie-obnizylismy-sredni-koszt-leada-w-branzy-b2c/",
+  "publisher": "Digitalk",
+  "published": "2022-02",
+  "value": 18.34,
+  "grade": 5
+ },
+ {
+  "id": "rate-pln",
+  "text": "Курс на 23.12.2026: 1 злотый это 26,5191 динара.",
+  "quote": "PLN 985 Пољска 1 26,5191",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 26.5191,
+  "grade": 1
+ },
+ {
+  "id": "price-kliker",
+  "text": "Кружок программирования в Белграде: 6400 динаров в месяц, за полугодие 5 платежей.",
+  "quote": "Cena programa u Beogradu iznosi 6.400 dinara mesečno, odnosno 4.800 dinara za program za predškolce i takvih rata ima 5 ukupno.",
+  "url": "https://klikercentar.rs/pitanja-i-odgovori/",
+  "publisher": "Kliker Centar",
+  "published": "2026-12",
+  "value": 6400,
+  "grade": 2
+ },
+ {
+  "id": "kliker-cycles",
+  "text": "Та же школа: в учебном году два полугодовых цикла, лето отдельными курсами.",
+  "quote": "U toku školske godine, organizujemo dva polugodišnja ciklusa, koji se poklapaju i sa polugodištima u državnim školama.",
+  "url": "https://klikercentar.rs/pitanja-i-odgovori/",
+  "publisher": "Kliker Centar",
+  "published": "2026-12"
+ },
+ {
+  "id": "price-akademija",
+  "text": "Akademija Oxford, группа очно или онлайн: 12 занятий по 90 минут за 6 недель, 13 000 динаров.",
+  "quote": "GRUPNA 4+ polaznika uživo ili online 22 časa • 6 nedelja 2 puta nedeljno po 90min cena 13.000 RSD",
+  "url": "https://www.akademijaoxford.com/skola-programiranja-za-decu-kurs-i-obuka-scratch-za-decu-napredni-nivo.php",
+  "publisher": "Akademija Oxford",
+  "published": "2026-12",
+  "value": 13000,
+  "grade": 2
+ },
+ {
+  "id": "stay-exru",
+  "text": "Школы программирования для детей в России: в среднем ученик занимается 8 месяцев.",
+  "quote": "Средний ученик занимается 8 месяцев при абонементе 5,200 ₽.",
+  "url": "https://ex.ru/f/shkoly-programmirovaniya",
+  "publisher": "ex.ru",
+  "published": "2026-02",
+  "value": 8,
+  "grade": 5
+ },
+ {
+  "id": "ltv-kodiki",
+  "text": "Та же школа, что в kodiki-conv: «6 LTV клиента», единица не названа.",
+  "quote": "7-10% конверсия из заявок в клиента 6 LTV клиента",
+  "url": "https://vc.ru/id1098678/371032-keis-3244-lida-dlya-onlain-shkoly-detskogo-programmirovaniya",
+  "publisher": "vc.ru, кейс Насти Сойту",
+  "published": "2022-02",
+  "value": 6,
+  "grade": 5
+ },
+ {
+  "id": "stay-robbo",
+  "text": "Продавец франшизы ROBBO пишет, что дети учатся в среднем 18 месяцев и дольше.",
+  "quote": "ROBBO Club students remain enrolled for an average of 18 months or longer.",
+  "url": "https://franchise.robbo.world/",
+  "publisher": "ROBBO",
+  "published": "2026-12",
+  "value": 18,
+  "grade": 6
+ },
+ {
+  "id": "card-fee",
+  "text": "Комиссия банков в Сербии за оплату картой на сайте: около 2–3%.",
+  "quote": "za kartice okvirno 2-3%",
+  "url": "https://natasahartweger.rs/blog/online-naplata-karticama-srbija",
+  "publisher": "Nataša Hartweger",
+  "published": "2026-08",
+  "value": 0.03,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "video-price",
+  "text": "Google Workspace Starter для видеосвязи: 7 долларов за пользователя в месяц без налога, при договоре на год.",
+  "quote": "$7.00 • Price is per user/month and does not include tax",
+  "url": "https://workspace.google.com/pricing",
+  "publisher": "Google",
+  "published": "2026-12",
+  "value": 7,
+  "grade": 2
+ },
+ {
+  "id": "meet-limit",
+  "text": "Без подписки встреча Google Meet втроём и больше длится до 60 минут, а урок 90.",
+  "quote": "Meetings with 3 or more participants for up to 60 minutes",
+  "url": "https://support.google.com/meet/answer/7317473",
+  "publisher": "Google",
+  "published": "2026-12",
+  "value": 60,
+  "grade": 2
+ },
+ {
+  "id": "phone-mts",
+  "text": "Мобильный тариф МТС Сербия без договора: 1699 динаров в месяц.",
+  "quote": "Bez ugovorne obaveze i eRačuna: 1.699 RSD/mes.",
+  "url": "http://mts.vk-rs.rs/mobilna.html",
+  "publisher": "Продавец тарифов МТС",
+  "published": "2026-12",
+  "value": 1699,
+  "grade": 3
+ },
+ {
+  "id": "apr-fee",
+  "text": "Регистрация предпринимателя в Сербии с 2026 года: 2500 динаров.",
+  "quote": "Registracija preduzetnika: 2.500 din",
+  "url": "https://rkp.rs/od-1-januara-2026-godine-primenjuju-se-novi-iznosi-naknada-apr-a/",
+  "publisher": "РКП",
+  "published": "2026-01",
+  "value": 2500,
+  "grade": 2
+ },
+ {
+  "id": "launch-algorithmics",
+  "text": "Франшиза Алгоритмики обещает первого ученика через 7–8 недель после договора.",
+  "quote": "It takes about 7–8 weeks — under two months — from signing to your first student enrollment.",
+  "url": "https://algorithmicschool.com/franchise-faq",
+  "publisher": "Algorithmics",
+  "published": "2026-12"
+ },
+ {
+  "id": "prep-norm-old",
+  "text": "Старая школьная норма Сербии: учителю 10 часов в неделю на подготовку.",
+  "quote": "Za pripremanje i planiranje obavezne nastave i neposrednog rada u izbornoj nastavi utvrđuje se za nastavnika predmetne nastave 10 časova",
+  "url": "http://demo.paragraf.rs/demo/combined/Old/t/t2003_10/t10_0127.htm",
+  "publisher": "Paragraf",
+  "published": "2000-02",
+  "value": 10,
+  "grade": 4
  }
 ]
