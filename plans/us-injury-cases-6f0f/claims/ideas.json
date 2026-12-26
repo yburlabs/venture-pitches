@@ -1,0 +1,651 @@
+[
+ {
+  "id": "firms-ibis",
+  "text": "Фирм по делам о травмах в США 48 397, оценка IBISWorld за 2024 год. Это пересказ: страницу самого IBISWorld проверка не открывает.",
+  "quote": "$57.3 billion in revenue in 2024, with 48,397 businesses (IBISWorld industry report, 2024 estimate",
+  "url": "https://www.onthemap.com/blog/personal-injury-stats/",
+  "publisher": "OnTheMap Marketing",
+  "published": "2026-11",
+  "value": 48397,
+  "grade": 4,
+  "critical": true,
+  "confirmed_by": "firms-web"
+ },
+ {
+  "id": "firms-web",
+  "text": "Второй счёт, по сайтам компаний: 93 941 фирма. Это вдвое больше: сюда попадают филиалы и фирмы, у которых травмы не главное.",
+  "quote": "There are 93,941 Personal Injury Lawyer companies in the United States as of December 2026",
+  "url": "https://www.discolike.com/company-stats/legal/united-states/personal-injury-lawyer",
+  "publisher": "DiscoLike",
+  "published": "2026-12",
+  "value": 93941,
+  "grade": 4
+ },
+ {
+  "id": "firms-phone",
+  "text": "Список для продаж: больше 32 000 фирм по травмам, телефон есть у 99,4%. Весь список стоит 409 долларов.",
+  "quote": "SphereScout lists 32,000+ personal injury lawyers in the USA (December 2026 snapshot)",
+  "url": "https://www.spherescout.io/en-us/email-list/legal/personal-injury-lawyer/",
+  "publisher": "SphereScout",
+  "published": "2026-12",
+  "value": 32000,
+  "grade": 3
+ },
+ {
+  "id": "firms-phone-price",
+  "text": "Цена этого списка: 409 долларов один раз.",
+  "quote": "Buy full list — $409",
+  "url": "https://www.spherescout.io/en-us/email-list/legal/personal-injury-lawyer/",
+  "publisher": "SphereScout",
+  "published": "2026-12",
+  "value": 409,
+  "grade": 2
+ },
+ {
+  "id": "package-neuralit",
+  "text": "Поставщик готовой работы: письмо с требованием и оценкой будущих расходов на лечение от 150 долларов за первые 100 страниц. Без оценки расходов от 80.",
+  "quote": "Demand Letters + Medical Cost Projection Starts at $150 for the first 100 pages",
+  "url": "https://www.neuralit.com/pricing",
+  "publisher": "Neural IT",
+  "published": "2026-12",
+  "value": 150,
+  "grade": 2
+ },
+ {
+  "id": "package-neuralit-plain",
+  "text": "Тот же поставщик: только письмо с требованием по делу на 100 страниц от 80 долларов, без оценки будущих расходов на лечение.",
+  "quote": "Demand Letters for a 100-page assignment starts at $80",
+  "url": "https://www.neuralit.com/pricing",
+  "publisher": "Neural IT",
+  "published": "2026-12",
+  "value": 80,
+  "grade": 2
+ },
+ {
+  "id": "records-page-price",
+  "text": "Там же: разбор записей с хронологией от 0,10 доллара за страницу.",
+  "quote": "Medical Record Review starts at $0.10 per page",
+  "url": "https://www.neuralit.com/pricing",
+  "publisher": "Neural IT",
+  "published": "2026-12",
+  "value": 0.1,
+  "grade": 2
+ },
+ {
+  "id": "insurance-world",
+  "text": "Сербский посредник: работы за пределами Сербии в полис входят, только если договориться об этом отдельно.",
+  "quote": "ili za radove sprovedene bilo gde u svetu (to se mora zasebno ugovoriti)",
+  "url": "https://vib.rs/osiguranje-od-profesionalne-odgovornosti-vodic/",
+  "publisher": "VIB",
+  "published": "2026-12"
+ },
+ {
+  "id": "package-apex",
+  "text": "Готовый пакет за сутки: 250 долларов, проверяет специалист по праву, первый пакет бесплатно.",
+  "quote": "$250 per demand package, all-inclusive",
+  "url": "https://apexdemands.com/pricing",
+  "publisher": "ApexDemands",
+  "published": "2026-12",
+  "value": 250,
+  "grade": 2
+ },
+ {
+  "id": "package-utah",
+  "text": "Готовый пакет с хронологией и сверкой счетов: 200 долларов за пострадавшего, сложный 300.",
+  "quote": "Demand Package $200 / injured party",
+  "url": "https://utahclaimwrit.pages.dev/",
+  "publisher": "ClaimWrit Utah",
+  "published": "2026-12",
+  "value": 200,
+  "grade": 2
+ },
+ {
+  "id": "package-california",
+  "text": "Письмо с требованием и ведомостью расходов за 24–48 часов: 95 долларов.",
+  "quote": "One flat fee of $95 per demand letter",
+  "url": "https://californiaclaimwrit.com/",
+  "publisher": "ClaimWrit California",
+  "published": "2026-12",
+  "value": 95,
+  "grade": 2
+ },
+ {
+  "id": "package-software",
+  "text": "Программа, которая пишет требование: 150 долларов за дело, 125 при 20 и больше в месяц.",
+  "quote": "Below 20 demands a month it uses $150 per demand",
+  "url": "https://counselorai.io/roi-calculator/",
+  "publisher": "CounselorAI",
+  "published": "2026-12",
+  "value": 150,
+  "grade": 2
+ },
+ {
+  "id": "casenurse-price",
+  "text": "Case Nurse: 49 долларов за дело любого размера и 19 в месяц за счёт. В выгрузке есть хронология и черновик требования.",
+  "quote": "$49 per case · plus $19 a month",
+  "url": "https://casenurse.com/pricing",
+  "publisher": "Case Nurse",
+  "published": "2026-12",
+  "value": 49,
+  "grade": 2
+ },
+ {
+  "id": "casenurse-software",
+  "text": "Case Nurse отдаёт только программу: хронологию проверяют и решения принимают люди клиента.",
+  "quote": "Software only: your own clinicians review the timeline and make every call",
+  "url": "https://casenurse.com/pricing",
+  "publisher": "Case Nurse",
+  "published": "2026-12"
+ },
+ {
+  "id": "firm-example",
+  "text": "Пример фирмы: 50 дел, по 5 клиник в деле, 250 запросов записей в год. Это пример продавца, а не замер.",
+  "quote": "For a typical PI firm managing 50 active cases with an average of 5 providers each (250 total records requests annually)",
+  "url": "https://www.getcodeshealth.com/blogs/essential-steps-and-contacts-for-medical-records",
+  "publisher": "Codes Health",
+  "published": "2026-01",
+  "value": 50,
+  "grade": 6
+ },
+ {
+  "id": "firm-example-hours",
+  "text": "Там же: на эти запросы уходит 10–15 часов работы в неделю, около 2,6 часа на запрос.",
+  "quote": "10-15 hours weekly of staff time tracking requests, making follow-up calls",
+  "url": "https://www.getcodeshealth.com/blogs/essential-steps-and-contacts-for-medical-records",
+  "publisher": "Codes Health",
+  "published": "2026-01",
+  "value": 10,
+  "grade": 6
+ },
+ {
+  "id": "demand-hours",
+  "text": "Небольшая фирма по авариям: с программой требование готовят меньше 90 минут, раньше 4,5 часа. Пример продавца программы.",
+  "quote": "Demand prep dropped under 90 minutes per case",
+  "url": "https://www.inquery.ai/post/ai-demand-letter-case-studies-pi-firms/",
+  "publisher": "InQuery",
+  "published": "2026-04",
+  "value": 90,
+  "grade": 5
+ },
+ {
+  "id": "doctor-hour",
+  "text": "Врач или фармацевт у поставщика за рубежом: от 15 долларов в час.",
+  "quote": "Medical-Legal Services [Medical Doctors and Pharmacists] starts at $15 per hour",
+  "url": "https://www.neuralit.com/pricing",
+  "publisher": "Neural IT",
+  "published": "2026-12",
+  "value": 15,
+  "grade": 2
+ },
+ {
+  "id": "nurse-hour",
+  "text": "Медсестра-консультант в США: 125–200 долларов в час.",
+  "quote": "Independent legal nurse consultants typically charge $125 to $200 an hour for case review",
+  "url": "https://medcron.net/blog/medical-chronology-cost/",
+  "publisher": "Medcron",
+  "published": "2026-09",
+  "value": 125,
+  "grade": 4
+ },
+ {
+  "id": "medical-opinion",
+  "text": "Медик с дипломом нужен там, где хронология несёт медицинское мнение. Для простой хронологии хватает проверки в фирме. Слова продавца программы.",
+  "quote": "A chronology that has to carry a clinical opinion needs a service with credentialed reviewers",
+  "url": "https://www.superinsight.ai/medical-chronology-services.html",
+  "publisher": "Superinsight",
+  "published": "2026-10"
+ },
+ {
+  "id": "demand-week",
+  "text": "57% фирм готовят требование неделю и дольше. Опрос 207 юристов по травмам, заказал продавец программ.",
+  "quote": "Add up the last three rows and 57% of firms need a week or longer",
+  "url": "https://www.supio.com/blog/plaintiff-firm-demand-letter-time",
+  "publisher": "Supio",
+  "published": "2026-08",
+  "value": 0.57,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "ai-use",
+  "text": "82% юристов по травмам уже пользуются ИИ. Опрос продавца программ.",
+  "quote": "82% of personal injury lawyers use AI in some capacity",
+  "url": "https://www.casepeer.com/blog/ai-adoption-personal-injury-lawyer/",
+  "publisher": "CasePeer",
+  "published": "2026-10",
+  "value": 0.82,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "records-price",
+  "text": "Запрос записей у клиники: 30 долларов разово, до 21 при годовой оплате.",
+  "quote": "as low as $21 with annual billing",
+  "url": "https://www.inquery.ai/pricing",
+  "publisher": "InQuery",
+  "published": "2026-12",
+  "value": 21,
+  "grade": 2
+ },
+ {
+  "id": "records-price-volume",
+  "text": "Тот же поставщик в обзоре для юристов: от 20 долларов за запрос тем, кто заказывает постоянно.",
+  "quote": "Retrieval starts at just $20 per request for firms with recurring volume commitments",
+  "url": "https://attorneyatlawmagazine.com/legal-vendors/best-medical-record-retrieval-services-for-law-firms",
+  "publisher": "Attorney at Law Magazine",
+  "published": "2026-12",
+  "value": 20,
+  "grade": 4
+ },
+ {
+  "id": "chronology-price",
+  "text": "Хронология: 100 долларов за дело до 100 страниц, дальше 0,75 доллара за страницу.",
+  "quote": "0 - 100 Pages $100 (Flat) 101 - 500 Pages $0.75 /Page",
+  "url": "https://www.lezdotechmed.com/pricing",
+  "publisher": "LezDo TechMed",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "rush-price",
+  "text": "Срочная работа у служб хронологий дороже на 50–100%.",
+  "quote": "Rush delivery in 24 to 72 hours typically costs 50 to 100% more",
+  "url": "https://medcron.net/blog/medical-chronology-cost/",
+  "publisher": "Medcron",
+  "published": "2026-09",
+  "value": 0.5,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "assistant-price",
+  "text": "Удалённый помощник юриста: от 10 долларов в час.",
+  "quote": "Virtual Paralegal Services starts at $10",
+  "url": "https://www.neuralit.com/pricing",
+  "publisher": "Neural IT",
+  "published": "2026-12",
+  "value": 10,
+  "grade": 2
+ },
+ {
+  "id": "churn-services",
+  "text": "Поставщики профессиональных услуг теряют 27% клиентов в год. Это все услуги для бизнеса, а не работа для юристов.",
+  "quote": "The average churn rate for the professional services companies we surveyed was 27%",
+  "url": "https://customergauge.com/blog/average-churn-rate-by-industry",
+  "publisher": "CustomerGauge",
+  "published": "2026-06",
+  "value": 0.27,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "consent-virginia",
+  "text": "Вирджиния: перед передачей тайны клиента тому, кто не работает в фирме, адвокат заранее берёт согласие клиента.",
+  "quote": "the lawyer must secure the client’s consent in advance",
+  "url": "https://www.vacle.org/opinions/1850.htm",
+  "publisher": "Virginia State Bar, LEO 1850",
+  "published": "2021-01"
+ },
+ {
+  "id": "abroad-contract",
+  "text": "То же мнение: для работы за рубежом советуют письменный договор о тайне, защите данных, конфликтах интересов и запрете практики без лицензии.",
+  "quote": "overseas outsourcing, in particular, should include a written outsourcing agreement to protect the law firm and its clients",
+  "url": "https://www.vacle.org/opinions/1850.htm",
+  "publisher": "Virginia State Bar, LEO 1850",
+  "published": "2021-01"
+ },
+ {
+  "id": "draft-allowed",
+  "text": "Филадельфия: писать черновик требования может помощник без лицензии, если адвокат проверил работу.",
+  "quote": "the drafting of demand letters as long as the attorney supervising has reviewed the work product for accuracy and completeness",
+  "url": "https://philadelphiabar.org/?pg=EthicsOpinion90-5&appNum=2",
+  "publisher": "Philadelphia Bar Association, Opinion 90-5",
+  "published": "1990-04"
+ },
+ {
+  "id": "hipaa-definition",
+  "text": "HIPAA: договор о данных нужен тому, кто оказывает услуги клинике или страховщику («covered entity») и получает от них данные.",
+  "quote": "legal, actuarial, accounting, consulting, data aggregation",
+  "url": "https://www.law.cornell.edu/cfr/text/45/160.103",
+  "publisher": "Legal Information Institute, Cornell",
+  "published": "2026-12"
+ },
+ {
+  "id": "hipaa-plaintiff",
+  "text": "Фирма, которая получила записи по разрешению своего клиента, под это определение не подходит. Обзор издания для юристов, а не решение ведомства.",
+  "quote": "a plaintiff firm that gets records through its own client is usually neither",
+  "url": "https://readbeyondthebar.com/guides/hipaa-ai-medical-records-plaintiff-firms",
+  "publisher": "Beyond the Bar",
+  "published": "2026-11"
+ },
+ {
+  "id": "lawyer-abroad",
+  "text": "Адвокат может отдать подсобную работу чужой фирме, но отвечает сам, а на передачу тайны клиента нужно согласие клиента (ABA 08-451).",
+  "quote": "client consent should be obtained if those lawyers or nonlawyers will be receiving information protected by Rule 1.6",
+  "url": "https://www.technethics.com/aba-formal-opinion-08-451/",
+  "publisher": "Technethics",
+  "published": "2008-08",
+  "why_old": "Мнение 2008 года действует, на него ссылаются и сейчас. Сам текст ABA проверка не открывает, это его краткое изложение комитетом."
+ },
+ {
+  "id": "data-countries",
+  "text": "Правило США о передаче массовых личных данных называет шесть стран: Китай, Кубу, Иран, Северную Корею, Россию и Венесуэлу. Сербии среди них нет.",
+  "quote": "(1) China ; (2) Cuba ; (3) Iran ; (4) North Korea ; (5) Russia ; and (6) Venezuela",
+  "url": "https://www.law.cornell.edu/cfr/text/28/202.601",
+  "publisher": "Legal Information Institute, Cornell",
+  "published": "2026-12"
+ },
+ {
+  "id": "eo-price",
+  "text": "Страховка ответственности IT-консультанта в США: в середине 75 долларов в месяц, отдельная киберстраховка 128.",
+  "quote": "pay a median $75 a month ($899 a year) for technology errors and omissions (tech E&O), $128 a month for standalone cyber",
+  "url": "https://quotesweep.com/blog/it-consultant-insurance-cost",
+  "publisher": "QuoteSweep",
+  "published": "2026-07",
+  "value": 128,
+  "grade": 4
+ },
+ {
+  "id": "insurance-rs",
+  "text": "Сербский посредник: пример полиса профессиональной ответственности с покрытием только в Сербии и Европе, без США.",
+  "quote": "Teritorijalno pokriće: Srbija i Evropa",
+  "url": "https://vib.rs/osiguranje-od-profesionalne-odgovornosti-vodic/",
+  "publisher": "VIB",
+  "published": "2026-12"
+ },
+ {
+  "id": "calls-law",
+  "text": "IT-фирмы звонят адвокатским фирмам: 132 возможные сделки на 24 445 звонков, 0,54%. Встреч больше: одна на 167 звонков. Статья зовёт эти 132 встречами, но в таблице издателя sales-benchmarks.csv это возможные сделки, и число звонков оттуда же. Замер одного подрядчика из США.",
+  "quote": "Law Firms & Legal Services 167 132",
+  "value": 132,
+  "url": "https://www.abstraktmg.com/managed-it-services-who-to-call/",
+  "publisher": "Abstrakt",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "msp-proposal",
+  "text": "Норма консультанта IT-фирм: от первой встречи до предложения доходят 25–39%, меньше 25% это тревога.",
+  "quote": "First appointment to proposal Below 25% 25-39% 40-55%",
+  "value": 0.25,
+  "scale": 0.01,
+  "url": "https://foxcrowgroup.com/insights/msp-lead-generation-guide/",
+  "publisher": "Fox & Crow",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "msp-win",
+  "text": "IT-фирмы, которым клиентов ищут звонками: выиграно 20,5% предложений. 594 121 звонок одного подрядчика из США.",
+  "quote": "594,121 calls and 3,657 appointments set. 20.5% of proposals were won.",
+  "url": "https://www.abstraktmg.com/sales-benchmarks/",
+  "publisher": "Abstrakt Marketing Group",
+  "published": "2026-10",
+  "value": 0.205,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "offshore-share",
+  "text": "США, 2023 год: 25% бухгалтерских фирм отдают работу исполнителям за границей, около 30% отдают её внутри страны. Опрос AICPA, больше 1100 фирм любого размера. Бухгалтеры, а не адвокаты; работа с отчётностью, а не IT. Сколько фирм делают и то и другое, не сказано.",
+  "quote": "about 30% said they outsourced domestically and 25% said they outsourced to offshore workers",
+  "value": 25,
+  "url": "https://www.journalofaccountancy.com/issues/2024/nov/offshoring-for-cpa-firms-the-hows-and-whys.html",
+  "publisher": "Journal of Accountancy (AICPA)",
+  "published": "2024-11",
+  "grade": 5
+ },
+ {
+  "id": "call-price",
+  "text": "Звонок на номер в США: 0,014 доллара за минуту.",
+  "quote": "Make Calls United States & Canada $0.0140 / min",
+  "url": "https://www.twilio.com/en-us/voice/pricing/us",
+  "publisher": "Twilio",
+  "published": "2026-12",
+  "value": 0.014,
+  "grade": 2
+ },
+ {
+  "id": "call-speed",
+  "text": "Вручную набирают 15–25 номеров в час. Это слова продавцов программ: независимого замера нет, об этом говорит сама страница.",
+  "quote": "Manual click-to-call 15 to 25 Kixie, JustCall, CallingAgency",
+  "url": "https://justcall.io/blog/auto-dialer-benchmarks-2026.html",
+  "publisher": "JustCall",
+  "published": "2026-12",
+  "value": 15,
+  "grade": 4
+ },
+ {
+  "id": "call-law",
+  "text": "Правила телемаркетинга США звонков от фирмы к фирме почти не касаются; запрет обмана остаётся.",
+  "quote": "Telephone calls between a telemarketer and any business to induce the purchase of goods or services",
+  "url": "https://www.law.cornell.edu/cfr/text/16/310.6",
+  "publisher": "Cornell Law School, 16 CFR 310.6",
+  "published": "2026-12"
+ },
+ {
+  "id": "mail-reply",
+  "text": "Холодные письма фирмам: на 124 513 адресатов 296 ответов с интересом, 0,24%. Своя рассылка продавца писем.",
+  "quote": "Positive reply 296 0.24% 421",
+  "value": 296,
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "mail-booked",
+  "text": "Там же: 143 фирмы записались на звонок, одна на 871 адресата. Не все ответили на письмо: 98 из 143.",
+  "quote": "Company booked a call 143 0.11% 871",
+  "value": 143,
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "mail-paid",
+  "text": "Холодные письма фирмам: купили 4,9% записавшихся на звонок, 7 из 143.",
+  "quote": "4.9% of booked calls had become paying customers by October 6, 2026 (7 of 143), one customer per 17,788 contacts emailed",
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "value": 0.049,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "mail-law",
+  "text": "Письма от фирмы к фирме в США закон разрешает, пока адресат не отказался.",
+  "quote": "B2B cold email is opt-out under CAN-SPAM",
+  "url": "https://ken.so/cold-email-laws",
+  "publisher": "Ken",
+  "published": "2026-10"
+ },
+ {
+  "id": "list-price-law",
+  "text": "Список адвокатов: 90 062 записи по 62 414 фирмам за 295 долларов.",
+  "quote": "90,062 attorney and law-firm contacts for $295",
+  "value": 295,
+  "url": "https://sales.co/lawyers-email-list",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "sender-price",
+  "text": "Программа рассылки: 39 долларов в месяц, до 2000 адресатов и 6000 писем.",
+  "quote": "Base $39 /month Choose Base 2,000 contacts 6,000 Email sends",
+  "value": 39,
+  "url": "https://www.smartlead.ai/pricing",
+  "publisher": "Smartlead",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "mailbox-price",
+  "text": "Почтовый ящик для рассылки: 4,5 доллара в месяц.",
+  "quote": "$13/domain/year $4.5/mailbox/month",
+  "value": 4.5,
+  "url": "https://www.smartlead.ai/pricing",
+  "publisher": "Smartlead",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "domain-price",
+  "text": "Домен для рассылки: 13 долларов в год.",
+  "quote": "$13/domain/year $4.5/mailbox/month",
+  "value": 13,
+  "url": "https://www.smartlead.ai/pricing",
+  "publisher": "Smartlead",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "site-new",
+  "text": "У сайта с весом ссылок 0–10 из 100 медиана 9 переходов в месяц (165 663 сайта).",
+  "quote": "0-10 9 225 165,663",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "archive_url": "https://web.archive.org/web/20260811140852/https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 9,
+  "grade": 4
+ },
+ {
+  "id": "seo-visit",
+  "text": "На сайте бухгалтерской фирмы заявку оставляют 2,6–2,7% посетителей из поиска.",
+  "quote": "Organic search visitors from SEO convert at about 2.6% to 2.7%",
+  "url": "https://www.progeektech.com/post/realistic-website-conversion-rate-accounting-firm-2026",
+  "publisher": "ProGeekTech",
+  "published": "2026-08",
+  "value": 0.026,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "seo-close-services",
+  "text": "У фирм профессиональных услуг для бизнеса покупают 10,15% заявок из поиска (от заявки до оплаты, 2026 год).",
+  "quote": "B2B professional services 22.28% 10.15% 5.56% 1.59% 1.55%",
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.1015,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "msp-referral",
+  "text": "Рекомендации дают IT-фирмам 32% новых малых клиентов, опрос 1019 человек в США, Великобритании и Канаде. Доля это клиентов или ответов, не сказано.",
+  "quote": "Referrals are the leading source of new SMB customers (32%)",
+  "url": "https://finviz.com/news/174507/opentext-cybersecurity-finds-92-of-managed-service-providers-see-ai-driven-growth-but-readiness-gap-widens",
+  "publisher": "OpenText Cybersecurity",
+  "published": "2025-09",
+  "value": 0.32,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "back-two-years",
+  "text": "За два года 42% клиентов малых фирм получили один счёт, остальные больше. 24 месяца взяты отсюда.",
+  "quote": "About 42% of clients are billed exactly once in two years",
+  "url": "https://www.billbooks.com/blog/good-at-the-work-no-clients/",
+  "publisher": "Billbooks",
+  "published": "2026-12",
+  "value": 0.42,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "rs-contributions",
+  "text": "Взносы и налог предпринимателя с наименьшей личной зарплаты в 2027 году: 22 019 динаров в месяц. Источник зовёт всю сумму взносами, но в неё входят 1980 динаров налога.",
+  "quote": "Ukupan iznos doprinosa obračunatih na bruto zaradu iznosi 22.019,09 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 22019.09,
+  "grade": 2
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "rate-usd",
+  "text": "Курс на 23.12.2026: 1 доллар это 110,3209 динара.",
+  "quote": "USD 840 САД 1 110,3209",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 110.3209,
+  "grade": 1
+ },
+ {
+  "id": "paypal-rs",
+  "text": "PayPal по своей документации работает в Сербии: получать и выводить деньги можно.",
+  "quote": "Serbia Send, receive, and withdraw RS",
+  "url": "https://developer.paypal.com/docs/payouts/standard/reference/country-feature/",
+  "publisher": "PayPal",
+  "published": "2026-12"
+ },
+ {
+  "id": "paypal-law",
+  "text": "Нацбанк Сербии: по закону о валютных операциях резидент может получать платежи из-за границы через эмитента электронных денег за электронную куплю-продажу товаров и услуг. Что сюда входит и разработка по договору с оплатой раз в месяц, это наше чтение.",
+  "quote": "rezidenti mogu obavljati platni promet sa inostranstvom i preko izdavaoca elektronskog novca radi plaćanja i naplate po osnovu elektronske kupoprodaje robe i usluga",
+  "url": "https://www.nbs.rs/sr/scripts/showcontent/index.html?id=9879&konverzija=no",
+  "publisher": "Народный банк Сербии",
+  "published": "2016-07",
+  "why_old": "Разъяснение действующей статьи 32 закона, более нового ответа банка не нашли."
+ },
+ {
+  "id": "paypal-fee",
+  "text": "Комиссия PayPal за платёж от покупателя вне Европы: 5,39% (плюс фиксированная часть).",
+  "quote": "PayPal charges 5.39 percent to receive payments from buyers outside Europe",
+  "url": "https://alidropship.com/ai-dropshipping-in-serbia/",
+  "publisher": "AliDropship",
+  "published": "2026-09",
+  "value": 0.0539,
+  "scale": 0.01,
+  "grade": 4
+ }
+]
