@@ -1,0 +1,218 @@
+[
+ {
+  "id": "year-term",
+  "text": "Та же фирма берёт администратора баз не меньше чем на год: кто подписал, платит каждый месяц.",
+  "quote": "10 hours per month of free consulting included. 1 year SLA minimum.",
+  "value": 1,
+  "url": "https://sats.net/servicescostscontent.shtml",
+  "publisher": "SATS",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "us-source",
+  "text": "Налоговая США: доход нерезидента за услуги считается по месту, где их оказали. Работа идёт из Сербии, значит доход не из США.",
+  "quote": "Business income: Personal services Where services performed",
+  "url": "https://www.irs.gov/individuals/international-taxpayers/nonresident-aliens-source-of-income",
+  "publisher": "IRS",
+  "published": "2026-08"
+ },
+ {
+  "id": "paypal-tariff",
+  "text": "Тариф PayPal для продавца из Сербии: 5,39% и фиксированная часть, если покупатель не из ЕЭЗ и не из Великобритании.",
+  "quote": "EEA & UK 4.69% + fixed fee All other markets 5.39% + fixed fee",
+  "value": 0.0539,
+  "scale": 0.01,
+  "url": "https://www.paypalobjects.com/marketing/ua/pdf/row/row-en-merchant-fees-october-28-2026.pdf",
+  "publisher": "PayPal",
+  "published": "2026-10",
+  "grade": 2
+ },
+ {
+  "id": "paypal-fixed",
+  "text": "Там же: фиксированная часть за платёж в долларах 0,30 доллара.",
+  "quote": "US dollar 0.30 USD",
+  "value": 0.3,
+  "url": "https://www.paypalobjects.com/marketing/ua/pdf/row/row-en-merchant-fees-october-28-2026.pdf",
+  "publisher": "PayPal",
+  "published": "2026-10",
+  "grade": 2
+ },
+ {
+  "id": "paypal-exchange",
+  "text": "Там же: обмен валюты при выводе денег, наценка для Сербии 3%.",
+  "quote": "Montenegro, Serbia, Ukraine 3.0%",
+  "value": 0.03,
+  "scale": 0.01,
+  "url": "https://www.paypalobjects.com/marketing/ua/pdf/row/row-en-merchant-fees-october-28-2026.pdf",
+  "publisher": "PayPal",
+  "published": "2026-10",
+  "grade": 2
+ },
+ {
+  "id": "tax-base",
+  "text": "Закон Сербии: налог на доход предпринимателя берут с прибыли, а не с выручки.",
+  "quote": "Oporezivi prihod od samostalne delatnosti je oporeziva dobit",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "tax-loss",
+  "text": "Тот же закон: убытки прошлых лет показывают в налоговом балансе предпринимателя.",
+  "quote": "poreski tretman gubitaka iz ranijih godina iskazuju se u poreskom bilansu preduzetnika",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "churn-large",
+  "text": "Подписки на программы с чеком 500–1000 долларов в месяц: за месяц уходит 3,5% клиентов, медиана.",
+  "quote": "$500-$1,000 3.5% 3.1% 1.1%",
+  "value": 0.035,
+  "scale": 0.01,
+  "url": "https://chartmogul.com/benchmarks/",
+  "publisher": "ChartMogul",
+  "published": "2026-11",
+  "grade": 4
+ },
+ {
+  "id": "rs-dues",
+  "text": "Взносы и налог с наименьшей зарплаты предпринимателя в Сербии с января 2027 года: 22 019 динаров в месяц.",
+  "quote": "Ukupan iznos doprinosa obračunatih na bruto zaradu iznosi 22.019,09 dinara",
+  "value": 22019.09,
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "rs-start-later",
+  "text": "Реестр Сербии: дату начала деятельности можно сообщить позже, чем открыто дело.",
+  "quote": "postoji mogućnost biranja opcije da će se datum početka obavljanja delatnosti prijaviti naknadno",
+  "url": "https://www.apr.gov.rs/registri/preduzetnici/uputstva.2063.html",
+  "publisher": "Агентство реестров Сербии",
+  "published": "2026-12"
+ },
+ {
+  "id": "rs-vat-foreign",
+  "text": "За услуги из-за границы предприниматель в Сербии сам платит НДС 20%, даже если он не плательщик НДС.",
+  "quote": "podleže internom PDV-u od 20 % , jer se usluga koristi u Srbiji",
+  "value": 0.2,
+  "scale": 0.01,
+  "url": "https://roglic.rs/sve-o-preduzetniku-na-isplati-licne-zarade/",
+  "publisher": "Roglić.rs",
+  "published": "2025-11",
+  "grade": 3
+ },
+ {
+  "id": "rs-eco",
+  "text": "Экологический сбор для программиста-предпринимателя: 5000 динаров в год.",
+  "quote": "ima delatnost malog uticaja i plaća 5.000 dinara godišnje",
+  "value": 5000,
+  "url": "https://feruvi.rs/blog/eko-taksa",
+  "publisher": "Feruvi",
+  "published": "2026-11",
+  "grade": 3
+ },
+ {
+  "id": "rs-bank",
+  "text": "Счёт предпринимателя в банке: 250 динаров в месяц.",
+  "quote": "Mesečna naknada 250 RSD",
+  "value": 250,
+  "url": "https://www.yettelbank.rs/wp-content/uploads/2026/10/Tarifnik-za-pravna-lica-i-preduzetnike-1.10.2026.pdf",
+  "publisher": "Yettel Bank",
+  "published": "2026-10",
+  "grade": 2
+ },
+ {
+  "id": "rs-open-fee",
+  "text": "Регистрация предпринимателя в Сербии: 2500 динаров.",
+  "quote": "Naknada za registraciju osnivanja preduzetnika iznosi 2.500,00 dinara",
+  "value": 2500,
+  "url": "https://www.apr.gov.rs/registri/preduzetnici/uputstva/osnivanje.2058.html",
+  "publisher": "Агентство реестров Сербии",
+  "published": "2026-12",
+  "grade": 2
+ },
+ {
+  "id": "rs-contract",
+  "text": "Договор без оценённой суммы у адвоката в Сербии: по тарифу 32 500 динаров.",
+  "quote": "neprocenjivi ugovori po tarifi nose 650 poena (32.500 din)",
+  "value": 32500,
+  "url": "https://najboljiadvokati.rs/blog/advokatska-tarifa/",
+  "publisher": "Najbolji Advokati",
+  "published": "2026-12",
+  "grade": 3
+ },
+ {
+  "id": "box-limit",
+  "text": "Один ящик шлёт 25–30 холодных писем в день, больше портит доставку.",
+  "quote": "One mailbox handles 25-30 sends; ten mailboxes handle 250-300 sends per day",
+  "value": 30,
+  "url": "https://leadhaste.com/blog/cold-email-sending-limits-2026",
+  "publisher": "LeadHaste",
+  "published": "2026-08",
+  "grade": 4
+ },
+ {
+  "id": "box-warm",
+  "text": "Новый ящик греют не меньше 3–4 недель до первой рассылки.",
+  "quote": "Warm-up takes 3-4 weeks minimum before first campaign",
+  "value": 4,
+  "url": "https://leadhaste.com/blog/cold-email-sending-limits-2026",
+  "publisher": "LeadHaste",
+  "published": "2026-08",
+  "grade": 4
+ },
+ {
+  "id": "deal-days",
+  "text": "От холодного звонка до договора 52 дня, от холодного письма 64. Среднее по услугам для фирм.",
+  "quote": "Cold calling 12.47% 8.67% 1.08% 52 days",
+  "value": 52,
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "grade": 4
+ },
+ {
+  "id": "seo-month",
+  "text": "Фирмы, что продают фирмам: заявки из поиска растут ровно к десятому месяцу. Замер Demand Curve в пересказе.",
+  "quote": "with consistent month-over-month lead growth establishing by month 10",
+  "value": 10,
+  "url": "https://cited.so/blog/how-long-does-seo-take",
+  "publisher": "Cited",
+  "published": "2026-04",
+  "grade": 5
+ },
+ {
+  "id": "caller-ramp",
+  "text": "Продавец на звонках и письмах выходит на полный темп за 3 месяца: опрос 351 фирмы, в пересказе.",
+  "quote": "an average SDR ramp time of 3.0 months across its 351-company sample",
+  "value": 3,
+  "url": "https://levelupleads.io/blog/b2b-outbound-benchmarks/",
+  "publisher": "Level Up Leads",
+  "published": "2026-11",
+  "grade": 4
+ },
+ {
+  "id": "back-from",
+  "text": "Замер повторных счетов малых фирм начат в декабре 2024 года.",
+  "quote": "Billbooks invoice data, 8,282 invoices from 133 small businesses, December 2024 to December 2026",
+  "value": 2024,
+  "url": "https://www.billbooks.com/blog/good-at-the-work-no-clients/",
+  "publisher": "Billbooks",
+  "published": "2026-12",
+  "grade": 3
+ },
+ {
+  "id": "back-to",
+  "text": "Тот же замер кончается в декабре 2026 года: всего два года.",
+  "quote": "Billbooks invoice data, 8,282 invoices from 133 small businesses, December 2024 to December 2026",
+  "value": 2026,
+  "url": "https://www.billbooks.com/blog/good-at-the-work-no-clients/",
+  "publisher": "Billbooks",
+  "published": "2026-12",
+  "grade": 3
+ }
+]
