@@ -1,0 +1,305 @@
+[
+ {
+  "id": "software-publishers-bls",
+  "text": "Частных рабочих мест фирм (establishments) издателей программ, NAICS 5132, в США в 2025 году: 101 139. Это места, а не фирмы.",
+  "quote": "\"US000\",\"5\",\"5132\",\"16\",\"0\",\"2025\",\"A\",\"\",101139",
+  "url": "https://data.bls.gov/cew/data/api/2025/a/industry/5132.csv",
+  "publisher": "U.S. Bureau of Labor Statistics",
+  "published": "2025-12",
+  "value": 101139,
+  "grade": 2,
+  "critical": true,
+  "confirmed_by": "software-publishers-siccode"
+ },
+ {
+  "id": "software-publishers-siccode",
+  "text": "Компаний-издателей программ, NAICS 513210, в США: 28 823 по своей базе справочника. Считает фирмы, а не места, поэтому меньше.",
+  "quote": "28,823 U.S. companies",
+  "url": "https://siccode.com/naics-code/513210/software-publishers",
+  "publisher": "SICCODE.com",
+  "published": "2026-12",
+  "value": 28823,
+  "grade": 4
+ },
+ {
+  "id": "docx-editor-price",
+  "text": "Лицензия на платную часть редактора DOCX для встраивания: 500 долларов в месяц.",
+  "quote": "Pro $500 USD / month",
+  "url": "https://www.docx-editor.dev/pricing",
+  "publisher": "EigenPal",
+  "published": "2026-12",
+  "value": 500,
+  "grade": 2
+ },
+ {
+  "id": "superdoc-price",
+  "text": "Второй редактор DOCX для встраивания: 500 долларов в месяц за один продукт.",
+  "quote": "Business ($500/month or $6,000/year)",
+  "url": "https://www.superdoc.dev/",
+  "publisher": "SuperDoc",
+  "published": "2026-12",
+  "value": 500,
+  "grade": 2
+ },
+ {
+  "id": "revise-price",
+  "text": "Третий редактор DOCX: 6000 долларов в год за одну программу.",
+  "quote": "$6,000 a year per application, or $2,000 a quarter",
+  "url": "https://revise.io/blog/best-docx-editor-sdks",
+  "publisher": "Revise",
+  "published": "2026-12",
+  "value": 6000,
+  "grade": 2
+ },
+ {
+  "id": "syncfusion-price",
+  "text": "Крупный сосед: 1199 долларов в год за разработчика. Малым фирмам лицензия бесплатна.",
+  "quote": "$1,199 per developer a year",
+  "url": "https://revise.io/blog/best-docx-editor-sdks",
+  "publisher": "Revise",
+  "published": "2026-12",
+  "value": 1199,
+  "grade": 3
+ },
+ {
+  "id": "free-core",
+  "text": "Базовый редактор DOCX соседа бесплатен и для коммерческих программ.",
+  "quote": "Use the Apache 2.0 editor in commercial products at no charge.",
+  "url": "https://www.docx-editor.dev/pricing",
+  "publisher": "EigenPal",
+  "published": "2026-12"
+ },
+ {
+  "id": "oos-end",
+  "text": "Office Online Server, редактор Office для своих серверов, снят с поддержки 31.12.2026.",
+  "quote": "Office Online Server reaches end of support and retirement on December 31, 2026.",
+  "url": "https://learn.microsoft.com/en-us/officeonlineserver/office-online-server",
+  "publisher": "Microsoft",
+  "published": "2026-12"
+ },
+ {
+  "id": "polotno-first",
+  "text": "Первый клиент похожего модуля (редактор макетов Polotno) пришёл через девять месяцев и платил 186 долларов в месяц, второй ещё через шесть.",
+  "quote": "the first paying customer arrived nine months after the first commit, at $186 a month, and the second customer six months after that",
+  "url": "https://indiemakerlist.com/p/anton-lavrenov/",
+  "publisher": "Indie Maker List",
+  "published": "2026-11",
+  "value": 186,
+  "grade": 5
+ },
+ {
+  "id": "churn-250-500",
+  "text": "Отток клиентов у подписок со средним платежом 250–500 долларов: 4,0% в месяц.",
+  "quote": "$250-$500 4.0% 3.2% 1.8%",
+  "url": "https://chartmogul.com/benchmarks/",
+  "publisher": "ChartMogul",
+  "published": "2026-12",
+  "value": 0.04,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "churn-small",
+  "text": "Отток у фирм с годовой выручкой до 300 тысяч долларов: 6,5% в месяц.",
+  "quote": "Under $300k 6.5%",
+  "url": "https://chartmogul.com/benchmarks/",
+  "publisher": "ChartMogul",
+  "published": "2026-12",
+  "value": 0.065,
+  "scale": 0.01,
+  "grade": 4
+ },
+ {
+  "id": "dev-click",
+  "text": "Клик по рекламе инструментов для разработчиков: 7,50 доллара, нажимают 4,1% увидевших.",
+  "quote": "DevTools / Developer platforms $7.50 4.1% 4.8% $130 $650",
+  "url": "https://growthspree-astro-blog.vercel.app/blogs/saas-google-ads-benchmarks-2026-cpc-cpl-ctr-conversion-rate-by-vertical",
+  "publisher": "GrowthSpree",
+  "published": "2026-06",
+  "value": 7.5,
+  "grade": 4
+ },
+ {
+  "id": "dev-signup",
+  "text": "После клика по рекламе программного интерфейса начинают пробовать 3–5%.",
+  "quote": "the average click-to-signup (trial) rate ranges between 3–5%",
+  "url": "https://business.daily.dev/resources/developer-paid-media-benchmarks-2026-cpm-cpc-ctr-by-channel/",
+  "publisher": "daily.dev",
+  "published": "2026-05",
+  "value": 0.03,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "dev-trial-paid",
+  "text": "Из начавших пробовать платят 12–18%.",
+  "quote": "the trial-to-paid conversion rate averages 12–18%",
+  "url": "https://business.daily.dev/resources/developer-paid-media-benchmarks-2026-cpm-cpc-ctr-by-channel/",
+  "publisher": "daily.dev",
+  "published": "2026-05",
+  "value": 0.12,
+  "scale": 0.01,
+  "grade": 5
+ },
+ {
+  "id": "trial-paid",
+  "text": "Из 1000 посетителей сайта с пробным сроком платят 3,6.",
+  "quote": "Free trial products see 45 free signups and 3.6 paying customers.",
+  "url": "https://chartmogul.com/reports/saas-conversion-report/",
+  "publisher": "ChartMogul",
+  "published": "2026-01",
+  "value": 0.0036,
+  "scale": 0.001,
+  "grade": 4
+ },
+ {
+  "id": "freemium-paid",
+  "text": "Из 1000 посетителей сайта с бесплатным тарифом платят 5.",
+  "quote": "5 paying customers (5.5% free-to-paid conversion)",
+  "url": "https://chartmogul.com/reports/saas-conversion-report/",
+  "publisher": "ChartMogul",
+  "published": "2026-01",
+  "value": 0.005,
+  "scale": 0.001,
+  "grade": 4
+ },
+ {
+  "id": "sdk-searches",
+  "text": "По словам «chat sdk» 1400 поисков в месяц по всему миру, клик 4,96 доллара. Дата данных не указана, внизу страницы стоит 2022 год.",
+  "quote": "chat sdk 1400 4.96 36",
+  "url": "https://adtargeting.io/industry/sdk-keywords",
+  "publisher": "AdTargeting",
+  "published": "2022-12",
+  "value": 1400,
+  "grade": 5
+ },
+ {
+  "id": "sdk-searches-video",
+  "text": "По словам «video editor sdk» 1000 поисков в месяц, клик 3,20 доллара.",
+  "quote": "video editor sdk 1000 3.20 64",
+  "url": "https://adtargeting.io/industry/sdk-keywords",
+  "publisher": "AdTargeting",
+  "published": "2022-12",
+  "value": 1000,
+  "grade": 5
+ },
+ {
+  "id": "sdk-searches-video-call",
+  "text": "По словам «video sdk» 2200 поисков в месяц, клик 10,79 доллара.",
+  "quote": "video sdk 2200 10.79 31",
+  "url": "https://adtargeting.io/industry/sdk-keywords",
+  "publisher": "AdTargeting",
+  "published": "2022-12",
+  "value": 2200,
+  "grade": 5
+ },
+ {
+  "id": "seo-new-site",
+  "text": "Сайт, у которого в поиске 10–50 страниц, получает из Google 97 переходов в месяц (медиана).",
+  "quote": "10-50 97 1,161 87,037",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 97,
+  "grade": 4
+ },
+ {
+  "id": "polar-fee",
+  "text": "Платёжный сервис Polar берёт 5% и 50 центов с платежа.",
+  "quote": "Free | 5% + 50¢ | Standard support",
+  "url": "https://polar.sh/docs/merchant-of-record/fees.md",
+  "publisher": "Polar",
+  "published": "2026-12",
+  "value": 0.05,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "polar-serbia",
+  "text": "Polar выплачивает деньги продавцам из Сербии.",
+  "quote": "Romania, San Marino, Serbia, Slovakia, Slovenia, Spain",
+  "url": "https://polar.sh/docs/merchant-of-record/supported-countries.md",
+  "publisher": "Polar",
+  "published": "2026-12"
+ },
+ {
+  "id": "polar-seller",
+  "text": "Продавец для клиента это Polar, он сам платит налог с продаж и НДС.",
+  "quote": "Polar is liable for registering, collecting, filing and paying sales tax worldwide.",
+  "url": "https://polar.sh/docs/merchant-of-record/introduction.md",
+  "publisher": "Polar",
+  "published": "2026-12"
+ },
+ {
+  "id": "rs-contributions",
+  "text": "Взносы и налог предпринимателя с наименьшей личной зарплаты в 2027 году: 22 019 динаров в месяц.",
+  "quote": "Ukupan iznos doprinosa obračunatih na bruto zaradu iznosi 22.019,09 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 22019.09,
+  "grade": 2
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2,
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html"
+ },
+ {
+  "id": "hour-it",
+  "text": "Час работника раздела «Информация и связь» в Сербии в 2025 году: 28,2 евро со взносами.",
+  "quote": "\"updated\":\"2026-04-23T23:00:00+0200\",\"value\":{\"0\":28.2}",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lc_lci_lev?format=JSON&geo=RS&unit=EUR&lcstruct=D1_D4_MD5&nace_r2=J&time=2025",
+  "publisher": "Eurostat",
+  "published": "2026-04",
+  "value": 28.2,
+  "grade": 2
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "rate-usd",
+  "text": "Курс на 23.12.2026: 1 доллар это 110,3209 динара.",
+  "quote": "USD 840 САД 1 110,3209",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 110.3209,
+  "grade": 1
+ }
+]
