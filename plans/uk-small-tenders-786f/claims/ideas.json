@@ -1,0 +1,431 @@
+[
+ {
+  "id": "uk-bodies",
+  "text": "Государственных заказчиков на площадке Find a Tender больше 2 600: столько, по словам разработчика площадки, она уже обслуживает.",
+  "quote": "the service already supports over 2,600 contracting authorities, 38,000 suppliers and 57,000 users",
+  "url": "https://goaco.com/our-work/transforming-public-procurement-with-a-new-central-digital-platform-for-the-cabinet-office/",
+  "publisher": "Goaco",
+  "published": "2026-12",
+  "value": 2600,
+  "grade": 3,
+  "critical": true,
+  "confirmed_by": "uk-bodies-ifg"
+ },
+ {
+  "id": "uk-bodies-ifg",
+  "text": "Второй подсчёт заказчиков: 3 513 разных названий покупателей в данных о контрактах, 2018 год.",
+  "quote": "There were 3,513 unique purchaser names in our contracts data",
+  "url": "https://www.instituteforgovernment.org.uk/sites/default/files/publications/IfG_procurement_WEB_4.pdf",
+  "publisher": "Institute for Government",
+  "published": "2018-12",
+  "value": 3513,
+  "grade": 3
+ },
+ {
+  "id": "ft-data",
+  "text": "Открытый набор всех извещений Find a Tender с 2021 года: по нему сделаны свои подсчёты этого плана.",
+  "quote": "It now serves as the central digital platform for public procurement by integrating notice publishing",
+  "url": "https://data.open-contracting.org/en/publication/41",
+  "publisher": "Open Contracting Partnership",
+  "published": "2026-12"
+ },
+ {
+  "id": "price-record",
+  "text": "Запись о закупке: анализ рынка для General Medical Council, 33 000 фунтов с НДС, 27 500 без НДС. Поле amount это сумма без НДС.",
+  "quote": "\"amountGross\": 33000, \"amount\": 27500",
+  "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-0611d1",
+  "publisher": "Find a Tender",
+  "published": "2026-03",
+  "value": 27500,
+  "grade": 1
+ },
+ {
+  "id": "bids-060d55",
+  "text": "Запись о закупке: проект о данных для Sport Wales, пришло 42 заявки.",
+  "quote": "\"measure\": \"bids\", \"value\": 42",
+  "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-060d55",
+  "publisher": "Find a Tender",
+  "published": "2026-05",
+  "value": 42,
+  "grade": 1
+ },
+ {
+  "id": "bids-0789a8",
+  "text": "Запись о закупке: оценка стратегии для уполномоченного по будущим поколениям Уэльса, пришло 24 заявки.",
+  "quote": "\"measure\": \"bids\", \"value\": 24",
+  "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-0789a8",
+  "publisher": "Find a Tender",
+  "published": "2026-11",
+  "value": 24,
+  "grade": 1
+ },
+ {
+  "id": "bids-060286",
+  "text": "Запись о закупке: сайт и фирменный стиль для Climate and Culture Cymru, пришло 38 заявок.",
+  "quote": "\"measure\": \"bids\", \"value\": 38",
+  "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-060286",
+  "publisher": "Find a Tender",
+  "published": "2026-02",
+  "value": 38,
+  "grade": 1
+ },
+ {
+  "id": "bids-069eb1",
+  "text": "Запись о закупке: исследование нужд искусства для Arts Council of Wales, пришло 11 заявок.",
+  "quote": "\"measure\": \"bids\", \"value\": 11",
+  "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-069eb1",
+  "publisher": "Find a Tender",
+  "published": "2026-07",
+  "value": 11,
+  "grade": 1
+ },
+ {
+  "id": "bid-hours",
+  "text": "Памятка МВД Великобритании малым фирмам: на простую заявку до 50 тысяч фунтов уходит 4–5 полных рабочих дней.",
+  "quote": "Up to £50k Approximately 4–5 FTE days for a straightforward, low-risk bid",
+  "url": "https://www.gov.uk/government/publications/smevcse-public-procurement-bid-pack/smevcse-bid-pack",
+  "publisher": "Home Office",
+  "published": "2026-10",
+  "value": 5,
+  "grade": 4
+ },
+ {
+  "id": "bid-hours-2011",
+  "text": "Опрос 300 малых и средних фирм строительного рынка: 35 часов на заявку. Заказал продавец помощи с заявками, 2011 год.",
+  "quote": "Small to Medium Enterprises (SMEs) were spending 35hours on each tender submission",
+  "url": "https://www.theconstructionindex.co.uk/news/view/businesses-waste-28-days-a-year-on-tenders",
+  "publisher": "The Construction Index",
+  "published": "2011-06",
+  "value": 35,
+  "grade": 6
+ },
+ {
+  "id": "contract-days",
+  "text": "City of London, открытый конкурс ниже порога на две стратегии: заказчик ждёт до 45 дней работы.",
+  "quote": "the two strategies together would amount to up to 45 days of work across 2027",
+  "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-07cb66",
+  "publisher": "Find a Tender",
+  "published": "2026-12",
+  "value": 45,
+  "grade": 3
+ },
+ {
+  "id": "contract-days-money",
+  "text": "Тот же конкурс: на эти 45 дней даёт не больше 22 500 фунтов, то есть 500 фунтов за день.",
+  "quote": "The maximum budget available for the contract is £22,500 per annum for one year",
+  "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-07cb66",
+  "publisher": "Find a Tender",
+  "published": "2026-12",
+  "value": 22500,
+  "grade": 3
+ },
+ {
+  "id": "day-rate",
+  "text": "Опытный оценщик программ в Великобритании берёт 350–500 фунтов в день.",
+  "quote": "Experienced evaluator / consultant £350–£500",
+  "url": "https://theevaluator.co.uk/how-much-does-evaluation-cost-in-the-uk/",
+  "publisher": "The Evaluator",
+  "published": "2026-10",
+  "value": 500,
+  "grade": 4,
+  "archive_url": "https://web.archive.org/web/20261015213455/https://theevaluator.co.uk/how-much-does-evaluation-cost-in-the-uk/"
+ },
+ {
+  "id": "pay-30",
+  "text": "Закон о закупках: по контракту ниже порога заказчик платит до конца 30 дней со дня получения счёта.",
+  "quote": "must be paid before the end of the period of 30 days beginning with",
+  "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/88/data.xht",
+  "publisher": "legislation.gov.uk",
+  "published": "2026-12",
+  "value": 30,
+  "grade": 2
+ },
+ {
+  "id": "treaty-serbia",
+  "text": "Соглашение Великобритании и Сербии 2021 года входит в список, который даёт иностранной фирме права поставщика из страны с договором.",
+  "quote": "Agreement between the Government of the United Kingdom of Great Britain and Northern Ireland and the Government of the Republic of Serbia, signed at Belgrade on 16 April 2021",
+  "url": "https://www.legislation.gov.uk/ukpga/2023/54/schedule/9/data.xht",
+  "publisher": "legislation.gov.uk",
+  "published": "2026-12"
+ },
+ {
+  "id": "treaty-extent",
+  "text": "Эти права действуют только для закупок, которые само соглашение покрывает.",
+  "quote": "a supplier is a treaty state supplier only to the extent that it is entitled to the benefits of an international agreement specified in Schedule 9",
+  "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/89/data.xht",
+  "publisher": "legislation.gov.uk",
+  "published": "2026-12"
+ },
+ {
+  "id": "below-reserve",
+  "text": "Договор не мешает закрепить контракт ниже порога за британскими фирмами.",
+  "quote": "does not prevent below-threshold contracts being reserved to UK-based suppliers only or UK-based suppliers in a particular region or county of the UK",
+  "url": "https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-define-phase/guidance-treaty-state-suppliers-html",
+  "publisher": "Government Commercial Function",
+  "published": "2026-12"
+ },
+ {
+  "id": "below-open",
+  "text": "Ниже порога заказчик может провести конкурс без закрепления, и тогда заявку может подать иностранная фирма.",
+  "quote": "This could include bids from overseas suppliers",
+  "url": "https://www.gov.uk/government/publications/ppn-005-reserving-below-threshold-procurements/ppn-005-guide-to-reserving-below-threshold-html",
+  "publisher": "Cabinet Office",
+  "published": "2026-12"
+ },
+ {
+  "id": "below-suitability",
+  "text": "Ниже порога нельзя не допускать к заявке по опыту, деньгам или правовому статусу; учесть их при выборе победителя можно.",
+  "quote": "cannot restrict the submission of tenders by reference to suppliers’ suitability to perform the contract",
+  "url": "https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-define-phase/guidance-below-threshold-contracts-html",
+  "publisher": "Government Commercial Function",
+  "published": "2026-12"
+ },
+ {
+  "id": "uk-based-year",
+  "text": "Британской по закреплению считают фирму, которая работает на месте не меньше 12 месяцев: новая фирма-оболочка в Великобритании не поможет.",
+  "quote": "from which meaningful business operations have been conducted for at least 12 months",
+  "url": "https://www.gov.uk/government/publications/ppn-005-reserving-below-threshold-procurements/ppn-005-guide-to-reserving-below-threshold-html",
+  "publisher": "Cabinet Office",
+  "published": "2026-12",
+  "value": 12,
+  "grade": 2
+ },
+ {
+  "id": "si-2026-94",
+  "text": "С 4 февраля 2026 года советы Англии тоже могут не пускать на конкурсы ниже порога фирмы не из Великобритании.",
+  "quote": "determines that contractors not based within the United Kingdom may not participate in the procurement of a relevant contract",
+  "url": "https://www.legislation.gov.uk/uksi/2026/94/made/data.xht",
+  "publisher": "legislation.gov.uk",
+  "published": "2026-02"
+ },
+ {
+  "id": "doc-asks",
+  "text": "Пример документов открытого конкурса (советы Уэльса, оценка политики туризма): приглашают консультантов с опытом исследований; за прошлые похожие работы дают 30% оценки качества.",
+  "quote": "Consultants with relevant research experience and a thorough understanding of recent and planned legislative and taxation changes",
+  "url": "https://www.sell2wales.gov.wales/Assets/NoticeBuilder_FileDownload.aspx?id=355818",
+  "publisher": "Sell2Wales",
+  "published": "2025-08"
+ },
+ {
+  "id": "doc-weight",
+  "text": "Пример документов открытого конкурса (Arts Council of Wales, исследование): опыт даёт 30% баллов.",
+  "quote": "Relevant experience & expertise 30%",
+  "url": "https://www.sell2wales.gov.wales/Assets/NoticeBuilder_FileDownload.aspx?id=368826",
+  "publisher": "Sell2Wales",
+  "published": "2026-06"
+ },
+ {
+  "id": "vat-gov",
+  "text": "Правило НДС для услуг бизнесу действует и для государственных ведомств и советов, у которых есть деловая и неделовая работа.",
+  "quote": "It also includes supplies to customers that have both business and non-business activities such as charities, local authorities and government departments",
+  "url": "https://www.gov.uk/guidance/vat-place-of-supply-of-services-notice-741a",
+  "publisher": "HMRC",
+  "published": "2026-12"
+ },
+ {
+  "id": "vat-reverse",
+  "text": "Если поставщик услуг не из Великобритании, британский НДС считает сам покупатель.",
+  "quote": "your supplier belongs outside the UK, the reverse charge applies",
+  "url": "https://www.gov.uk/guidance/vat-place-of-supply-of-services-notice-741a",
+  "publisher": "HMRC",
+  "published": "2026-12"
+ },
+ {
+  "id": "vat-2027",
+  "text": "С 1 апреля 2027 года иностранный поставщик сам считает британский НДС, если покупатель на НДС не зарегистрирован.",
+  "quote": "Where the purchasing business is not VAT registered, the supplier will be required to charge VAT to the customer and account for it to HMRC",
+  "url": "https://www.gov.uk/government/publications/reverse-charge-on-supplies-received-from-abroad/reform-of-the-business-to-business-reverse-charge-for-supplies-of-services-from-overseas",
+  "publisher": "HMRC",
+  "published": "2026-12"
+ },
+ {
+  "id": "rs-vat",
+  "text": "Сербский закон об НДС: место услуги для налогоплательщика там, где сидит покупатель. Сербского НДС в цене нет.",
+  "quote": "Ako se promet usluga vrši poreskom obvezniku, mestom prometa usluga smatra se mesto u kojem primalac usluga ima sedište",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dodatu-vrednost.html",
+  "publisher": "Paragraf",
+  "published": "2026-12"
+ },
+ {
+  "id": "tax-treaty",
+  "text": "Соглашение о двойном налогообложении: доход от самостоятельной работы облагают только в стране, где живёт исполнитель, если у него нет постоянного места в другой стране.",
+  "quote": "shall be taxable only in that State unless he has a fixed base regularly available to him in the other Contracting State",
+  "url": "https://assets.publishing.service.gov.uk/media/5db96ba3ed915d1d001e6083/uk-yugoslavia_double-taxation_-_in_force.pdf",
+  "publisher": "GOV.UK",
+  "published": "2019-10"
+ },
+ {
+  "id": "rate-gbp",
+  "text": "Курс на 23.12.2026: 1 фунт это 140,7248 динара.",
+  "quote": "GBP 826 Велика Британија 1 140,7248",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 140.7248,
+  "grade": 1
+ },
+ {
+  "id": "insurance-uk",
+  "text": "Страховка консультанта на 1 миллион фунтов в Великобритании: у десятой части клиентов 91 фунт в год и меньше. Продадут ли её предпринимателю из Сербии, не проверено.",
+  "quote": "10% of consultants paid £91.00 or less annually",
+  "url": "https://www.simplybusiness.co.uk/business-insurance/consultants-insurance/",
+  "publisher": "Simply Business",
+  "published": "2026-12",
+  "value": 91,
+  "grade": 5
+ },
+ {
+  "id": "rate-eur",
+  "text": "Курс на 23.12.2026: 1 евро это 117,8007 динара.",
+  "quote": "EUR 978 ЕМУ 1 117,8007",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 117.8007,
+  "grade": 1
+ },
+ {
+  "id": "rate-usd",
+  "text": "Курс на 23.12.2026: 1 доллар это 110,3209 динара.",
+  "quote": "USD 840 САД 1 110,3209",
+  "url": "https://webappcenter.nbs.rs/ExchangeRateWebApp/ExchangeRate/IndexByDate?isSearchExecuted=true&Date=23.12.2026.&ExchangeRateListTypeID=3",
+  "publisher": "Народный банк Сербии",
+  "published": "2026-12",
+  "value": 110.3209,
+  "grade": 1
+ },
+ {
+  "id": "bank-receipt",
+  "text": "Тариф сербского банка для фирм и предпринимателей: есть приём переводов из-за границы на валютный текущий счёт, в столбце платы стоит «Bez naknade» (без платы). Доллары отдельно не названы.",
+  "quote": "Prijem novčanih sredstava iz inostranstva na devizni tekuči račun",
+  "url": "https://www.yettelbank.rs/wp-content/uploads/2026/10/Tarifnik-za-pravna-lica-i-preduzetnike-1.10.2026.pdf",
+  "publisher": "Yettel Bank",
+  "published": "2026-10"
+ },
+ {
+  "id": "rs-profit-tax",
+  "text": "Налог на доход от самостоятельной деятельности в Сербии: 10%.",
+  "quote": "Stopa poreza na prihode od samostalne delatnosti iznosi 10%.",
+  "url": "https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "archive_url": "https://web.archive.org/web/20261125162736/https://www.paragraf.rs/propisi/zakon-o-porezu-na-dohodak-gradjana.html",
+  "publisher": "Paragraf",
+  "published": "2026-12",
+  "value": 0.1,
+  "scale": 0.01,
+  "grade": 2
+ },
+ {
+  "id": "rs-contributions",
+  "text": "Взносы и налог предпринимателя с наименьшей личной зарплаты в 2027 году: 22 019 динаров в месяц. Источник зовёт всю сумму взносами, но в неё входят 1980 динаров налога.",
+  "quote": "Ukupan iznos doprinosa obračunatih na bruto zaradu iznosi 22.019,09 dinara",
+  "url": "https://biznis.rs/preduzetnik/porezi/preduzetnicima-novi-obracun-licne-zarade-od-1-januara/",
+  "publisher": "Biznis.rs",
+  "published": "2026-12",
+  "value": 22019.09,
+  "grade": 2
+ },
+ {
+  "id": "bookkeeping",
+  "text": "Бухгалтерия предпринимателя в IT или маркетинге: от 15 000 динаров в месяц.",
+  "quote": "Preduzetnici, samo finansijsko (IT/dizajn/marketing...), knjige/LZP 15.000 / mesečno",
+  "url": "https://knjigovodja.in.rs/sh/cenovnik",
+  "publisher": "Knjigovodja.in.rs",
+  "published": "2026-12",
+  "value": 15000,
+  "grade": 2
+ },
+ {
+  "id": "agents-price",
+  "text": "Подписка на агентов для работы весь день: 100 долларов в месяц.",
+  "quote": "For all-day work $100 Per month",
+  "url": "https://claude.com/pricing",
+  "publisher": "Anthropic",
+  "published": "2026-12",
+  "value": 100,
+  "grade": 2
+ },
+ {
+  "id": "insurance-tech",
+  "text": "Страховка ИТ-подрядчика от ошибок: в среднем 110 долларов в месяц, цены США.",
+  "quote": "Technology errors and omissions insurance (tech E&O) : $110 per month",
+  "value": 110,
+  "url": "https://www.insureon.com/technology-business-insurance/cost",
+  "publisher": "Insureon",
+  "published": "2026-07",
+  "grade": 4,
+  "archive_url": "https://web.archive.org/web/20260710225044/https://www.insureon.com/technology-business-insurance/cost"
+ },
+ {
+  "id": "sender-price",
+  "text": "Программа рассылки: 39 долларов в месяц за 2000 адресатов и 6000 писем.",
+  "quote": "Base $39 /month Choose Base 2,000 contacts 6,000 Email sends",
+  "url": "https://www.smartlead.ai/pricing",
+  "publisher": "Smartlead",
+  "published": "2026-12",
+  "value": 39,
+  "grade": 2
+ },
+ {
+  "id": "mailbox-price",
+  "text": "Почтовый ящик для рассылки: 4,5 доллара в месяц.",
+  "quote": "$13/domain/year $4.5/mailbox/month",
+  "url": "https://www.smartlead.ai/pricing",
+  "publisher": "Smartlead",
+  "published": "2026-12",
+  "value": 4.5,
+  "grade": 2
+ },
+ {
+  "id": "hosting-price",
+  "text": "Малый сервер: от 4 долларов в месяц.",
+  "quote": "Droplets Starting at $4 /month",
+  "url": "https://www.digitalocean.com/pricing",
+  "publisher": "DigitalOcean",
+  "published": "2026-12",
+  "value": 4,
+  "grade": 2
+ },
+ {
+  "id": "mail-one",
+  "text": "Продавец маркетинговых услуг: один платящий клиент на 17 788 адресатов холодных писем. Платящих всего семь, доля неточная.",
+  "quote": "4.9% of booked calls had become paying customers by October 6, 2026 (7 of 143), one customer per 17,788 contacts emailed",
+  "value": 17788,
+  "url": "https://sales.co/research/cold-email-conversion-rate-benchmarks",
+  "publisher": "Sales.co",
+  "published": "2026-12",
+  "grade": 4
+ },
+ {
+  "id": "site-new",
+  "text": "У сайта с весом ссылок 0–10 из 100 медиана 9 переходов из Google в месяц (165 663 сайта, замер Ahrefs).",
+  "quote": "0-10 9 225 165,663",
+  "url": "https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "archive_url": "https://web.archive.org/web/20260811140852/https://ahrefs.com/blog/average-organic-traffic-benchmarks/",
+  "publisher": "Ahrefs",
+  "published": "2026-07",
+  "value": 9,
+  "grade": 4
+ },
+ {
+  "id": "seo-lead-saas",
+  "text": "Сайты SaaS-фирм: заявку оставляют 2,1% посетителей из поиска (48 фирм, замер агентства по своим клиентам).",
+  "quote": "SEO (Organic Search) 2.1% 2.9% 2.4% 2.7%",
+  "url": "https://firstpagesage.com/reports/conversion-rate-by-traffic-source/",
+  "publisher": "First Page Sage",
+  "published": "2026-12",
+  "value": 0.021,
+  "grade": 4,
+  "scale": 0.01
+ },
+ {
+  "id": "seo-close-services",
+  "text": "У фирм профессиональных услуг для бизнеса покупают 10,15% заявок из поиска (от заявки до оплаты, 2026 год).",
+  "quote": "B2B professional services 22.28% 10.15% 5.56% 1.59% 1.55%",
+  "url": "https://focus-digital.co/average-close-rate-by-lead-source/",
+  "publisher": "Focus Digital",
+  "published": "2026-11",
+  "value": 0.1015,
+  "grade": 4,
+  "scale": 0.01
+ }
+]
