@@ -1,0 +1,184 @@
+[
+ {
+  "id": "firms-small-2023",
+  "text": "Перепись США, 2023 год: 112 213 фирм стоматологов, где меньше 20 работников (NAICS 621210, все штаты, строка «06: <20», первый столбец). Всех фирм 119 138.",
+  "quote": "00,621210,33,112213",
+  "value": 112213,
+  "url": "https://www2.census.gov/programs-surveys/susb/tables/2023/us_state_naics_detailedsizes_2023.txt",
+  "publisher": "U.S. Census Bureau",
+  "published": "2026-12",
+  "grade": 1,
+  "critical": true,
+  "confirmed_by": "offices-bls"
+ },
+ {
+  "id": "firms-year-2022",
+  "text": "Экономическая перепись США, 2022 год: 108 305 фирм стоматологов работали весь год. Это все размеры, столбец FIRM.",
+  "quote": "Firms operated for the entire year\",\"X\",null,\"Offices of Dentists\",\"X\",\"621210\",\"X\",null,\"0\",\"2022\",\"0\",\"155749615\",null,null,\"108305\"",
+  "value": 108305,
+  "url": "https://data.census.gov/api/access/data/table?id=ECNSIZE2022.EC2200SIZEREVFIRM&g=010XX00US&n=621210",
+  "publisher": "U.S. Census Bureau",
+  "published": "2025-04",
+  "grade": 2
+ },
+ {
+  "id": "firms-under-100k",
+  "text": "Из них 2565 фирм с выручкой меньше 100 000 долларов в год.",
+  "quote": "revenue less than $100,000\",\"X\",null,\"Offices of Dentists\",\"X\",\"621210\",\"X\",null,\"0\",\"2022\",\"0\",\"161420\",null,null,\"2565\"",
+  "value": 2565,
+  "url": "https://data.census.gov/api/access/data/table?id=ECNSIZE2022.EC2200SIZEREVFIRM&g=010XX00US&n=621210",
+  "publisher": "U.S. Census Bureau",
+  "published": "2025-04",
+  "grade": 2
+ },
+ {
+  "id": "firms-100-250k",
+  "text": "Из них 9257 фирм с выручкой от 100 000 до 249 999 долларов в год.",
+  "quote": "revenue of $100,000 to $249,999\",\"X\",null,\"Offices of Dentists\",\"X\",\"621210\",\"X\",null,\"0\",\"2022\",\"0\",\"1669311\",null,null,\"9257\"",
+  "value": 9257,
+  "url": "https://data.census.gov/api/access/data/table?id=ECNSIZE2022.EC2200SIZEREVFIRM&g=010XX00US&n=621210",
+  "publisher": "U.S. Census Bureau",
+  "published": "2025-04",
+  "grade": 2
+ },
+ {
+  "id": "firms-250-500k",
+  "text": "Из них 18 216 фирм с выручкой от 250 000 до 499 999 долларов в год.",
+  "quote": "revenue of $250,000 to $499,999\",\"X\",null,\"Offices of Dentists\",\"X\",\"621210\",\"X\",null,\"0\",\"2022\",\"0\",\"6805617\",null,null,\"18216\"",
+  "value": 18216,
+  "url": "https://data.census.gov/api/access/data/table?id=ECNSIZE2022.EC2200SIZEREVFIRM&g=010XX00US&n=621210",
+  "publisher": "U.S. Census Bureau",
+  "published": "2025-04",
+  "grade": 2
+ },
+ {
+  "id": "firms-500k-1m",
+  "text": "Из них 32 275 фирм с выручкой от 500 000 до 999 999 долларов в год. Их общая выручка 23 751 173 тысячи, в среднем 736 000 на фирму.",
+  "quote": "revenue of $500,000 to $999,999\",\"X\",null,\"Offices of Dentists\",\"X\",\"621210\",\"X\",null,\"0\",\"2022\",\"0\",\"23751173\",null,null,\"32275\"",
+  "value": 32275,
+  "url": "https://data.census.gov/api/access/data/table?id=ECNSIZE2022.EC2200SIZEREVFIRM&g=010XX00US&n=621210",
+  "publisher": "U.S. Census Bureau",
+  "published": "2025-04",
+  "grade": 2
+ },
+ {
+  "id": "insurer-share",
+  "text": "Частные страховые дали 50,0% начислений у владельцев практик общего профиля, 2025 год. Это пересказ опроса ADA (Survey of Dental Practice, таблица 11): сама таблица лежит в xlsx, проверка его не читает.",
+  "quote": "In 2025, general dentist owners received 50.0% of billings from private insurance carriers",
+  "value": 0.5,
+  "scale": 0.01,
+  "url": "https://christopholivierconsulting.com/dental-practice-average-revenue/",
+  "publisher": "Christoph Olivier Consulting",
+  "published": "2026-11",
+  "grade": 4
+ },
+ {
+  "id": "medicaid-share",
+  "text": "В Medicaid и CHIP записан 41% стоматологов США, 2024 год. Это врачи, а не практики. Записаться не значит лечить таких пациентов.",
+  "quote": "The share of U.S. dentists participating in Medicaid/CHIP as of 2024 is 41%",
+  "value": 0.41,
+  "scale": 0.01,
+  "url": "https://www.ada.org/-/media/project/ada-organization/ada/ada-org/files/resources/research/hpi/dental_care_in_medicaid_programs.pdf",
+  "publisher": "American Dental Association",
+  "published": "2026-01",
+  "grade": 3
+ },
+ {
+  "id": "dentists-2025",
+  "text": "В США 205 088 работающих стоматологов, 2025 год.",
+  "quote": "Who makes up the U.S. dentist workforce? 205,088",
+  "value": 205088,
+  "url": "https://www.ada.org/-/media/project/ada-organization/ada/ada-org/files/resources/research/hpi/us_dentist_workforce_2026.pdf",
+  "publisher": "American Dental Association",
+  "published": "2026-11",
+  "grade": 2
+ },
+ {
+  "id": "solo-share",
+  "text": "В практиках с одним адресом и одним врачом работали 36,5% стоматологов в 2022 году и 32,6% в 2025.",
+  "quote": "1 location/1 dentist (solo) 36.5% 2022 35.2% 2023 33.6% 2024 32.6%",
+  "value": 0.326,
+  "scale": 0.01,
+  "url": "https://www.ada.org/-/media/project/ada-organization/ada/ada-org/files/resources/research/hpi/us_dentist_workforce_2026.pdf",
+  "publisher": "American Dental Association",
+  "published": "2026-11",
+  "grade": 2
+ },
+ {
+  "id": "one-site-share",
+  "text": "В практиках с одним адресом, где врачей двое или больше, работают 39% стоматологов, 2025 год. На графике точнее: 39,2%.",
+  "quote": "About 2 in 5 (39%) work in a practice with a single location with at least one other dentist",
+  "value": 0.39,
+  "scale": 0.01,
+  "url": "https://www.ada.org/-/media/project/ada-organization/ada/ada-org/files/resources/research/hpi/us_dentist_workforce_2026.pdf",
+  "publisher": "American Dental Association",
+  "published": "2026-11",
+  "grade": 2
+ },
+ {
+  "id": "dso-share",
+  "text": "В сетях под управляющей компанией (DSO) работают 17% стоматологов, 2025 год. С 2015 года доля выросла больше чем вдвое.",
+  "quote": "The share of U.S. dentists affiliated with a DSO has more than doubled since 2015, reaching 17% in 2025",
+  "value": 0.17,
+  "scale": 0.01,
+  "url": "https://www.ada.org/-/media/project/ada-organization/ada/ada-org/files/resources/research/hpi/us_dentist_workforce_2026.pdf",
+  "publisher": "American Dental Association",
+  "published": "2026-11",
+  "grade": 2
+ },
+ {
+  "id": "network-left-2025",
+  "text": "С начала 2025 года 29,3% владельцев практик вышли из каких-то страховых сетей (704 ответа). Соседние 9,2% это сокращение работников. В этих сетях было в среднем 24,9% пациентов.",
+  "quote": "Dropped out of some dental insurance networks 9.2% 29.3% Yes",
+  "value": 0.293,
+  "scale": 0.01,
+  "url": "https://www.ada.org/-/media/project/ada-organization/ada/ada-org/files/resources/research/hpi/q42025_economic_outlook_dentistry_main.pdf",
+  "publisher": "American Dental Association",
+  "published": "2025-12",
+  "grade": 3
+ },
+ {
+  "id": "network-left-2026",
+  "text": "В 2026 году к третьему кварталу из каких-то сетей вышли 25,3% стоматологов, вошли в новые 5,9%. График на странице 19: в тексте файла числа стоят не рядом с подписями.",
+  "quote": "Dentists’ Actions as of Q3 2026 24.4% 8.6% 3.2% 25.3%",
+  "value": 0.253,
+  "scale": 0.01,
+  "url": "https://www.ada.org/-/media/project/ada-organization/ada/ada-org/files/resources/research/hpi/state_us_dental_economy_q32026.pdf",
+  "publisher": "American Dental Association",
+  "published": "2026-11",
+  "grade": 3
+ },
+ {
+  "id": "insurer-spend",
+  "text": "Частные страховые потратили на стоматологию в 2024 году на 2,3% больше, чем в 2023, после поправки на инфляцию. ADA посчитала по данным CMS.",
+  "quote": "From 2023 to 2024, private dental insurance spending increased by 2.3%",
+  "value": 0.023,
+  "scale": 0.01,
+  "url": "https://www.ada.org/resources/research/health-policy-institute/dental-care-market/national-dental-expenses",
+  "publisher": "American Dental Association",
+  "published": "2026-01",
+  "grade": 2
+ },
+ {
+  "id": "bill-firm-share",
+  "text": "Биллинговой фирмой пользуются 22% опрошенных практик, своими работниками 71%. Можно было дать несколько ответов. Опрос 1018 человек, 2026 год; его сделал продавец биллинга, часть людей из его списков.",
+  "quote": "71% 22% 18% rely on in-house staff use a third-party billing company",
+  "value": 0.22,
+  "scale": 0.01,
+  "url": "https://cdn.prod.website-files.com/65c0d9132af54f6df954ffdc/6ae8d9efc56523ba75ade017_V1%20The%20State%20of%20Dental%20Billing%202027.pdf",
+  "publisher": "Wisdom",
+  "published": "2026-11",
+  "grade": 4
+ },
+ {
+  "id": "bill-challenge",
+  "text": "Страховые и счета назвали главной трудностью 45,2% практик (914 ответов). Тот же опрос продавца биллинга.",
+  "quote": "BIGGEST OPERATIONAL CHALLENGE (n=914) Insurance and billing 45.2%",
+  "value": 0.452,
+  "scale": 0.01,
+  "url": "https://cdn.prod.website-files.com/65c0d9132af54f6df954ffdc/6ae8d9efc56523ba75ade017_V1%20The%20State%20of%20Dental%20Billing%202027.pdf",
+  "publisher": "Wisdom",
+  "published": "2026-11",
+  "grade": 4
+ }
+]
