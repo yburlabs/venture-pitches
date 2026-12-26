@@ -2,6 +2,7 @@
 
   python3 tools/plan.py check [plans/<slug> ...] [--online]   every rule; --online also finds each quote at its source
   python3 tools/plan.py status plans/<slug>                   the stage and the gate decisions, as JSON
+  python3 tools/plan.py open                                  the plans that may go on: stopped half way, or let through by newer rules
   python3 tools/plan.py need <profile> <costs a month>       what any business has to earn to pass on this budget
   python3 tools/plan.py areas <profile> <file.json>           areas to search in, one line of numbers each, the strongest first
   python3 tools/plan.py rank plans/<slug>                     the ideas of longlist.json and the channels, the strongest first
@@ -212,22 +213,19 @@ QUICK = ("customers", "hours_team", "fixed_cost", "launch_cost", "launch_monthly
 def screen(row, use=(0,)):
     """The quick numbers of an idea as the inputs of the model: `use` names its channels, 0 is the main one and 1, 2 are those in `more`."""
     n, all_channels = row["numbers"], [row["numbers"], *(row.get("more") or [])]
-    return {**{k: float(n.get(k, 0)) for k in model.OWN}, "channels": [{k: float(all_channels[i].get(k, 0)) for k in model.CHANNEL} for i in use]}
+    return {**{k: float(n.get(k, 0)) for k in model.OWN}, "hours_month": float(n["hours_team"]), "channels": [{k: float(all_channels[i].get(k, 0)) for k in model.CHANNEL} for i in use]}
 
 
-PACES = 20  # the paces tried, from the whole one down; a finer step changes nothing but the time
 DECIDED = {"contacts_month"}  # a decision of the plan, not a fact, so nothing has to prove it
 
 
-def paces(row):
-    """The idea with every set of its channels, any one of them or several side by side, at every pace: [(channels, inputs)].
+def ways(row):
+    """The idea with every set of its channels in every order, one of them or several side by side: [(channels, inputs)].
 
-    How many people to contact is a decision of the plan: the founder may do less than the row says, never more.
+    The order matters when own hours run out: the first channel gets them first.
     """
     some = range(1 + len(row.get("more") or []))
-    sets = [c for k in range(1, len(some) + 1) for c in itertools.combinations(some, k)]
-    slower = lambda a, k: {**a, "channels": [{**c, "contacts_month": c["contacts_month"] * k} for c in a["channels"]]}
-    return [(c, slower(screen(row, c), k / PACES)) for c in sets for k in range(PACES, 0, -1)]
+    return [(c, screen(row, c)) for k in range(1, len(some) + 1) for c in itertools.permutations(some, k)]
 
 
 def fact_grades(row, use, grade):
@@ -245,12 +243,12 @@ def best(p, row, grade=None):
     """(channels, inputs) that make the idea strongest; with `grade` it is compared after the correction for the sources."""
     n = row["numbers"]
     fair = lambda c, a: model.corrected(a, fact_grades(row, c, grade), p.m) if grade else a
-    return max(paces(row), key=lambda t: strength(p, fair(*t), float(n["customers"]), float(n["hours_team"])))
+    return max(ways(row), key=lambda t: strength(p, fair(*t), float(n["customers"])))
 
 
-def strength(p, a, customers=None, hours=None):
+def strength(p, a, customers=None):
     """What two rivals for the same money are compared by: first those whose numbers hold, then the larger NPV."""
-    return not model.fails(a, p.m, customers, hours), model.npv(a, p.m["horizon_months"], p.m["discount_rate_year"])
+    return not model.fails(a, p.m, customers), model.npv(a, p.m["horizon_months"], p.m["discount_rate_year"])
 
 
 def ranked(rows, by):
@@ -259,7 +257,7 @@ def ranked(rows, by):
 
 
 def idea_strength(p):
-    return lambda x: strength(p, best(p, x)[1], float(x["numbers"]["customers"]), float(x["numbers"]["hours_team"]))
+    return lambda x: strength(p, best(p, x)[1], float(x["numbers"]["customers"]))
 
 
 def check_variety(p, rows):
@@ -427,6 +425,7 @@ def spec(p):
     out = {k: {"value": a[k], "grade": grades[k]} for k in model.OWN}
     if p.get("assumptions.json"):
         out = {k: {**x, "grade": grade(p, x)} for k, x in p.get("assumptions.json").items()}
+    out["hours_month"] = own_hours(p)
     for i, ch in enumerate(used_channels(p)):
         out.update(channel_spec(p, ch, i))
     if not used_channels(p):
@@ -454,8 +453,7 @@ def numbers(p, proven=(), raw=False):
 
 def own_hours(p):
     """Hours of own work a month: people who are paid are money, not hours."""
-    g = p.get("gtm.json")
-    return float(g["hours_month"]["value"] if g else chosen(p)["numbers"]["hours_team"])
+    return p.get("gtm.json").get("hours_month") or {"value": float(chosen(p)["numbers"]["hours_team"])}
 
 
 def market_sizes(p):
@@ -477,7 +475,7 @@ def market_sizes(p):
 
 def missing(p, s):
     """The numbers whose weak source the decision hangs on, with the scope that has to find a better one."""
-    fails = lambda proven, customers: model.fails(numbers(p, proven), p.m, customers, own_hours(p))
+    fails = lambda proven, customers: model.fails(numbers(p, proven), p.m, customers)
     weak = {k: x["grade"] for k, x in spec(p).items() if x.get("grade") and x["grade"] > 1}
     scope = lambda k: ("go-to-market" if used_channels(p) else "ideas") if ":" in k else ("finance" if p.get("assumptions.json") else "ideas")  # whoever wrote the number last
     who = lambda k: f"{scope(k)}: {label(p, k)} (источник {weak[k]} из 6)"
@@ -493,11 +491,11 @@ def missing(p, s):
 
 def prove(p):
     """The decision by the numbers as they stand in the plan now."""
-    s, hours = market_sizes(p), own_hours(p)
-    bad = model.fails(numbers(p, raw=True), p.m, s["high"], hours)
+    s = market_sizes(p)
+    bad = model.fails(numbers(p, raw=True), p.m, s["high"])
     if bad:
         return {"decision": "kill", "why": "; ".join(bad)}
-    bad = model.fails(numbers(p), p.m, s["low"], hours)
+    bad = model.fails(numbers(p), p.m, s["low"])
     if bad:
         return {"decision": "unproven", "why": "с поправкой на качество источников не держится: " + "; ".join(bad), "missing": missing(p, s)}
     return {"decision": "go", "why": f"числа держатся, NPV {pitch.num(strength(p, numbers(p))[1])} {p.m['currency']}"}
@@ -599,7 +597,8 @@ def check_circle(p, g):
 
 def with_channels(p, channels):
     """The idea with these channels, their numbers corrected by the grades, at the price and costs of the longlist."""
-    s = {k: {"value": v} for k, v in screen(chosen(p)).items() if k in model.OWN}
+    s = {k: {"value": v} for k, v in screen(chosen(p)).items() if k != "channels"}
+    s["hours_month"] = own_hours(p)
     for i, ch in enumerate(channels):
         s.update(channel_spec(p, ch, i))
     a = model.collapse({k: float(x["value"]) for k, x in s.items()}, p.m["horizon_months"])
@@ -607,7 +606,7 @@ def with_channels(p, channels):
 
 
 def channel_strength(p):
-    return lambda ch: strength(p, with_channels(p, [ch]), hours=own_hours(p))
+    return lambda ch: strength(p, with_channels(p, [ch]))
 
 
 def check_channel(p, c):
@@ -692,7 +691,7 @@ def check_finance(p):
 
 
 def build(p):
-    return model.build(spec(p), p.m, market_sizes(p)["low"], own_hours(p))
+    return model.build(spec(p), p.m, market_sizes(p)["low"])
 
 
 def audited(p):
@@ -700,11 +699,10 @@ def audited(p):
     out = {cid: c for cid, c in p.claims.items() if p.file[cid] != "claims/committee.json"}
     for k, x in spec(p).items():
         if not k.endswith(":monthly"):  # what is said to be zero may have been forgotten, so it has a row too
-            word = "план" if k.endswith(":contacts_month") else "ноль" if x["value"] == 0 else "оценка" if x.get("untested") else "число"
+            word = "план" if k.endswith(":contacts_month") or k in model.RESOURCES else "ноль" if x["value"] == 0 else "оценка" if x.get("untested") else "число"
             out[f"{word} {label(p, k)}"] = x
     m = p.get("market.json")
     if p.get("gtm.json"):
-        out["план hours_month"] = p.get("gtm.json")["hours_month"]
         out.update({f"отдельно {c['name']}": {"apart": c["apart"], "audience": c["audience"]} for c in used_channels(p)[1:]})
     if m.get("reachable_share"):
         out["число reachable_share"] = m["reachable_share"]
@@ -838,7 +836,7 @@ def all_gates(p, until):
     if ready("audit"):
         out["audit"] = audit_gate(p)
     if ready("committee"):
-        hit = [v for v in p.get("committee.json")["objections"] if v.get("input") and (model.fails(objected(p, v, numbers(p)), m, market_sizes(p)["low"], own_hours(p)) or money(p, v) > m["max_ask"])]
+        hit = [v for v in p.get("committee.json")["objections"] if v.get("input") and (model.fails(objected(p, v, numbers(p)), m, market_sizes(p)["low"]) or money(p, v) > m["max_ask"])]
         n = sum(bool(v.get("input")) for v in p.get("committee.json")["objections"])
         out["committee"] = {"decision": "unproven", "why": "не выдержал возражений: " + "; ".join(v["text"] for v in hit)} if hit else {"decision": "go", "why": f"расчёт выдержал возражения с фактом: {n}" if n else "возражений с фактом не нашли"}
     return out
@@ -1007,6 +1005,18 @@ def gallery(before=""):
     return out
 
 
+def unfinished():
+    """[(slug, stage, decision)]: plans that nothing stops and that have not reached the committee, by the rules as they are now."""
+    out = []
+    for d in all_plans():
+        p = check(d)
+        if not p.errors and (g := gates(p)):
+            stage, last = list(g.items())[-1]
+            if last["decision"] in ("return", "redo") or last["decision"] == "go" and stage != "committee":
+                out.append((d.name, stage, last["decision"]))
+    return out
+
+
 def bounds(name, costs):
     """The reverse income statement of a budget: from the profit it requires to the income that must be there."""
     m = {**RULES, **MANDATES[name]}
@@ -1046,7 +1056,7 @@ def rank(p):
         return print("В numbers у идей не хватает чисел (в старых списках их не было, допиши): " + ", ".join(sorted(lost)))
     line = lambda s: f"{'держится' if s[0] else '   нет  '}  NPV {pitch.num(s[1]):>9}"
     for s, x in ranked(rows, idea_strength(p)):
-        why = "; ".join(model.fails(best(p, x)[1], p.m, float(x["numbers"]["customers"]), float(x["numbers"]["hours_team"])))
+        why = "; ".join(model.fails(best(p, x)[1], p.m, float(x["numbers"]["customers"])))
         print(f"{line(s)}  {x['title']}" + (f": {why}" if why else ""))
     for x in (x for x in rows if x.get("out")):
         print(f"отложена  {x['title']}: {x['out']}")
@@ -1074,15 +1084,15 @@ def areas(name, rows):
     out = []
     for x in rows:
         n = x["numbers"]
-        limits = float(n["customers"]), float(n["hours_team"])
+        customers = float(n["customers"])
         use, a = best(p, x, by)
         g = fact_grades(x, use, by)
         hoped = best(p, x)
-        hard, soft = model.fails(hoped[1], p.m, *limits), model.fails(model.corrected(a, g, p.m), p.m, *limits)
+        hard, soft = model.fails(hoped[1], p.m, customers), model.fails(model.corrected(a, g, p.m), p.m, customers)
         npv = strength(p, model.corrected(a, g, p.m))[1]
-        if soft and not hard:  # what is worth proving is seen at the pace the guess hopes for
+        if soft and not hard:  # what is worth proving is seen in the channels the guess hopes for
             (use, a), g = hoped, fact_grades(x, hoped[0], by)
-            soft = model.fails(model.corrected(a, g, p.m), p.m, *limits)
+            soft = model.fails(model.corrected(a, g, p.m), p.m, customers)
         name = lambda k: k.split(":")[-1] + (f" (канал {use[int(k[0])] + 1})" if ":" in k else "")
         worth = lambda grades: strength(p, model.corrected(a, grades, p.m))[1]
         income = [k for k in g if g[k] and model.gain(k)]  # corrected once, by the worst of them, so they are weighed together
@@ -1102,12 +1112,11 @@ def through(name, costs):
     for d in all_plans():
         q = Plan(d)
         for ch in q.get("gtm.json").get("channels") or []:
-            s = {**{k: {"value": v} for k, v in base.items()}, **channel_spec(q, ch)}
+            s = {**{k: {"value": v} for k, v in base.items()}, "hours_month": own_hours(q), **channel_spec(q, ch)}
             a, g = model.collapse({k: float(x["value"]) for k, x in s.items()}, m["horizon_months"]), {k: x.get("grade") for k, x in s.items()}
 
             def ok(k):
-                some = ({**a, **k, "channels": [{**c, "contacts_month": c["contacts_month"] * i / PACES} for c in a["channels"]]} for i in range(PACES, 0, -4))
-                return any(not model.fails(model.corrected(x, g, m), m, None, own_hours(q)) for x in some)
+                return not model.fails(model.corrected({**a, **k}, g, m), m)
 
             def least(form):
                 lo, hi = 0.0, 100.0 * (m["max_ask"] + m.get("min_profit_year", 0) + 12 * costs)
@@ -1179,6 +1188,9 @@ def main(args):
         return 0 if good else 1
     if cmd == "rank" and paths:
         rank(Plan(paths[0]))
+        return 0
+    if cmd == "open":
+        print("\n".join(f"{slug}: {stage}: {decision}" for slug, stage, decision in unfinished()) or "незаконченных планов нет")
         return 0
     if cmd == "gallery":
         out = ROOT / "PITCHES.md"

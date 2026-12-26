@@ -278,13 +278,37 @@ class PlanTest(unittest.TestCase):
         p = make(lambda d: slow(d, True), stages=UPTO["idea"])
         self.assertEqual(len(plan.numbers(p)["channels"]), 2)  # the third one only costs money
 
-    def test_more_clients_than_hours_slow_the_search_down(self):
+    def test_more_clients_than_hours_are_turned_away(self):
         n = lambda d: d["longlist.json"]["ideas"][0]["numbers"]
         busy = make(lambda d: n(d).update(contacts_month=2000), stages=UPTO["idea"])
         self.assertEqual((busy.errors, plan.gates(busy)["idea"]["decision"]), ([], "go"))
-        self.assertLess(plan.numbers(busy)["channels"][0]["contacts_month"], 2000)
-        usual = make(stages=UPTO["idea"])
-        self.assertEqual(plan.numbers(usual)["channels"][0]["contacts_month"], 200)
+        path = model.simulate(plan.numbers(busy), 60)
+        self.assertLessEqual(max(x["hours"] for x in path), 120 + 1e-9)
+        self.assertTrue(path[-1]["busy"])
+        self.assertFalse(any(x["busy"] for x in model.simulate(plan.numbers(make(stages=UPTO["idea"])), 60)))
+
+    def test_own_hours_limit_the_sales(self):
+        a = quick(audience=1e9, churn=0.1, hours_client=2, hours_once=5)
+        a["channels"][0]["hours_contact"] = 0.5
+        a.pop("hours_month")
+        free, tight = model.simulate(a, 60), model.simulate({**a, "hours_month": 100}, 60)
+        self.assertGreater(max(x["hours"] for x in free), 100)
+        self.assertEqual(model.simulate({**a, "hours_month": 1e12}, 60), free)  # enough hours change nothing
+        self.assertAlmostEqual(tight[-1]["hours"], 100)
+        self.assertLess(tight[-1]["clients"], free[-1]["clients"])
+        last = 0
+        for h in (0, 20, 100, 300):  # more hours never serve fewer clients
+            now = sum(x["clients"] for x in model.simulate({**a, "hours_month": h}, 60))
+            self.assertGreaterEqual(now, last)
+            last = now
+        self.assertEqual(sum(x["new"] for x in model.simulate({**a, "hours_month": 0}, 60)), 0)
+
+    def test_the_first_channel_gets_the_hours_first(self):
+        a = quick(audience=1e9, hours_month=30)
+        one = {**a["channels"][0], "hours_contact": 0.3, "conversion": 0.03}
+        weak = {**one, "conversion": 0.001}
+        clients = lambda *c: sum(x["new"] for x in model.simulate({**a, "channels": list(c)}, 60))
+        self.assertGreater(clients(one, weak), clients(weak, one))
 
     def test_a_tournament_of_areas(self):
         rows = [{**fixture.row(f"Область {i}", "демография", "x", 1, price=10 + i), "why": "прикидка"} for i in range(10)]
@@ -332,6 +356,11 @@ class PlanTest(unittest.TestCase):
         self.assertIn("Партнёры касс", text)
         with unittest.mock.patch.object(plan, "all_plans", lambda: []):
             self.assertIn("ещё нет", plan.through("start", 40))
+
+    def test_unfinished_plans_can_go_on(self):
+        half, done, stopped = make(stages=UPTO["market"]), make(), make(lambda d: d["assumptions.json"]["variable_cost"].update(value=48.9), stages=UPTO["finance"])
+        with unittest.mock.patch.object(plan, "all_plans", lambda: [half.dir, done.dir, stopped.dir]):
+            self.assertEqual([x[1:] for x in plan.unfinished()], [("market", "go")])
 
     # market and channel
 
@@ -501,7 +530,7 @@ class PlanTest(unittest.TestCase):
         good, bad = model.corrected(a, {}, plan.RULES), model.corrected(a, {"0:step:x": 6}, plan.RULES)
         self.assertLess(model.npv(bad, 60, 0.5), model.npv(good, 60, 0.5))
         clients = lambda x: sum(m["new"] for m in model.simulate(model.planned(x), 60))
-        self.assertAlmostEqual(clients(bad), clients(good))  # the market and the hours are asked for all of them
+        self.assertAlmostEqual(clients(bad), clients(good))  # the market is asked for all of them
         for g in range(1, 7):  # a worse price source never helps either, whatever the funnel is
             one, two = (model.corrected(a, {"price": x, "0:step:x": g}, plan.RULES) for x in (max(1, g - 1), g))
             self.assertLessEqual(model.npv(two, 60, 0.5), model.npv(one, 60, 0.5) + 1e-6)
@@ -561,7 +590,7 @@ class PlanTest(unittest.TestCase):
         p = make()
         self.assertAlmostEqual(plan.money(p), p.get("model.json")["ask"], places=2)
         more = {"input": "launch_cost", "value": 930}
-        self.assertEqual(model.fails(plan.objected(p, more, plan.numbers(p)), p.m, plan.market_sizes(p)["low"], plan.own_hours(p)), [])
+        self.assertEqual(model.fails(plan.objected(p, more, plan.numbers(p)), p.m, plan.market_sizes(p)["low"]), [])
         self.assertGreater(plan.money(p, more), p.m["max_ask"])
 
     def test_money_short_only_after_correction_is_unproven(self):
@@ -636,6 +665,15 @@ class PlanTest(unittest.TestCase):
             b = quick(referral=referral, repeat=repeat, back_months=back, launch_months=wait, audience=900)
             self.assertLess(abs(model.simulate(b, 60)[-1]["total"] - model.total_by_cohorts(b, 60)), 1e-9 * model.a_size(b, 60), (referral, repeat, back))
 
+    def test_two_calculations_agree_when_the_hours_run_out(self):
+        for referral, repeat, hours, once, client, contact in ((0, 0, 40, 5, 2, 0.1), (0.4, 0, 60, 0, 3, 0.5), (0.5, 0.6, 30, 8, 0, 0), (0.9, 0.9, 10, 20, 1, 1), (0, 0, 0, 1, 1, 1)):
+            b = quick(referral=referral, repeat=repeat, back_months=7, hours_month=hours, hours_once=once, hours_client=client, audience=1e6)
+            b["channels"][0]["hours_contact"] = contact
+            b["channels"].append({**b["channels"][0], "audience": 900, "conversion": 0.1, "cost_client": 3})
+            path = model.simulate(b, 60)
+            self.assertTrue(any(x["busy"] for x in path))
+            self.assertLess(abs(path[-1]["total"] - model.total_by_cohorts(b, 60)), 1e-9 * model.a_size(b, 60), (referral, repeat, hours))
+
     def test_referrals_and_repeat_orders(self):
         all_new = lambda a, months: sum(m["new"] for m in model.simulate(a, months))
         a = quick(audience=1000, churn=0)
@@ -650,7 +688,7 @@ class PlanTest(unittest.TestCase):
         b = model.corrected(a, {"referral": 6, "back_months": 5}, plan.RULES)
         self.assertEqual((b["referral"], b["repeat"], b["back_months"]), (0.3, 0.2, 12.5))
         self.assertEqual((b["price"], b["channels"][0]["conversion"]), (a["price"], a["channels"][0]["conversion"]))
-        self.assertEqual(model.planned(b)["referral"], 0.5)  # the market and the hours are asked for all of them
+        self.assertEqual(model.planned(b)["referral"], 0.5)  # the market is asked for all of them
 
     def test_referrals_need_a_time_and_do_not_grow_forever(self):
         n = lambda d: d["longlist.json"]["ideas"][0]["numbers"]
